@@ -23,6 +23,7 @@ a { color: inherit; }
 
 /* Aviso de propuesta */
 .aviso {
+  margin: 0;
   font-size: .8125rem;
   text-align: center;
   padding: .55rem 1rem;
