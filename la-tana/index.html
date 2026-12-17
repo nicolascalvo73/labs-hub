@@ -65,6 +65,7 @@
 .la-tana .pasos h2 { color: var(--accent-text); font-size: clamp(2.4rem, 1.5rem + 3vw, 3.6rem); }
 .la-tana .pasos li { border-top: 2px dashed var(--line-strong); }
 .la-tana .pasos li::before { font-size: 2rem; }
+.la-tana .faq__head::after{content:'';display:block;height:12px;max-width:12rem;margin-top:1.25rem;background:repeating-conic-gradient(var(--accent) 0 25%,transparent 0 50%) 0 0/12px 12px;opacity:.85}
 </style>
 </head>
 <body class="la-tana sin-tilt">
@@ -114,6 +115,46 @@
     </ol>
   </div>
 </section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a La Tana, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís los productos en el catálogo, los sumás a tu pedido y lo mandás por WhatsApp. La Tana te responde por ahí para confirmar stock, precio y forma de pago.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen delivery?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, delivery y take away en San Juan. En el pedido elegís cuál.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Con cuánta anticipación pido una tabla?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>La anticipación depende del tamaño de la tabla y se confirma por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿En qué horario toman pedidos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los horarios se confirman por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a La Tana</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/la_tana.sj/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@la_tana.sj</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://www.threads.com/@la_tana.sj" target="_blank" rel="noopener"><span class="redes__red">Threads</span><span class="redes__handle">@la_tana.sj</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5492646170197" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 264 617-0197</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
 </main>
 <footer class="pie">
   <div class="wrap pie__in">
@@ -147,6 +188,8 @@ import { arte } from './arte.js';
 iniciar({ arte });
 import { navidad } from '/mondi-kit/navidad.js';
 navidad('la-tana');
+import { faq } from '/mondi-kit/faq.js';
+faq();
 import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
 // Las tarjetas principales de cada tipo ocupan más lugar en el mosaico.
 ['tabla-rosas', 'focaccia'].forEach((id) => document.querySelector('.prod[data-id="' + id + '"]')?.classList.add('is-grande'));
