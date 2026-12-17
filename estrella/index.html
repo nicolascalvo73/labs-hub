@@ -99,11 +99,33 @@
     <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
   </div>
 </footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    <div class="navidad__deco" aria-hidden="true"><svg data-nav-deco data-nav-rot="-40" class="n-est" style="left:4%;width:26px" viewBox="0 0 24 24"><path d="M12 1.5l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 8.8l7.1-.7z" fill="currentColor"/></svg><svg data-nav-deco data-nav-rot="30" class="n-est" style="left:20%;width:14px" viewBox="0 0 24 24"><path d="M12 1.5l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 8.8l7.1-.7z" fill="currentColor"/></svg><svg data-nav-deco data-nav-rot="-20" class="n-est" style="left:34%;width:20px" viewBox="0 0 24 24"><path d="M12 1.5l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 8.8l7.1-.7z" fill="currentColor"/></svg><svg data-nav-deco data-nav-rot="45" class="n-est" style="left:52%;width:12px" viewBox="0 0 24 24"><path d="M12 1.5l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 8.8l7.1-.7z" fill="currentColor"/></svg><svg data-nav-deco data-nav-rot="-30" class="n-est" style="left:66%;width:24px" viewBox="0 0 24 24"><path d="M12 1.5l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 8.8l7.1-.7z" fill="currentColor"/></svg><svg data-nav-deco data-nav-rot="20" class="n-est" style="left:84%;width:16px" viewBox="0 0 24 24"><path d="M12 1.5l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 8.8l7.1-.7z" fill="currentColor"/></svg></div>
+    <p class="navidad__kicker">Navidad</p>
+    <h2 id="navidad-tit">Un top tejido para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Elegí los tops y conjuntos de esta Navidad, marcá que son para regalo y Estrella te confirma talles y entrega por WhatsApp.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Estrella Arg lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.estrella .navidad__deco { height: 3.2rem; }
+.estrella .n-est { position: absolute; top: 0; color: var(--accent); }
+.estrella .n-est:nth-child(even) { top: 1.4rem; color: var(--fg); opacity: .8; }
+.estrella .navidad__caja { border-radius: 2px; outline: 1px solid var(--line); outline-offset: -8px; }
+</style>
 <script type="application/json" id="catalogo-data">{"slug":"estrella","marca":"Estrella Arg","mayorista":true,"entrega":{"envio":true},"categorias":[{"id":"tops","nombre":"Tops"},{"id":"conjuntos","nombre":"Conjuntos"},{"id":"carteras","nombre":"Carteras"}],"productos":[{"id":"top-tejido","nombre":"Top tejido arena","cat":"tops","detalle":"Halter de punto, en tono arena.","opciones":{"Talle":["S","M","L"]},"arte":{"src":"top-tejido-caballos","pos":"78% 45%"}},{"id":"top-vaquita","nombre":"Top halter vaquita","cat":"tops","detalle":"Estampa de vaca en blanco y negro.","opciones":{"Talle":["S","M","L"]},"arte":{"src":"top-vaca-halter","pos":"45% 50%"}},{"id":"top-strapless","nombre":"Top strapless de cuero","cat":"tops","detalle":"Marrón chocolate, escote recto.","opciones":{"Talle":["S","M","L"]},"arte":{"src":"top-cuero-strapless","pos":"78% 40%"}},{"id":"top-negro","nombre":"Top halter negro","cat":"tops","detalle":"Cuello halter y espalda libre.","opciones":{"Talle":["S","M","L"]},"arte":{"src":"top-negro-halter","pos":"55% 40%"}},{"id":"top-blanco","nombre":"Top blanco con breteles","cat":"tops","detalle":"Fruncido, liviano para el verano.","opciones":{"Talle":["S","M","L"]},"arte":{"src":"top-blanco-campo","pos":"62% 55%"}},{"id":"blusa-volados","nombre":"Blusa blanca con volados","cat":"tops","detalle":"Manga larga, con frunce al frente.","opciones":{"Talle":["S","M","L"]},"arte":{"src":"top-blanco-frunce","pos":"55% 50%"}},{"id":"blusa-encaje","nombre":"Blusa de encaje blanca","cat":"tops","detalle":"Encaje calado, manga larga.","opciones":{"Talle":["S","M","L"]},"arte":{"src":"top-encaje-cartera","pos":"50% 40%"}},{"id":"conjunto-gamuza","nombre":"Conjunto de gamuza","cat":"conjuntos","detalle":"Top halter y pollera, en marrón.","opciones":{"Talle":["S","M","L"]},"arte":{"src":"conjunto-gamuza","pos":"58% 45%"}},{"id":"cartera-cuero","nombre":"Cartera de cuero marrón","cat":"carteras","detalle":"Con manijas cortas y medallón.","arte":{"src":"top-encaje-cartera","pos":"22% 72%","zoom":1.9}}]}</script>
 <script type="module">
 import { iniciar } from '/mondi-kit/catalogo.js';
 import { arte } from './arte.js';
 iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('estrella');
 import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   animate('.e-foto--a', { opacity: [0, 1], y: [40, 0], rotate: [-9, -3], duration: 1200, delay: 250, ease: 'outExpo' });

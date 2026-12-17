@@ -169,3 +169,21 @@ a { color: inherit; }
 /* Si la tarjeta es angosta, el botón baja a su propia línea en vez de desbordar */
 .prod__accion { flex-wrap: wrap; }
 .sumar { min-width: 9.5rem; }
+
+/* Aviso de Navidad (se abre una vez) */
+.navidad { --nav-velo: 1; padding: 0; border: 0; background: transparent; max-width: none; max-height: none; width: 100%; height: 100%; display: none; place-items: center; color: var(--fg); }
+.navidad[open] { display: grid; }
+.navidad::backdrop { background: oklch(0.15 0.01 60 / calc(.55 * var(--nav-velo, 1))); }
+.navidad__caja { position: relative; width: min(100% - 2rem, 30rem); background: var(--nav-bg, var(--surface, var(--bg))); color: var(--nav-fg, var(--fg)); border: 1px solid var(--nav-line, var(--line)); border-radius: var(--nav-radius, var(--radius, 14px)); padding: 2.25rem 1.75rem 1.5rem; box-shadow: 0 24px 60px oklch(0.15 0.02 60 / .28); overflow: hidden; }
+.navidad__deco { position: relative; margin: -.5rem 0 1rem; min-height: 3.5rem; }
+.navidad__kicker { margin: 0 0 .35rem; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--nav-acento, var(--accent-text, var(--accent))); font-weight: 600; }
+.navidad h2 { margin: 0 0 .75rem; font-family: var(--font-display); font-weight: var(--display-weight, 400); font-size: clamp(1.8rem, 1.3rem + 2vw, 2.4rem); line-height: 1.05; text-wrap: balance; }
+.navidad__texto { margin: 0 0 1.4rem; color: var(--nav-muted, var(--muted)); text-wrap: pretty; }
+.navidad__acciones { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
+.navidad__cta { border: 0; border-radius: var(--radius-btn, 999px); padding: .8rem 1.25rem; background: var(--accent); color: var(--accent-fg); font-weight: 600; }
+.navidad__no { border: 0; background: none; padding: .8rem .5rem; color: var(--nav-muted, var(--muted)); text-decoration: underline; text-underline-offset: 3px; }
+.navidad__x { position: absolute; top: .6rem; right: .6rem; width: 2.5rem; height: 2.5rem; border: 0; border-radius: 50%; background: transparent; color: var(--nav-muted, var(--muted)); font-size: 1.5rem; line-height: 1; z-index: 2; }
+.navidad__x:hover, .navidad__no:hover { color: var(--nav-fg, var(--fg)); }
+.navidad__pie { margin: 1.1rem 0 0; padding-top: .9rem; border-top: 1px solid var(--nav-line, var(--line)); font-size: .8rem; color: var(--nav-muted, var(--muted)); }
+.regalo { display: flex; align-items: center; gap: .6rem; font-size: .92rem; margin-top: .25rem; cursor: pointer; }
+.regalo input { width: 1.15rem; height: 1.15rem; accent-color: var(--accent); margin: 0; }

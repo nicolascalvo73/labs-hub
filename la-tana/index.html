@@ -121,11 +121,32 @@
     <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
   </div>
 </footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    <div class="navidad__deco" aria-hidden="true"><div class="n-mantel" data-nav-deco></div></div>
+    <p class="navidad__kicker">Nochebuena</p>
+    <h2 id="navidad-tit">La picada de Navidad, resuelta</h2>
+    <p class="navidad__texto" id="navidad-txt">Tablas, focaccias y sándwiches para la mesa de las fiestas. Armá el pedido con tiempo y coordinás delivery o take away por WhatsApp.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y La Tana lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.la-tana .navidad__deco { margin: -2.25rem -1.75rem 1.3rem; min-height: 0; }
+.la-tana .n-mantel { height: 2.6rem; background: repeating-conic-gradient(var(--cuadrille) 0 25%, oklch(0.95 0.02 80) 0 50%) 0 0 / 20px 20px; transform-origin: top; }
+.la-tana .navidad h2 { font-size: clamp(2.2rem, 1.6rem + 2.6vw, 3rem); color: var(--accent-text); }
+</style>
 <script type="application/json" id="catalogo-data">{"slug":"la-tana","marca":"La Tana","mayorista":false,"entrega":{"envio":true,"retiro":["el local (take away)"]},"categorias":[{"id":"picadas","nombre":"Picadas"},{"id":"focaccias","nombre":"Focaccias"},{"id":"sandwiches","nombre":"Sándwiches"}],"productos":[{"id":"tabla-rosas","nombre":"Tabla de picada con rosas de fiambre","cat":"picadas","detalle":"Fiambres en rosa, quesos, uvas y frutos secos.","personalizar":"¿Para cuántas personas?","arte":{"src":"tabla-rosas","pos":"50% 50%"}},{"id":"tabla-clasica","nombre":"Tabla de picada clásica","cat":"picadas","detalle":"Quesos, fiambres, aceitunas y panes.","personalizar":"¿Para cuántas personas?","arte":{"src":"tabla-clasica","pos":"50% 50%"}},{"id":"caja-picada","nombre":"Caja de picada","cat":"picadas","detalle":"Picada armada en caja.","arte":{"src":"caja-picada","pos":"50% 50%"}},{"id":"bandeja","nombre":"Bandeja con corazones","cat":"picadas","detalle":"Fiambres, quesos y frutas, con detalles en forma de corazón.","arte":{"src":"bandeja-corazones","pos":"50% 45%"}},{"id":"focaccia","nombre":"Focaccia","cat":"focaccias","detalle":"Masa de focaccia con el sabor que elijas.","opciones":{"Sabor":["Cebolla caramelizada y queso azul","Salmón y jamón cocido","Papas y tomillo","Zucchini, cherry y cebolla morada","Panceta y champiñones"]},"arte":{"src":"focaccias","pos":"50% 50%"}},{"id":"sandwich","nombre":"Sándwich gourmet","cat":"sandwiches","detalle":"Con el relleno que elijas.","opciones":{"Relleno":["Jamón y queso","Crudo con tomates confitados","Queso azul y rúcula","Roast beef con cebolla caramelizada","Pollo y palta"]},"arte":{"src":"sandwich","pos":"50% 50%"}}]}</script>
 <script type="module">
 import { iniciar } from '/mondi-kit/catalogo.js';
 import { arte } from './arte.js';
 iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('la-tana');
 import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
 // Las tarjetas principales de cada tipo ocupan más lugar en el mosaico.
 ['tabla-rosas', 'focaccia'].forEach((id) => document.querySelector('.prod[data-id="' + id + '"]')?.classList.add('is-grande'));

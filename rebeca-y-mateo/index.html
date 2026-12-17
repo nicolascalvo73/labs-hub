@@ -132,11 +132,33 @@
     <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
   </div>
 </footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    <div class="navidad__deco" aria-hidden="true"><ul class="n-carta"><li data-nav-deco><span>Para papá</span><i></i><span>Tamary</span></li><li data-nav-deco><span>Para la abuela</span><i></i><span>Calma digestiva</span></li><li data-nav-deco><span>Para el amigo</span><i></i><span>Yerbeza</span></li></ul></div>
+    <p class="navidad__kicker">La carta de Navidad</p>
+    <h2 id="navidad-tit">Regalá una yerba de autor</h2>
+    <p class="navidad__texto" id="navidad-txt">Yerbas Rebeca, blends y Yerbeza para regalar en las fiestas. Elegí acá, marcá que es regalo y el pedido le llega a Romy por WhatsApp.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Rebeca&amp;Mateo lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.rebeca-y-mateo .n-carta { list-style: none; margin: 0; padding: 0; display: grid; gap: .3rem; font-family: var(--font-display); font-size: 1.02rem; }
+.rebeca-y-mateo .n-carta li { display: flex; align-items: baseline; gap: .5rem; }
+.rebeca-y-mateo .n-carta i { flex: 1; border-bottom: 1px dotted var(--line-strong, var(--fg)); transform: translateY(-.25rem); }
+.rebeca-y-mateo .n-carta li span:last-child { color: var(--accent); font-style: italic; }
+</style>
 <script type="application/json" id="catalogo-data">{"slug":"rebeca-y-mateo","marca":"Rebeca&Mateo","mayorista":true,"entrega":{"envio":true},"categorias":[{"id":"yerbas","nombre":"Yerbas Rebeca"},{"id":"blends","nombre":"Blends de autor"},{"id":"yerbeza","nombre":"Yerbeza"}],"productos":[{"id":"tamary","nombre":"Rebeca Tamary","cat":"yerbas","detalle":"Yerba mate con hierbas. Paquete de 500 g.","arte":{"src":"tamary-mate","pos":"70% 50%"}},{"id":"rebeca","nombre":"Yerba Rebeca","cat":"yerbas","detalle":"Las otras variedades de la línea Rebeca.","opciones":{"Variedad":["Allpuy","Nai"]},"arte":{"src":"yerbas-trio","pos":"50% 50%"}},{"id":"blends","nombre":"Blend de autor","cat":"blends","detalle":"Mezclas de hierbas para sumar al mate.","opciones":{"Blend":["Armonía","Raíces","Vital","Calma digestiva"],"Tamaño":["40 g","100 g"]},"arte":{"src":"blends","pos":"50% 30%"}},{"id":"yerbeza","nombre":"Yerbeza en lata","cat":"yerbeza","detalle":"Edición limitada.","arte":{"src":"lata-yerbeza","pos":"50% 50%"}}]}</script>
 <script type="module">
 import { iniciar } from '/mondi-kit/catalogo.js';
 import { arte } from './arte.js';
 iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('rebeca-y-mateo');
 import { animate } from '/mondi-kit/anime.esm.min.js';
 const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
 if (!quieto) {

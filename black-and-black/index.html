@@ -96,11 +96,35 @@
     <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
   </div>
 </footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    <div class="navidad__deco" aria-hidden="true"><div class="n-rayas"><span data-nav-deco style="--i:0"></span><span data-nav-deco style="--i:1"></span><span data-nav-deco style="--i:2"></span><span data-nav-deco style="--i:3"></span><span data-nav-deco style="--i:4"></span><span data-nav-deco style="--i:5"></span><span data-nav-deco style="--i:6"></span><span data-nav-deco style="--i:7"></span><span data-nav-deco style="--i:8"></span><span data-nav-deco style="--i:9"></span><span data-nav-deco style="--i:10"></span><span data-nav-deco style="--i:11"></span><span data-nav-deco style="--i:12"></span><span data-nav-deco style="--i:13"></span></div></div>
+    <p class="navidad__kicker">Navidad en rayas</p>
+    <h2 id="navidad-tit">Regalá algo rayado</h2>
+    <p class="navidad__texto" id="navidad-txt">Remeras y buzos rayados para regalar estas fiestas. Armá el pedido, elegí color y talle, y lo cerrás por WhatsApp.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Black and Black lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.black-and-black .navidad__deco { margin: -2.25rem -1.75rem 1.4rem; min-height: 0; }
+.black-and-black .n-rayas { display: flex; height: 2.6rem; }
+.black-and-black .n-rayas span { flex: 1; background: var(--fg); transform-origin: top; }
+.black-and-black .n-rayas span:nth-child(3n) { background: var(--accent); }
+.black-and-black .n-rayas span:nth-child(even) { background: var(--bg); }
+.black-and-black .navidad__x { color: var(--bg); mix-blend-mode: difference; }
+</style>
 <script type="application/json" id="catalogo-data">{"slug":"black-and-black","marca":"Black and Black","mayorista":false,"entrega":{"envio":true,"retiro":["el local, Vélez Sarsfield 251, Río Tercero"]},"categorias":[{"id":"arriba","nombre":"Remeras y buzos"},{"id":"abajo","nombre":"Jeans y shorts"},{"id":"looks","nombre":"Looks"}],"productos":[{"id":"remeras-rayadas","nombre":"Remeras rayadas","cat":"arriba","detalle":"Rayas en varios colores.","opciones":{"Color":["Celeste","Rosa","Negro"],"Talle":["S","M","L"]},"arte":{"src":"remeras-rayadas","pos":"50% 60%"}},{"id":"buzo-rayado","nombre":"Buzo rayado oversize","cat":"arriba","detalle":"Rayas negras y crudo, con bordado.","opciones":{"Talle":["S","M","L"]},"arte":{"src":"buzo-rayado-jean","pos":"72% 45%","zoom":1.35}},{"id":"short-negro","nombre":"Short de jean negro","cat":"abajo","detalle":"Tiro bajo, con flecos.","opciones":{"Talle":["36","38","40","42"]},"arte":{"src":"short-negro","pos":"50% 40%"}},{"id":"jean-wide","nombre":"Jean wide leg","cat":"abajo","detalle":"Azul clásico, pierna ancha.","opciones":{"Talle":["36","38","40","42"]},"arte":{"src":"buzo-rayado-jean","pos":"28% 60%","zoom":1.35}},{"id":"look-campera","nombre":"Campera marrón y cuadrillé","cat":"looks","detalle":"Campera corta con pantalón cuadrillé.","opciones":{"Talle":["S","M","L"]},"arte":{"src":"looks-percha","pos":"18% 55%","zoom":1.5}},{"id":"look-pollera","nombre":"Pollera tableada y top blanco","cat":"looks","detalle":"Pollera marrón y top halter.","opciones":{"Talle":["S","M","L"]},"arte":{"src":"looks-percha","pos":"52% 45%","zoom":1.5}}]}</script>
 <script type="module">
 import { iniciar } from '/mondi-kit/catalogo.js';
 import { arte } from './arte.js';
 iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('black-and-black');
 import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.querySelectorAll('.b-brillo').forEach((b) => { b.style.transformOrigin = 'center'; });

@@ -120,11 +120,33 @@
     <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
   </div>
 </footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    <div class="navidad__deco" aria-hidden="true"><svg class="n-orla" viewBox="0 0 320 40"><path data-nav-trazo d="M10 20 H130" stroke="currentColor" stroke-width="1"/><path data-nav-trazo d="M190 20 H310" stroke="currentColor" stroke-width="1"/><g data-nav-deco data-nav-rot="45"><rect x="150" y="10" width="20" height="20" transform="rotate(45 160 20)" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="160" cy="20" r="3" fill="currentColor"/></g></svg></div>
+    <p class="navidad__kicker">Navidad · Piezas a mano</p>
+    <h2 id="navidad-tit">Una pieza de orfebre para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Pulseras, dijes y piezas por encargue en alpaca, bronce y cobre. Encargá con tiempo y contale a Maximiliano que es para regalo.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Maximiliano Quero lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.maximiliano-quero .n-orla { width: 100%; height: auto; color: var(--accent); }
+.maximiliano-quero .navidad__caja { text-align: center; border-color: color-mix(in oklch, var(--accent) 50%, transparent); }
+.maximiliano-quero .navidad__acciones { justify-content: center; }
+.maximiliano-quero .navidad h2 { font-style: italic; font-size: clamp(2rem, 1.4rem + 2.4vw, 2.7rem); }
+</style>
 <script type="application/json" id="catalogo-data">{"slug":"maximiliano-quero","marca":"Maximiliano Quero","mayorista":false,"entrega":{"envio":true},"categorias":[{"id":"joyas","nombre":"Joyas"},{"id":"mate","nombre":"Mate"},{"id":"encargues","nombre":"Encargues"}],"productos":[{"id":"pulsera-piedra","nombre":"Pulsera con piedra","cat":"joyas","detalle":"Pulsera rígida de metal con piedra engarzada. Piedras según lo que haya en el taller.","arte":{"src":"pulseras-piedras","pos":"50% 50%"}},{"id":"dije","nombre":"Dije con cadena","cat":"joyas","detalle":"Dije calado en alpaca, con su cadena.","arte":{"src":"dijes-alpaca","pos":"40% 40%"}},{"id":"bombilla","nombre":"Bombilla artesanal","cat":"mate","detalle":"Bombillas hechas a mano, con detalles en metal. Modelos según stock.","arte":{"src":"bombillas-mate","pos":"50% 88%"}},{"id":"encargue","nombre":"Pieza por encargue","cat":"encargues","detalle":"Anillo, dije o bombilla a tu medida. Se arma con vos por WhatsApp.","personalizar":"Contanos la idea o el grabado","arte":{"src":"stand-feria","pos":"50% 60%"}}]}</script>
 <script type="module">
 import { iniciar } from '/mondi-kit/catalogo.js';
 import { arte } from './arte.js';
 iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('maximiliano-quero');
 import { animate } from '/mondi-kit/anime.esm.min.js';
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   animate('.q-hero__mono', { opacity: [0, 1], scale: [.9, 1], rotate: [-8, 0], duration: 1400, ease: 'outQuart' });

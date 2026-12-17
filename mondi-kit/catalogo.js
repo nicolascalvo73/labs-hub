@@ -237,6 +237,7 @@ export function iniciar({ arte }) {
         </fieldset>
         <label class="campo" data-localidad><span>Localidad y provincia</span><input name="localidad" autocomplete="address-level2" placeholder="Ej: Villa María, Córdoba"></label>
         <label class="campo"><span>Algo más que quieras aclarar</span><textarea name="nota" rows="2"></textarea></label>
+        <label class="regalo"><input type="checkbox" name="regalo"><span>Es para regalar en Navidad</span></label>
         <p class="cajon__error" role="alert" hidden></p>
         <button type="submit" class="enviar"><span class="enviar__fill" aria-hidden="true"></span><span class="enviar__t">Enviar pedido por WhatsApp</span></button>
         <p class="cajon__demo">Demo de Mondi Studio: en la versión final el pedido le llega armado al WhatsApp de ${esc(data.marca)}. Sin pagos online ni comisiones.</p>
@@ -248,6 +249,7 @@ export function iniciar({ arte }) {
   const panel = cajon.querySelector('.cajon__panel');
   const velo = cajon.querySelector('.cajon__velo');
   const campo = (n) => form.elements.namedItem(n);
+  document.addEventListener('mondi:regalo', () => { campo('regalo').checked = true; });
   let ultimoFoco = null;
 
   function lineaHTML(l) {
@@ -329,7 +331,7 @@ export function iniciar({ arte }) {
       return;
     }
     err.hidden = true;
-    const msg = armarMensaje({ nombre, entrega, localidad, nota: campo('nota').value.trim() });
+    const msg = armarMensaje({ nombre, entrega, localidad, nota: campo('nota').value.trim(), regalo: campo('regalo').checked });
     const url = `https://wa.me/${data.whatsapp || ''}?text=${encodeURIComponent(msg)}`;
     const fill = form.querySelector('.enviar__fill');
     const abrir = () => window.open(url, '_blank', 'noopener');
@@ -337,7 +339,7 @@ export function iniciar({ arte }) {
     animate(fill, { scaleX: [0, 1], duration: 520, ease: 'inOutQuart', onComplete: () => { abrir(); animate(fill, { opacity: [1, 0], duration: 400, onComplete: () => utils.set(fill, { scaleX: 0, opacity: 1 }) }); } });
   });
 
-  function armarMensaje({ nombre, entrega, localidad, nota }) {
+  function armarMensaje({ nombre, entrega, localidad, nota, regalo }) {
     const tipo = data.mayorista && modo === 'mayorista' ? 'un pedido por mayor' : 'este pedido';
     const lineas = pedido.map((l) => {
       const p = productos.get(l.id);
@@ -352,6 +354,7 @@ export function iniciar({ arte }) {
       '',
       `Nombre: ${nombre}`,
       `Entrega: ${ent}`,
+      regalo ? 'Es para regalar en Navidad.' : '',
       nota ? `Nota: ${nota}` : '',
       '',
       '¿Me confirman precio, stock y cómo pago?',

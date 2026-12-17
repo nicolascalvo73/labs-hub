@@ -90,11 +90,32 @@
     <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
   </div>
 </footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    <div class="navidad__deco" aria-hidden="true"><svg class="n-costura" viewBox="0 0 320 30"><path data-nav-trazo d="M4 15 C60 2 100 28 160 15 S260 2 316 15" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M4 15 C60 2 100 28 160 15 S260 2 316 15" fill="none" stroke="var(--bg)" stroke-width="3" stroke-dasharray="2 9" class="n-puntada"/></svg></div>
+    <p class="navidad__kicker">Proyectos de Navidad</p>
+    <h2 id="navidad-tit">Telas para coser regalos</h2>
+    <p class="navidad__texto" id="navidad-txt">Canvas, lonas y telas por metro para bolsos, manteles y regalos hechos a mano. Pedí lo que necesitás y lo coordinás por WhatsApp.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Tejidos del Rincón lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.tejidos-del-rincon .n-costura { width: 100%; height: auto; color: var(--accent); }
+.tejidos-del-rincon .navidad__caja { border: 2px dashed var(--line-strong, var(--line)); }
+.tejidos-del-rincon .navidad h2 { text-transform: uppercase; }
+</style>
 <script type="application/json" id="catalogo-data">{"slug":"tejidos-del-rincon","marca":"Tejidos del Rincón","mayorista":true,"entrega":{"envio":true},"categorias":[{"id":"lonas","nombre":"Lonas y canvas"},{"id":"estampadas","nombre":"Estampadas"},{"id":"hogar","nombre":"Hogar y tapicería"},{"id":"servicios","nombre":"Sublimado"}],"productos":[{"id":"canvas","nombre":"Canvas para bolsos","cat":"lonas","detalle":"Para bolsos, carteras y calzado.","unidad":"metro","opciones":{"Color":["Arena","Crudo","Blanco","Gris perla","Gris"]},"arte":{"src":"canvas-bolso","contain":true}},{"id":"lona-cruda","nombre":"Lona cruda","cat":"lonas","detalle":"Trama firme, sin teñir.","unidad":"metro","arte":{"src":"lona-cruda","pos":"50% 50%"}},{"id":"gabardina","nombre":"Gabardina estampada","cat":"lonas","detalle":"Para mochilas y bolsos.","unidad":"metro","arte":{"src":"mochila-gabardina","pos":"50% 50%"}},{"id":"rayadas","nombre":"Rayadas y animal print","cat":"estampadas","detalle":"Rollos en varios diseños.","unidad":"metro","opciones":{"Diseño":["Rayada","Animal print"]},"arte":{"src":"rollos-rayas-animal","pos":"50% 50%"}},{"id":"lycra","nombre":"Lycra estampada tropical","cat":"estampadas","detalle":"Flores y hojas sobre fondo oscuro.","unidad":"metro","arte":{"src":"lycra-tropical","pos":"50% 50%"}},{"id":"tapiceria","nombre":"Tapicería con palmeras","cat":"hogar","detalle":"Para sillones, almohadones y cortinas.","unidad":"metro","arte":{"src":"tapiceria-palmas","pos":"50% 50%"}},{"id":"sublimado","nombre":"Sublimado a pedido","cat":"servicios","detalle":"Estampamos tu diseño sobre tela.","unidad":"metro","personalizar":"Contanos el diseño","arte":{"src":"sublimado-maquina","pos":"50% 50%"}}]}</script>
 <script type="module">
 import { iniciar } from '/mondi-kit/catalogo.js';
 import { arte } from './arte.js';
 iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('tejidos-del-rincon');
 import { animate } from '/mondi-kit/anime.esm.min.js';
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   animate('.r-ondas', { translateX: ['0%', '-25%'], duration: 9000, loop: true, ease: 'linear' });

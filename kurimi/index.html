@@ -99,11 +99,37 @@
     <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
   </div>
 </footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    <div class="navidad__deco" aria-hidden="true"><div class="n-bloques"><span data-nav-deco data-nav-rot="-25" class="c-a"></span><span data-nav-deco data-nav-rot="25" class="c-b is-redondo"></span><span data-nav-deco data-nav-rot="-25" class="c-c"></span><span data-nav-deco data-nav-rot="25" class="c-d"></span><span data-nav-deco data-nav-rot="-25" class="c-a is-redondo"></span><span data-nav-deco data-nav-rot="25" class="c-c"></span></div></div>
+    <p class="navidad__kicker">Navidad Kurimi</p>
+    <h2 id="navidad-tit">Juguetes de madera para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Elegí carritos, encastres y didácticos para dejar en el arbolito. Marcás que es regalo y Kurimi te responde por WhatsApp.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Juegos Kurimi lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.kurimi .n-bloques { display: flex; gap: .45rem; align-items: end; }
+.kurimi .n-bloques span { width: 2.4rem; height: 2.4rem; border-radius: 8px; }
+.kurimi .n-bloques span:nth-child(2n) { height: 1.8rem; }
+.kurimi .n-bloques .is-redondo { border-radius: 50%; width: 2.1rem; height: 2.1rem; }
+.kurimi .n-bloques .c-a { background: var(--accent); } .kurimi .n-bloques .c-b { background: oklch(0.72 0.12 200); }
+.kurimi .n-bloques .c-c { background: oklch(0.82 0.13 95); } .kurimi .n-bloques .c-d { background: oklch(0.62 0.14 150); }
+.kurimi .navidad__caja { border-width: 2px; border-color: var(--fg); box-shadow: 6px 6px 0 var(--fg); }
+.kurimi .navidad h2 { text-transform: uppercase; letter-spacing: .01em; }
+</style>
 <script type="application/json" id="catalogo-data">{"slug":"kurimi","marca":"Juegos Kurimi","mayorista":true,"entrega":{"envio":true},"categorias":[{"id":"arrastre","nombre":"Arrastre y caminadores"},{"id":"encastres","nombre":"Encastres"},{"id":"simbolico","nombre":"Jugar a ser grande"},{"id":"rompe","nombre":"Rompecabezas"}],"productos":[{"id":"carro-formitas","nombre":"Carro de arrastre Formitas","cat":"arrastre","detalle":"Ocho figuras para encastrar y soga para tirar.","arte":{"src":"carro-formitas","contain":true,"badge":"+6 MESES"}},{"id":"andador-pasitos","nombre":"Carro andador Pasitos","cat":"arrastre","detalle":"Para los primeros pasos, con juegos al frente.","arte":{"src":"andador-pasitos","contain":true,"badge":"+9 MESES"}},{"id":"cubo-fauna","nombre":"Cubo Fauna","cat":"encastres","detalle":"Cubo de encastre con cinco animales de madera.","arte":{"src":"cubo-fauna","contain":true,"badge":"+1 AÑO"}},{"id":"set-4","nombre":"Set de 4 juguetes","cat":"encastres","detalle":"Torre, banco de martillo y encastres.","arte":{"src":"set-4-juguetes","contain":true}},{"id":"anafe","nombre":"Anafe de madera","cat":"simbolico","detalle":"Con sartén y espátula.","arte":{"src":"anafe","contain":true,"badge":"+2 AÑOS"}},{"id":"changuito","nombre":"Changuito de madera","cat":"simbolico","detalle":"Para jugar a ser grande.","opciones":{"Color":["Pastel","Rojo"]},"arte":{"src":"changuitos","contain":true}},{"id":"rompe-piso","nombre":"Rompecabezas de piso","cat":"rompe","detalle":"32 piezas grandes.","opciones":{"Motivo":["Arcoíris","Espacio","Granja"]},"arte":{"src":"rompecabezas-piso","contain":true}},{"id":"bolsa-nombre","nombre":"Bolsa de tela con nombre","cat":"simbolico","detalle":"Estampada con el nombre que elijas.","personalizar":"Nombre","arte":{"src":"bolsas-juganeta","contain":true}}]}</script>
 <script type="module">
 import { iniciar } from '/mondi-kit/catalogo.js';
 import { arte } from './arte.js';
 iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('kurimi');
 import { animate, stagger, svg } from '/mondi-kit/anime.esm.min.js';
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   animate(svg.createDrawable('.k-banda'), { draw: ['0 0', '0 1'], duration: 1100, delay: stagger(140, { start: 300 }), ease: 'outCubic' });

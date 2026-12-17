@@ -97,11 +97,32 @@
     <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
   </div>
 </footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    <div class="navidad__deco" aria-hidden="true"><svg class="n-hoja" viewBox="0 0 320 40"><path data-nav-trazo d="M6 28 L250 28 Q300 28 314 12 Q290 20 250 20 L6 20 Z" fill="none" stroke="currentColor" stroke-width="2"/><rect data-nav-deco x="6" y="17" width="70" height="14" rx="3" fill="var(--accent)"/><circle data-nav-deco cx="24" cy="24" r="2.5" fill="var(--bg)"/><circle data-nav-deco cx="58" cy="24" r="2.5" fill="var(--bg)"/></svg></div>
+    <p class="navidad__kicker">Para la Navidad</p>
+    <h2 id="navidad-tit">Un cuchillo artesanal bajo el árbol</h2>
+    <p class="navidad__texto" id="navidad-txt">Cuchillos parrilleros y sets hechos en Brinkmann, para regalar al que hace el asado. Armá el pedido y lo coordinás por WhatsApp.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Cacique Cuchillos lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.cacique .n-hoja { width: 100%; height: auto; color: var(--fg); }
+.cacique .navidad__caja { border-top: 6px solid var(--accent); }
+.cacique .navidad h2 { text-transform: uppercase; font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2rem); }
+</style>
 <script type="application/json" id="catalogo-data">{"slug":"cacique","marca":"Cacique Cuchillos","mayorista":true,"entrega":{"envio":true},"categorias":[{"id":"cuchillos","nombre":"Cuchillos"},{"id":"sets","nombre":"Sets"},{"id":"mayor","nombre":"Por mayor"}],"productos":[{"id":"parrillero","nombre":"Cuchillo parrillero","cat":"cuchillos","detalle":"Hoja de acero y mango de madera.","arte":{"src":"cuchillo-parrillero","pos":"50% 50%"}},{"id":"set-claro","nombre":"Set cuchillo y tenedor","cat":"sets","detalle":"Mango de madera clara.","arte":{"src":"set-cuchillo-tenedor-claro","pos":"50% 50%"}},{"id":"set-guayubira","nombre":"Set de asado guayubira","cat":"sets","detalle":"Cuchillo y tenedor con mango de guayubira.","arte":{"src":"set-asado-guayubira","pos":"50% 50%"}},{"id":"set-vaina","nombre":"Set con vaina de cuero","cat":"sets","detalle":"Cuchillo, tenedor y su vaina.","arte":{"src":"set-vaina-cuero","pos":"50% 45%"}},{"id":"sets-mayor","nombre":"Sets con vaina por cantidad","cat":"mayor","detalle":"Para revender o para regalos empresariales.","arte":{"src":"mayorista-sets","pos":"50% 50%"}}]}</script>
 <script type="module">
 import { iniciar } from '/mondi-kit/catalogo.js';
 import { arte } from './arte.js';
 iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('cacique');
 import { animate } from '/mondi-kit/anime.esm.min.js';
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   animate('.c-hero__foto', { scale: [1.12, 1], duration: 2600, ease: 'outQuart' });

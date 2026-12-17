@@ -126,11 +126,33 @@
     <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
   </div>
 </footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    <div class="navidad__deco" aria-hidden="true"><svg class="n-espora" viewBox="0 0 60 60"><circle data-nav-trazo cx="30" cy="30" r="26" fill="none" stroke="currentColor" stroke-width="1"/><line data-nav-deco x1="30" y1="30" x2="52.0" y2="30.0" stroke="currentColor" stroke-width="1"/><line data-nav-deco x1="30" y1="30" x2="49.1" y2="41.0" stroke="currentColor" stroke-width="1"/><line data-nav-deco x1="30" y1="30" x2="41.0" y2="49.1" stroke="currentColor" stroke-width="1"/><line data-nav-deco x1="30" y1="30" x2="30.0" y2="52.0" stroke="currentColor" stroke-width="1"/><line data-nav-deco x1="30" y1="30" x2="19.0" y2="49.1" stroke="currentColor" stroke-width="1"/><line data-nav-deco x1="30" y1="30" x2="10.9" y2="41.0" stroke="currentColor" stroke-width="1"/><line data-nav-deco x1="30" y1="30" x2="8.0" y2="30.0" stroke="currentColor" stroke-width="1"/><line data-nav-deco x1="30" y1="30" x2="10.9" y2="19.0" stroke="currentColor" stroke-width="1"/><line data-nav-deco x1="30" y1="30" x2="19.0" y2="10.9" stroke="currentColor" stroke-width="1"/><line data-nav-deco x1="30" y1="30" x2="30.0" y2="8.0" stroke="currentColor" stroke-width="1"/><line data-nav-deco x1="30" y1="30" x2="41.0" y2="10.9" stroke="currentColor" stroke-width="1"/><line data-nav-deco x1="30" y1="30" x2="49.1" y2="19.0" stroke="currentColor" stroke-width="1"/><circle cx="30" cy="30" r="4" fill="currentColor"/></svg></div>
+    <p class="navidad__kicker">Ficha N.º 25 · Diciembre</p>
+    <h2 id="navidad-tit">Hongos para la mesa de Navidad</h2>
+    <p class="navidad__texto" id="navidad-txt">Gírgolas frescas, escabeche y extractos para las fiestas o para regalar. Armá el pedido y te confirman lo que hay de la cosecha.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Reserva Orgánica lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.reserva-organica .n-espora { width: 3.5rem; height: 3.5rem; color: var(--accent); }
+.reserva-organica .navidad__caja { border-radius: 0; border-color: var(--line-strong, var(--fg)); outline: 1px solid var(--line); outline-offset: 5px; }
+.reserva-organica .navidad__kicker { font-family: 'IBM Plex Mono', monospace; letter-spacing: .06em; }
+.reserva-organica .navidad__cta { border-radius: 0; }
+</style>
 <script type="application/json" id="catalogo-data">{"slug":"reserva-organica","marca":"Reserva Orgánica","mayorista":false,"entrega":{"envio":true},"categorias":[{"id":"frescos","nombre":"Frescos"},{"id":"deshidratados","nombre":"Deshidratados"},{"id":"conservas","nombre":"Conservas"},{"id":"extractos","nombre":"Extractos"}],"productos":[{"id":"girgolas","nombre":"Gírgolas frescas","cat":"frescos","detalle":"De la cosecha de la semana.","arte":{"src":"girgolas-frescas","pos":"50% 50%"}},{"id":"escabeche","nombre":"Gírgolas en escabeche","cat":"conservas","detalle":"En frasco de vidrio.","arte":{"src":"escabeche","pos":"50% 40%"}},{"id":"extractos","nombre":"Extractos RO Biolab","cat":"extractos","detalle":"Frasco gotero de su línea de extractos.","opciones":{"Variedad":["Melena de León","Reishi","Cordyceps","Tremella","Ashwagandha"]},"arte":{"src":"tinturas","pos":"50% 50%"}},{"id":"shiitake","nombre":"Shiitake fresco","cat":"frescos","detalle":"Según disponibilidad de la cosecha.","arte":{}},{"id":"deshidratados","nombre":"Hongos deshidratados","cat":"deshidratados","detalle":"Para guardar y usar en la cocina.","arte":{}},{"id":"umami","nombre":"Polvo umami de hongos","cat":"deshidratados","detalle":"Para condimentar.","arte":{}}]}</script>
 <script type="module">
 import { iniciar } from '/mondi-kit/catalogo.js';
 import { arte } from './arte.js';
 iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('reserva-organica');
 import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
 const svg = document.querySelector('.r-esporas');
 if (svg) {

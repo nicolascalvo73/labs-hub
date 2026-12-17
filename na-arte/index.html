@@ -113,11 +113,34 @@
     <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
   </div>
 </footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    <div class="navidad__deco" aria-hidden="true"><div class="n-telar"><span data-nav-deco class="b0"></span><span data-nav-deco class="b1"></span><span data-nav-deco class="b2"></span><span data-nav-deco class="b3"></span><span data-nav-deco class="b4"></span><span data-nav-deco class="b0"></span><span data-nav-deco class="b1"></span><span data-nav-deco class="b2"></span><span data-nav-deco class="b3"></span><span data-nav-deco class="b4"></span><span data-nav-deco class="b0"></span><span data-nav-deco class="b1"></span><span data-nav-deco class="b2"></span><span data-nav-deco class="b3"></span><span data-nav-deco class="b4"></span><span data-nav-deco class="b0"></span><span data-nav-deco class="b1"></span><span data-nav-deco class="b2"></span><span data-nav-deco class="b3"></span><span data-nav-deco class="b4"></span><span data-nav-deco class="b0"></span><span data-nav-deco class="b1"></span></div></div>
+    <p class="navidad__kicker">Navidad tejida</p>
+    <h2 id="navidad-tit">Regalos tejidos a mano</h2>
+    <p class="navidad__texto" id="navidad-txt">Almohadones, ruanas, cuellos y carteras para regalar. Si lo querés en otro color, lo escribís en el pedido y lo coordinás por WhatsApp.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Na.arte lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.na-arte .n-telar { display: flex; height: 3rem; gap: 2px; }
+.na-arte .n-telar span { flex: 1; transform-origin: bottom; }
+.na-arte .n-telar .b0 { background: var(--accent); } .na-arte .n-telar .b1 { background: oklch(0.45 0.09 155); }
+.na-arte .n-telar .b2 { background: var(--fg); } .na-arte .n-telar .b3 { background: oklch(0.78 0.11 80); }
+.na-arte .n-telar .b4 { background: oklch(0.88 0.03 75); }
+</style>
 <script type="application/json" id="catalogo-data">{"slug":"na-arte","marca":"Na.arte","mayorista":false,"entrega":{"envio":true},"categorias":[{"id":"hogar","nombre":"Hogar"},{"id":"abrigo","nombre":"Abrigo"},{"id":"bolsos","nombre":"Carteras y bolsos"}],"productos":[{"id":"almohadones","nombre":"Almohadón tejido","cat":"hogar","detalle":"Tejido a rayas, con flecos.","personalizar":"Color que querés","arte":{"src":"almohadones-rayas","pos":"50% 30%"}},{"id":"pie-de-cama","nombre":"Pie de cama","cat":"hogar","detalle":"Tejido en telar, con guarda y flecos.","personalizar":"Color que querés","arte":{"src":"pie-de-cama","pos":"50% 50%"}},{"id":"ruana","nombre":"Ruana","cat":"abrigo","detalle":"Tejida a mano, con flecos.","opciones":{"Color":["Crudo","Fucsia"]},"arte":{"src":"ruana-cruda","pos":"50% 40%"}},{"id":"cuellos","nombre":"Cuello tejido","cat":"abrigo","detalle":"En varios colores, según lo que haya en el taller.","arte":{"src":"cuellos-tejidos","pos":"50% 50%"}},{"id":"cartera-soga","nombre":"Cartera de soga","cat":"bolsos","detalle":"Tejida en soga, a rayas, con asas.","arte":{"src":"cartera-soga","pos":"50% 50%"}},{"id":"bolso","nombre":"Bolso tejido","cat":"bolsos","detalle":"Bolso de hombro tejido a mano.","personalizar":"Color que querés","arte":{"src":"bolso-rosa","pos":"50% 50%"}}]}</script>
 <script type="module">
 import { iniciar } from '/mondi-kit/catalogo.js';
 import { arte } from './arte.js';
 iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('na-arte');
 import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
 const telar = document.querySelector('.n-telar');
 if (telar) {
