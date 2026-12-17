@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estrella Arg · Tops y carteras hechos a mano</title>
+<meta name="description" content="Tops y carteras hechos a mano, con estilo de campo. Catálogo de Estrella Arg con pedido por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f3ece1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%237a4a2b%22%2F%3E%3Cpath%20d%3D%22M16%206l2.6%206.8%207.2.4-5.6%204.6%201.9%207L16%2021l-6.1%203.8%201.9-7-5.6-4.6%207.2-.4z%22%20fill%3D%22%23f3ece1%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.estrella {
+  --bg: #f3ece1; --fg: #2a211c; --muted: #77675a; --surface: #faf5ec; --surface-2: #eadfcd;
+  --line: #e2d5c1; --line-strong: #cbb79a; --accent: #7a4a2b; --accent-fg: #f3ece1; --accent-text: #c98b86;
+  --radius: 18px 18px 18px 4px; --radius-op: 999px; --font-display: 'DM Serif Display', serif; --font-body: 'Karla', system-ui, sans-serif;
+  --font-card: 'DM Serif Display', serif; --card-weight: 400; --arte-bg: #eadfcd; --ok: #55613f;
+  --aviso-bg: #55613f; --aviso-fg: #f3ece1;
+}
+.estrella .marca { font-style: italic; font-size: 1.6rem; }
+.e-logo { display: inline-flex; align-items: center; gap: .4rem; color: #7a4a2b; }
+.e-hero { padding-block: clamp(2rem, 6vw, 4.5rem); }
+.e-hero__in { display: grid; gap: 2rem; align-items: center; }
+@media (min-width: 52rem) { .e-hero__in { grid-template-columns: .95fr 1.05fr; } }
+.e-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.6rem, 1.3rem + 5vw, 5.4rem); line-height: .98; margin: 0 0 1.25rem; }
+.e-hero h1 i { color: #c98b86; }
+.e-hero p { color: var(--muted); font-size: 1.1rem; max-width: 30rem; margin: 0 0 1.75rem; }
+.e-btn { display: inline-flex; align-items: center; gap: .5rem; min-height: 3rem; padding: 0 1.5rem; border-radius: 999px; background: #7a4a2b; color: #f3ece1; text-decoration: none; font-weight: 600; }
+.e-arco { position: relative; aspect-ratio: 4 / 5; border-radius: 999px 999px 24px 24px; background: #55613f; overflow: hidden; max-width: 28rem; width: 100%; margin-inline: auto; }
+.e-arco svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.e-sello { position: absolute; right: -6%; top: 8%; width: 30%; }
+.e-cinta { border-block: 1px solid var(--line-strong); overflow: hidden; white-space: nowrap; padding-block: .9rem; font-family: var(--font-display); font-style: italic; font-size: 1.35rem; color: #7a4a2b; }
+.e-cinta__t { display: inline-block; padding-right: 2rem; }
+</style>
+</head>
+<body class="estrella">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Estrella Arg. Los productos son de ejemplo hasta cargar el catálogo real.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="e-logo"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2l2.6 6.8 7.2.4-5.6 4.6 1.9 7L12 17l-6.1 3.8 1.9-7L2.2 9.2l7.2-.4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="2.5 2"/></svg>estrella</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="e-hero">
+  <div class="wrap e-hero__in">
+    <div>
+      <h1 data-split>Hecho a mano, con el campo en cada puntada</h1>
+      <p data-rise>Tops y carteras que hoy se eligen por Instagram. Acá los ves todos juntos, elegís talle y color, y mandás el pedido por WhatsApp.</p>
+      <a class="e-btn" href="#catalogo" data-rise>Ver la colección</a>
+    </div>
+    <div class="e-arco" data-rise>
+      <svg viewBox="0 0 400 500" aria-hidden="true">
+        <circle cx="200" cy="520" r="230" fill="#e1c98f" opacity=".35"/>
+        <path d="M110 230 q0 -90 90 -90 q90 0 90 90" fill="none" stroke="#9a6037" stroke-width="12" stroke-linecap="round"/>
+        <rect x="80" y="230" width="240" height="190" rx="26" fill="#9a6037"/>
+        <path class="e-costura" d="M98 248 h204 v154 h-204z" fill="none" stroke="#f3ece1" stroke-width="3" stroke-dasharray="9 7"/>
+        <path class="e-estrella" d="M200 280l11 28 30 2-23 19 8 29-26-16-26 16 8-29-23-19 30-2z" fill="#f3ece1"/>
+        <line class="e-fleco" x1="96" x2="96" y1="420" y2="470" stroke="#9a6037" stroke-width="5" stroke-linecap="round"/><line class="e-fleco" x1="113.5" x2="113.5" y1="420" y2="470" stroke="#9a6037" stroke-width="5" stroke-linecap="round"/><line class="e-fleco" x1="131" x2="131" y1="420" y2="470" stroke="#9a6037" stroke-width="5" stroke-linecap="round"/><line class="e-fleco" x1="148.5" x2="148.5" y1="420" y2="470" stroke="#9a6037" stroke-width="5" stroke-linecap="round"/><line class="e-fleco" x1="166" x2="166" y1="420" y2="470" stroke="#9a6037" stroke-width="5" stroke-linecap="round"/><line class="e-fleco" x1="183.5" x2="183.5" y1="420" y2="470" stroke="#9a6037" stroke-width="5" stroke-linecap="round"/><line class="e-fleco" x1="201" x2="201" y1="420" y2="470" stroke="#9a6037" stroke-width="5" stroke-linecap="round"/><line class="e-fleco" x1="218.5" x2="218.5" y1="420" y2="470" stroke="#9a6037" stroke-width="5" stroke-linecap="round"/><line class="e-fleco" x1="236" x2="236" y1="420" y2="470" stroke="#9a6037" stroke-width="5" stroke-linecap="round"/><line class="e-fleco" x1="253.5" x2="253.5" y1="420" y2="470" stroke="#9a6037" stroke-width="5" stroke-linecap="round"/><line class="e-fleco" x1="271" x2="271" y1="420" y2="470" stroke="#9a6037" stroke-width="5" stroke-linecap="round"/><line class="e-fleco" x1="288.5" x2="288.5" y1="420" y2="470" stroke="#9a6037" stroke-width="5" stroke-linecap="round"/><line class="e-fleco" x1="306" x2="306" y1="420" y2="470" stroke="#9a6037" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+</section>
+<div class="e-cinta" aria-hidden="true"><span class="e-cinta__t">Hecho a mano ✦ Estilo de campo ✦ Envíos a todo el país ✦ Hecho a mano ✦ Estilo de campo ✦ Envíos a todo el país ✦ </span><span class="e-cinta__t">Hecho a mano ✦ Estilo de campo ✦ Envíos a todo el país ✦ Hecho a mano ✦ Estilo de campo ✦ Envíos a todo el país ✦ </span></div>
+<section class="catalogo" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <h2 data-reveal>La colección</h2>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se compra</h2>
+    <ol>
+      <li data-reveal><h3>Elegís del catálogo</h3><p>Todos los productos ordenados, con sus variantes, sin bajar fotos de un chat.</p></li>
+      <li data-reveal><h3>Armás el pedido</h3><p>Sumás cantidades, elegís entrega y dejás tus datos en un solo lugar.</p></li>
+      <li data-reveal><h3>Llega por WhatsApp</h3><p>Estrella Arg recibe el pedido completo y te confirma precio, stock y pago.</p></li>
+    </ol>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Estrella Arg</strong> · Tops y carteras hechos a mano</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<script type="application/json" id="catalogo-data">{"slug":"estrella","marca":"Estrella Arg","mayorista":false,"entrega":{"envio":true},"categorias":[{"id":"tops","nombre":"Tops"},{"id":"carteras","nombre":"Carteras"}],"productos":[{"id":"top-bordado","nombre":"Top de lino bordado","cat":"tops","detalle":"Escote cuadrado y flores bordadas.","opciones":{"Talle":["S","M","L"],"Color":["Crudo","Rosa"]},"arte":{"tipo":"top","c":"lino","d":"rosa"}},{"id":"top-crochet","nombre":"Top tejido al crochet","cat":"tops","detalle":"Tejido calado, con breteles finos.","opciones":{"Talle":["S","M","L"],"Color":["Paja","Verde"]},"arte":{"tipo":"crochet","c":"paja","d":"campo"}},{"id":"top-estrella","nombre":"Top Estrella","cat":"tops","detalle":"Con estrella bordada al frente.","opciones":{"Talle":["S","M","L"],"Color":["Tabaco","Crudo"]},"arte":{"tipo":"top","c":"tabaco","d":"lino"}},{"id":"blusa-campo","nombre":"Blusa de campo","cat":"tops","detalle":"Mangas abullonadas y puntilla.","opciones":{"Talle":["S","M","L"]},"arte":{"tipo":"blusa","c":"lino","d":"campo"}},{"id":"cartera-flecos","nombre":"Cartera de cuero con flecos","cat":"carteras","detalle":"Costura a la vista y manija corta.","opciones":{"Color":["Suela","Tabaco"]},"arte":{"tipo":"cartera","c":"cuero","d":"lino"}},{"id":"bandolera","nombre":"Bandolera tejida","cat":"carteras","detalle":"Correa larga regulable.","opciones":{"Color":["Verde","Rosa"]},"arte":{"tipo":"bandolera","c":"campo","d":"paja"}},{"id":"morral","nombre":"Morral de tela","cat":"carteras","detalle":"Amplio, con bolsillo interno.","opciones":{"Color":["Crudo","Tabaco"]},"arte":{"tipo":"morral","c":"paja","d":"tabaco"}},{"id":"clutch","nombre":"Sobre de cuero","cat":"carteras","detalle":"Con estrella calada en la tapa.","arte":{"tipo":"sobre","c":"tabaco","d":"lino"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { animate, stagger, svg } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  animate('.e-fleco', { rotate: [8, -8], duration: 1800, delay: stagger(60), loop: true, alternate: true, ease: 'inOutSine' });
+  document.querySelectorAll('.e-fleco').forEach((f) => { f.style.transformBox = 'fill-box'; f.style.transformOrigin = 'top center'; });
+  animate(svg.createDrawable('.e-costura'), { draw: ['0 0', '0 1'], duration: 2200, ease: 'inOutSine', delay: 400 });
+  const est = document.querySelector('.e-estrella');
+  est.style.transformBox = 'fill-box'; est.style.transformOrigin = 'center';
+  animate(est, { scale: [0, 1], rotate: [-140, 0], duration: 1200, delay: 900, ease: 'outElastic(1, .6)' });
+  animate('.e-cinta__t', { x: ['0%', '-100%'], duration: 26000, loop: true, ease: 'linear' });
+}
+</script>
+</body>
+</html>

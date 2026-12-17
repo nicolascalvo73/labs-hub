@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black and Black · Indumentaria · Río Tercero</title>
+<meta name="description" content="Catálogo de Black and Black, indumentaria en Río Tercero, Córdoba. Pedido por WhatsApp con envío o retiro.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20fill%3D%22%230a0a0a%22%2F%3E%3Crect%20x%3D%2216%22%20width%3D%2216%22%20height%3D%2232%22%20fill%3D%22%23f5f5f2%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.black-and-black {
+  --bg: #f5f5f2; --fg: #0a0a0a; --muted: #5f5f5b; --surface: #ffffff; --surface-2: #ebebe7;
+  --line: #e0e0db; --line-strong: #b4b4ae; --accent: #0a0a0a; --accent-fg: #f5f5f2; --accent-text: #0a0a0a;
+  --radius: 0px; --radius-btn: 0px; --radius-op: 0px; --font-display: 'Syne', sans-serif; --font-body: 'DM Mono', ui-monospace, monospace;
+  --font-card: 'Syne', sans-serif; --card-weight: 700; --display-weight: 800; --arte-bg: #ebebe7; --ok: #7a7a76; --ok-fg: #fff;
+  --aviso-bg: #0a0a0a; --aviso-fg: #f5f5f2;
+}
+.black-and-black .prod__nombre { text-transform: uppercase; }
+.bb-logo { display: inline-flex; gap: .35rem; font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.05rem; letter-spacing: .02em; }
+.bb-logo span:nth-child(2) { color: #7a7a76; }
+.bb-hero { display: grid; min-height: min(78vh, 44rem); }
+@media (min-width: 52rem) { .bb-hero { grid-template-columns: 1fr 1fr; } }
+.bb-lado { position: relative; display: flex; flex-direction: column; justify-content: flex-end; padding: clamp(1.5rem, 5vw, 3.5rem); overflow: hidden; }
+.bb-lado--n { background: #0a0a0a; color: #f5f5f2; }
+.bb-lado--b { background: #f5f5f2; color: #0a0a0a; border-bottom: 1px solid var(--line); }
+.bb-pal { font-family: 'Syne', sans-serif; font-weight: 800; text-transform: uppercase; font-size: clamp(4rem, 2rem + 9vw, 10rem); line-height: .82; letter-spacing: -.04em; margin: 0; }
+.bb-lado p { max-width: 26rem; margin: 1.5rem 0 0; font-size: .95rem; opacity: .8; }
+.bb-btn { display: inline-flex; align-items: center; align-self: flex-start; min-height: 3rem; padding: 0 1.4rem; margin-top: 1.5rem; background: #0a0a0a; color: #f5f5f2; text-decoration: none; font-family: 'Syne', sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.bb-cuadro { position: absolute; width: 38%; aspect-ratio: 1; top: 12%; right: -6%; border: 2px solid currentColor; }
+.bb-lado--b .bb-cuadro { left: -6%; right: auto; top: auto; bottom: 30%; }
+.bb-tira { background: #0a0a0a; color: #f5f5f2; overflow: hidden; white-space: nowrap; font-family: 'Syne', sans-serif; font-weight: 700; text-transform: uppercase; font-size: .95rem; padding-block: .8rem; }
+.bb-tira span { display: inline-block; padding-right: 3rem; }
+</style>
+</head>
+<body class="black-and-black">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Black and Black. Los productos son de ejemplo hasta cargar el catálogo real.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="bb-logo"><span>BLACK</span><span>&amp;</span><span>BLACK</span></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="bb-hero">
+  <div class="bb-lado bb-lado--n">
+    <span class="bb-cuadro" aria-hidden="true"></span>
+    <h1 class="bb-pal" data-split>Black</h1>
+    <p data-rise>Indumentaria en Río Tercero. Lo que hoy se ve en Instagram, ordenado en un solo catálogo.</p>
+  </div>
+  <div class="bb-lado bb-lado--b">
+    <span class="bb-cuadro" aria-hidden="true"></span>
+    <p class="bb-pal" aria-hidden="true" data-split>Black</p>
+    <p data-rise>Elegís talle y color, armás el pedido y lo mandás por WhatsApp. Envío o retiro en Río Tercero.</p>
+    <a class="bb-btn" href="#catalogo" data-rise>Ver catálogo</a>
+  </div>
+</section>
+<div class="bb-tira" aria-hidden="true"><span>Nuevos ingresos · Envíos a todo el país · Retiro en Río Tercero · Pedido por WhatsApp · </span><span>Nuevos ingresos · Envíos a todo el país · Retiro en Río Tercero · Pedido por WhatsApp · </span></div>
+<section class="catalogo" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <h2 data-reveal>Catálogo</h2>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se compra</h2>
+    <ol>
+      <li data-reveal><h3>Elegís del catálogo</h3><p>Todos los productos ordenados, con sus variantes, sin bajar fotos de un chat.</p></li>
+      <li data-reveal><h3>Armás el pedido</h3><p>Sumás cantidades, elegís entrega y dejás tus datos en un solo lugar.</p></li>
+      <li data-reveal><h3>Llega por WhatsApp</h3><p>Black and Black recibe el pedido completo y te confirma precio, stock y pago.</p></li>
+    </ol>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Black and Black</strong> · Indumentaria · Río Tercero, Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<script type="application/json" id="catalogo-data">{"slug":"black-and-black","marca":"Black and Black","mayorista":false,"entrega":{"envio":true,"retiro":["Río Tercero"]},"categorias":[{"id":"arriba","nombre":"Arriba"},{"id":"abajo","nombre":"Abajo"},{"id":"accesorios","nombre":"Accesorios"}],"productos":[{"id":"remera-box","nombre":"Remera box fit","cat":"arriba","detalle":"Corte cuadrado, algodón grueso.","opciones":{"Talle":["S","M","L","XL"],"Color":["Negro","Blanco"]},"arte":{"tipo":"remera","c":"negro"}},{"id":"buzo-oversize","nombre":"Buzo oversize","cat":"arriba","detalle":"Frisa sin capucha.","opciones":{"Talle":["S","M","L","XL"],"Color":["Gris","Negro"]},"arte":{"tipo":"buzo","c":"gris"}},{"id":"camisa","nombre":"Camisa de lino","cat":"arriba","detalle":"Manga larga, botones nácar.","opciones":{"Talle":["S","M","L"],"Color":["Blanco","Negro"]},"arte":{"tipo":"camisa","c":"blanco"}},{"id":"top","nombre":"Top básico","cat":"arriba","detalle":"Morley, breteles anchos.","opciones":{"Talle":["S","M","L"],"Color":["Negro","Blanco"]},"arte":{"tipo":"top","c":"negro"}},{"id":"wide-leg","nombre":"Pantalón wide leg","cat":"abajo","detalle":"Tiro alto, pierna amplia.","opciones":{"Talle":["36","38","40","42"]},"arte":{"tipo":"wide","c":"carbon"}},{"id":"short","nombre":"Short de jean","cat":"abajo","detalle":"Ruedo deshilachado.","opciones":{"Talle":["36","38","40","42"]},"arte":{"tipo":"short","c":"grafito"}},{"id":"gorra","nombre":"Gorra lisa","cat":"accesorios","detalle":"Visera curva, regulable.","opciones":{"Color":["Negro","Blanco"]},"arte":{"tipo":"gorra","c":"negro"}},{"id":"totebag","nombre":"Tote bag","cat":"accesorios","detalle":"Lienzo grueso.","opciones":{"Color":["Crudo","Negro"]},"arte":{"tipo":"tote","c":"humo"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  animate('.bb-cuadro', { rotate: [0, 90], duration: 1600, delay: stagger(200, { start: 300 }), ease: 'inOutExpo' });
+  animate('.bb-cuadro', { rotate: '+=360', duration: 30000, delay: 2000, loop: true, ease: 'linear' });
+  animate('.bb-tira span', { x: ['0%', '-100%'], duration: 18000, loop: true, ease: 'linear' });
+}
+</script>
+</body>
+</html>

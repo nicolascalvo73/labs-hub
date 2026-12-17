@@ -1,0 +1,423 @@
+// Mondi Studio · catálogo con pedido por WhatsApp (modelo Ransser).
+// El cliente arma el pedido en la web y lo manda armado al WhatsApp de la marca.
+// Sin backend, sin pasarela de pago. Microinteracciones con anime.js v4.
+import { animate, stagger, createTimeline, utils, remove } from './anime.esm.min.js';
+
+const quiet = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const anim = (targets, params) => (quiet ? null : animate(targets, params));
+
+const esc = (s) =>
+  String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+
+const fmtCant = (n, unidad) => {
+  const v = Number.isInteger(n) ? String(n) : n.toFixed(1).replace('.', ',');
+  if (unidad === 'metro') return `${v} m`;
+  return v;
+};
+
+function leerDatos() {
+  const el = document.getElementById('catalogo-data');
+  return JSON.parse(el.textContent);
+}
+
+function claveLinea(p, sel, texto) {
+  return [p.id, ...Object.entries(sel).map(([k, v]) => `${k}:${v}`), texto ? `t:${texto}` : ''].join('|');
+}
+
+export function iniciar({ arte }) {
+  const data = leerDatos();
+  const storeKey = `mondi-pedido-${data.slug}`;
+  const productos = new Map(data.productos.map((p) => [p.id, p]));
+  let pedido = [];
+  try {
+    pedido = JSON.parse(localStorage.getItem(storeKey) || '[]').filter((l) => productos.has(l.id));
+  } catch { pedido = []; }
+  let modo = 'minorista';
+  let io = null;
+  const guardar = () => { try { localStorage.setItem(storeKey, JSON.stringify(pedido)); } catch {} };
+
+  const grilla = document.getElementById('grilla');
+  const filtros = document.getElementById('filtros');
+  const contadores = document.querySelectorAll('[data-cart-count]');
+  const botonesCarrito = document.querySelectorAll('[data-open-cart]');
+
+  // ---------- Filtros ----------
+  if (filtros && data.categorias?.length) {
+    const cats = [{ id: 'todo', nombre: 'Todo' }, ...data.categorias];
+    filtros.innerHTML = cats
+      .map((c, i) => `<button type="button" class="chip${i === 0 ? ' is-on' : ''}" data-cat="${esc(c.id)}" aria-pressed="${i === 0}">${esc(c.nombre)}</button>`)
+      .join('');
+    filtros.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-cat]');
+      if (!b || b.classList.contains('is-on')) return;
+      filtros.querySelectorAll('.chip').forEach((c) => { c.classList.toggle('is-on', c === b); c.setAttribute('aria-pressed', String(c === b)); });
+      anim(b, { scale: [0.92, 1], duration: 420, ease: 'outElastic(1, .6)' });
+      filtrar(b.dataset.cat);
+    });
+  }
+
+  function filtrar(cat) {
+    const cards = [...grilla.querySelectorAll('.prod')];
+    const visibles = cards.filter((c) => cat === 'todo' || c.dataset.cat === cat);
+    const ocultas = cards.filter((c) => !visibles.includes(c));
+    const mostrar = () => {
+      ocultas.forEach((c) => (c.hidden = true));
+      visibles.forEach((c) => (c.hidden = false));
+      anim(visibles, { opacity: [0, 1], y: [18, 0], duration: 520, delay: stagger(45), ease: 'outExpo' });
+    };
+    if (quiet) return mostrar();
+    // Si las tarjetas todavía estaban entrando, se cortan esas animaciones.
+    cards.forEach((c) => io?.unobserve(c));
+    remove(cards);
+    const salen = cards.filter((c) => !c.hidden);
+    animate(salen, { opacity: 0, y: -8, duration: 160, ease: 'inQuad' });
+    setTimeout(mostrar, 170);
+  }
+
+  // ---------- Grilla ----------
+  grilla.innerHTML = data.productos.map((p) => tarjeta(p)).join('');
+
+  function tarjeta(p) {
+    const ops = Object.entries(p.opciones || {})
+      .map(([nombre, vals]) => `
+        <fieldset class="ops" data-op="${esc(nombre)}">
+          <legend>${esc(nombre)}</legend>
+          <div class="ops__row">${vals.map((v, i) => `<button type="button" class="op${i === 0 ? ' is-on' : ''}" data-val="${esc(v)}" aria-pressed="${i === 0}">${esc(v)}</button>`).join('')}</div>
+        </fieldset>`)
+      .join('');
+    const pers = p.personalizar
+      ? `<label class="pers"><span>${esc(p.personalizar)}</span><input type="text" maxlength="40" data-pers placeholder="Opcional"></label>`
+      : '';
+    const paso = p.unidad === 'metro' ? 0.5 : 1;
+    const min = p.minimo || paso;
+    return `
+      <article class="prod" data-id="${esc(p.id)}" data-cat="${esc(p.cat)}">
+        <div class="prod__arte" aria-hidden="true">${arte(p)}</div>
+        <div class="prod__info">
+          <p class="prod__cat">${esc(data.categorias?.find((c) => c.id === p.cat)?.nombre || '')}</p>
+          <h3 class="prod__nombre">${esc(p.nombre)}</h3>
+          ${p.detalle ? `<p class="prod__det">${esc(p.detalle)}</p>` : ''}
+          ${ops}${pers}
+          <div class="prod__accion">
+            <div class="stepper" data-paso="${paso}" data-min="${min}">
+              <button type="button" class="stepper__b" data-d="-1" aria-label="Restar">−</button>
+              <span class="stepper__n"><span class="stepper__v">${fmtCant(min, p.unidad)}</span></span>
+              <button type="button" class="stepper__b" data-d="1" aria-label="Sumar">+</button>
+            </div>
+            <button type="button" class="sumar" data-sumar><span class="sumar__t">Sumar al pedido</span></button>
+          </div>
+          ${p.minimo && p.unidad !== 'metro' ? `<p class="prod__min">Mínimo ${p.minimo} unidades</p>` : ''}
+        </div>
+      </article>`;
+  }
+
+  grilla.addEventListener('click', (e) => {
+    const card = e.target.closest('.prod');
+    if (!card) return;
+    const p = productos.get(card.dataset.id);
+
+    const op = e.target.closest('.op');
+    if (op) {
+      const row = op.parentElement;
+      row.querySelectorAll('.op').forEach((o) => { o.classList.toggle('is-on', o === op); o.setAttribute('aria-pressed', String(o === op)); });
+      anim(op, { scale: [0.88, 1], duration: 380, ease: 'outElastic(1, .7)' });
+      return;
+    }
+
+    const sb = e.target.closest('.stepper__b');
+    if (sb) {
+      const st = sb.closest('.stepper');
+      const v = st.querySelector('.stepper__v');
+      const paso = Number(st.dataset.paso);
+      const min = Number(st.dataset.min);
+      const actual = Number(st.dataset.valor || min);
+      const nuevo = Math.max(min, Math.round((actual + paso * Number(sb.dataset.d)) * 10) / 10);
+      if (nuevo === actual) { anim(st, { x: [0, -4, 4, -2, 0], duration: 300, ease: 'linear' }); return; }
+      st.dataset.valor = String(nuevo);
+      rodar(v, fmtCant(nuevo, p.unidad), Number(sb.dataset.d));
+      return;
+    }
+
+    if (e.target.closest('[data-sumar]')) {
+      const btn = e.target.closest('[data-sumar]');
+      const st = card.querySelector('.stepper');
+      const cant = Number(st.dataset.valor || st.dataset.min);
+      const sel = {};
+      card.querySelectorAll('.ops').forEach((f) => { sel[f.dataset.op] = f.querySelector('.op.is-on')?.dataset.val; });
+      const texto = card.querySelector('[data-pers]')?.value.trim() || '';
+      const clave = claveLinea(p, sel, texto);
+      const linea = pedido.find((l) => l.clave === clave);
+      if (linea) linea.cant = Math.round((linea.cant + cant) * 10) / 10;
+      else pedido.push({ clave, id: p.id, sel, texto, cant });
+      guardar();
+      festejarSuma(btn, card);
+      actualizarContador(true);
+      renderCarrito();
+    }
+  });
+
+  function rodar(el, texto, dir) {
+    if (quiet) { el.textContent = texto; return; }
+    const tl = createTimeline({ defaults: { duration: 140 } });
+    tl.add(el, { y: [0, dir > 0 ? -14 : 14], opacity: [1, 0], ease: 'inQuad', onComplete: () => { el.textContent = texto; } })
+      .add(el, { y: [dir > 0 ? 14 : -14, 0], opacity: [0, 1], ease: 'outBack(2)' });
+  }
+
+  function festejarSuma(btn, card) {
+    const t = btn.querySelector('.sumar__t');
+    const previo = t.textContent;
+    t.textContent = '¡Sumado!';
+    btn.classList.add('is-ok');
+    setTimeout(() => { t.textContent = previo; btn.classList.remove('is-ok'); }, 1100);
+    if (quiet) return;
+    animate(btn, { scale: [0.93, 1], duration: 600, ease: 'outElastic(1, .5)' });
+    const svgArte = card.querySelector('.prod__arte svg');
+    if (svgArte) animate(svgArte, { rotate: [0, -3, 2, 0], scale: [1, 1.04, 1], duration: 520, ease: 'outQuad' });
+    // Un punto viaja desde el botón hasta el botón del pedido.
+    const destino = [...botonesCarrito].find((b) => b.offsetParent !== null);
+    if (!destino) return;
+    const a = btn.getBoundingClientRect();
+    const b = destino.getBoundingClientRect();
+    const dot = document.createElement('span');
+    dot.className = 'vuela';
+    document.body.appendChild(dot);
+    utils.set(dot, { x: a.left + a.width / 2 - 7, y: a.top + a.height / 2 - 7 });
+    const dx = b.left + b.width / 2 - 7;
+    const dy = b.top + b.height / 2 - 7;
+    animate(dot, {
+      x: { to: dx, ease: 'inOutSine' },
+      y: { to: dy, ease: 'inBack(1.6)' },
+      scale: [{ to: 1.4, duration: 220 }, { to: 0.4, duration: 480 }],
+      duration: 700,
+      onComplete: () => {
+        dot.remove();
+        animate(destino, { scale: [1.18, 1], duration: 500, ease: 'outElastic(1, .45)' });
+      },
+    });
+  }
+
+  function totalUnidades() {
+    return pedido.reduce((n, l) => n + (productos.get(l.id)?.unidad === 'metro' ? 1 : l.cant), 0);
+  }
+
+  function actualizarContador(bump) {
+    const n = totalUnidades();
+    contadores.forEach((c) => {
+      c.textContent = String(n);
+      c.hidden = n === 0;
+      if (bump) anim(c, { scale: [1.6, 1], rotate: [-12, 0], duration: 560, ease: 'outElastic(1, .5)' });
+    });
+  }
+
+  // ---------- Carrito / pedido ----------
+  const cajon = document.createElement('div');
+  cajon.className = 'cajon';
+  cajon.hidden = true;
+  const retiros = data.entrega?.retiro || [];
+  cajon.innerHTML = `
+    <div class="cajon__velo" data-close-cart></div>
+    <aside class="cajon__panel" role="dialog" aria-modal="true" aria-labelledby="cajon-titulo">
+      <header class="cajon__top">
+        <h2 id="cajon-titulo">Tu pedido</h2>
+        <button type="button" class="cajon__x" data-close-cart aria-label="Cerrar">✕</button>
+      </header>
+      ${data.mayorista ? `
+      <div class="modo" role="radiogroup" aria-label="Tipo de compra">
+        <button type="button" class="modo__b is-on" data-modo="minorista" role="radio" aria-checked="true">Por menor</button>
+        <button type="button" class="modo__b" data-modo="mayorista" role="radio" aria-checked="false">Por mayor</button>
+        <span class="modo__pill" aria-hidden="true"></span>
+      </div>` : ''}
+      <ul class="cajon__lista" aria-live="polite"></ul>
+      <form class="cajon__form" novalidate>
+        <label class="campo"><span>Tu nombre</span><input name="nombre" autocomplete="name" required></label>
+        <fieldset class="campo campo--entrega">
+          <legend>Entrega</legend>
+          ${data.entrega?.envio !== false ? `<label class="radio"><input type="radio" name="entrega" value="envio" checked> Envío a domicilio</label>` : ''}
+          ${retiros.map((r, i) => `<label class="radio"><input type="radio" name="entrega" value="retiro:${esc(r)}"${data.entrega?.envio === false && i === 0 ? ' checked' : ''}> Retiro en ${esc(r)}</label>`).join('')}
+        </fieldset>
+        <label class="campo" data-localidad><span>Localidad y provincia</span><input name="localidad" autocomplete="address-level2" placeholder="Ej: Villa María, Córdoba"></label>
+        <label class="campo"><span>Algo más que quieras aclarar</span><textarea name="nota" rows="2"></textarea></label>
+        <p class="cajon__error" role="alert" hidden></p>
+        <button type="submit" class="enviar"><span class="enviar__fill" aria-hidden="true"></span><span class="enviar__t">Enviar pedido por WhatsApp</span></button>
+        <p class="cajon__demo">Demo de Mondi Studio: en la versión final el pedido le llega armado al WhatsApp de ${esc(data.marca)}. Sin pagos online ni comisiones.</p>
+      </form>
+    </aside>`;
+  document.body.appendChild(cajon);
+  const lista = cajon.querySelector('.cajon__lista');
+  const form = cajon.querySelector('form');
+  const panel = cajon.querySelector('.cajon__panel');
+  const velo = cajon.querySelector('.cajon__velo');
+  const campo = (n) => form.elements.namedItem(n);
+  let ultimoFoco = null;
+
+  function lineaHTML(l) {
+    const p = productos.get(l.id);
+    const det = [...Object.entries(l.sel).map(([k, v]) => `${k} ${v}`), l.texto ? `“${l.texto}”` : ''].filter(Boolean).join(' · ');
+    return `
+      <li class="linea" data-clave="${esc(l.clave)}">
+        <div class="linea__arte" aria-hidden="true">${arte(p)}</div>
+        <div class="linea__txt"><strong>${esc(p.nombre)}</strong>${det ? `<span>${esc(det)}</span>` : ''}</div>
+        <div class="linea__cant">
+          <button type="button" data-l="-1" aria-label="Restar">−</button>
+          <span>${fmtCant(l.cant, p.unidad)}</span>
+          <button type="button" data-l="1" aria-label="Sumar">+</button>
+        </div>
+      </li>`;
+  }
+
+  function renderCarrito() {
+    if (!pedido.length) {
+      lista.innerHTML = `<li class="vacio">Todavía no sumaste nada. Elegí productos del catálogo y armá el pedido acá.</li>`;
+    } else {
+      lista.innerHTML = pedido.map(lineaHTML).join('');
+    }
+    form.querySelector('.enviar').disabled = !pedido.length;
+  }
+
+  lista.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-l]');
+    if (!b) return;
+    const li = b.closest('.linea');
+    const l = pedido.find((x) => x.clave === li.dataset.clave);
+    const p = productos.get(l.id);
+    const paso = p.unidad === 'metro' ? 0.5 : 1;
+    l.cant = Math.round((l.cant + paso * Number(b.dataset.l)) * 10) / 10;
+    const quitar = l.cant < (p.minimo && p.unidad === 'metro' ? p.minimo : paso);
+    if (quitar) {
+      pedido = pedido.filter((x) => x !== l);
+      guardar();
+      actualizarContador(false);
+      if (quiet) return renderCarrito();
+      animate(li, { opacity: 0, x: 40, height: 0, paddingTop: 0, paddingBottom: 0, duration: 320, ease: 'inQuad', onComplete: renderCarrito });
+      return;
+    }
+    guardar();
+    actualizarContador(false);
+    li.querySelector('.linea__cant span').textContent = fmtCant(l.cant, p.unidad);
+    anim(li.querySelector('.linea__cant span'), { scale: [1.3, 1], duration: 360, ease: 'outBack(3)' });
+  });
+
+  cajon.addEventListener('click', (e) => {
+    if (e.target.closest('[data-close-cart]')) cerrar();
+    const m = e.target.closest('[data-modo]');
+    if (m) {
+      modo = m.dataset.modo;
+      cajon.querySelectorAll('.modo__b').forEach((x) => { x.classList.toggle('is-on', x === m); x.setAttribute('aria-checked', String(x === m)); });
+      const pill = cajon.querySelector('.modo__pill');
+      const izq = modo === 'minorista';
+      if (quiet) pill.style.transform = `translateX(${izq ? 0 : 100}%)`;
+      else animate(pill, { translateX: izq ? '0%' : '100%', duration: 420, ease: 'outElastic(1, .7)' });
+    }
+  });
+
+  form.addEventListener('change', () => {
+    const envio = campo('entrega')?.value === 'envio';
+    form.querySelector('[data-localidad]').hidden = !envio;
+  });
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const err = form.querySelector('.cajon__error');
+    const nombre = campo('nombre').value.trim();
+    const entrega = campo('entrega')?.value || (data.entrega?.envio !== false ? 'envio' : '');
+    const localidad = campo('localidad').value.trim();
+    const falta = !nombre ? 'Poné tu nombre así la marca sabe de quién es el pedido.' : entrega === 'envio' && !localidad ? 'Contanos a qué localidad hay que enviarlo.' : '';
+    if (falta) {
+      err.textContent = falta;
+      err.hidden = false;
+      anim(err, { x: [0, -6, 6, -3, 0], duration: 360, ease: 'linear' });
+      return;
+    }
+    err.hidden = true;
+    const msg = armarMensaje({ nombre, entrega, localidad, nota: campo('nota').value.trim() });
+    const url = `https://wa.me/${data.whatsapp || ''}?text=${encodeURIComponent(msg)}`;
+    const fill = form.querySelector('.enviar__fill');
+    const abrir = () => window.open(url, '_blank', 'noopener');
+    if (quiet) return abrir();
+    animate(fill, { scaleX: [0, 1], duration: 520, ease: 'inOutQuart', onComplete: () => { abrir(); animate(fill, { opacity: [1, 0], duration: 400, onComplete: () => utils.set(fill, { scaleX: 0, opacity: 1 }) }); } });
+  });
+
+  function armarMensaje({ nombre, entrega, localidad, nota }) {
+    const tipo = data.mayorista && modo === 'mayorista' ? 'un pedido por mayor' : 'este pedido';
+    const lineas = pedido.map((l) => {
+      const p = productos.get(l.id);
+      const det = [...Object.entries(l.sel).map(([k, v]) => `${k}: ${v}`), l.texto ? `Texto: "${l.texto}"` : ''].filter(Boolean).join(', ');
+      return `• ${fmtCant(l.cant, p.unidad)}${p.unidad === 'metro' ? ' de' : ' ×'} ${p.nombre}${det ? ` (${det})` : ''}`;
+    });
+    const ent = entrega === 'envio' ? `Envío a ${localidad}` : `Retiro en ${entrega.replace('retiro:', '')}`;
+    return [
+      `Hola ${data.marca}! Quiero hacer ${tipo}:`,
+      '',
+      ...lineas,
+      '',
+      `Nombre: ${nombre}`,
+      `Entrega: ${ent}`,
+      nota ? `Nota: ${nota}` : '',
+      '',
+      '¿Me confirman precio, stock y cómo pago?',
+      '(Pedido armado desde la web)',
+    ].filter((x, i, arr) => x !== '' || arr[i - 1] !== '').join('\n');
+  }
+
+  function abrir() {
+    ultimoFoco = document.activeElement;
+    renderCarrito();
+    cajon.hidden = false;
+    document.documentElement.classList.add('sin-scroll');
+    panel.querySelector('.cajon__x').focus();
+    if (quiet) return;
+    animate(velo, { opacity: [0, 1], duration: 280, ease: 'outQuad' });
+    animate(panel, { x: ['100%', '0%'], duration: 520, ease: 'outExpo' });
+    animate(lista.children, { opacity: [0, 1], x: [24, 0], delay: stagger(50, { start: 160 }), duration: 420, ease: 'outQuart' });
+  }
+  function cerrar() {
+    const fin = () => { cajon.hidden = true; document.documentElement.classList.remove('sin-scroll'); ultimoFoco?.focus(); };
+    if (quiet) return fin();
+    animate(velo, { opacity: 0, duration: 240 });
+    animate(panel, { x: '100%', duration: 320, ease: 'inQuart', onComplete: fin });
+  }
+  botonesCarrito.forEach((b) => b.addEventListener('click', abrir));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !cajon.hidden) cerrar(); });
+
+  // ---------- Entrada de la página ----------
+  renderCarrito();
+  actualizarContador(false);
+  form.dispatchEvent(new Event('change'));
+
+  if (!quiet) {
+    const titulos = document.querySelectorAll('[data-split]');
+    titulos.forEach((t) => {
+      const palabras = t.textContent.trim().split(/\s+/);
+      t.innerHTML = palabras.map((w) => `<span class="w"><span class="w__i">${esc(w)}</span></span>`).join(' ');
+    });
+    const palabras = document.querySelectorAll('[data-split] .w__i');
+    const suben = document.querySelectorAll('[data-rise]');
+    if (palabras.length) animate(palabras, { y: ['110%', '0%'], duration: 900, delay: stagger(60), ease: 'outExpo' });
+    if (suben.length) animate(suben, { opacity: [0, 1], y: [20, 0], duration: 700, delay: stagger(90, { start: palabras.length ? 250 : 0 }), ease: 'outExpo' });
+    // Las tarjetas entran cuando el catálogo aparece en pantalla.
+    io = new IntersectionObserver((entradas) => {
+      entradas.forEach((en) => {
+        if (!en.isIntersecting) return;
+        io.unobserve(en.target);
+        animate(en.target, { opacity: [0, 1], y: [28, 0], duration: 700, ease: 'outExpo', delay: (Number(en.target.dataset.i) % 3) * 70 });
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    grilla.querySelectorAll('.prod').forEach((c, i) => { c.dataset.i = String(i); c.style.opacity = '0'; io.observe(c); });
+    document.querySelectorAll('[data-reveal]').forEach((el) => { el.style.opacity = '0'; io.observe(el); });
+
+    // El arte de la tarjeta sigue suave al puntero.
+    grilla.addEventListener('pointermove', (e) => {
+      const arteEl = e.target.closest('.prod__arte');
+      if (!arteEl || e.pointerType !== 'mouse') return;
+      const r = arteEl.getBoundingClientRect();
+      const px = (e.clientX - r.left) / r.width - 0.5;
+      const py = (e.clientY - r.top) / r.height - 0.5;
+      animate(arteEl.querySelector('svg'), { rotateY: px * 10, rotateX: -py * 10, duration: 400, ease: 'outQuad' });
+    });
+    grilla.addEventListener('pointerout', (e) => {
+      const arteEl = e.target.closest('.prod__arte');
+      if (!arteEl || arteEl.contains(e.relatedTarget)) return;
+      animate(arteEl.querySelector('svg'), { rotateY: 0, rotateX: 0, duration: 600, ease: 'outElastic(1, .6)' });
+    });
+  }
+}

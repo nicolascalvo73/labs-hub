@@ -1,0 +1,14 @@
+const C = {"lino":"#f3ece1","tabaco":"#7a4a2b","rosa":"#c98b86","campo":"#55613f","tinta":"#2a211c","paja":"#e1c98f","cuero":"#9a6037"};
+const estrella = (cx, cy, r, col) => { let s = ''; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * 0.45 : r; s += (i ? 'L' : 'M') + (cx + Math.cos(a) * rr).toFixed(1) + ' ' + (cy + Math.sin(a) * rr).toFixed(1); } return '<path d="' + s + 'z" fill="' + col + '"/>'; };
+const d = {
+  top: (c, k) => '<path d="M80 52 l10 0 q4 22 30 22 q26 0 30 -22 l10 0 l6 40 q-4 6 -6 14 l6 66 h-92 l6 -66 q-2 -8 -6 -14z" fill="' + c + '" stroke="#00000014"/>' + estrella(120, 120, 14, k) + '<path d="M96 168 q24 6 48 0" stroke="' + k + '" stroke-dasharray="4 4" stroke-width="2" fill="none"/>',
+  crochet: (c, k) => '<path d="M86 50 v34 M154 50 v34" stroke="' + c + '" stroke-width="3"/><path d="M80 84 h80 l8 86 h-96z" fill="' + c + '"/>' + Array.from({ length: 4 }, (_, r) => Array.from({ length: 6 }, (_, i) => '<circle cx="' + (86 + i * 14 + (r % 2) * 7) + '" cy="' + (100 + r * 18) + '" r="5" fill="none" stroke="' + k + '" stroke-width="2"/>').join('')).join(''),
+  blusa: (c, k) => '<path d="M92 50 q28 16 56 0 l40 26 l-10 30 l-22 -10 l6 76 h-84 l6 -76 l-22 10 l-10 -30z" fill="' + c + '" stroke="#00000018"/><path d="M98 54 q22 12 44 0" stroke="' + k + '" stroke-width="3" fill="none" stroke-dasharray="3 3"/>',
+  cartera: (c, k) => '<path d="M84 86 q0 -40 36 -40 q36 0 36 40" fill="none" stroke="' + c + '" stroke-width="7"/><rect x="66" y="84" width="108" height="76" rx="12" fill="' + c + '"/><rect x="74" y="92" width="92" height="60" rx="8" fill="none" stroke="' + k + '" stroke-dasharray="5 4" stroke-width="2"/>' + Array.from({ length: 10 }, (_, i) => '<line x1="' + (72 + i * 10.6) + '" x2="' + (72 + i * 10.6) + '" y1="160" y2="184" stroke="' + c + '" stroke-width="4" stroke-linecap="round"/>').join(''),
+  bandolera: (c, k) => '<path d="M60 40 L150 110" stroke="' + k + '" stroke-width="5"/><rect x="92" y="98" width="96" height="76" rx="30" fill="' + c + '"/>' + Array.from({ length: 4 }, (_, i) => '<path d="M100 ' + (112 + i * 14) + ' q40 -8 80 0" stroke="' + k + '" stroke-width="3" fill="none"/>').join(''),
+  morral: (c, k) => '<path d="M84 60 q36 -30 72 0" fill="none" stroke="' + k + '" stroke-width="6"/><path d="M70 60 h100 l-6 116 h-88z" fill="' + c + '"/><path d="M70 60 h100 v34 q-50 18 -100 0z" fill="' + k + '"/>' + estrella(120, 132, 12, k),
+  sobre: (c, k) => '<rect x="56" y="72" width="128" height="84" rx="8" fill="' + c + '"/><path d="M56 76 l64 44 l64 -44" fill="' + c + '" stroke="#00000030" stroke-width="2"/>' + estrella(120, 112, 11, k),
+};
+export function arte(p) {
+  return '<svg viewBox="0 0 240 204" xmlns="http://www.w3.org/2000/svg"><rect width="240" height="204" fill="#eadfcd"/><circle cx="196" cy="34" r="46" fill="' + C.rosa + '" opacity=".18"/>' + d[p.arte.tipo](C[p.arte.c], C[p.arte.d]) + '</svg>';
+}

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juegos Kurimi · Juguetes didácticos de madera</title>
+<meta name="description" content="Catálogo de juguetes didácticos de madera de Juegos Kurimi, con pedido por WhatsApp por menor y por mayor.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f6efe3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23e2a42f%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%227%22%20fill%3D%22%23f6efe3%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..800,100&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.kurimi {
+  --bg: #f6efe3; --fg: #2b2118; --muted: #6e5f4f; --surface: #fffaf2; --surface-2: #efe2cc;
+  --line: #e4d6bf; --line-strong: #cdb894; --accent: #c4553a; --accent-fg: #fff; --accent-text: #c4553a;
+  --radius: 22px; --radius-op: 999px; --font-display: 'Fraunces', serif; --font-body: 'Figtree', system-ui, sans-serif;
+  --font-card: 'Fraunces', serif; --card-weight: 600; --display-weight: 600; --arte-bg: #efe2cc; --ok: #6f8f6a;
+  --aviso-bg: #2b2118; --aviso-fg: #f6efe3;
+}
+.kurimi .marca { font-variation-settings: 'SOFT' 100; font-weight: 700; }
+.k-logo { display: inline-flex; align-items: center; gap: .45rem; }
+.k-dot { width: .8rem; height: .8rem; border-radius: 50%; background: #e2a42f; box-shadow: .55rem 0 0 #6f8f6a, 1.1rem 0 0 #c4553a; margin-right: 1.15rem; }
+.k-hero { padding-block: clamp(2.5rem, 7vw, 5rem) clamp(2rem, 5vw, 3.5rem); }
+.k-hero__in { display: grid; gap: 2.5rem; align-items: center; }
+@media (min-width: 52rem) { .k-hero__in { grid-template-columns: 1.1fr .9fr; } }
+.k-hero h1 { font-family: var(--font-display); font-variation-settings: 'SOFT' 100, 'opsz' 144; font-weight: 600; font-size: clamp(2.6rem, 1.4rem + 5vw, 5.2rem); line-height: .95; letter-spacing: -.02em; margin: 0 0 1.25rem; }
+.k-hero h1 em { font-style: italic; color: #c4553a; }
+.k-hero p { font-size: 1.125rem; max-width: 32rem; color: var(--muted); margin: 0 0 1.75rem; }
+.k-cta { display: flex; flex-wrap: wrap; gap: .75rem; }
+.k-btn { display: inline-flex; align-items: center; min-height: 3rem; padding: 0 1.4rem; border-radius: 999px; background: var(--fg); color: var(--bg); text-decoration: none; font-weight: 600; }
+.k-btn--ghost { background: transparent; color: var(--fg); border: 1.5px solid var(--fg); }
+.k-torre { width: min(100%, 26rem); margin-inline: auto; overflow: visible; }
+.k-mayor { background: #6f8f6a; color: #fbf6ec; border-radius: 28px; padding: clamp(1.75rem, 5vw, 3rem); display: grid; gap: 1.5rem; align-items: center; }
+@media (min-width: 48rem) { .k-mayor { grid-template-columns: 1.3fr 1fr; } }
+.k-mayor h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.7rem, 1.1rem + 2vw, 2.4rem); line-height: 1.05; margin: 0 0 .75rem; }
+.k-mayor p { margin: 0; opacity: .92; }
+.k-mayor ul { margin: 0; padding: 0; list-style: none; display: grid; gap: .6rem; }
+.k-mayor li { display: flex; gap: .6rem; align-items: baseline; }
+.k-mayor li::before { content: ''; flex: 0 0 .55rem; height: .55rem; border-radius: 50%; background: #e2a42f; transform: translateY(-1px); }
+.k-mayor-wrap { padding-bottom: clamp(2rem, 6vw, 4rem); }
+</style>
+</head>
+<body class="kurimi">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Juegos Kurimi. Los productos son de ejemplo hasta cargar el catálogo real.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="k-logo"><span class="k-dot"></span>Kurimi</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="k-hero">
+  <div class="wrap k-hero__in">
+    <div>
+      <h1 data-split>Juguetes de madera para aprender jugando</h1>
+      <p data-rise>Encastres, rompecabezas y juegos de construcción hechos en madera. Elegí, armá tu pedido y mandalo por WhatsApp, por menor o para tu juguetería.</p>
+      <div class="k-cta" data-rise>
+        <a class="k-btn" href="#catalogo">Ver el catálogo</a>
+        <a class="k-btn k-btn--ghost" href="#por-mayor">Compras por mayor</a>
+      </div>
+    </div>
+    <svg class="k-torre" viewBox="0 0 300 300" aria-hidden="true">
+      <ellipse cx="150" cy="276" rx="110" ry="12" fill="#e4d6bf"/>
+      <rect x="143" y="70" width="14" height="200" rx="7" fill="#d9b98a"/>
+      <g class="k-aro"><rect x="60" y="232" width="180" height="36" rx="18" fill="#c4553a"/></g>
+      <g class="k-aro"><rect x="75" y="194" width="150" height="36" rx="18" fill="#e2a42f"/></g>
+      <g class="k-aro"><rect x="90" y="156" width="120" height="36" rx="18" fill="#6f8f6a"/></g>
+      <g class="k-aro"><rect x="105" y="118" width="90" height="36" rx="18" fill="#3d6a8f"/></g>
+      <g class="k-aro"><circle cx="150" cy="92" r="22" fill="#d9b98a"/><path d="M138 86 q12 -8 24 0" stroke="#c59f6b" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+    </svg>
+  </div>
+</section>
+<section class="catalogo" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <h2 data-reveal>Para jugar y aprender</h2>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="k-mayor-wrap" id="por-mayor">
+  <div class="wrap">
+    <div class="k-mayor" data-reveal>
+      <div>
+        <h2>Para jugueterías, jardines y librerías</h2>
+        <p>En el pedido elegís “Por mayor” y el mensaje llega marcado como pedido mayorista. Así la venta por mayor tiene su propio camino y no depende de una página aparte.</p>
+      </div>
+      <ul>
+        <li>Mismo catálogo, con cantidades por bulto.</li>
+        <li>El pedido llega ordenado, con nombre y localidad.</li>
+        <li>Precio y forma de pago se confirman por WhatsApp.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se compra</h2>
+    <ol>
+      <li data-reveal><h3>Elegís del catálogo</h3><p>Todos los productos ordenados, con sus variantes, sin bajar fotos de un chat.</p></li>
+      <li data-reveal><h3>Armás el pedido</h3><p>Sumás cantidades, elegís entrega y dejás tus datos en un solo lugar.</p></li>
+      <li data-reveal><h3>Llega por WhatsApp</h3><p>Juegos Kurimi recibe el pedido completo y te confirma precio, stock y pago.</p></li>
+    </ol>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Juegos Kurimi</strong> · Juguetes didácticos de madera · Envíos a todo el país</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<script type="application/json" id="catalogo-data">{"slug":"kurimi","marca":"Juegos Kurimi","mayorista":true,"entrega":{"envio":true},"categorias":[{"id":"bebes","nombre":"Primera infancia"},{"id":"encastres","nombre":"Encastres"},{"id":"construccion","nombre":"Construcción"},{"id":"mesa","nombre":"Juegos de mesa"}],"productos":[{"id":"torre-aros","nombre":"Torre de aros apilables","cat":"bebes","detalle":"Cinco aros de colores y una base con eje.","opciones":{"Terminación":["Color","Natural"]},"arte":{"tipo":"aros"}},{"id":"sonajero","nombre":"Sonajero de cuentas","cat":"bebes","detalle":"Cuentas grandes en un aro de madera.","arte":{"tipo":"sonajero"}},{"id":"encastre-formas","nombre":"Tablero de formas","cat":"encastres","detalle":"Círculo, cuadrado, triángulo y estrella.","arte":{"tipo":"formas"}},{"id":"rompe-animales","nombre":"Rompecabezas de animales","cat":"encastres","detalle":"Piezas gruesas con perilla para agarrar.","opciones":{"Motivo":["Granja","Selva","Mar"]},"arte":{"tipo":"rompe"}},{"id":"bloques-30","nombre":"Bloques de construcción x30","cat":"construccion","detalle":"Cubos, arcos, cilindros y triángulos.","opciones":{"Terminación":["Color","Natural"]},"arte":{"tipo":"bloques"}},{"id":"tren","nombre":"Tren de encastre","cat":"construccion","detalle":"Locomotora y dos vagones con piezas para apilar.","arte":{"tipo":"tren"}},{"id":"abaco","nombre":"Ábaco de diez filas","cat":"mesa","detalle":"Para contar, sumar y separar por colores.","arte":{"tipo":"abaco"}},{"id":"memotest","nombre":"Memotest de madera","cat":"mesa","detalle":"Veinticuatro fichas en caja con tapa.","arte":{"tipo":"memo"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const aros = document.querySelectorAll('.k-aro');
+  animate(aros, { y: [-260, 0], opacity: [0, 1], delay: stagger(140, { start: 300 }), duration: 900, ease: 'outBounce' });
+  document.querySelector('.k-torre').addEventListener('click', () => {
+    animate([...aros].reverse(), { y: [0, -30, 0], delay: stagger(70), duration: 700, ease: 'outElastic(1, .5)' });
+  });
+}
+</script>
+</body>
+</html>

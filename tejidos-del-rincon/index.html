@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tejidos del Rincón · Telas de fábrica por metro</title>
+<meta name="description" content="Telas de fábrica por metro y por rollo. Catálogo de Tejidos del Rincón con pedido por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fafaf6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20fill%3D%22%23e4412b%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%226%22%20width%3D%2210%22%20height%3D%2220%22%20fill%3D%22%231f3fbf%22%2F%3E%3Crect%20x%3D%2214%22%20y%3D%2210%22%20width%3D%2210%22%20height%3D%2216%22%20fill%3D%22%23f2c230%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.tejidos-del-rincon {
+  --bg: #fafaf6; --fg: #111111; --muted: #5c5c57; --surface: #ffffff; --surface-2: #efefe9;
+  --line: #e3e3dc; --line-strong: #b9b9b0; --accent: #e4412b; --accent-fg: #fff; --accent-text: #e4412b;
+  --radius: 0px; --radius-btn: 0px; --radius-op: 0px; --font-display: 'Archivo', sans-serif; --font-body: 'Archivo', system-ui, sans-serif;
+  --card-weight: 700; --display-weight: 800; --arte-bg: #efefe9; --ok: #1f3fbf; --ok-fg: #fff;
+  --aviso-bg: #1f3fbf; --aviso-fg: #fff;
+}
+.tejidos-del-rincon .catalogo__head h2, .tejidos-del-rincon .pasos h2 { font-stretch: 125%; text-transform: uppercase; letter-spacing: -.02em; }
+.tejidos-del-rincon .prod__nombre { font-stretch: 112%; text-transform: uppercase; font-size: 1.05rem; }
+.r-logo { display: inline-block; font-stretch: 125%; font-weight: 900; font-size: .82rem; line-height: .95; letter-spacing: .02em; }
+.r-hero { border-bottom: 2px solid var(--fg); }
+.r-hero__in { display: grid; gap: 0; }
+@media (min-width: 56rem) { .r-hero__in { grid-template-columns: 1.15fr 1fr; } }
+.r-hero__txt { padding: clamp(2.5rem, 7vw, 5rem) 0 clamp(2rem, 5vw, 3rem); }
+@media (min-width: 56rem) { .r-hero__txt { padding-right: 2.5rem; border-right: 2px solid var(--fg); } }
+.r-hero h1 { font-stretch: 125%; font-weight: 900; text-transform: uppercase; font-size: clamp(2.5rem, 1.1rem + 6vw, 6rem); line-height: .86; letter-spacing: -.03em; margin: 0 0 1.25rem; }
+.r-hero p { color: var(--muted); font-size: 1.1rem; max-width: 30rem; margin: 0 0 1.75rem; }
+.r-btn { display: inline-flex; align-items: center; min-height: 3.1rem; padding: 0 1.5rem; background: #e4412b; color: #fff; text-decoration: none; font-weight: 800; font-stretch: 115%; text-transform: uppercase; letter-spacing: .03em; }
+.r-telas { position: relative; min-height: 20rem; overflow: hidden; }
+.r-tela { position: absolute; left: 0; right: 0; height: 22%; transform-origin: left center; }
+.r-metro { border-bottom: 2px solid var(--fg); background: #f2c230; }
+.r-metro__in { display: flex; flex-wrap: wrap; gap: .5rem 2rem; align-items: center; justify-content: space-between; padding-block: 1rem; font-weight: 700; font-stretch: 112%; text-transform: uppercase; font-size: .9rem; }
+.r-regla { height: 14px; flex: 1 1 14rem; background-image: repeating-linear-gradient(90deg, #111111 0 2px, transparent 2px 12px); mask-image: linear-gradient(#000 60%, transparent 60%); }
+</style>
+</head>
+<body class="tejidos-del-rincon">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Tejidos del Rincón. Los productos son de ejemplo hasta cargar el catálogo real.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="r-logo">TEJIDOS<br>DEL RINCÓN</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="r-hero">
+  <div class="wrap r-hero__in">
+    <div class="r-hero__txt">
+      <h1 data-split>Telas de fábrica, por metro</h1>
+      <p data-rise>Elegís la tela, el color y los metros. El pedido llega completo por WhatsApp, sin mandar fotos de muestras ni preguntar color por color.</p>
+      <a class="r-btn" href="#catalogo" data-rise>Ver telas</a>
+    </div>
+    <div class="r-telas" aria-hidden="true">
+      <div class="r-tela" style="top:0;background:#1f3fbf"></div>
+      <div class="r-tela" style="top:20%;background:repeating-linear-gradient(90deg, #d8c6a6 0 10px, #cdb895 10px 12px)"></div>
+      <div class="r-tela" style="top:40%;background:#e4412b"></div>
+      <div class="r-tela" style="top:60%;background:repeating-linear-gradient(45deg, #1c2742 0 6px, #2b3961 6px 9px)"></div>
+      <div class="r-tela" style="top:80%;background:#f2c230"></div>
+    </div>
+  </div>
+</section>
+<div class="r-metro"><div class="wrap r-metro__in"><span>Pedí desde medio metro</span><span class="r-regla" aria-hidden="true"></span><span>Por rollo, por mayor</span></div></div>
+<section class="catalogo" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <h2 data-reveal>Telas</h2>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se compra</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la tela</h3><p>Cada tela con sus colores y el uso que mejor le queda.</p></li>
+      <li data-reveal><h3>Marcás los metros</h3><p>De a medio metro. Si comprás por rollo, elegís “Por mayor” en el pedido.</p></li>
+      <li data-reveal><h3>Llega por WhatsApp</h3><p>Tejidos del Rincón recibe el pedido completo y te confirma precio, stock y envío.</p></li>
+    </ol>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Tejidos del Rincón</strong> · Telas de fábrica · Por metro y por rollo</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<script type="application/json" id="catalogo-data">{"slug":"tejidos-del-rincon","marca":"Tejidos del Rincón","mayorista":true,"entrega":{"envio":true},"categorias":[{"id":"planos","nombre":"Tejidos planos"},{"id":"punto","nombre":"Tejidos de punto"},{"id":"abrigo","nombre":"Abrigo"}],"productos":[{"id":"lino","nombre":"Lino","cat":"planos","detalle":"Para camisas, vestidos y mantelería.","unidad":"metro","opciones":{"Color":["Natural","Blanco","Verde"]},"arte":{"c":"beige","t":"plano"}},{"id":"gabardina","nombre":"Gabardina","cat":"planos","detalle":"Firme, para pantalones y uniformes.","unidad":"metro","opciones":{"Color":["Azul marino","Negro","Beige"]},"arte":{"c":"marino","t":"sarga"}},{"id":"tusor","nombre":"Tusor","cat":"planos","detalle":"Para almohadones y tapicería liviana.","unidad":"metro","opciones":{"Color":["Amarillo","Rojo","Crudo"]},"arte":{"c":"amarillo","t":"plano"}},{"id":"tropical","nombre":"Tropical mecánico","cat":"planos","detalle":"Cae bien, no se arruga.","unidad":"metro","opciones":{"Color":["Negro","Gris","Azul"]},"arte":{"c":"gris","t":"sarga"}},{"id":"jersey","nombre":"Jersey de algodón","cat":"punto","detalle":"Para remeras y bodies.","unidad":"metro","opciones":{"Color":["Blanco","Negro","Rosa"]},"arte":{"c":"rosa","t":"punto"}},{"id":"morley","nombre":"Morley","cat":"punto","detalle":"Acanalado, para puños y cuellos.","unidad":"metro","opciones":{"Color":["Negro","Verde","Gris"]},"arte":{"c":"verde","t":"morley"}},{"id":"frisa","nombre":"Frisa","cat":"abrigo","detalle":"Para buzos y joggers.","unidad":"metro","opciones":{"Color":["Gris melange","Azul","Negro"]},"arte":{"c":"cobalto","t":"punto"}},{"id":"polar","nombre":"Polar","cat":"abrigo","detalle":"Abriga sin peso.","unidad":"metro","opciones":{"Color":["Rojo","Azul marino"]},"arte":{"c":"bermellon","t":"polar"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const telas = document.querySelectorAll('.r-tela');
+  animate(telas, { scaleX: [0, 1], delay: stagger(110, { start: 350 }), duration: 1100, ease: 'outExpo' });
+  telas.forEach((t, i) => {
+    t.addEventListener('pointerenter', () => animate(t, { x: [0, i % 2 ? -18 : 18, 0], duration: 600, ease: 'outElastic(1, .5)' }));
+  });
+}
+</script>
+</body>
+</html>
