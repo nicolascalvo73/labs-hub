@@ -162,3 +162,7 @@ a { color: inherit; }
 .foto__badge { position: absolute; left: .75rem; top: .75rem; padding: .35rem .6rem; border-radius: 999px; background: var(--accent); color: var(--accent-fg); font: 700 .75rem/1 var(--font-body); letter-spacing: .02em; }
 .linea__arte .foto { display: block; width: 100%; height: 100%; }
 .linea__arte .foto__badge { display: none; }
+
+/* Intro opcional bajo el título del catálogo */
+.catalogo__tit { display: grid; gap: .6rem; }
+.catalogo__intro { margin: 0; max-width: 36rem; color: var(--muted); font-size: .975rem; }

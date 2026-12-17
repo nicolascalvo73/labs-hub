@@ -71,10 +71,11 @@
     </div>
   </div>
 </section>
+
 <section class="catalogo" id="catalogo">
   <div class="wrap">
     <div class="catalogo__head">
-      <h2 data-reveal>Juegos</h2>
+      <div class="catalogo__tit"><h2 data-reveal>Juegos</h2></div>
       <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
     </div>
     <div class="grilla" id="grilla"></div>
@@ -106,7 +107,7 @@ iniciar({ arte });
 import { animate, stagger, svg } from '/mondi-kit/anime.esm.min.js';
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   animate(svg.createDrawable('.k-banda'), { draw: ['0 0', '0 1'], duration: 1100, delay: stagger(140, { start: 300 }), ease: 'outCubic' });
-  animate('.k-edad', { scale: [0, 1], duration: 900, delay: stagger(200, { start: 1000 }), ease: 'outElastic(1, .5)' });
+  animate('.k-edad', { scale: [0, 1], duration: 900, delay: stagger(200, { start: 1000 }), ease: 'outExpo' });
   animate('.k-edad', { y: [0, -8], duration: 1500, delay: stagger(400, { start: 2000 }), loop: true, alternate: true, ease: 'inOutSine' });
 }
 </script>

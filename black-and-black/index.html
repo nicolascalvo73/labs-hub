@@ -68,10 +68,11 @@
   </div>
 </section>
 <div class="b-cinta" aria-hidden="true"><span class="b-cinta__t">Ropa &amp; accesorios ✦ Envíos a todo el país ✦ Pedí por WhatsApp ✦ </span><span class="b-cinta__t">Ropa &amp; accesorios ✦ Envíos a todo el país ✦ Pedí por WhatsApp ✦ </span><span class="b-cinta__t">Ropa &amp; accesorios ✦ Envíos a todo el país ✦ Pedí por WhatsApp ✦ </span></div>
+
 <section class="catalogo" id="catalogo">
   <div class="wrap">
     <div class="catalogo__head">
-      <h2 data-reveal>Lo nuevo</h2>
+      <div class="catalogo__tit"><h2 data-reveal>Lo nuevo</h2></div>
       <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
     </div>
     <div class="grilla" id="grilla"></div>
@@ -104,7 +105,7 @@ import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.querySelectorAll('.b-brillo').forEach((b) => { b.style.transformOrigin = 'center'; });
   animate('.b-brillo', { scale: [0.7, 1.15], rotate: [0, 90], opacity: [0.5, 1], duration: 1400, delay: stagger(350), loop: true, alternate: true, ease: 'inOutSine' });
-  animate('.b-sticker', { scale: [0, 1], rotate: [-30, -8], duration: 900, delay: 900, ease: 'outElastic(1, .5)' });
+  animate('.b-sticker', { scale: [0, 1], rotate: [-30, -8], duration: 900, delay: 900, ease: 'outExpo' });
   animate('.b-cinta__t', { x: ['0%', '-100%'], duration: 24000, loop: true, ease: 'linear' });
 }
 </script>

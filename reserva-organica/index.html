@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reserva Orgánica · Producción orgánica de hongos</title>
+<meta name="description" content="Catálogo de Reserva Orgánica, San Juan: gírgolas y shiitake frescos, deshidratados, conservas y extractos, con pedido por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4a3426">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%234a3426%22%2F%3E%3Cpath%20d%3D%22M7%2017c0-5%204-8%209-8s9%203%209%208z%22%20fill%3D%22%23f3ead9%22%2F%3E%3Crect%20x%3D%2213.5%22%20y%3D%2216%22%20width%3D%225%22%20height%3D%228%22%20rx%3D%222%22%20fill%3D%22%23f3ead9%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.reserva-organica {
+  --bg: oklch(0.955 0.018 85); --fg: oklch(0.3 0.035 50); --muted: oklch(0.47 0.03 55);
+  --surface: oklch(0.975 0.012 85); --surface-2: oklch(0.91 0.025 80);
+  --line: oklch(0.86 0.025 75); --line-strong: oklch(0.7 0.03 65);
+  --accent: oklch(0.42 0.05 50); --accent-fg: oklch(0.97 0.012 85); --accent-text: oklch(0.42 0.05 50);
+  --radius: 0px; --radius-op: 0px; --radius-btn: 0px;
+  --font-display: 'Newsreader', Georgia, serif; --font-body: 'Public Sans', system-ui, sans-serif; --font-card: 'Newsreader', Georgia, serif;
+  --card-weight: 500; --display-weight: 400; --arte-bg: oklch(0.91 0.025 80); --ok: oklch(0.5 0.08 140);
+  --aviso-bg: oklch(0.42 0.05 50); --aviso-fg: oklch(0.96 0.015 85); --marca-track: 0;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+.r-logo { display: inline-flex; align-items: center; gap: .65rem; font-size: 1.25rem; }
+.r-logo img { border-radius: 50%; }
+.reserva-organica .btn-pedido, .reserva-organica .chip, .reserva-organica .prod__cat, .reserva-organica .ops legend, .reserva-organica .pers span { font-family: var(--mono); }
+.reserva-organica .btn-pedido { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; }
+.r-hero { border-bottom: 1px solid var(--line-strong); }
+.r-hero__in { display: grid; gap: 2rem; padding-block: clamp(2.5rem, 7vw, 5rem); align-items: center; }
+@media (min-width: 54rem) { .r-hero__in { grid-template-columns: 1.05fr .95fr; gap: 3.5rem; } }
+.r-meta { font-family: var(--mono); font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); display: flex; flex-wrap: wrap; gap: .35rem 1.2rem; margin: 0 0 1.4rem; padding: 0; list-style: none; }
+.r-meta li::before { content: '— '; }
+.r-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.5rem, 1.2rem + 4.6vw, 4.6rem); line-height: 1.02; margin: 0 0 1.2rem; letter-spacing: -.015em; max-width: 13ch; }
+.r-hero h1 i { font-style: italic; }
+.r-hero p { color: var(--muted); max-width: 31rem; margin: 0 0 1.8rem; font-size: 1.05rem; }
+.r-btn { display: inline-flex; align-items: center; gap: .7rem; min-height: 3rem; padding: 0 1.4rem; background: var(--accent); color: var(--accent-fg); text-decoration: none; font-family: var(--mono); font-size: .82rem; text-transform: uppercase; letter-spacing: .06em; }
+.r-lamina { position: relative; border: 1px solid var(--line-strong); background: var(--surface); padding: .75rem; }
+.r-lamina img { width: 100%; aspect-ratio: 4 / 4.4; object-fit: cover; }
+.r-lamina figcaption { display: grid; grid-template-columns: auto 1fr; gap: .2rem 1rem; padding: .8rem .2rem .15rem; font-family: var(--mono); font-size: .72rem; color: var(--muted); }
+.r-lamina figcaption b { color: var(--fg); font-weight: 500; }
+.r-esporas { position: absolute; right: -1.25rem; top: -1.25rem; width: 6.5rem; height: 6.5rem; border-radius: 50%; background: var(--bg); border: 1px solid var(--line-strong); }
+.r-esporas line { stroke: var(--accent); stroke-width: .6; }
+.catalogo--ficha .catalogo__head { border-bottom: 1px solid var(--line-strong); padding-bottom: 1.4rem; }
+.catalogo--ficha .chip { font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; }
+.catalogo--ficha .grilla { counter-reset: ficha; gap: 0; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); border-left: 1px solid var(--line-strong); border-top: 1px solid var(--line-strong); }
+.catalogo--ficha .prod { counter-increment: ficha; border: 0; border-right: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); background: var(--surface); position: relative; }
+.catalogo--ficha .prod::before { content: 'N.º ' counter(ficha, decimal-leading-zero); position: absolute; z-index: 1; top: .7rem; left: .7rem; font-family: var(--mono); font-size: .7rem; background: var(--surface); padding: .2rem .45rem; border: 1px solid var(--line-strong); }
+.catalogo--ficha .prod__arte { aspect-ratio: 1; margin: .7rem .7rem 0; border: 1px solid var(--line); }
+.catalogo--ficha .prod__cat { font-size: .7rem; letter-spacing: .06em; border-bottom: 1px dashed var(--line-strong); padding-bottom: .5rem; }
+.catalogo--ficha .prod__nombre { font-size: 1.45rem; line-height: 1.1; }
+.catalogo--ficha .op { font-family: var(--mono); font-size: .72rem; }
+.r-sinfoto { display: grid !important; place-content: center; gap: .4rem; text-align: center; padding: 1rem; height: 100%; background: repeating-linear-gradient(135deg, transparent 0 9px, oklch(0.86 0.025 75 / .55) 9px 10px); }
+.r-sinfoto span { font-family: var(--font-display); font-size: 1.35rem; font-style: italic; }
+.r-sinfoto small { font-family: var(--mono); font-size: .68rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.r-mesa { background: var(--surface-2); padding-block: clamp(3rem, 8vw, 5rem); }
+.r-mesa__in { display: grid; gap: 1.5rem; align-items: center; }
+@media (min-width: 50rem) { .r-mesa__in { grid-template-columns: .8fr 1fr 1fr; } }
+.r-mesa h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.9rem, 1.2rem + 2vw, 2.8rem); line-height: 1.05; margin: 0 0 .8rem; }
+.r-mesa p { color: var(--muted); margin: 0; }
+.r-mesa img { width: 100%; aspect-ratio: 4 / 4.6; object-fit: cover; border: 1px solid var(--line-strong); }
+.reserva-organica .pasos li { border-top: 1px solid var(--line-strong); }
+.reserva-organica .pasos li::before { font-family: var(--mono); font-size: .8rem; }
+</style>
+</head>
+<body class="reserva-organica sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Reserva Orgánica. Las fotos y la lista de productos son de su Instagram y su tarjeta. Donde no hay foto, queda indicado. Presentaciones y precios se confirman al cargar el catálogo real.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="r-logo"><img src="./fotos/logo.png" width="34" height="34" alt=""><span>Reserva Orgánica</span></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="r-hero">
+  <div class="wrap r-hero__in">
+    <div>
+      <ul class="r-meta" data-rise><li>Producción orgánica</li><li>San Juan</li><li>Frescos y conservas</li></ul>
+      <h1 data-split>Producción orgánica de hongos</h1>
+      <p data-rise>Gírgolas y shiitake frescos, deshidratados, gírgolas en escabeche y la línea de extractos. Elegís acá y el pedido llega por WhatsApp.</p>
+      <a class="r-btn" href="#catalogo" data-rise>Ver las fichas <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="r-lamina" data-rise>
+      <img src="./fotos/girgolas-frescas.webp" alt="Gírgolas frescas recién cosechadas">
+      <figcaption><b>Muestra</b><span>Gírgola fresca</span><b>Origen</b><span>Reserva Orgánica, San Juan</span></figcaption>
+      <svg class="r-esporas" viewBox="-50 -50 100 100" aria-hidden="true"></svg>
+    </figure>
+  </div>
+</section>
+
+<section class="catalogo catalogo--ficha" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Lo que sale de la reserva</h2><p class="catalogo__intro" data-reveal>Frescos según la cosecha de la semana. Pedís acá, y la confirmación de stock y precio llega por WhatsApp.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="r-mesa">
+  <div class="wrap r-mesa__in">
+    <div data-reveal>
+      <h2>De la reserva a la mesa</h2>
+      <p>Los hongos de la semana, en una picada o en la cocina de todos los días.</p>
+    </div>
+    <img src="./fotos/picada-hongos.webp" alt="Picada con hongos de Reserva Orgánica" loading="lazy" data-reveal>
+    <img src="./fotos/tarjeta.webp" alt="Tarjeta de Reserva Orgánica" loading="lazy" data-reveal style="object-position: 50% 40%">
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Del cultivo a tu mesa</h2>
+    <ol>
+      <li data-reveal><h3>Mirás qué hay</h3><p>Frescos, deshidratados, conservas y extractos, cada uno con su ficha.</p></li>
+      <li data-reveal><h3>Armás el pedido</h3><p>Cantidades, presentación y si lo recibís en casa.</p></li>
+      <li data-reveal><h3>Se confirma por WhatsApp</h3><p>Te responden con lo que hay de la cosecha y el precio del día.</p></li>
+    </ol>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Reserva Orgánica</strong> · Producción orgánica de hongos · San Juan</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<script type="application/json" id="catalogo-data">{"slug":"reserva-organica","marca":"Reserva Orgánica","mayorista":false,"entrega":{"envio":true},"categorias":[{"id":"frescos","nombre":"Frescos"},{"id":"deshidratados","nombre":"Deshidratados"},{"id":"conservas","nombre":"Conservas"},{"id":"extractos","nombre":"Extractos"}],"productos":[{"id":"girgolas","nombre":"Gírgolas frescas","cat":"frescos","detalle":"De la cosecha de la semana.","arte":{"src":"girgolas-frescas","pos":"50% 50%"}},{"id":"shiitake","nombre":"Shiitake fresco","cat":"frescos","detalle":"Según disponibilidad de la cosecha.","arte":{}},{"id":"deshidratados","nombre":"Hongos deshidratados","cat":"deshidratados","detalle":"Para guardar y usar en la cocina.","arte":{}},{"id":"umami","nombre":"Polvo umami de hongos","cat":"deshidratados","detalle":"Para condimentar.","arte":{}},{"id":"escabeche","nombre":"Gírgolas en escabeche","cat":"conservas","detalle":"En frasco de vidrio.","arte":{"src":"escabeche","pos":"50% 40%"}},{"id":"extractos","nombre":"Extractos RO Biolab","cat":"extractos","detalle":"Frasco gotero de su línea de extractos.","opciones":{"Variedad":["Melena de León","Reishi","Cordyceps","Tremella","Ashwagandha"]},"arte":{"src":"tinturas","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+const svg = document.querySelector('.r-esporas');
+if (svg) {
+  const ns = 'http://www.w3.org/2000/svg';
+  for (let i = 0; i < 48; i++) {
+    const a = (i / 48) * Math.PI * 2, r0 = i % 2 ? 14 : 9;
+    const l = document.createElementNS(ns, 'line');
+    l.setAttribute('x1', (Math.cos(a) * r0).toFixed(2)); l.setAttribute('y1', (Math.sin(a) * r0).toFixed(2));
+    l.setAttribute('x2', (Math.cos(a) * 42).toFixed(2)); l.setAttribute('y2', (Math.sin(a) * 42).toFixed(2));
+    l.setAttribute('pathLength', '1'); l.setAttribute('stroke-dasharray', '1');
+    svg.appendChild(l);
+  }
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    animate('.r-esporas line', { strokeDashoffset: [1, 0], duration: 900, delay: stagger(22, { start: 600, from: 'first' }), ease: 'outQuart' });
+    animate('.r-esporas', { rotate: [0, 360], duration: 90000, loop: true, ease: 'linear' });
+  }
+}
+</script>
+</body>
+</html>

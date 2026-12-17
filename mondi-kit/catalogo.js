@@ -51,7 +51,7 @@ export function iniciar({ arte }) {
       const b = e.target.closest('[data-cat]');
       if (!b || b.classList.contains('is-on')) return;
       filtros.querySelectorAll('.chip').forEach((c) => { c.classList.toggle('is-on', c === b); c.setAttribute('aria-pressed', String(c === b)); });
-      anim(b, { scale: [0.92, 1], duration: 420, ease: 'outElastic(1, .6)' });
+      anim(b, { scale: [0.92, 1], duration: 420, ease: 'outQuart' });
       filtrar(b.dataset.cat);
     });
   }
@@ -120,7 +120,7 @@ export function iniciar({ arte }) {
     if (op) {
       const row = op.parentElement;
       row.querySelectorAll('.op').forEach((o) => { o.classList.toggle('is-on', o === op); o.setAttribute('aria-pressed', String(o === op)); });
-      anim(op, { scale: [0.88, 1], duration: 380, ease: 'outElastic(1, .7)' });
+      anim(op, { scale: [0.88, 1], duration: 380, ease: 'outQuart' });
       return;
     }
 
@@ -160,7 +160,7 @@ export function iniciar({ arte }) {
     if (quiet) { el.textContent = texto; return; }
     const tl = createTimeline({ defaults: { duration: 140 } });
     tl.add(el, { y: [0, dir > 0 ? -14 : 14], opacity: [1, 0], ease: 'inQuad', onComplete: () => { el.textContent = texto; } })
-      .add(el, { y: [dir > 0 ? 14 : -14, 0], opacity: [0, 1], ease: 'outBack(2)' });
+      .add(el, { y: [dir > 0 ? 14 : -14, 0], opacity: [0, 1], ease: 'outQuart' });
   }
 
   function festejarSuma(btn, card) {
@@ -170,7 +170,7 @@ export function iniciar({ arte }) {
     btn.classList.add('is-ok');
     setTimeout(() => { t.textContent = previo; btn.classList.remove('is-ok'); }, 1100);
     if (quiet) return;
-    animate(btn, { scale: [0.93, 1], duration: 600, ease: 'outElastic(1, .5)' });
+    animate(btn, { scale: [0.93, 1], duration: 600, ease: 'outQuart' });
     const svgArte = card.querySelector('.prod__arte > *');
     if (svgArte) animate(svgArte, { rotate: [0, -3, 2, 0], scale: [1, 1.04, 1], duration: 520, ease: 'outQuad' });
     // Un punto viaja desde el botón hasta el botón del pedido.
@@ -186,12 +186,12 @@ export function iniciar({ arte }) {
     const dy = b.top + b.height / 2 - 7;
     animate(dot, {
       x: { to: dx, ease: 'inOutSine' },
-      y: { to: dy, ease: 'inBack(1.6)' },
+      y: { to: dy, ease: 'inQuad' },
       scale: [{ to: 1.4, duration: 220 }, { to: 0.4, duration: 480 }],
       duration: 700,
       onComplete: () => {
         dot.remove();
-        animate(destino, { scale: [1.18, 1], duration: 500, ease: 'outElastic(1, .45)' });
+        animate(destino, { scale: [1.18, 1], duration: 500, ease: 'outQuart' });
       },
     });
   }
@@ -205,7 +205,7 @@ export function iniciar({ arte }) {
     contadores.forEach((c) => {
       c.textContent = String(n);
       c.hidden = n === 0;
-      if (bump) anim(c, { scale: [1.6, 1], rotate: [-12, 0], duration: 560, ease: 'outElastic(1, .5)' });
+      if (bump) anim(c, { scale: [1.6, 1], rotate: [-12, 0], duration: 560, ease: 'outQuart' });
     });
   }
 
@@ -294,7 +294,7 @@ export function iniciar({ arte }) {
     guardar();
     actualizarContador(false);
     li.querySelector('.linea__cant span').textContent = fmtCant(l.cant, p.unidad);
-    anim(li.querySelector('.linea__cant span'), { scale: [1.3, 1], duration: 360, ease: 'outBack(3)' });
+    anim(li.querySelector('.linea__cant span'), { scale: [1.3, 1], duration: 360, ease: 'outQuart' });
   });
 
   cajon.addEventListener('click', (e) => {
@@ -306,7 +306,7 @@ export function iniciar({ arte }) {
       const pill = cajon.querySelector('.modo__pill');
       const izq = modo === 'minorista';
       if (quiet) pill.style.transform = `translateX(${izq ? 0 : 100}%)`;
-      else animate(pill, { translateX: izq ? '0%' : '100%', duration: 420, ease: 'outElastic(1, .7)' });
+      else animate(pill, { translateX: izq ? '0%' : '100%', duration: 420, ease: 'outQuart' });
     }
   });
 
@@ -341,7 +341,7 @@ export function iniciar({ arte }) {
     const tipo = data.mayorista && modo === 'mayorista' ? 'un pedido por mayor' : 'este pedido';
     const lineas = pedido.map((l) => {
       const p = productos.get(l.id);
-      const det = [...Object.entries(l.sel).map(([k, v]) => `${k}: ${v}`), l.texto ? `Texto: "${l.texto}"` : ''].filter(Boolean).join(', ');
+      const det = [...Object.entries(l.sel).map(([k, v]) => `${k}: ${v}`), l.texto ? `${(p.personalizar || "Texto").replace(/[¿?]/g, "")}: "${l.texto}"` : ''].filter(Boolean).join(', ');
       return `• ${fmtCant(l.cant, p.unidad)}${p.unidad === 'metro' ? ' de' : ' ×'} ${p.nombre}${det ? ` (${det})` : ''}`;
     });
     const ent = entrega === 'envio' ? `Envío a ${localidad}` : `Retiro en ${entrega.replace('retiro:', '')}`;
@@ -408,7 +408,7 @@ export function iniciar({ arte }) {
     // El arte de la tarjeta sigue suave al puntero.
     grilla.addEventListener('pointermove', (e) => {
       const arteEl = e.target.closest('.prod__arte');
-      if (!arteEl || e.pointerType !== 'mouse') return;
+      if (!arteEl || e.pointerType !== 'mouse' || document.body.classList.contains('sin-tilt')) return;
       const r = arteEl.getBoundingClientRect();
       const px = (e.clientX - r.left) / r.width - 0.5;
       const py = (e.clientY - r.top) / r.height - 0.5;
@@ -417,7 +417,7 @@ export function iniciar({ arte }) {
     grilla.addEventListener('pointerout', (e) => {
       const arteEl = e.target.closest('.prod__arte');
       if (!arteEl || arteEl.contains(e.relatedTarget)) return;
-      animate(arteEl.firstElementChild, { rotateY: 0, rotateX: 0, duration: 600, ease: 'outElastic(1, .6)' });
+      animate(arteEl.firstElementChild, { rotateY: 0, rotateX: 0, duration: 600, ease: 'outQuart' });
     });
   }
 }

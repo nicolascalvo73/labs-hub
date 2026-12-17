@@ -71,10 +71,11 @@
   </div>
 </section>
 <div class="e-cinta" aria-hidden="true"><span class="e-cinta__t">Más esencia, menos apariencia ✦ Venta por mayor y menor ✦ Envíos a todo el país ✦ </span><span class="e-cinta__t">Más esencia, menos apariencia ✦ Venta por mayor y menor ✦ Envíos a todo el país ✦ </span><span class="e-cinta__t">Más esencia, menos apariencia ✦ Venta por mayor y menor ✦ Envíos a todo el país ✦ </span></div>
+
 <section class="catalogo" id="catalogo">
   <div class="wrap">
     <div class="catalogo__head">
-      <h2 data-reveal>La colección</h2>
+      <div class="catalogo__tit"><h2 data-reveal>La colección</h2></div>
       <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
     </div>
     <div class="grilla" id="grilla"></div>
@@ -107,7 +108,7 @@ import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   animate('.e-foto--a', { opacity: [0, 1], y: [40, 0], rotate: [-9, -3], duration: 1200, delay: 250, ease: 'outExpo' });
   animate('.e-foto--b', { opacity: [0, 1], y: [60, 0], rotate: [10, 4], duration: 1200, delay: 450, ease: 'outExpo' });
-  animate('.e-estrella', { scale: [0, 1], rotate: [-180, 0], duration: 1300, delay: 900, ease: 'outElastic(1, .55)' });
+  animate('.e-estrella', { scale: [0, 1], rotate: [-180, 0], duration: 1300, delay: 900, ease: 'outExpo' });
   animate('.e-estrella', { rotate: 360, duration: 24000, delay: 2300, loop: true, ease: 'linear' });
   animate('.e-cinta__t', { x: ['0%', '-100%'], duration: 30000, loop: true, ease: 'linear' });
   const fotos = document.querySelector('.e-fotos');

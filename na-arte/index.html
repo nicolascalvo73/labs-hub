@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Na.arte · Tejidos artesanales</title>
+<meta name="description" content="Catálogo de Na.arte, tejidos artesanales de San Juan: almohadones, pies de cama, ruanas, carteras y bolsos, con colores a pedido y pedido por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f3ece2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%23f3ece2%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%224%22%20height%3D%2220%22%20fill%3D%22%23a8322d%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%226%22%20width%3D%222%22%20height%3D%2220%22%20fill%3D%22%232c3550%22%2F%3E%3Crect%20x%3D%2216%22%20y%3D%226%22%20width%3D%225%22%20height%3D%2220%22%20fill%3D%22%23d9a3a6%22%2F%3E%3Crect%20x%3D%2223%22%20y%3D%226%22%20width%3D%223%22%20height%3D%2220%22%20fill%3D%22%23a8322d%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Albert+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.na-arte {
+  --bg: oklch(0.95 0.016 75); --fg: oklch(0.27 0.04 265); --muted: oklch(0.47 0.03 30);
+  --surface: oklch(0.975 0.01 75); --surface-2: oklch(0.91 0.025 60);
+  --line: oklch(0.87 0.02 60); --line-strong: oklch(0.72 0.03 40);
+  --accent: oklch(0.5 0.15 27); --accent-fg: oklch(0.97 0.01 75); --accent-text: oklch(0.48 0.15 27);
+  --radius: 4px; --radius-op: 4px; --radius-btn: 4px;
+  --font-display: 'Gloock', Georgia, serif; --font-body: 'Albert Sans', system-ui, sans-serif; --font-card: 'Gloock', Georgia, serif;
+  --card-weight: 400; --display-weight: 400; --arte-bg: oklch(0.91 0.025 60); --ok: oklch(0.5 0.09 160);
+  --aviso-bg: oklch(0.27 0.04 265); --aviso-fg: oklch(0.95 0.016 75); --marca-track: -.01em;
+  --rojo: oklch(0.5 0.15 27); --rosa: oklch(0.78 0.06 10); --indigo: oklch(0.32 0.05 265); --crudo: oklch(0.9 0.025 85); --mostaza: oklch(0.74 0.11 80);
+}
+.n-logo { font-size: 1.6rem; }
+.n-logo span { color: var(--accent-text); }
+.n-hero { padding-block: clamp(2.5rem, 7vw, 4.5rem) 0; }
+.n-hero__in { display: grid; gap: 2rem; align-items: end; }
+@media (min-width: 56rem) { .n-hero__in { grid-template-columns: 1.1fr .9fr; gap: 3rem; } }
+.n-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(3rem, 1.4rem + 6.4vw, 6.6rem); line-height: .92; margin: 0 0 1.4rem; letter-spacing: -.02em; }
+.n-hero p { color: var(--muted); max-width: 31rem; margin: 0 0 1.5rem; font-size: 1.05rem; }
+.n-hero__foto { width: 100%; aspect-ratio: 4 / 4.6; object-fit: cover; border-radius: var(--radius); }
+.n-btn { display: inline-flex; align-items: center; min-height: 3rem; padding: 0 1.4rem; border-radius: var(--radius-btn); background: var(--fg); color: var(--bg); text-decoration: none; font-weight: 600; }
+.n-telar { display: flex; height: clamp(5rem, 12vw, 8rem); margin-top: clamp(2rem, 6vw, 3.5rem); overflow: hidden; }
+.n-telar i { display: block; height: 100%; transform-origin: top; }
+.catalogo--muro .catalogo__head h2 { font-size: clamp(2.4rem, 1.4rem + 3.4vw, 4rem); }
+.catalogo--muro .chip.is-on { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
+.catalogo--muro .grilla { display: block; columns: 3 17rem; column-gap: 1.25rem; }
+.catalogo--muro .prod { break-inside: avoid; margin-bottom: 1.25rem; border: 0; background: transparent; }
+.catalogo--muro .prod__arte { aspect-ratio: auto; display: block; border-radius: var(--radius); }
+.catalogo--muro .prod__arte .foto { height: auto; }
+.catalogo--muro .prod__arte img { height: auto; }
+.catalogo--muro .prod__info { padding: .9rem .1rem .4rem; }
+.catalogo--muro .prod__nombre { font-size: 1.5rem; line-height: 1.05; }
+.catalogo--muro .prod__cat { color: var(--accent-text); }
+.catalogo--muro .stepper, .catalogo--muro .pers input { background: var(--surface); }
+.n-taller { background: var(--indigo); color: var(--crudo); padding-block: clamp(3.5rem, 9vw, 6rem); }
+.n-taller__in { display: grid; gap: 2rem; align-items: center; }
+@media (min-width: 50rem) { .n-taller__in { grid-template-columns: 1fr .8fr; gap: 4rem; } }
+.n-taller h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2rem, 1.2rem + 2.6vw, 3.2rem); line-height: 1; margin: 0 0 1rem; }
+.n-taller p { color: oklch(0.85 0.03 80); margin: 0 0 1rem; max-width: 32rem; }
+.n-taller img { width: 100%; aspect-ratio: 4 / 4.6; object-fit: cover; border-radius: var(--radius); }
+.na-arte .pasos li { border-top: 3px solid var(--rojo); }
+.na-arte .pasos li:nth-child(2) { border-top-color: var(--rosa); }
+.na-arte .pasos li:nth-child(3) { border-top-color: var(--indigo); }
+</style>
+</head>
+<body class="na-arte sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Na.arte. Las fotos y los productos son de su Instagram y de una nota de Diario de Cuyo. Su perfil no tiene logo, así que el nombre va en letra. Medidas y precios se confirman al cargar el catálogo real.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="n-logo">Na<span>.</span>arte</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="n-hero">
+  <div class="wrap n-hero__in">
+    <div>
+      <h1 data-split>Tejido a mano, a tu color</h1>
+      <p data-rise>Almohadones, pies de cama, ruanas, carteras y bolsos hechos en telar por Natalia Ontivero, en San Juan. Elegís la pieza, pedís el color y lo mandás por WhatsApp.</p>
+      <a class="n-btn" href="#catalogo" data-rise>Ver los tejidos</a>
+    </div>
+    <img class="n-hero__foto" src="./fotos/almohadones-rayas.webp" alt="Almohadones y manta tejidos a rayas" data-rise>
+  </div>
+  <div class="n-telar" aria-hidden="true"></div>
+</section>
+
+<section class="catalogo catalogo--muro" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Del telar</h2><p class="catalogo__intro" data-reveal>Cada pieza se teje a mano. Si querés otro color, escribilo en la pieza y llega con el pedido.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="n-taller">
+  <div class="wrap n-taller__in">
+    <div data-reveal>
+      <h2>Colores a pedido</h2>
+      <p>Las piezas se pueden pedir en otros colores. En el catálogo lo escribís en cada tejido y queda en el mensaje, para no perder el detalle entre fotos y audios.</p>
+    </div>
+    <img src="./fotos/percha.webp" alt="Ruanas y tejidos colgados" loading="lazy" data-reveal>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Encargar un tejido</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la pieza</h3><p>Almohadón, pie de cama, ruana, cartera o bolso.</p></li>
+      <li data-reveal><h3>Pedís el color</h3><p>Escribís el color o la combinación que buscás.</p></li>
+      <li data-reveal><h3>Se confirma por WhatsApp</h3><p>Natalia te responde con tiempo de telar, medida y precio.</p></li>
+    </ol>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Na.arte</strong> · Tejidos artesanales · Natalia Ontivero · San Juan</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<script type="application/json" id="catalogo-data">{"slug":"na-arte","marca":"Na.arte","mayorista":false,"entrega":{"envio":true},"categorias":[{"id":"hogar","nombre":"Hogar"},{"id":"abrigo","nombre":"Abrigo"},{"id":"bolsos","nombre":"Carteras y bolsos"}],"productos":[{"id":"almohadones","nombre":"Almohadón tejido","cat":"hogar","detalle":"Tejido a rayas, con flecos.","personalizar":"Color que querés","arte":{"src":"almohadones-rayas","pos":"50% 30%"}},{"id":"pie-de-cama","nombre":"Pie de cama","cat":"hogar","detalle":"Tejido en telar, con guarda y flecos.","personalizar":"Color que querés","arte":{"src":"pie-de-cama","pos":"50% 50%"}},{"id":"ruana","nombre":"Ruana","cat":"abrigo","detalle":"Tejida a mano, con flecos.","opciones":{"Color":["Crudo","Fucsia"]},"arte":{"src":"ruana-cruda","pos":"50% 40%"}},{"id":"cuellos","nombre":"Cuello tejido","cat":"abrigo","detalle":"En varios colores, según lo que haya en el taller.","arte":{"src":"cuellos-tejidos","pos":"50% 50%"}},{"id":"cartera-soga","nombre":"Cartera de soga","cat":"bolsos","detalle":"Tejida en soga, a rayas, con asas.","arte":{"src":"cartera-soga","pos":"50% 50%"}},{"id":"bolso","nombre":"Bolso tejido","cat":"bolsos","detalle":"Bolso de hombro tejido a mano.","personalizar":"Color que querés","arte":{"src":"bolso-rosa","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+const telar = document.querySelector('.n-telar');
+if (telar) {
+  const colores = ['--rojo', '--crudo', '--indigo', '--rosa', '--crudo', '--mostaza', '--rojo', '--indigo', '--crudo', '--rosa'];
+  const anchos = [7, 3, 11, 5, 2, 8, 4, 13, 3, 6, 9, 2, 5, 10, 4, 7];
+  let html = '';
+  for (let i = 0; i < 40; i++) html += '<i style="flex:' + anchos[i % anchos.length] + ';background:var(' + colores[i % colores.length] + ')"></i>';
+  telar.innerHTML = html;
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    animate('.n-telar i', { scaleY: [0, 1], duration: 900, delay: stagger(28, { start: 500, from: 'center' }), ease: 'outQuart' });
+  }
+}
+</script>
+</body>
+</html>

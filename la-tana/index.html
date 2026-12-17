@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Tana · Picadas &amp; sandwich gourmet</title>
+<meta name="description" content="Menú de La Tana, San Juan: tablas de picada, focaccias y sándwiches gourmet, con pedido por WhatsApp para delivery o take away.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#231b16">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%23f6efe4%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2222%22%20font-family%3D%22Brush%20Script%20MT%2Ccursive%22%20font-size%3D%2217%22%20text-anchor%3D%22middle%22%20fill%3D%22%23231b16%22%3ELT%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.la-tana {
+  --bg: oklch(0.2 0.018 45); --fg: oklch(0.95 0.02 80); --muted: oklch(0.78 0.03 70);
+  --surface: oklch(0.25 0.02 45); --surface-2: oklch(0.29 0.022 45);
+  --line: oklch(0.34 0.02 45); --line-strong: oklch(0.48 0.025 50);
+  --accent: oklch(0.72 0.15 55); --accent-fg: oklch(0.2 0.02 45); --accent-text: oklch(0.78 0.13 60);
+  --radius: 18px; --radius-op: 10px; --radius-btn: 12px;
+  --font-display: 'Caveat Brush', cursive; --font-body: 'Schibsted Grotesk', system-ui, sans-serif; --font-card: 'Schibsted Grotesk', system-ui, sans-serif;
+  --card-weight: 700; --display-weight: 400; --arte-bg: oklch(0.29 0.022 45); --ok: oklch(0.7 0.13 150); --ok-fg: oklch(0.18 0.02 45);
+  --aviso-bg: oklch(0.72 0.15 55); --aviso-fg: oklch(0.2 0.02 45); --marca-track: 0;
+  --cuadrille: oklch(0.55 0.1 255);
+}
+.t-logo { font-family: var(--font-display); font-size: 2rem; line-height: 1; }
+.la-tana .btn-pedido { border-color: var(--line-strong); }
+.t-hero { position: relative; min-height: min(92vh, 50rem); display: grid; align-items: end; overflow: hidden; }
+.t-hero__foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.t-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, oklch(0.2 0.018 45 / 0) 30%, oklch(0.2 0.018 45 / .94) 88%); }
+.t-hero__in { position: relative; z-index: 1; padding-block: 3rem clamp(2.5rem, 7vw, 5rem); }
+.t-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(3.4rem, 1.5rem + 8vw, 8rem); line-height: .85; margin: 0; }
+.t-trazo { display: block; width: clamp(12rem, 40vw, 26rem); height: auto; margin: .4rem 0 1.4rem; color: var(--accent); }
+.t-hero p { max-width: 32rem; color: var(--muted); font-size: 1.08rem; margin: 0 0 1.6rem; }
+.t-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.t-chips li { background: var(--fg); color: var(--bg); padding: .45rem .9rem; border-radius: 999px; font-weight: 700; font-size: .85rem; }
+.t-mantel { height: 2.2rem; background-color: oklch(0.95 0.02 80);
+  background-image: linear-gradient(90deg, oklch(0.55 0.1 255 / .55) 50%, transparent 50%), linear-gradient(0deg, oklch(0.55 0.1 255 / .55) 50%, transparent 50%);
+  background-size: 22px 22px; }
+.catalogo--mosaico .catalogo__head h2 { font-size: clamp(2.8rem, 1.6rem + 4vw, 4.6rem); color: var(--accent-text); }
+.catalogo--mosaico .chip { border-color: var(--line-strong); font-weight: 600; }
+.catalogo--mosaico .chip.is-on { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
+.catalogo--mosaico .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); grid-auto-flow: dense; gap: 1rem; }
+@media (min-width: 60rem) {
+  .catalogo--mosaico .grilla { grid-template-columns: repeat(3, 1fr); }
+  .catalogo--mosaico .prod.is-grande { grid-column: span 2; grid-row: span 2; }
+  .catalogo--mosaico .prod.is-grande .prod__arte { aspect-ratio: auto; flex: 1; min-height: 22rem; }
+  .catalogo--mosaico .prod.is-grande .prod__nombre { font-size: 1.6rem; }
+}
+.catalogo--mosaico .prod { border-color: var(--line); background: var(--surface); }
+.catalogo--mosaico .prod__arte { aspect-ratio: 4 / 3.2; }
+.catalogo--mosaico .prod__cat { color: var(--accent-text); font-weight: 700; }
+.catalogo--mosaico .op { border-color: var(--line-strong); text-align: left; }
+.catalogo--mosaico .op.is-on { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
+.t-banda { display: grid; grid-template-columns: repeat(3, 1fr); }
+.t-banda img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.la-tana .pasos { border-top: 0; }
+.la-tana .pasos h2 { color: var(--accent-text); font-size: clamp(2.4rem, 1.5rem + 3vw, 3.6rem); }
+.la-tana .pasos li { border-top: 2px dashed var(--line-strong); }
+.la-tana .pasos li::before { font-size: 2rem; }
+</style>
+</head>
+<body class="la-tana sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para La Tana. Las fotos y el menú son de su Instagram y de una nota de Diario de Cuyo. Tamaños y precios se confirman al cargar el menú real.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="t-logo">La Tana</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="t-hero">
+  <img class="t-hero__foto" src="./fotos/tabla-rosas.webp" alt="" aria-hidden="true">
+  <div class="wrap t-hero__in">
+    <h1 data-split>Picadas &amp; Sandwich</h1>
+    <svg class="t-trazo" viewBox="0 0 300 24" aria-hidden="true"><path d="M4 16 C 60 4, 120 22, 180 10 S 270 8, 296 14" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
+    <p data-rise>Tablas armadas para compartir, focaccias y sándwiches gourmet. Elegís acá y lo pedís por WhatsApp.</p>
+    <ul class="t-chips" data-rise><li>Delivery</li><li>Take away</li><li>San Juan</li></ul>
+  </div>
+</section>
+<div class="t-mantel" aria-hidden="true"></div>
+
+<section class="catalogo catalogo--mosaico" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>El menú</h2><p class="catalogo__intro" data-reveal>Elegí tablas, focaccias y sándwiches, decí si es delivery o take away, y el pedido sale por WhatsApp.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<div class="t-banda" aria-hidden="true">
+  <img src="./fotos/focaccia-tabla.webp" alt="" loading="lazy">
+  <img src="./fotos/bandeja-corazones.webp" alt="" loading="lazy" style="object-position: 50% 45%">
+  <img src="./fotos/caja-picada.webp" alt="" loading="lazy">
+</div>
+<div class="t-mantel" aria-hidden="true"></div>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Pedir es así</h2>
+    <ol>
+      <li data-reveal><h3>Armás la mesa</h3><p>Sumás tablas, focaccias y sándwiches con el sabor que quieras.</p></li>
+      <li data-reveal><h3>Delivery o take away</h3><p>Elegís si te lo llevan o lo pasás a buscar.</p></li>
+      <li data-reveal><h3>Sale por WhatsApp</h3><p>La Tana te confirma horario, precio y cómo pagás.</p></li>
+    </ol>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>La Tana</strong> · Picadas &amp; sandwich gourmet · San Juan · Delivery y take away</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<script type="application/json" id="catalogo-data">{"slug":"la-tana","marca":"La Tana","mayorista":false,"entrega":{"envio":true,"retiro":["el local (take away)"]},"categorias":[{"id":"picadas","nombre":"Picadas"},{"id":"focaccias","nombre":"Focaccias"},{"id":"sandwiches","nombre":"Sándwiches"}],"productos":[{"id":"tabla-rosas","nombre":"Tabla de picada con rosas de fiambre","cat":"picadas","detalle":"Fiambres en rosa, quesos, uvas y frutos secos.","personalizar":"¿Para cuántas personas?","arte":{"src":"tabla-rosas","pos":"50% 50%"}},{"id":"tabla-clasica","nombre":"Tabla de picada clásica","cat":"picadas","detalle":"Quesos, fiambres, aceitunas y panes.","personalizar":"¿Para cuántas personas?","arte":{"src":"tabla-clasica","pos":"50% 50%"}},{"id":"caja-picada","nombre":"Caja de picada","cat":"picadas","detalle":"Picada armada en caja.","arte":{"src":"caja-picada","pos":"50% 50%"}},{"id":"bandeja","nombre":"Bandeja con corazones","cat":"picadas","detalle":"Fiambres, quesos y frutas, con detalles en forma de corazón.","arte":{"src":"bandeja-corazones","pos":"50% 45%"}},{"id":"focaccia","nombre":"Focaccia","cat":"focaccias","detalle":"Masa de focaccia con el sabor que elijas.","opciones":{"Sabor":["Cebolla caramelizada y queso azul","Salmón y jamón cocido","Papas y tomillo","Zucchini, cherry y cebolla morada","Panceta y champiñones"]},"arte":{"src":"focaccias","pos":"50% 50%"}},{"id":"sandwich","nombre":"Sándwich gourmet","cat":"sandwiches","detalle":"Con el relleno que elijas.","opciones":{"Relleno":["Jamón y queso","Crudo con tomates confitados","Queso azul y rúcula","Roast beef con cebolla caramelizada","Pollo y palta"]},"arte":{"src":"sandwich","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+// Las tarjetas principales de cada tipo ocupan más lugar en el mosaico.
+['tabla-rosas', 'focaccia'].forEach((id) => document.querySelector('.prod[data-id="' + id + '"]')?.classList.add('is-grande'));
+const trazo = document.querySelector('.t-trazo path');
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) { if (trazo) trazo.style.strokeDashoffset = '0'; }
+else {
+  animate('.t-hero__foto', { scale: [1.15, 1], duration: 3200, ease: 'outQuart' });
+  if (trazo) animate(trazo, { strokeDashoffset: [1, 0], duration: 1100, delay: 700, ease: 'inOutQuart' });
+  animate('.t-mantel', { backgroundPositionX: ['0px', '220px'], duration: 22000, loop: true, ease: 'linear' });
+}
+</script>
+</body>
+</html>
