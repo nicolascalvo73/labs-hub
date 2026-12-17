@@ -48,7 +48,9 @@
 .catalogo--mosaico .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); grid-auto-flow: dense; gap: 1rem; }
 @media (min-width: 60rem) {
   .catalogo--mosaico .grilla { grid-template-columns: repeat(3, 1fr); }
-  .catalogo--mosaico .prod.is-grande { grid-column: span 2; grid-row: span 2; }
+  .catalogo--mosaico .prod.is-grande { grid-column: span 2; grid-row: span 2; display: flex; flex-direction: column; }
+  .catalogo--mosaico .prod.is-grande .prod__info { flex: none; }
+  .catalogo--mosaico .prod.is-grande .prod__arte img { height: 100%; }
   .catalogo--mosaico .prod.is-grande .prod__arte { aspect-ratio: auto; flex: 1; min-height: 22rem; }
   .catalogo--mosaico .prod.is-grande .prod__nombre { font-size: 1.6rem; }
 }
