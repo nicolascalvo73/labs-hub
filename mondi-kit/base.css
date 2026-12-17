@@ -166,3 +166,6 @@ a { color: inherit; }
 /* Intro opcional bajo el título del catálogo */
 .catalogo__tit { display: grid; gap: .6rem; }
 .catalogo__intro { margin: 0; max-width: 36rem; color: var(--muted); font-size: .975rem; }
+/* Si la tarjeta es angosta, el botón baja a su propia línea en vez de desbordar */
+.prod__accion { flex-wrap: wrap; }
+.sumar { min-width: 9.5rem; }

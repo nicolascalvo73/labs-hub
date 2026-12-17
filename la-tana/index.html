@@ -26,13 +26,17 @@
 }
 .t-logo { font-family: var(--font-display); font-size: 2rem; line-height: 1; }
 .la-tana .btn-pedido { border-color: var(--line-strong); }
-.t-hero { position: relative; min-height: min(92vh, 50rem); display: grid; align-items: end; overflow: hidden; }
-.t-hero__foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.t-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, oklch(0.2 0.018 45 / 0) 30%, oklch(0.2 0.018 45 / .94) 88%); }
-.t-hero__in { position: relative; z-index: 1; padding-block: 3rem clamp(2.5rem, 7vw, 5rem); }
-.t-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(3.4rem, 1.5rem + 8vw, 8rem); line-height: .85; margin: 0; }
-.t-trazo { display: block; width: clamp(12rem, 40vw, 26rem); height: auto; margin: .4rem 0 1.4rem; color: var(--accent); }
-.t-hero p { max-width: 32rem; color: var(--muted); font-size: 1.08rem; margin: 0 0 1.6rem; }
+.t-hero { padding-block: clamp(2.5rem, 7vw, 5rem); overflow: hidden; }
+.t-hero__in { display: grid; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+@media (min-width: 56rem) { .t-hero__in { grid-template-columns: 1.05fr .95fr; } }
+.t-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(3.4rem, 1.5rem + 7vw, 7.4rem); line-height: .9; margin: 0; }
+.t-trazo { display: block; width: clamp(12rem, 36vw, 24rem); height: auto; margin: .4rem 0 1.4rem; color: var(--accent); }
+.t-hero p { max-width: 30rem; color: var(--muted); font-size: 1.08rem; margin: 0 0 1.6rem; }
+.t-mesa { position: relative; aspect-ratio: 1; max-width: 34rem; width: 100%; justify-self: center; border-radius: 22px; display: grid; place-items: center;
+  background-color: oklch(0.95 0.02 80);
+  background-image: linear-gradient(90deg, oklch(0.55 0.1 255 / .55) 50%, transparent 50%), linear-gradient(0deg, oklch(0.55 0.1 255 / .55) 50%, transparent 50%);
+  background-size: 34px 34px; }
+.t-plato { width: 84%; aspect-ratio: 1; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 10px oklch(0.97 0.01 80), 0 18px 40px oklch(0.15 0.02 45 / .45); }
 .t-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
 .t-chips li { background: var(--fg); color: var(--bg); padding: .45rem .9rem; border-radius: 999px; font-weight: 700; font-size: .85rem; }
 .t-mantel { height: 2.2rem; background-color: oklch(0.95 0.02 80);
@@ -71,12 +75,14 @@
 </header>
 <main id="top">
 <section class="t-hero">
-  <img class="t-hero__foto" src="./fotos/tabla-rosas.webp" alt="" aria-hidden="true">
   <div class="wrap t-hero__in">
-    <h1 data-split>Picadas &amp; Sandwich</h1>
-    <svg class="t-trazo" viewBox="0 0 300 24" aria-hidden="true"><path d="M4 16 C 60 4, 120 22, 180 10 S 270 8, 296 14" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
-    <p data-rise>Tablas armadas para compartir, focaccias y sándwiches gourmet. Elegís acá y lo pedís por WhatsApp.</p>
-    <ul class="t-chips" data-rise><li>Delivery</li><li>Take away</li><li>San Juan</li></ul>
+    <div>
+      <h1 data-split>Picadas &amp; Sandwich</h1>
+      <svg class="t-trazo" viewBox="0 0 300 24" aria-hidden="true"><path d="M4 16 C 60 4, 120 22, 180 10 S 270 8, 296 14" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
+      <p data-rise>Tablas armadas para compartir, focaccias y sándwiches gourmet. Elegís acá y lo pedís por WhatsApp.</p>
+      <ul class="t-chips" data-rise><li>Delivery</li><li>Take away</li><li>San Juan</li></ul>
+    </div>
+    <div class="t-mesa" aria-hidden="true"><img class="t-plato" src="./fotos/tabla-rosas.webp" alt=""></div>
   </div>
 </section>
 <div class="t-mantel" aria-hidden="true"></div>
@@ -124,7 +130,7 @@ import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
 const trazo = document.querySelector('.t-trazo path');
 if (matchMedia('(prefers-reduced-motion: reduce)').matches) { if (trazo) trazo.style.strokeDashoffset = '0'; }
 else {
-  animate('.t-hero__foto', { scale: [1.15, 1], duration: 3200, ease: 'outQuart' });
+  animate('.t-plato', { rotate: [-35, 0], scale: [.85, 1], opacity: [0, 1], duration: 1600, ease: 'outQuart' });
   if (trazo) animate(trazo, { strokeDashoffset: [1, 0], duration: 1100, delay: 700, ease: 'inOutQuart' });
   animate('.t-mantel', { backgroundPositionX: ['0px', '220px'], duration: 22000, loop: true, ease: 'linear' });
 }

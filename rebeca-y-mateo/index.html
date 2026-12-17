@@ -30,8 +30,9 @@
 .m-hero__in { display: grid; gap: clamp(2rem, 5vw, 4rem); align-items: end; }
 @media (min-width: 56rem) { .m-hero__in { grid-template-columns: 1fr 1fr; } }
 .m-hero__kicker { font-size: .8rem; text-transform: uppercase; letter-spacing: .2em; color: var(--accent-text); margin: 0 0 1rem; }
-.m-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.8rem, 1.2rem + 5.4vw, 5.6rem); line-height: .95; margin: 0 0 1.3rem; letter-spacing: -.02em; }
+.m-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.8rem, 1.2rem + 5.4vw, 5.6rem); line-height: 1.02; margin: 0 0 1.3rem; letter-spacing: -.02em; }
 .m-hero h1 em { font-style: italic; }
+.m-hero h1 .w { padding-bottom: .16em; margin-bottom: -.16em; }
 .m-hero p { color: var(--muted); max-width: 30rem; margin: 0; font-size: 1.05rem; }
 .m-carta { border: 1px solid var(--line-strong); border-radius: var(--radius); padding: 1.4rem 1.5rem 1.2rem; background: var(--surface); }
 .m-carta h2 { margin: 0 0 .9rem; font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: 1.5rem; text-align: center; }
@@ -40,14 +41,15 @@
 .m-carta b { font-family: var(--font-display); font-weight: 500; font-size: 1.15rem; }
 .m-carta .pts { height: 1px; border-bottom: 1.5px dotted var(--line-strong); transform-origin: left; }
 .m-carta span { font-size: .85rem; color: var(--muted); }
-.m-foto { margin-top: clamp(2rem, 5vw, 3.5rem); border-radius: var(--radius); overflow: hidden; }
-.m-foto img { width: 100%; height: clamp(11rem, 30vw, 22rem); object-fit: cover; object-position: 50% 45%; }
+.m-foto { margin-top: clamp(2rem, 5vw, 3.5rem); display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+.m-foto img { width: 100%; height: clamp(10rem, 28vw, 21rem); object-fit: cover; border-radius: var(--radius); }
 .catalogo--tira { background: var(--surface-2); }
 .catalogo--tira .catalogo__head { align-items: end; }
 .catalogo--tira .catalogo__head h2 { font-style: italic; font-size: clamp(2.2rem, 1.3rem + 3vw, 3.6rem); }
 .catalogo--tira .chip { background: var(--surface); }
 .catalogo--tira .chip.is-on { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
-.catalogo--tira .grilla { display: grid; grid-auto-flow: column; grid-auto-columns: min(80vw, 19rem); grid-template-columns: none; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: .25rem .25rem 1.25rem; margin-inline: -.25rem; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; overscroll-behavior-x: contain; }
+.catalogo--tira .grilla { display: grid; grid-auto-flow: column; grid-auto-columns: min(80vw, 19rem); grid-template-columns: none; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: .25rem .25rem 1.25rem; margin-inline: -.25rem; scrollbar-width: none; overscroll-behavior-x: contain; }
+.catalogo--tira .grilla::-webkit-scrollbar { display: none; }
 .catalogo--tira .prod { scroll-snap-align: start; border-color: transparent; }
 .catalogo--tira .prod__arte { aspect-ratio: 4 / 4.6; }
 .catalogo--tira .prod__nombre { font-size: 1.4rem; }
@@ -96,7 +98,7 @@
         </ul>
       </div>
     </div>
-    <div class="m-foto" data-rise><img src="./fotos/linea-yerbas.webp" alt="La línea de yerbas Rebeca junto a un mate"></div>
+    <div class="m-foto" data-rise><img src="./fotos/yerbas-trio.webp" alt="Paquetes de yerba Rebeca"><img src="./fotos/tamary-mate.webp" alt="Yerba Rebeca Tamary junto a un mate"></div>
   </div>
 </section>
 
@@ -130,7 +132,7 @@
     <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
   </div>
 </footer>
-<script type="application/json" id="catalogo-data">{"slug":"rebeca-y-mateo","marca":"Rebeca&Mateo","mayorista":true,"entrega":{"envio":true},"categorias":[{"id":"yerbas","nombre":"Yerbas Rebeca"},{"id":"blends","nombre":"Blends de autor"},{"id":"yerbeza","nombre":"Yerbeza"}],"productos":[{"id":"tamary","nombre":"Rebeca Tamary","cat":"yerbas","detalle":"Yerba mate con hierbas. Paquete de 500 g.","arte":{"src":"tamary-mate","pos":"70% 50%"}},{"id":"allpuy","nombre":"Rebeca Allpuy","cat":"yerbas","detalle":"De la línea de yerbas Rebeca.","arte":{"src":"linea-yerbas","pos":"8% 50%"}},{"id":"nai","nombre":"Rebeca Nai","cat":"yerbas","detalle":"De la línea de yerbas Rebeca.","arte":{"src":"linea-yerbas","pos":"36% 50%"}},{"id":"blends","nombre":"Blend de autor","cat":"blends","detalle":"Mezclas de hierbas para sumar al mate.","opciones":{"Blend":["Armonía","Raíces","Vital","Calma digestiva"],"Tamaño":["40 g","100 g"]},"arte":{"src":"blends","pos":"50% 30%"}},{"id":"yerbeza","nombre":"Yerbeza en lata","cat":"yerbeza","detalle":"Edición limitada.","arte":{"src":"lata-yerbeza","pos":"50% 50%"}}]}</script>
+<script type="application/json" id="catalogo-data">{"slug":"rebeca-y-mateo","marca":"Rebeca&Mateo","mayorista":true,"entrega":{"envio":true},"categorias":[{"id":"yerbas","nombre":"Yerbas Rebeca"},{"id":"blends","nombre":"Blends de autor"},{"id":"yerbeza","nombre":"Yerbeza"}],"productos":[{"id":"tamary","nombre":"Rebeca Tamary","cat":"yerbas","detalle":"Yerba mate con hierbas. Paquete de 500 g.","arte":{"src":"tamary-mate","pos":"70% 50%"}},{"id":"rebeca","nombre":"Yerba Rebeca","cat":"yerbas","detalle":"Las otras variedades de la línea Rebeca.","opciones":{"Variedad":["Allpuy","Nai"]},"arte":{"src":"yerbas-trio","pos":"50% 50%"}},{"id":"blends","nombre":"Blend de autor","cat":"blends","detalle":"Mezclas de hierbas para sumar al mate.","opciones":{"Blend":["Armonía","Raíces","Vital","Calma digestiva"],"Tamaño":["40 g","100 g"]},"arte":{"src":"blends","pos":"50% 30%"}},{"id":"yerbeza","nombre":"Yerbeza en lata","cat":"yerbeza","detalle":"Edición limitada.","arte":{"src":"lata-yerbeza","pos":"50% 50%"}}]}</script>
 <script type="module">
 import { iniciar } from '/mondi-kit/catalogo.js';
 import { arte } from './arte.js';
