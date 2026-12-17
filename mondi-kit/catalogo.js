@@ -171,7 +171,7 @@ export function iniciar({ arte }) {
     setTimeout(() => { t.textContent = previo; btn.classList.remove('is-ok'); }, 1100);
     if (quiet) return;
     animate(btn, { scale: [0.93, 1], duration: 600, ease: 'outElastic(1, .5)' });
-    const svgArte = card.querySelector('.prod__arte svg');
+    const svgArte = card.querySelector('.prod__arte > *');
     if (svgArte) animate(svgArte, { rotate: [0, -3, 2, 0], scale: [1, 1.04, 1], duration: 520, ease: 'outQuad' });
     // Un punto viaja desde el botón hasta el botón del pedido.
     const destino = [...botonesCarrito].find((b) => b.offsetParent !== null);
@@ -412,12 +412,12 @@ export function iniciar({ arte }) {
       const r = arteEl.getBoundingClientRect();
       const px = (e.clientX - r.left) / r.width - 0.5;
       const py = (e.clientY - r.top) / r.height - 0.5;
-      animate(arteEl.querySelector('svg'), { rotateY: px * 10, rotateX: -py * 10, duration: 400, ease: 'outQuad' });
+      animate(arteEl.firstElementChild, { rotateY: px * 10, rotateX: -py * 10, duration: 400, ease: 'outQuad' });
     });
     grilla.addEventListener('pointerout', (e) => {
       const arteEl = e.target.closest('.prod__arte');
       if (!arteEl || arteEl.contains(e.relatedTarget)) return;
-      animate(arteEl.querySelector('svg'), { rotateY: 0, rotateX: 0, duration: 600, ease: 'outElastic(1, .6)' });
+      animate(arteEl.firstElementChild, { rotateY: 0, rotateX: 0, duration: 600, ease: 'outElastic(1, .6)' });
     });
   }
 }

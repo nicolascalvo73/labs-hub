@@ -3,89 +3,80 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cacique Cuchillos · Cuchillos para el asado y la cocina</title>
-<meta name="description" content="Cuchillos de Cacique, de Brinkmann, Córdoba, para el asado y la gastronomía, con pedido por WhatsApp.">
+<title>Cacique Cuchillos · Cuchillos artesanales, por mayor y menor</title>
+<meta name="description" content="Catálogo de Cacique Cuchillos: cuchillos artesanales y sets para el asado, con pedido por WhatsApp por mayor y por menor.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#141312">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20fill%3D%22%23141312%22%2F%3E%3Cpath%20d%3D%22M5%2020%20L25%209%20q3%201%201%204%20L10%2022z%22%20fill%3D%22%23c9ccd1%22%2F%3E%3Crect%20x%3D%222%22%20y%3D%2220%22%20width%3D%229%22%20height%3D%225%22%20rx%3D%222%22%20transform%3D%22rotate(-28%206%2022)%22%20fill%3D%22%23e0632a%22%2F%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#141210">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%23fff%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2222%22%20font-family%3D%22Arial%20Black%2CArial%22%20font-weight%3D%22900%22%20font-size%3D%2213%22%20text-anchor%3D%22middle%22%20fill%3D%22%23141210%22%3ECQ%3C%2Ftext%3E%3C%2Fsvg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="/mondi-kit/base.css">
 <style>
 .cacique {
-  --bg: #141312; --fg: #efe8da; --muted: #a59d90; --surface: #1d1b19; --surface-2: #24211e;
-  --line: #2d2a26; --line-strong: #46413a; --accent: #e0632a; --accent-fg: #1a0d06; --accent-text: #e0632a;
-  --radius: 2px; --radius-btn: 2px; --radius-op: 2px; --font-display: 'Barlow Condensed', sans-serif; --font-body: 'Barlow', system-ui, sans-serif;
-  --font-card: 'Barlow Condensed', sans-serif; --card-weight: 700; --display-weight: 800; --arte-bg: #1f1c19; --ok: #c9ccd1; --ok-fg: #141312;
-  --aviso-bg: #e0632a; --aviso-fg: #1a0d06; --marca-track: .08em;
+  --bg: #f1ebe2; --fg: #141210; --muted: #625a52; --surface: #fbf8f3; --surface-2: #e7ded2;
+  --line: #ddd3c5; --line-strong: #bfb19e; --accent: #a4622f; --accent-fg: #fff; --accent-text: #a4622f;
+  --radius: 6px; --radius-op: 6px; --radius-btn: 6px; --font-display: 'Archivo Black', 'Arial Black', sans-serif; --font-body: 'Archivo', system-ui, sans-serif;
+  --font-card: 'Archivo', system-ui, sans-serif; --card-weight: 700; --display-weight: 400; --arte-bg: #e7ded2; --ok: #4d6a2e;
+  --aviso-bg: #a4622f; --aviso-fg: #fff; --marca-track: .08em;
 }
-.cacique .prod__nombre { text-transform: uppercase; letter-spacing: .03em; font-size: 1.3rem; }
-.cacique .catalogo__head h2, .cacique .pasos h2 { text-transform: uppercase; letter-spacing: .02em; }
-.c-logo { display: inline-flex; flex-direction: column; line-height: .9; font-weight: 800; letter-spacing: .14em; }
-.c-logo small { font-family: 'Barlow', sans-serif; font-weight: 500; font-size: .62rem; letter-spacing: .34em; text-transform: uppercase; color: #e0632a; margin-top: .2rem; }
-.c-hero { padding-block: clamp(2.5rem, 7vw, 5rem); position: relative; overflow: hidden; }
-.c-hero::before { content: ''; position: absolute; inset: auto -10% -40% -10%; height: 70%; background: radial-gradient(ellipse at 50% 100%, rgba(224, 99, 42, .32), transparent 65%); pointer-events: none; }
-.c-hero__in { position: relative; display: grid; gap: 2rem; }
-.c-hero__lugar { font-size: .8rem; letter-spacing: .3em; text-transform: uppercase; color: #e0632a; margin: 0; font-weight: 600; }
-.c-hero h1 { font-family: var(--font-display); font-weight: 800; text-transform: uppercase; font-size: clamp(3rem, 1.3rem + 8vw, 8.5rem); line-height: .86; letter-spacing: -.01em; margin: 0; }
-.c-hero p { margin: 0; max-width: 32rem; color: var(--muted); font-size: 1.1rem; }
-.c-cuchillo { width: 100%; height: auto; }
-.c-fila { display: flex; flex-wrap: wrap; gap: .75rem; }
-.c-btn { display: inline-flex; align-items: center; min-height: 3rem; padding: 0 1.5rem; background: #e0632a; color: #1a0d06; text-decoration: none; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-family: var(--font-display); font-size: 1.1rem; }
-.c-btn--line { background: transparent; color: var(--fg); border: 1.5px solid var(--line-strong); }
-.c-gastro { border-block: 1px solid var(--line); padding-block: clamp(2.5rem, 7vw, 4.5rem); }
-.c-gastro__in { display: grid; gap: 1.5rem 3rem; }
-@media (min-width: 50rem) { .c-gastro__in { grid-template-columns: 1fr 1fr; align-items: center; } }
-.c-gastro h2 { font-family: var(--font-display); font-weight: 800; text-transform: uppercase; font-size: clamp(2rem, 1.2rem + 3vw, 3.4rem); line-height: .92; margin: 0; }
-.c-gastro h2 span { color: #e0632a; }
-.c-gastro p { margin: 0; color: var(--muted); }
+.cacique .prod__arte { aspect-ratio: 1 / 1; }
+.cacique .catalogo__head h2, .cacique .pasos h2 { text-transform: uppercase; letter-spacing: .01em; }
+.c-logo { display: inline-flex; align-items: center; gap: .6rem; font-size: 1.2rem; }
+.c-logo img { border-radius: 50%; box-shadow: 0 0 0 1px var(--line-strong); }
+.c-hero { position: relative; min-height: min(88vh, 46rem); display: grid; align-items: end; color: #fff; overflow: hidden; background: #141210; }
+.c-hero__foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .6; }
+.c-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,18,16,.1) 20%, rgba(20,18,16,.92) 85%); }
+.c-hero__in { position: relative; z-index: 1; padding-block: 3rem clamp(2.5rem, 6vw, 4.5rem); }
+.c-hero h1 { font-family: var(--font-display); font-weight: 400; text-transform: uppercase; font-size: clamp(2.6rem, 1rem + 6.5vw, 6rem); line-height: .92; margin: 0 0 1.2rem; max-width: 14ch; position: relative; }
+.c-brillo { position: absolute; inset: 0; background: linear-gradient(100deg, transparent 35%, rgba(255,255,255,.55) 50%, transparent 65%); mix-blend-mode: overlay; pointer-events: none; transform: translateX(-120%); }
+.c-hero p { color: #ddd6cc; font-size: 1.08rem; max-width: 34rem; margin: 0 0 1.5rem; }
+.c-datos { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 0 0 1.8rem; }
+.c-datos li { font-size: .82rem; text-transform: uppercase; letter-spacing: .08em; border: 1px solid rgba(255,255,255,.35); padding: .4rem .75rem; border-radius: 4px; }
+.c-btn { display: inline-flex; align-items: center; min-height: 3rem; padding: 0 1.6rem; border-radius: 6px; background: #a4622f; color: #fff; text-decoration: none; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: .9rem; }
+.c-regalos { background: #141210; color: #f1ebe2; padding-block: clamp(3rem, 8vw, 5.5rem); }
+.c-regalos__in { display: grid; gap: 2rem; align-items: center; }
+@media (min-width: 52rem) { .c-regalos__in { grid-template-columns: .9fr 1.1fr; } }
+.c-regalos img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 6px; display: block; }
+.c-regalos h2 { font-family: var(--font-display); font-weight: 400; text-transform: uppercase; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3rem); line-height: 1; margin: 0 0 1rem; }
+.c-regalos p { color: #cfc6ba; margin: 0 0 1.5rem; max-width: 32rem; }
 </style>
 </head>
 <body class="cacique">
-<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Cacique Cuchillos. Los productos son de ejemplo hasta cargar el catálogo real.</p>
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Cacique Cuchillos. Las fotos y los productos son de su Instagram. Medidas y precios se confirman al cargar el catálogo real.</p>
 <header class="barra">
   <div class="wrap barra__in">
-    <a class="marca" href="#top"><span class="c-logo">CACIQUE<small>Cuchillos</small></span></a>
+    <a class="marca" href="#top"><span class="c-logo"><img src="./fotos/logo.png" width="36" height="36" alt=""><span>CACIQUE</span></span></a>
     <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
   </div>
 </header>
 <main id="top">
 <section class="c-hero">
+  <img class="c-hero__foto" src="./fotos/asado-corte.webp" alt="" aria-hidden="true">
   <div class="wrap c-hero__in">
-    <p class="c-hero__lugar" data-rise>Brinkmann · Córdoba</p>
-    <h1 data-split>Filo para el asado de todos los domingos</h1>
-    <svg class="c-cuchillo" viewBox="0 0 1000 150" aria-hidden="true">
-      <defs>
-        <linearGradient id="c-hoja" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e9ebee"/><stop offset=".55" stop-color="#c9ccd1"/><stop offset="1" stop-color="#8d9198"/></linearGradient>
-        <linearGradient id="c-brillo" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-        <clipPath id="c-clip"><path d="M300 40 L930 52 Q985 62 960 92 Q900 120 300 112 Z"/></clipPath>
-      </defs>
-      <rect x="30" y="44" width="250" height="66" rx="16" fill="#6b4128"/>
-      <path d="M60 60 q60 -8 120 4 q40 8 80 0" stroke="#4e2f1c" stroke-width="3" fill="none"/>
-      <circle cx="90" cy="77" r="7" fill="#c9ccd1"/><circle cx="210" cy="77" r="7" fill="#c9ccd1"/>
-      <rect x="276" y="36" width="30" height="82" rx="4" fill="#8d9198"/>
-      <path d="M300 40 L930 52 Q985 62 960 92 Q900 120 300 112 Z" fill="url(#c-hoja)"/>
-      <path d="M300 104 Q700 108 950 96" stroke="#f4f5f7" stroke-width="2" fill="none" opacity=".7"/>
-      <g clip-path="url(#c-clip)"><rect class="c-brillo" x="-200" y="20" width="140" height="120" fill="url(#c-brillo)" transform="skewX(-20)"/></g>
-    </svg>
-    <p data-rise>Cuchillos para la parrilla, la carnicería y la cocina profesional. Elegí hoja, cabo y grabado, y mandá el pedido por WhatsApp.</p>
-    <div class="c-fila" data-rise><a class="c-btn" href="#catalogo">Ver cuchillos</a><a class="c-btn c-btn--line" href="#gastronomia">Para gastronomía</a></div>
+    <h1><span data-split>Fábrica de cuchillos artesanales</span><span class="c-brillo" aria-hidden="true"></span></h1>
+    <p data-rise>Los cuchillos y sets que mostrás en Instagram, en un catálogo para elegir, sumar cantidades y mandar el pedido por WhatsApp.</p>
+    <ul class="c-datos" data-rise><li>Venta por mayor y menor</li><li>Regalos empresariales</li><li>Envíos a todo el país</li></ul>
+    <a class="c-btn" href="#catalogo" data-rise>Ver cuchillos</a>
   </div>
 </section>
 <section class="catalogo" id="catalogo">
   <div class="wrap">
     <div class="catalogo__head">
-      <h2 data-reveal>Cuchillos</h2>
+      <h2 data-reveal>Cuchillos y sets</h2>
       <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
     </div>
     <div class="grilla" id="grilla"></div>
   </div>
 </section>
-<section class="c-gastro" id="gastronomia">
-  <div class="wrap c-gastro__in">
-    <h2 data-reveal>Restaurantes y parrillas: <span>pedí por cantidad</span></h2>
-    <p data-reveal>En el pedido elegís “Por mayor” y el mensaje llega marcado como pedido para gastronomía, con modelos, medidas y grabados ya detallados. Nada de ir y volver con fotos por el chat.</p>
+<section class="c-regalos">
+  <div class="wrap c-regalos__in">
+    <img src="./fotos/picada-asado.webp" alt="" loading="lazy" data-reveal>
+    <div data-reveal>
+      <h2>Regalos empresariales</h2>
+      <p>Sets para regalar a clientes o al equipo. Se piden por cantidad desde el catálogo, en el modo por mayor, y llegan juntos en un solo mensaje.</p>
+      <a class="c-btn" href="#catalogo">Armar un pedido por mayor</a>
+    </div>
   </div>
 </section>
 <section class="pasos">
@@ -101,22 +92,20 @@
 </main>
 <footer class="pie">
   <div class="wrap pie__in">
-    <p><strong>Cacique Cuchillos</strong> · Brinkmann, Córdoba · Envíos a todo el país</p>
+    <p><strong>Cacique Cuchillos</strong> · Fábrica de cuchillos · Venta por mayor y menor</p>
     <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
   </div>
 </footer>
-<script type="application/json" id="catalogo-data">{"slug":"cacique","marca":"Cacique Cuchillos","mayorista":true,"entrega":{"envio":true},"categorias":[{"id":"asado","nombre":"Asado"},{"id":"carniceria","nombre":"Carnicería"},{"id":"sets","nombre":"Sets y regalos"}],"productos":[{"id":"criollo","nombre":"Cuchillo criollo","cat":"asado","detalle":"El de la mesa del asado.","opciones":{"Hoja":["12 cm","14 cm","16 cm"],"Cabo":["Madera","Asta"]},"personalizar":"Grabado en la hoja","arte":{"tipo":"criollo","cabo":"madera"}},{"id":"asador","nombre":"Cuchillo de asador","cat":"asado","detalle":"Hoja larga para trozar en la parrilla.","opciones":{"Hoja":["20 cm","24 cm"],"Cabo":["Madera","Asta"]},"personalizar":"Grabado en la hoja","arte":{"tipo":"asador","cabo":"asta"}},{"id":"verijero","nombre":"Verijero","cat":"asado","detalle":"Chico, para llevar en la cintura.","opciones":{"Cabo":["Asta","Madera"]},"personalizar":"Grabado en la hoja","arte":{"tipo":"verijero","cabo":"asta"}},{"id":"carnicero","nombre":"Cuchillo carnicero","cat":"carniceria","detalle":"Hoja ancha, de uso diario.","opciones":{"Hoja":["20 cm","25 cm","30 cm"]},"arte":{"tipo":"carnicero","cabo":"negro"}},{"id":"deshuesador","nombre":"Deshuesador","cat":"carniceria","detalle":"Hoja angosta y firme.","opciones":{"Hoja":["13 cm","15 cm"]},"arte":{"tipo":"deshuesador","cabo":"negro"}},{"id":"chaira","nombre":"Chaira","cat":"carniceria","detalle":"Para mantener el filo entre corte y corte.","opciones":{"Largo":["25 cm","30 cm"]},"arte":{"tipo":"chaira","cabo":"negro"}},{"id":"set-parrillero","nombre":"Set parrillero","cat":"sets","detalle":"Cuchillo, tenedor y funda de cuero.","opciones":{"Cabo":["Madera","Asta"]},"personalizar":"Grabado en la hoja","arte":{"tipo":"set","cabo":"madera"}},{"id":"tabla","nombre":"Tabla de asado con cuchillo","cat":"sets","detalle":"Tabla de madera con canaleta y cuchillo criollo.","personalizar":"Grabado en la tabla","arte":{"tipo":"tabla","cabo":"madera"}}]}</script>
+<script type="application/json" id="catalogo-data">{"slug":"cacique","marca":"Cacique Cuchillos","mayorista":true,"entrega":{"envio":true},"categorias":[{"id":"cuchillos","nombre":"Cuchillos"},{"id":"sets","nombre":"Sets"},{"id":"mayor","nombre":"Por mayor"}],"productos":[{"id":"parrillero","nombre":"Cuchillo parrillero","cat":"cuchillos","detalle":"Hoja de acero y mango de madera.","arte":{"src":"cuchillo-parrillero","pos":"50% 50%"}},{"id":"set-claro","nombre":"Set cuchillo y tenedor","cat":"sets","detalle":"Mango de madera clara.","arte":{"src":"set-cuchillo-tenedor-claro","pos":"50% 50%"}},{"id":"set-guayubira","nombre":"Set de asado guayubira","cat":"sets","detalle":"Cuchillo y tenedor con mango de guayubira.","arte":{"src":"set-asado-guayubira","pos":"50% 50%"}},{"id":"set-vaina","nombre":"Set con vaina de cuero","cat":"sets","detalle":"Cuchillo, tenedor y su vaina.","arte":{"src":"set-vaina-cuero","pos":"50% 45%"}},{"id":"sets-mayor","nombre":"Sets con vaina por cantidad","cat":"mayor","detalle":"Para revender o para regalos empresariales.","arte":{"src":"mayorista-sets","pos":"50% 50%"}}]}</script>
 <script type="module">
 import { iniciar } from '/mondi-kit/catalogo.js';
 import { arte } from './arte.js';
 iniciar({ arte });
 import { animate } from '/mondi-kit/anime.esm.min.js';
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const brillo = document.querySelector('.c-brillo');
-  const pasar = () => animate(brillo, { x: [-200, 1200], duration: 1400, ease: 'inOutQuart' });
-  setTimeout(pasar, 900);
-  setInterval(pasar, 5200);
-  animate('.c-cuchillo', { x: [-80, 0], opacity: [0, 1], duration: 1100, ease: 'outExpo', delay: 250 });
+  animate('.c-hero__foto', { scale: [1.12, 1], duration: 2600, ease: 'outQuart' });
+  animate('.c-brillo', { translateX: ['-120%', '120%'], duration: 1400, delay: 1100, ease: 'inOutQuad' });
+  animate('.c-brillo', { translateX: ['-120%', '120%'], duration: 1400, delay: 7000, loop: true, loopDelay: 6000, ease: 'inOutQuad' });
 }
 </script>
 </body>
