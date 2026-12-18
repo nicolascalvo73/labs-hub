@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cielo Serrano · Cabañas con pileta playa en Tanti</title>
+<meta name="description" content="Cabañas de 2 a 6 personas con pileta playa y vista a las sierras en Tanti, Córdoba. Consultá disponibilidad por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1e2d4f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20d%3D%22M16%202%20L29%208%20V22%20L16%2030%20L3%2022%20V8%20Z%22%20fill%3D%22%23d9ad3c%22%20stroke%3D%22%231e2d4f%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M8%2017%20L13%2011%20L16%2014%20L19%2010%20L24%2017%20Z%22%20fill%3D%22%231e2d4f%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yellowtail&family=Montserrat:wght@400;500;600;800;900&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.cielo-serrano {
+  --arena: oklch(0.9 0.08 92); --arena-2: oklch(0.84 0.1 88); --agua: oklch(0.84 0.07 175); --agua-2: oklch(0.7 0.08 185);
+  --navy: oklch(0.29 0.06 265); --oro: oklch(0.76 0.13 85);
+  --bg: oklch(0.975 0.02 95); --fg: var(--navy); --muted: oklch(0.45 0.04 265);
+  --surface: #fff; --surface-2: var(--arena);
+  --line: oklch(0.88 0.04 92); --line-strong: oklch(0.55 0.05 265);
+  --accent: var(--navy); --accent-fg: #fff; --accent-text: oklch(0.38 0.07 265);
+  --radius: 18px; --radius-op: 999px; --radius-btn: 999px;
+  --font-display: 'Montserrat', system-ui, sans-serif; --font-body: 'Montserrat', system-ui, sans-serif; --font-card: 'Montserrat', system-ui, sans-serif;
+  --card-weight: 800; --display-weight: 900; --arte-bg: var(--agua); --ok: oklch(0.55 0.09 175); --ok-fg: #fff;
+  --aviso-bg: var(--navy); --aviso-fg: var(--arena); --marca-track: 0;
+}
+.cielo-serrano .marca { display: flex; align-items: center; gap: .55rem; }
+.cs-escudo { width: 40px; height: 38px; object-fit: cover; border-radius: 8px; }
+.cs-firma { font-family: 'Yellowtail', cursive; font-size: 1.75rem; font-weight: 400; color: var(--navy); line-height: 1; }
+.cs-hero { position: relative; min-height: min(88vh, 48rem); display: grid; align-items: end; overflow: hidden; color: #fff; }
+.cs-hero__foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; }
+.cs-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, oklch(0.29 0.06 265 / .15) 0%, transparent 35%, oklch(0.29 0.06 265 / .7) 100%); }
+.cs-hero__in { position: relative; z-index: 1; padding-block: 3rem clamp(5rem, 12vw, 8rem); }
+.cs-hero__kicker { font-family: 'Yellowtail', cursive; font-size: clamp(1.8rem, 1.2rem + 2vw, 2.8rem); color: var(--arena); margin: 0; }
+.cs-hero h1 { font-weight: 900; text-transform: uppercase; font-size: clamp(2.8rem, 1rem + 7.5vw, 7.5rem); line-height: .9; letter-spacing: -.02em; margin: .2rem 0 0; max-width: 12ch; text-wrap: balance; }
+.cs-hero p.cs-hero__sub { margin: 1rem 0 0; max-width: 30rem; font-size: 1.08rem; font-weight: 500; }
+.cs-costa { display: block; width: 100%; height: clamp(3rem, 8vw, 6rem); margin-top: calc(-1 * clamp(3rem, 8vw, 6rem)); position: relative; z-index: 2; }
+.cs-costa path.cs-costa__agua { fill: var(--agua); }
+.cs-costa path.cs-costa__arena { fill: var(--arena); }
+.cs-arena { background: var(--arena); padding-block: 1.5rem clamp(3rem, 7vw, 5rem); }
+.cs-arena__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1.5rem; }
+.cs-arena h2 { font-weight: 900; text-transform: uppercase; font-size: clamp(2rem, 1.2rem + 3vw, 3.6rem); line-height: .92; margin: 0; max-width: 14ch; }
+.cs-arena h2 em { font-family: 'Yellowtail', cursive; font-style: normal; text-transform: none; font-weight: 400; color: var(--agua-2); }
+.cs-dist { display: flex; gap: clamp(1rem, 3vw, 2.5rem); margin: 0; padding: 0; list-style: none; }
+.cs-dist b { display: block; font-size: clamp(2rem, 1.4rem + 2vw, 3rem); font-weight: 900; line-height: 1; }
+.cs-dist span { font-size: .8rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+.cs-sombrillas { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: 1rem; }
+.cs-sombrillas li { position: relative; padding: 1.1rem 1.1rem 1rem 3.4rem; background: oklch(0.97 0.04 92); border-radius: 16px; }
+.cs-sombrillas svg { position: absolute; left: .9rem; top: 1rem; width: 1.8rem; height: 1.8rem; transform-origin: 50% 90%; }
+.cs-sombrillas b { display: block; font-weight: 800; font-size: 1rem; }
+.cs-sombrillas span { font-size: .88rem; color: var(--muted); }
+.cs-postales { display: grid; grid-template-columns: repeat(12, 1fr); gap: clamp(.6rem, 1.5vw, 1rem); padding-block: clamp(2.5rem, 6vw, 4.5rem) 0; }
+.cs-postales figure { margin: 0; position: relative; overflow: hidden; border-radius: 18px; }
+.cs-postales img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cs-postales figcaption { position: absolute; left: .8rem; bottom: .6rem; font-family: 'Yellowtail', cursive; font-size: 1.6rem; color: #fff; text-shadow: 0 1px 12px oklch(0.2 0.05 265 / .6); }
+.cs-postales .p1 { grid-column: span 7; aspect-ratio: 16 / 9; }
+.cs-postales .p2 { grid-column: span 5; aspect-ratio: auto; }
+.cs-postales .p3 { grid-column: span 5; aspect-ratio: 4 / 5; }
+.cs-postales .p4 { grid-column: span 7; aspect-ratio: auto; }
+@media (max-width: 44rem) { .cs-postales figure { grid-column: span 12 !important; aspect-ratio: 4 / 3 !important; } }
+.catalogo--orilla { background: linear-gradient(180deg, var(--bg), oklch(0.95 0.04 175)); }
+.catalogo--orilla .catalogo__head h2 { text-transform: uppercase; font-size: clamp(2.2rem, 1.3rem + 3vw, 3.8rem); }
+.catalogo--orilla .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 30rem; }
+.catalogo--orilla .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1.4rem; }
+.catalogo--orilla .prod { background: #fff; border-radius: 22px; border: 0; box-shadow: 0 1px 0 var(--line), 0 18px 40px -24px oklch(0.29 0.06 265 / .45); position: relative; overflow: visible; }
+.catalogo--orilla .prod__arte { border-radius: 22px 22px 0 0; aspect-ratio: 4 / 3; overflow: hidden; }
+.catalogo--orilla .prod__info { position: relative; border-top: 2px dashed var(--line); padding-top: 1.3rem; }
+.catalogo--orilla .prod__info::before, .catalogo--orilla .prod__info::after { content: ''; position: absolute; top: -.85rem; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: oklch(0.96 0.03 140); }
+.catalogo--orilla .prod__info::before { left: -.8rem; }
+.catalogo--orilla .prod__info::after { right: -.8rem; }
+.catalogo--orilla .prod__cat { font-family: 'Yellowtail', cursive; text-transform: none; letter-spacing: 0; font-size: 1.35rem; color: var(--agua-2); font-weight: 400; }
+.catalogo--orilla .prod__nombre { text-transform: uppercase; font-weight: 900; font-size: 1.5rem; line-height: 1; }
+.catalogo--orilla .op.is-on { background: var(--navy); border-color: var(--navy); color: #fff; }
+.catalogo--orilla .sumar { height: 3.1rem; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; background: var(--oro); color: var(--navy); }
+.catalogo--orilla .sumar:hover { background: var(--navy); color: #fff; }
+
+</style>
+</head>
+<body class="cielo-serrano sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Cielo Serrano. El escudo, las fotos y los textos son de su Instagram. Precios y disponibilidad se confirman con Cielo Serrano.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><img class="cs-escudo" src="./fotos/escudo.webp" alt="" width="40" height="38"><span class="cs-firma">Cielo Serrano</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="cs-hero">
+  <img class="cs-hero__foto" src="./fotos/pileta-deck.webp" alt="La pileta playa con deck de madera y las sierras de fondo">
+  <div class="wrap cs-hero__in">
+    <p class="cs-hero__kicker" data-rise>Tanti, Sierras de Córdoba</p>
+    <h1 data-split>Una playa en medio de las sierras</h1>
+    <p class="cs-hero__sub" data-rise>Cabañas de 2 hasta 6 personas, con pileta playa y vista a las Sierras Chicas y Grandes.</p>
+  </div>
+</section>
+<svg class="cs-costa" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+  <path class="cs-costa__agua" d="M0 40 C 180 10, 360 70, 560 46 S 940 6, 1140 40 S 1360 70, 1440 36 V120 H0 Z"/>
+  <path class="cs-costa__arena" d="M0 70 C 200 44, 380 96, 600 74 S 960 40, 1160 70 S 1370 96, 1440 66 V120 H0 Z"/>
+</svg>
+<section class="cs-arena" aria-labelledby="cs-arena-tit">
+  <div class="wrap">
+    <div class="cs-arena__head">
+      <h2 id="cs-arena-tit" data-reveal>Todo a mano, <em>nada apurado</em></h2>
+      <ul class="cs-dist" aria-label="Distancias">
+        <li data-reveal><b>5′</b><span>Tanti centro</span></li>
+        <li data-reveal><b>15′</b><span>Villa Carlos Paz</span></li>
+        <li data-reveal><b>45′</b><span>Córdoba capital</span></li>
+      </ul>
+    </div>
+    <ul class="cs-sombrillas">
+      <li data-reveal><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 14 Q16 0 28 14 Q22 11 16 14 Q10 11 4 14 Z" fill="var(--oro)" stroke="var(--navy)" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 14 V29" stroke="var(--navy)" stroke-width="1.8" stroke-linecap="round"/></svg><b>Pileta playa</b><span>con deck, sombrillas y reposeras</span></li>
+      <li data-reveal><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 14 Q16 0 28 14 Q22 11 16 14 Q10 11 4 14 Z" fill="var(--oro)" stroke="var(--navy)" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 14 V29" stroke="var(--navy)" stroke-width="1.8" stroke-linecap="round"/></svg><b>Parrilla propia</b><span>en cada cabaña</span></li>
+      <li data-reveal><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 14 Q16 0 28 14 Q22 11 16 14 Q10 11 4 14 Z" fill="var(--oro)" stroke="var(--navy)" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 14 V29" stroke="var(--navy)" stroke-width="1.8" stroke-linecap="round"/></svg><b>Galería</b><span>con mesa y sillas</span></li>
+      <li data-reveal><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 14 Q16 0 28 14 Q22 11 16 14 Q10 11 4 14 Z" fill="var(--oro)" stroke="var(--navy)" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 14 V29" stroke="var(--navy)" stroke-width="1.8" stroke-linecap="round"/></svg><b>Aire y ventilador</b><span>para el verano serrano</span></li>
+      <li data-reveal><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 14 Q16 0 28 14 Q22 11 16 14 Q10 11 4 14 Z" fill="var(--oro)" stroke="var(--navy)" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 14 V29" stroke="var(--navy)" stroke-width="1.8" stroke-linecap="round"/></svg><b>Wifi</b><span>en las cabañas</span></li>
+      <li data-reveal><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 14 Q16 0 28 14 Q22 11 16 14 Q10 11 4 14 Z" fill="var(--oro)" stroke="var(--navy)" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 14 V29" stroke="var(--navy)" stroke-width="1.8" stroke-linecap="round"/></svg><b>Ropa blanca y vajilla</b><span>cabaña totalmente equipada</span></li>
+      <li data-reveal><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 14 Q16 0 28 14 Q22 11 16 14 Q10 11 4 14 Z" fill="var(--oro)" stroke="var(--navy)" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 14 V29" stroke="var(--navy)" stroke-width="1.8" stroke-linecap="round"/></svg><b>Cochera</b><span>techada</span></li>
+      <li data-reveal><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 14 Q16 0 28 14 Q22 11 16 14 Q10 11 4 14 Z" fill="var(--oro)" stroke="var(--navy)" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 14 V29" stroke="var(--navy)" stroke-width="1.8" stroke-linecap="round"/></svg><b>Parque</b><span>con senderos para caminar</span></li>
+    </ul>
+    <div class="cs-postales">
+      <figure class="p1" data-reveal><img src="./fotos/pileta-vista.webp" alt="Pileta playa con una cabaña y el pueblo de fondo" loading="lazy"><figcaption>La vista</figcaption></figure>
+      <figure class="p2" data-reveal><img src="./fotos/galeria.webp" alt="Galería techada con parrilla y mesa" loading="lazy" style="object-position: 50% 60%"><figcaption>La galería</figcaption></figure>
+      <figure class="p3" data-reveal><img src="./fotos/ventana.webp" alt="Mesa junto a la ventana con vista a las sierras" loading="lazy"><figcaption>Las mañanas</figcaption></figure>
+      <figure class="p4" data-reveal><img src="./fotos/cabana-pileta.webp" alt="Cabaña con techo verde junto a la pileta" loading="lazy" style="object-position: 50% 45%"><figcaption>Tu cabaña</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--orilla" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Elegí tu cabaña</h2><p class="catalogo__intro" data-reveal>Son para 4 o para 6. Poné las fechas y cuántos son, y la consulta les llega armada al WhatsApp.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Cielo Serrano, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para cuántas personas son?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Hay cabañas para 4 y para 6 personas.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué es la pileta playa?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Una pileta con entrada de arena, como una playa, con deck, sombrillas y reposeras, mirando a las sierras.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué tiene cada cabaña?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Parrilla propia, galería con mesa y sillas, aire, ventilador, wifi, ropa blanca y vajilla completa.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde están?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Av. San Luis 1200, Tanti: a 5 minutos del centro, 15 de Villa Carlos Paz y 45 de Córdoba capital.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Puedo regalar una estadía?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, tienen vouchers de estadía. Pedilo en la consulta y te pasan la info por WhatsApp.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se reserva?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>La seña y la forma de pago se acuerdan por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Cielo Serrano</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/cieloserranotanti/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@cieloserranotanti</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493513163820" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 351 316-3820</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Cielo Serrano</strong> · Av. San Luis 1200, Tanti, Sierras de Córdoba · Atendido por sus dueños</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Navidad en Tanti</p>
+    <h2 id="navidad-tit">Regalá unos días en la pileta playa</h2>
+    <p class="navidad__texto" id="navidad-txt">Tienen vouchers de estadía para regalar. Marcá que es un regalo y te pasan la info por WhatsApp.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Cielo Serrano lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.cielo-serrano .navidad h2 { text-transform: uppercase; font-weight: 900; } .cielo-serrano .navidad__kicker { font-family: 'Yellowtail', cursive; font-size: 1.6rem; text-transform: none; letter-spacing: 0; }
+</style>
+<script type="application/json" id="catalogo-data">{"slug":"cielo-serrano","marca":"Cielo Serrano","mayorista":false,"reserva":{"maxPersonas":6},"textos":{"sumar":"Quiero esta cabaña","sumado":"Listo","titulo":"Tu consulta","vacio":"Elegí la cabaña y volvé acá a poner las fechas.","enviar":"Consultar por WhatsApp","regalo":"Es una estadía para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada al WhatsApp de Cielo Serrano. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"cabana-4","nombre":"Cabaña para 4","cat":"Hasta 4 personas","detalle":"Totalmente equipada, con parrilla propia, galería con mesa y sillas, aire y wifi.","sinCantidad":true,"arte":{"src":"cabana-pileta","pos":"50% 45%"}},{"id":"cabana-6","nombre":"Cabaña para 6","cat":"Hasta 6 personas","detalle":"Lo mismo, con lugar para la familia o el grupo de amigos. Cochera y vista a las sierras.","sinCantidad":true,"arte":{"src":"pileta-vista","pos":"40% 50%"}},{"id":"voucher","nombre":"Voucher de estadía","cat":"Para regalar","detalle":"Regalá unos días en las cabañas. Te pasan la info del voucher por WhatsApp.","sinCantidad":true,"personalizar":"¿Para quién es?","arte":{"src":"ventana","pos":"50% 40%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('cielo-serrano');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  animate('.cs-hero__foto', { scale: [1.1, 1], duration: 2600, ease: 'outQuart' });
+  // La orilla respira: el agua se mueve apenas detrás de la arena.
+  animate('.cs-costa__agua', { translateX: [-18, 18], duration: 5200, ease: 'inOutSine', alternate: true, loop: true });
+  // Las sombrillas se abren cuando las ves.
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    io.unobserve(e.target);
+    animate('.cs-sombrillas svg', { scaleY: [0.2, 1], rotate: [-12, 0], duration: 900, delay: stagger(70), ease: 'outExpo' });
+  }), { threshold: .3 });
+  const s = document.querySelector('.cs-sombrillas'); if (s) io.observe(s);
+}
+</script>
+</body>
+</html>

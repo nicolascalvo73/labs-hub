@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sierras Cabañas · Cabañas y departamentos en Mayu Sumaj</title>
+<meta name="description" content="Cabañas y departamentos en Mayu Sumaj, Córdoba, a metros del río y a 10 minutos de Villa Carlos Paz. Consultá por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3c4a2e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%23efe8d6%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%233c4a2e%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M16%2029%20V5%22%2F%3E%3Cpath%20d%3D%22M16%2010%20L24%208%22%2F%3E%3Cpath%20d%3D%22M16%2010%20L8%208%22%2F%3E%3Cpath%20d%3D%22M16%2016%20L24%2014%22%2F%3E%3Cpath%20d%3D%22M16%2016%20L8%2014%22%2F%3E%3Cpath%20d%3D%22M16%2022%20L24%2020%22%2F%3E%3Cpath%20d%3D%22M16%2022%20L8%2020%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Slab:wght@300;400;600&family=Cormorant+Garamond:ital,wght@1,500&family=Karla:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.sierras-cabanas {
+  --papel: oklch(0.95 0.02 90); --papel-2: oklch(0.91 0.03 88); --tinta: oklch(0.31 0.04 130);
+  --oliva: oklch(0.42 0.06 128); --ladrillo: oklch(0.55 0.11 40);
+  --bg: var(--papel); --fg: var(--tinta); --muted: oklch(0.47 0.03 110);
+  --surface: oklch(0.975 0.012 90); --surface-2: var(--papel-2);
+  --line: oklch(0.84 0.03 90); --line-strong: oklch(0.55 0.04 120);
+  --accent: var(--oliva); --accent-fg: var(--papel); --accent-text: var(--oliva);
+  --radius: 2px; --radius-op: 2px; --radius-btn: 2px;
+  --font-display: 'Josefin Slab', Georgia, serif; --font-body: 'Karla', system-ui, sans-serif; --font-card: 'Josefin Slab', Georgia, serif;
+  --card-weight: 400; --display-weight: 300; --arte-bg: var(--papel-2); --ok: var(--oliva); --ok-fg: var(--papel);
+  --aviso-bg: var(--tinta); --aviso-fg: var(--papel); --marca-track: .02em;
+}
+.sc-logo { font-family: var(--font-display); font-weight: 600; font-size: 1.35rem; line-height: 1; }
+.sc-logo small { display: block; font-family: var(--font-body); font-weight: 500; font-size: .62rem; letter-spacing: .24em; text-transform: uppercase; color: var(--muted); margin-top: .3rem; }
+.sc-hero { padding-block: clamp(2.5rem, 7vw, 5.5rem) clamp(2rem, 5vw, 4rem); }
+.sc-hero__in { display: grid; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+@media (min-width: 54rem) { .sc-hero__in { grid-template-columns: 1.05fr 1fr; } }
+.sc-hero__kicker { font-size: .74rem; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: var(--ladrillo); margin: 0; }
+.sc-hero h1 { font-family: var(--font-display); font-weight: 300; font-size: clamp(3rem, 1.2rem + 6.5vw, 6.8rem); line-height: .95; margin: .6rem 0 0; letter-spacing: -.01em; }
+.sc-hero h1 i { font-family: 'Cormorant Garamond', serif; font-weight: 500; color: var(--oliva); }
+.sc-hero p.sc-hero__sub { margin: 1.2rem 0 0; max-width: 28rem; font-size: 1.05rem; color: var(--muted); }
+.sc-hero__foto { position: relative; margin: 0; padding: .9rem .9rem 2.6rem; background: var(--surface); box-shadow: 0 1px 0 var(--line), 0 24px 50px -30px oklch(0.3 0.04 120 / .55); rotate: 1.2deg; }
+.sc-hero__foto img { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; display: block; }
+.sc-hero__foto figcaption { position: absolute; left: .9rem; right: .9rem; bottom: .7rem; display: flex; justify-content: space-between; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.05rem; color: var(--muted); }
+.sc-hero__cinta { position: absolute; top: -.7rem; left: 40%; width: 6rem; height: 1.4rem; background: oklch(0.88 0.05 95 / .85); rotate: -4deg; }
+.sc-lugar { border-block: 1px solid var(--line); background: var(--surface); }
+.sc-lugar__in { display: grid; gap: 2rem; padding-block: clamp(2.5rem, 6vw, 4rem); }
+@media (min-width: 54rem) { .sc-lugar__in { grid-template-columns: 1fr 1.25fr; align-items: start; } }
+.sc-lugar h2 { font-family: var(--font-display); font-weight: 300; font-size: clamp(2rem, 1.2rem + 2.6vw, 3.2rem); line-height: 1; margin: 0; }
+.sc-lugar p { color: var(--muted); max-width: 30rem; }
+.sc-lugar__fotos { display: grid; grid-template-columns: 1.3fr 1fr; gap: .8rem; }
+.sc-lugar__fotos img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sc-lugar__fotos img:first-child { grid-row: span 2; aspect-ratio: 3 / 4; }
+.sc-equipo { list-style: none; margin: 1.5rem 0 0; padding: 0; columns: 2; column-gap: 1.5rem; }
+.sc-equipo li { break-inside: avoid; padding: .45rem 0; border-bottom: 1px dotted var(--line-strong); font-size: .95rem; }
+.sc-equipo li::before { content: '— '; color: var(--ladrillo); }
+.catalogo--herbario .catalogo__head h2 { font-weight: 300; font-size: clamp(2.2rem, 1.3rem + 3vw, 3.8rem); line-height: 1; }
+.catalogo--herbario .catalogo__intro { margin: .6rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--herbario .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 16.5rem), 1fr)); gap: clamp(1rem, 2.5vw, 1.8rem); }
+.catalogo--herbario .prod { background: var(--surface); border: 1px solid var(--line); border-radius: 2px; padding: .8rem; box-shadow: 0 16px 36px -28px oklch(0.3 0.04 120 / .6); transition: rotate .4s ease, translate .4s ease; }
+.catalogo--herbario .prod:nth-child(odd) { rotate: -.6deg; }
+.catalogo--herbario .prod:nth-child(even) { rotate: .7deg; }
+.catalogo--herbario .prod:hover { rotate: 0deg; translate: 0 -4px; }
+.catalogo--herbario .prod__arte { aspect-ratio: 4 / 5; border-radius: 0; }
+.catalogo--herbario .prod__info { padding: 1rem .2rem .3rem; gap: .5rem; }
+.catalogo--herbario .prod__cat { font-family: 'Cormorant Garamond', serif; font-style: italic; text-transform: none; letter-spacing: 0; font-size: 1.05rem; color: var(--ladrillo); font-weight: 500; }
+.catalogo--herbario .prod__nombre { font-weight: 400; font-size: 2rem; line-height: 1; }
+.catalogo--herbario .prod__det { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.12rem; color: var(--muted); }
+.catalogo--herbario .sumar { height: 2.9rem; font-family: var(--font-body); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .78rem; }
+.sc-hoja { width: 2.6rem; height: 2.6rem; fill: none; stroke: var(--oliva); stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+.catalogo--herbario .prod .sc-hoja { position: absolute; right: .7rem; bottom: .7rem; background: var(--surface); border-radius: 50%; padding: .35rem; width: 2.8rem; height: 2.8rem; }
+.catalogo--herbario .prod__arte { position: relative; }
+.sc-rio { position: relative; min-height: min(70vh, 34rem); display: grid; align-items: end; color: var(--papel); overflow: hidden; }
+.sc-rio img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.sc-rio::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, oklch(0.25 0.04 130 / .75)); }
+.sc-rio p { position: relative; z-index: 1; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(1.6rem, 1rem + 2.4vw, 2.8rem); line-height: 1.15; max-width: 24ch; margin: 0; padding-block: 2.5rem; }
+
+</style>
+</head>
+<body class="sierras-cabanas sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Sierras Cabañas. Las fotos, los nombres de los espacios y los textos son de su Instagram. Capacidad y precios se confirman con Sierras Cabañas.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="sc-logo">Sierras Cabañas <small>Mayu Sumaj · Córdoba</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="sc-hero">
+  <div class="wrap sc-hero__in">
+    <div>
+      <p class="sc-hero__kicker" data-rise>Mayu Sumaj · Sierras de Córdoba</p>
+      <h1 data-split>Tu lugar para <i>desconectar</i></h1>
+      <p class="sc-hero__sub" data-rise>Cabañas y departamentos con vista a las sierras, a metros del río y a 10 minutos de Villa Carlos Paz.</p>
+    </div>
+    <figure class="sc-hero__foto" data-rise>
+      <span class="sc-hero__cinta" aria-hidden="true"></span>
+      <img src="./fotos/hamaca.webp" alt="Hamaca paraguaya en la galería, con las sierras verdes de fondo">
+      <figcaption><span>La galería</span><span>Mayu Sumaj</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="sc-lugar" aria-labelledby="sc-lugar-tit">
+  <div class="wrap sc-lugar__in">
+    <div>
+      <h2 id="sc-lugar-tit" data-reveal>Naturaleza, confort y tranquilidad</h2>
+      <p data-reveal>Cada rincón está pensado para que disfrutes la estadía: espacios para relajarte, compartir y conectar con la tranquilidad de las sierras.</p>
+      <ul class="sc-equipo" aria-label="Equipamiento">
+        <li data-reveal>Cocina completa</li>
+        <li data-reveal>TV Smart</li>
+        <li data-reveal>Aire frío y calor</li>
+        <li data-reveal>Wifi</li>
+        <li data-reveal>Ropa blanca</li>
+        <li data-reveal>Asador</li>
+        <li data-reveal>Cochera</li>
+        <li data-reveal>Pileta con vista a las sierras</li>
+        <li data-reveal>Quincho con asadores</li>
+      </ul>
+    </div>
+    <div class="sc-lugar__fotos">
+      <img src="./fotos/parque.webp" alt="Quincho con techo de paja, deck y parque" loading="lazy" data-reveal>
+      <img src="./fotos/pileta.webp" alt="Pileta con reposeras y las sierras de fondo" loading="lazy" data-reveal>
+      <img src="./fotos/pasionaria-cocina.webp" alt="Cocina equipada con mesa" loading="lazy" data-reveal>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--herbario" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Colección Raíces de las Sierras</h2><p class="catalogo__intro" data-reveal>Cada espacio lleva el nombre de una planta de nuestras sierras. Marcá el que te guste, poné las fechas y la consulta les llega por WhatsApp.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="sc-rio">
+  <img src="./fotos/rio.webp" alt="El río de Mayu Sumaj entre piedras y árboles" loading="lazy">
+  <div class="wrap"><p data-reveal>Sus paisajes, el río y ese encanto que invita a quedarse un poquito más.</p></div>
+</section>
+
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Sierras Cabañas, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué es la Colección Raíces de las Sierras?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Es como nombraron a sus espacios: cada uno lleva el nombre de una planta nativa, Pasionaria, Sauce, Molle y Algarrobo.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué incluyen?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Cocina completa, TV Smart, aire frío y calor, wifi, ropa blanca, asador y cochera. Hay pileta con vista a las sierras y quincho con asadores.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde están?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Av. Los Nogales 310, Mayu Sumaj, a metros del río y a 10 minutos de Villa Carlos Paz.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Tienen promos para parejas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, publican promos de escapada para dos personas. Preguntá por la del momento en la consulta.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para cuántas personas es cada espacio?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Tienen cabañas y departamentos. La capacidad de cada uno se confirma por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Sierras Cabañas</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/sierrascabanas/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@sierrascabanas</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://www.tiktok.com/@sierrascabanas" target="_blank" rel="noopener"><span class="redes__red">TikTok</span><span class="redes__handle">@sierrascabanas</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493515172571" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 351 517-2571</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Sierras Cabañas</strong> · Av. Los Nogales 310, Mayu Sumaj, Córdoba · A metros del río y a 10 minutos de Villa Carlos Paz</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Diciembre en las sierras</p>
+    <h2 id="navidad-tit">Una escapada para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Elegí uno de los espacios de la colección, marcá que es para regalar y te responden por WhatsApp con fechas y precio.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Sierras Cabañas lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.sierras-cabanas .navidad h2 { font-weight: 300; }
+</style>
+<script type="application/json" id="catalogo-data">{"slug":"sierras-cabanas","marca":"Sierras Cabañas","mayorista":false,"reserva":{"maxPersonas":6},"textos":{"sumar":"Quiero este espacio","sumado":"Listo","titulo":"Tu consulta","vacio":"Elegí un espacio de la colección y volvé acá a poner las fechas.","enviar":"Consultar por WhatsApp","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada al WhatsApp de Sierras Cabañas. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"pasionaria","nombre":"Pasionaria","cat":"Passiflora caerulea","detalle":"Delicada, única y llena de encanto.","sinCantidad":true,"arte":{"src":"pasionaria","pos":"50% 40%"}},{"id":"sauce","nombre":"Sauce","cat":"Salix humboldtiana","detalle":"Presente en los paisajes junto al río.","sinCantidad":true,"arte":{"src":"sauce","pos":"50% 70%"}},{"id":"molle","nombre":"Molle","cat":"Schinus molle","detalle":"Parte de la identidad de nuestras sierras.","sinCantidad":true,"arte":{"src":"molle","pos":"50% 50%"}},{"id":"algarrobo","nombre":"Algarrobo","cat":"Prosopis alba","detalle":"Nuestras raíces, la fortaleza y la historia de la tierra serrana.","sinCantidad":true,"arte":{"src":"algarrobo","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('sierras-cabanas');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+const HOJAS = {"pasionaria":"<svg class=\"sc-hoja\" viewBox=\"0 0 40 40\" aria-hidden=\"true\"><path d=\"M20 36 V20\"/><path d=\"M20 20 C 10 18, 6 10, 10 4 C 14 8, 18 12, 20 20 Z\"/><path d=\"M20 20 C 30 18, 34 10, 30 4 C 26 8, 22 12, 20 20 Z\"/><path d=\"M20 20 C 18 12, 19 6, 20 2 C 21 6, 22 12, 20 20 Z\"/></svg>","sauce":"<svg class=\"sc-hoja\" viewBox=\"0 0 40 40\" aria-hidden=\"true\"><path d=\"M20 2 C 20 14, 18 26, 14 38\"/><path d=\"M20 8 C 26 12, 30 20, 31 28\"/><path d=\"M19 14 C 12 18, 9 26, 9 33\"/><path d=\"M20 10 C 24 18, 25 26, 24 34\"/></svg>","molle":"<svg class=\"sc-hoja\" viewBox=\"0 0 40 40\" aria-hidden=\"true\"><path d=\"M20 38 V4\"/><path d=\"M20 8 C 26 5, 30 7, 32 10 C 28 10, 24 10, 20 8 Z\"/><path d=\"M20 8 C 14 5, 10 7, 8 10 C 12 10, 16 10, 20 8 Z\"/><path d=\"M20 14 C 26 11, 30 13, 32 16 C 28 16, 24 16, 20 14 Z\"/><path d=\"M20 14 C 14 11, 10 13, 8 16 C 12 16, 16 16, 20 14 Z\"/><path d=\"M20 20 C 26 17, 30 19, 32 22 C 28 22, 24 22, 20 20 Z\"/><path d=\"M20 20 C 14 17, 10 19, 8 22 C 12 22, 16 22, 20 20 Z\"/><path d=\"M20 26 C 26 23, 30 25, 32 28 C 28 28, 24 28, 20 26 Z\"/><path d=\"M20 26 C 14 23, 10 25, 8 28 C 12 28, 16 28, 20 26 Z\"/><path d=\"M20 32 C 26 29, 30 31, 32 34 C 28 34, 24 34, 20 32 Z\"/><path d=\"M20 32 C 14 29, 10 31, 8 34 C 12 34, 16 34, 20 32 Z\"/></svg>","algarrobo":"<svg class=\"sc-hoja\" viewBox=\"0 0 40 40\" aria-hidden=\"true\"><path d=\"M20 38 V4\"/><path d=\"M20 6 L31 4\"/><path d=\"M20 6 L9 4\"/><path d=\"M20 11 L31 9\"/><path d=\"M20 11 L9 9\"/><path d=\"M20 16 L31 14\"/><path d=\"M20 16 L9 14\"/><path d=\"M20 21 L31 19\"/><path d=\"M20 21 L9 19\"/><path d=\"M20 26 L31 24\"/><path d=\"M20 26 L9 24\"/><path d=\"M20 31 L31 29\"/><path d=\"M20 31 L9 29\"/></svg>"};
+const ponerHojas = () => document.querySelectorAll('#grilla .prod').forEach((p, i) => {
+  const arte = p.querySelector('.prod__arte');
+  const id = ["pasionaria","sauce","molle","algarrobo"][i];
+  if (arte && id && !arte.querySelector('.sc-hoja')) arte.insertAdjacentHTML('beforeend', HOJAS[id]);
+});
+ponerHojas();
+if (typeof MutationObserver !== 'undefined') new MutationObserver(ponerHojas).observe(document.getElementById('grilla'), { childList: true });
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // Las hojas se dibujan con un trazo cuando la lámina aparece.
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    io.unobserve(e.target);
+    const trazos = e.target.querySelectorAll('.sc-hoja path');
+    trazos.forEach((t) => { const l = t.getTotalLength(); t.style.strokeDasharray = l; t.style.strokeDashoffset = l; });
+    animate(trazos, { strokeDashoffset: 0, duration: 1400, delay: stagger(60), ease: 'outQuart' });
+  }), { threshold: .4 });
+  setTimeout(() => document.querySelectorAll('#grilla .prod').forEach((p) => io.observe(p)), 50);
+  animate('.sc-hero__cinta', { scaleX: [0, 1], duration: 900, delay: 700, ease: 'outExpo' });
+}
+</script>
+</body>
+</html>
