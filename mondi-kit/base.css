@@ -226,3 +226,54 @@ a { color: inherit; }
 .fechas .campo input { min-width: 0; }
 .fechas__noches { margin: -.25rem 0 0; font-size: .85rem; font-weight: 600; color: var(--accent-text, var(--accent)); }
 .linea__quitar { width: auto !important; padding: 0 .7rem; font-size: .8rem; border-radius: 999px; }
+
+/* ===== Celular primero =====
+   Lo que sigue pisa medidas de arriba para que todo se toque cómodo con el pulgar
+   y nada haga zoom solo en iPhone. */
+.op { min-height: 2.75rem; min-width: 2.75rem; }
+.chip { min-height: 2.75rem; }
+.stepper__b { width: 2.75rem; }
+.linea__cant button { width: 2.75rem; height: 2.75rem; }
+.radio { min-height: 2.75rem; }
+.prod__cat { font-size: .75rem; }
+.pers { font-size: .8125rem; }
+.pers input { min-height: 2.75rem; font-size: 1rem; }
+
+/* Botón de pedido abajo, al alcance del pulgar (solo en celular y con algo cargado) */
+.flota {
+  position: fixed; left: 50%; bottom: calc(1rem + env(safe-area-inset-bottom, 0px)); z-index: 40;
+  translate: -50% 0; display: none; align-items: center; gap: .65rem;
+  min-height: 3.25rem; padding: 0 1.15rem 0 1.4rem; border: 0; border-radius: var(--radius-btn, 999px);
+  background: var(--accent); color: var(--accent-fg); font-weight: 700; font-size: 1rem; white-space: nowrap;
+  box-shadow: 0 12px 32px rgb(0 0 0 / .28);
+}
+.flota__n { min-width: 1.6rem; height: 1.6rem; padding: 0 .4rem; border-radius: 999px; display: inline-grid; place-items: center; font-size: .8125rem; background: var(--accent-fg); color: var(--accent); }
+html.sin-scroll .flota { display: none !important; }
+
+@media (max-width: 47.99rem) {
+  input, select, textarea { font-size: max(1rem, 16px) !important; }
+  .flota.is-on { display: inline-flex; }
+  body.con-flota { padding-bottom: 5.5rem; }
+  .barra .btn-pedido, .barra .marca { white-space: nowrap; }
+  .barra .btn-pedido { padding-inline: .9rem; }
+
+  /* Filtros en una sola fila que se desliza, así el catálogo empieza antes */
+  .catalogo__head { display: grid; gap: 1rem; }
+  .filtros { flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; margin-inline: -1.25rem; padding: .1rem 1.25rem; scroll-padding-inline: 1.25rem; }
+  .filtros::-webkit-scrollbar { display: none; }
+  .filtros .chip { flex: none; }
+
+  /* Catálogos de tienda: dos productos por fila, como en Instagram */
+  .catalogo.catalogo--celu2 .grilla { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+  .catalogo--celu2 .prod__arte { aspect-ratio: 4 / 5; }
+  .catalogo--celu2 .prod__info { padding: .7rem .75rem .85rem; gap: .45rem; }
+  .catalogo--celu2 .grilla .prod__nombre { font-size: 1rem; line-height: 1.2; }
+  .catalogo--celu2 .prod__det { font-size: .8125rem; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .catalogo--celu2 .ops legend { margin-bottom: .2rem; }
+  .catalogo--celu2 .ops__row { gap: .3rem; }
+  .catalogo--celu2 .op { min-width: 2.5rem; padding: 0 .5rem; font-size: .8125rem; }
+  .catalogo--celu2 .prod__accion { flex-direction: column; align-items: stretch; gap: .45rem; }
+  .catalogo--celu2 .stepper { justify-content: space-between; }
+  .catalogo--celu2 .sumar { min-width: 0; width: 100%; height: auto; min-height: 2.75rem; padding: .35rem .6rem; font-size: .875rem; line-height: 1.15; white-space: normal; }
+  .catalogo--celu2 .foto__badge { left: .5rem; top: .5rem; font-size: .6875rem; }
+}

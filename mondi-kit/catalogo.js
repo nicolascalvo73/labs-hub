@@ -47,6 +47,15 @@ export function iniciar({ arte }) {
 
   const grilla = document.getElementById('grilla');
   const filtros = document.getElementById('filtros');
+  // Botón flotante abajo para celular: aparece cuando hay algo cargado.
+  const btnBarra = document.querySelector('.btn-pedido');
+  const rotulo = (btnBarra?.firstChild?.textContent || 'Tu pedido').trim();
+  const flota = document.createElement('button');
+  flota.type = 'button';
+  flota.className = 'flota';
+  flota.setAttribute('data-open-cart', '');
+  flota.innerHTML = `<span>Ver ${esc(rotulo.charAt(0).toLowerCase() + rotulo.slice(1))}</span><span class="flota__n" data-cart-count hidden>0</span>`;
+  document.body.appendChild(flota);
   const contadores = document.querySelectorAll('[data-cart-count]');
   const botonesCarrito = document.querySelectorAll('[data-open-cart]');
 
@@ -183,7 +192,8 @@ export function iniciar({ arte }) {
     const svgArte = card.querySelector('.prod__arte > *');
     if (svgArte) animate(svgArte, { rotate: [0, -3, 2, 0], scale: [1, 1.04, 1], duration: 520, ease: 'outQuad' });
     // Un punto viaja desde el botón hasta el botón del pedido.
-    const destino = [...botonesCarrito].find((b) => b.offsetParent !== null);
+    const enCelu = flota.classList.contains('is-on') && getComputedStyle(flota).display !== 'none';
+    const destino = enCelu ? flota : [...botonesCarrito].find((b) => b.offsetParent !== null);
     if (!destino) return;
     const a = btn.getBoundingClientRect();
     const b = destino.getBoundingClientRect();
@@ -211,6 +221,12 @@ export function iniciar({ arte }) {
 
   function actualizarContador(bump) {
     const n = totalUnidades();
+    const antes = flota.classList.contains('is-on');
+    flota.classList.toggle('is-on', n > 0);
+    document.body.classList.toggle('con-flota', n > 0);
+    if (n > 0 && !antes && !quiet && matchMedia('(max-width: 47.99rem)').matches) {
+      anim(flota, { y: [40, 0], opacity: [0, 1], duration: 480, ease: 'outExpo' });
+    }
     contadores.forEach((c) => {
       c.textContent = String(n);
       c.hidden = n === 0;
