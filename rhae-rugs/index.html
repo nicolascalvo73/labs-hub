@@ -47,7 +47,7 @@
 .catalogo--encargo .prod::before { content: counter(enc, upper-roman); font-family: var(--font-display); color: var(--accent); font-size: 1.8rem; }
 .catalogo--encargo .prod__arte { aspect-ratio: 1; }
 .catalogo--encargo .prod__info { padding: 0; display: grid; gap: .6rem 1.5rem; }
-@media (min-width: 62rem) { .catalogo--encargo .prod__info { grid-template-columns: 1fr 1fr; align-items: start; } .catalogo--encargo .prod__accion { grid-column: 1 / -1; max-width: 26rem; } }
+@media (min-width: 62rem) { .catalogo--encargo .prod__info { grid-template-columns: 1fr 1fr; align-items: start; } .catalogo--encargo .prod__info > :not(.pers):not(.ops):not(.prod__accion) { grid-column: 1; } .catalogo--encargo .prod__info > .pers, .catalogo--encargo .prod__info > .ops { grid-column: 2; grid-row: 1 / span 3; align-self: center; } .catalogo--encargo .prod__accion { grid-column: 1 / -1; max-width: 26rem; } }
 .catalogo--encargo .prod__nombre { font-size: 1.6rem; }
 .catalogo--encargo .prod__cat { color: var(--accent-text); }
 .catalogo--encargo .pers input { background: transparent; }

@@ -45,7 +45,7 @@
 .catalogo--ficha .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 30rem; }
 .catalogo--ficha .grilla { grid-template-columns: 1fr; }
 .catalogo--ficha .prod { border: 2px solid var(--fg); border-radius: 10px; }
-@media (min-width: 50rem) { .catalogo--ficha .prod { display: grid; grid-template-columns: 1.15fr 1fr; } .catalogo--ficha .prod__arte { aspect-ratio: auto; min-height: 24rem; } }
+@media (min-width: 50rem) { .catalogo--ficha .prod { display: grid; grid-template-columns: 1.15fr 1fr; } .catalogo--ficha .prod__arte { aspect-ratio: auto; min-height: 26rem; position: relative; } .catalogo--ficha .prod__arte > * { position: absolute; inset: 0; } }
 .catalogo--ficha .prod__info { padding: clamp(1.25rem, 3vw, 2.25rem); gap: .8rem; }
 .catalogo--ficha .prod__nombre { text-transform: uppercase; font-size: clamp(2rem, 1.4rem + 2vw, 3rem); line-height: .95; }
 .catalogo--ficha .prod__det { font-size: 1rem; }
