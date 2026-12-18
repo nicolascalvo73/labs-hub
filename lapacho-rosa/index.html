@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lapacho Rosa · Yerba mate de productor</title>
+<meta name="description" content="Yerba mate Lapacho Rosa, de productor, de Apóstoles, Misiones: tradicional, despalada y para tereré. Pedido por menor o por mayor por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f6c9d8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%23f6dbe4%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2212%22%20r%3D%227%22%20fill%3D%22%23c8548a%22%2F%3E%3Crect%20x%3D%2215%22%20y%3D%2217%22%20width%3D%222%22%20height%3D%229%22%20fill%3D%22%234d6b3c%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&family=Karla:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.lapacho-rosa {
+  --bg: oklch(0.975 0.012 20); --fg: oklch(0.3 0.04 145); --muted: oklch(0.48 0.04 145);
+  --surface: #fff; --surface-2: oklch(0.95 0.02 15);
+  --line: oklch(0.9 0.02 15); --line-strong: oklch(0.72 0.05 145);
+  --accent: oklch(0.6 0.15 350); --accent-fg: #fff; --accent-text: oklch(0.52 0.15 350);
+  --rosa: oklch(0.88 0.06 350); --amarillo: oklch(0.93 0.09 100); --celeste: oklch(0.88 0.06 240);
+  --radius: 20px; --radius-op: 999px; --radius-btn: 999px;
+  --font-display: 'Fraunces', Georgia, serif; --font-body: 'Karla', system-ui, sans-serif; --font-card: 'Fraunces', Georgia, serif;
+  --card-weight: 600; --display-weight: 600; --arte-bg: transparent; --ok: oklch(0.55 0.1 145); --ok-fg: #fff;
+  --aviso-bg: oklch(0.3 0.04 145); --aviso-fg: oklch(0.96 0.02 20); --marca-track: 0;
+}
+.lapacho-rosa h1, .lapacho-rosa h2, .l-logo, .lapacho-rosa .prod__nombre { font-variation-settings: 'SOFT' 100, 'opsz' 96; }
+.l-logo { font-family: var(--font-display); font-size: 1.5rem; font-weight: 500; }
+.l-logo b { color: var(--accent); font-weight: 700; }
+.l-hero { position: relative; overflow: hidden; padding-block: clamp(2.5rem, 7vw, 5rem); }
+.l-lluvia { position: absolute; inset: 0; pointer-events: none; }
+.l-petalo { position: absolute; top: -20px; border-radius: 60% 0 60% 0; background: oklch(0.78 0.11 350); opacity: .75; }
+.l-hero__in { position: relative; display: grid; gap: 2rem; align-items: center; }
+@media (min-width: 56rem) { .l-hero__in { grid-template-columns: 1.1fr .9fr; } }
+.l-hero h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(2.8rem, 1.4rem + 5.5vw, 6rem); line-height: .95; margin: 0; letter-spacing: -.02em; }
+.l-hero h1 span { color: var(--accent); }
+.l-hero p { color: var(--muted); max-width: 30rem; font-size: 1.1rem; margin: 1.3rem 0 1.6rem; }
+.l-dato { display: inline-flex; align-items: baseline; gap: .6rem; border-top: 2px solid var(--fg); padding-top: .7rem; }
+.l-dato b { font-family: var(--font-display); font-size: 3.2rem; line-height: 1; color: var(--accent-text); }
+.l-dato span { font-size: .95rem; max-width: 12rem; line-height: 1.25; }
+.l-foto { position: relative; justify-self: center; width: min(100%, 24rem); }
+.l-foto img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 200px 200px 24px 24px; }
+.catalogo--gondola .catalogo__head h2 { font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
+.catalogo--gondola .catalogo__intro { color: var(--muted); max-width: 30rem; margin: .5rem 0 0; }
+.catalogo--gondola .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr)); gap: 1rem; align-items: end; }
+.catalogo--gondola .prod { border: 0; text-align: center; }
+.catalogo--gondola .prod[data-id="tradicional"] { background: var(--rosa); }
+.catalogo--gondola .prod[data-id="despalada"] { background: var(--amarillo); }
+.catalogo--gondola .prod[data-id="terere"] { background: var(--celeste); }
+.catalogo--gondola .prod[data-id="mate"] { background: oklch(0.93 0.03 60); }
+.catalogo--gondola .prod__arte { aspect-ratio: 3 / 3.6; padding: 1rem 1rem 0; }
+.catalogo--gondola .prod__arte img { border-radius: 14px 14px 4px 4px; }
+.catalogo--gondola .prod__info { align-items: center; }
+.catalogo--gondola .prod__cat { color: var(--fg); opacity: .7; }
+.catalogo--gondola .prod__nombre { font-size: 1.5rem; }
+.catalogo--gondola .prod__det { color: var(--fg); opacity: .8; }
+.catalogo--gondola .prod__accion { width: 100%; }
+.catalogo--gondola .stepper { background: #fff; border-color: transparent; }
+.catalogo--gondola .sumar { background: var(--fg); color: #fff; }
+.catalogo--gondola .chip.is-on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.l-campo { padding-block: clamp(2.5rem, 6vw, 4rem); background: oklch(0.3 0.04 145); color: oklch(0.96 0.02 20); }
+.l-campo__in { display: grid; gap: 2rem; align-items: center; }
+@media (min-width: 52rem) { .l-campo__in { grid-template-columns: 1fr 1fr; } }
+.l-campo h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(2rem, 1.3rem + 2.5vw, 3.2rem); line-height: 1; margin: 0 0 1rem; font-variation-settings: 'SOFT' 100, 'opsz' 96; }
+.l-campo p { margin: 0; opacity: .85; max-width: 30rem; }
+.l-campo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 20px; }
+.lapacho-rosa .pasos li { border-top-color: var(--accent); }
+
+</style>
+</head>
+<body class="lapacho-rosa sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Lapacho Rosa. Fotos, variedades y textos de su Instagram. Precios, stock y condiciones por mayor se confirman con la marca.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="l-logo">Lapacho <b>Rosa</b></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="l-hero">
+  <div class="l-lluvia" aria-hidden="true"><i class="l-petalo" style="left:6%;width:14px;height:14px;--d:0"></i><i class="l-petalo" style="left:18%;width:10px;height:10px;--d:3"></i><i class="l-petalo" style="left:31%;width:16px;height:16px;--d:6"></i><i class="l-petalo" style="left:47%;width:11px;height:11px;--d:1"></i><i class="l-petalo" style="left:58%;width:15px;height:15px;--d:4"></i><i class="l-petalo" style="left:72%;width:10px;height:10px;--d:7"></i><i class="l-petalo" style="left:85%;width:14px;height:14px;--d:2"></i><i class="l-petalo" style="left:94%;width:11px;height:11px;--d:5"></i></div>
+  <div class="wrap l-hero__in">
+    <div>
+      <h1 data-rise>Producimos nuestra propia <span>yerba mate</span></h1>
+      <p data-rise>Elaboración de alta calidad en Apóstoles, Misiones. Elegí tu variedad y armá el pedido, por menor o por mayor.</p>
+      <div class="l-dato" data-rise><b>+24</b><span>meses de elaboración de alta calidad</span></div>
+    </div>
+    <div class="l-foto"><img src="./fotos/manos.webp" alt="Paquete de yerba Lapacho Rosa sostenido con las dos manos"></div>
+  </div>
+</section>
+
+<section class="catalogo catalogo--gondola" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Elegí tu yerba</h2><p class="catalogo__intro" data-reveal>Paquetes de 500 g. Si es para tu almacén o dietética, pasá a &quot;Por mayor&quot; en el pedido.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="l-campo" aria-labelledby="l-campo-tit">
+  <div class="wrap l-campo__in">
+    <div data-reveal>
+      <h2 id="l-campo-tit">Del yerbal al mate</h2>
+      <p>Lapacho Rosa produce su propia yerba en Apóstoles, con más de 24 meses de elaboración. También vende por mayor: si tenés un almacén, una dietética o un bar, el pedido sale igual desde acá.</p>
+    </div>
+    <img src="./fotos/mate.webp" alt="Mate con bombilla junto a un paquete de Lapacho Rosa" loading="lazy" data-reveal>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Pedir es simple</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la yerba</h3><p>Tradicional, despalada o para tereré, y cuántos paquetes.</p></li>
+      <li data-reveal><h3>Por menor o por mayor</h3><p>En el pedido elegís si es para tu casa o para revender.</p></li>
+      <li data-reveal><h3>Lo cerrás por WhatsApp</h3><p>Lapacho Rosa te confirma precio, envío y pago.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Lapacho Rosa, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís los productos en el catálogo, los sumás a tu pedido y lo mandás por WhatsApp. Lapacho Rosa te responde por ahí para confirmar stock, precio y forma de pago.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Venden por mayor?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí. En el pedido elegís &quot;Por mayor&quot; y te pasan las condiciones.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué variedades hay?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Tradicional (con palo), despalada y para tereré, en paquetes de 500 g.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde la consigo?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Tienen puntos de venta, que muestran en su Instagram. También podés pedirla desde acá.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>El envío se confirma por WhatsApp según tu localidad.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Lapacho Rosa</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/lapachorosa.ym/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@lapachorosa.ym</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493758457281" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 3758 45-7281</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Lapacho Rosa</strong> · Yerba mate de productor · Apóstoles, Misiones · Ventas por menor y por mayor</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    <div class="navidad__deco" aria-hidden="true"><div class="n-flores"><i data-nav-deco data-nav-rot="-40"></i><i data-nav-deco data-nav-rot="40"></i><i data-nav-deco data-nav-rot="-40"></i><i data-nav-deco data-nav-rot="40"></i><i data-nav-deco data-nav-rot="-40"></i><i data-nav-deco data-nav-rot="40"></i><i data-nav-deco data-nav-rot="-40"></i></div></div>
+    <p class="navidad__kicker">Para la mesa de las fiestas</p>
+    <h2 id="navidad-tit">Una yerba para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Tradicional, despalada o para tereré, de productor. Armá el pedido, marcá que es para regalo y lo cerrás por WhatsApp.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Lapacho Rosa lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.lapacho-rosa .n-flores { display: flex; gap: .6rem; justify-content: center; }
+.lapacho-rosa .n-flores i { width: 16px; height: 16px; border-radius: 60% 0 60% 0; background: oklch(0.75 0.12 350); }
+</style>
+<script type="application/json" id="catalogo-data">{"slug":"lapacho-rosa","marca":"Lapacho Rosa","mayorista":true,"entrega":{"envio":true,"retiro":[]},"categorias":[{"id":"yerba","nombre":"Yerba"},{"id":"mates","nombre":"Mates"}],"productos":[{"id":"tradicional","nombre":"Tradicional","cat":"yerba","detalle":"Elaborada con palo. Paquete de 500 g.","arte":{"src":"planta","pos":"50% 40%"}},{"id":"despalada","nombre":"Despalada","cat":"yerba","detalle":"Sin palo. Paquete de 500 g.","arte":{"src":"despalada","pos":"50% 50%","contain":true}},{"id":"terere","nombre":"Para tereré","cat":"yerba","detalle":"Molienda gruesa. Paquete de 500 g.","arte":{"src":"terere","pos":"50% 40%"}},{"id":"mate","nombre":"Mate Lapacho Rosa","cat":"mates","detalle":"Mate con el logo de la marca.","arte":{"src":"mate","pos":"30% 60%","zoom":1.25}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('lapacho-rosa');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // Pétalos que caen lento y de costado, sin rebote.
+  document.querySelectorAll('.l-petalo').forEach((p, i) => {
+    const d = Number(getComputedStyle(p).getPropertyValue('--d')) || i;
+    animate(p, { y: ['0px', '640px'], x: ['0px', (i % 2 ? 60 : -60) + 'px'], rotate: [0, i % 2 ? 260 : -260], opacity: [0, .8, 0], duration: 9000 + i * 700, delay: d * 900, loop: true, ease: 'linear' });
+  });
+  animate('.l-foto img', { clipPath: ['inset(100% 0 0 0 round 200px 200px 24px 24px)', 'inset(0% 0 0 0 round 200px 200px 24px 24px)'], duration: 1300, delay: 200, ease: 'outExpo' });
+}
+</script>
+</body>
+</html>

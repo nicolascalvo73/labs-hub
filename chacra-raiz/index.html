@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chacra Raíz · Eco glamping en Traslasierra</title>
+<meta name="description" content="Carpas de glamping en San Javier, Traslasierra: tarifas de verano a la vista y consulta de disponibilidad por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4b5aad">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2216%22%20fill%3D%22%234b5aad%22%2F%3E%3Cpath%20d%3D%22M7%2022%20L16%209%20L25%2022%20Z%20M16%209%20V22%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Figtree:wght@400;500;600;800&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.chacra-raiz {
+  --bg: oklch(0.975 0.012 85); --fg: oklch(0.25 0.03 270); --muted: oklch(0.47 0.03 270);
+  --surface: oklch(0.995 0.005 85); --surface-2: oklch(0.94 0.02 80);
+  --line: oklch(0.88 0.02 80); --line-strong: oklch(0.74 0.03 270);
+  --accent: #4b5aad; --accent-fg: #fff; --accent-text: #3d4a99;
+  --sol: oklch(0.76 0.14 65);
+  --radius: 14px; --radius-op: 999px; --radius-btn: 999px;
+  --font-display: 'Figtree', system-ui, sans-serif; --font-body: 'Figtree', system-ui, sans-serif; --font-card: 'Figtree', system-ui, sans-serif;
+  --card-weight: 800; --display-weight: 800; --arte-bg: oklch(0.94 0.02 80); --ok: oklch(0.55 0.12 150); --ok-fg: #fff;
+  --aviso-bg: #4b5aad; --aviso-fg: #fff; --marca-track: 0;
+}
+.c-logo { width: 44px; height: 44px; border-radius: 50%; }
+.chacra-raiz .marca { display: flex; align-items: center; gap: .65rem; font-weight: 800; font-size: 1.1rem; }
+.c-marca small { display: block; font-family: 'Kalam', cursive; font-weight: 400; font-size: .85rem; color: var(--muted); line-height: 1; }
+.c-hero { padding-block: clamp(2rem, 6vw, 4.5rem) 0; }
+.c-hero__in { display: grid; gap: 2rem; }
+@media (min-width: 58rem) { .c-hero__in { grid-template-columns: .9fr 1.1fr; align-items: end; } }
+.c-kicker { font-weight: 600; letter-spacing: .22em; text-transform: uppercase; font-size: .78rem; color: var(--accent-text); margin: 0 0 .8rem; }
+.c-hero h1 { margin: 0; font-weight: 800; font-size: clamp(2.6rem, 1.3rem + 5vw, 5rem); line-height: .95; letter-spacing: -.02em; }
+.c-hero h1 em { font-family: 'Kalam', cursive; font-style: normal; font-weight: 700; color: var(--accent); display: block; font-size: 1.12em; line-height: 1; margin-top: .1em; }
+.c-hero__txt p { color: var(--muted); max-width: 30rem; font-size: 1.05rem; margin: 1.2rem 0 1.5rem; }
+.c-datos { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 0; list-style: none; }
+.c-datos li { border: 1.5px solid var(--line-strong); border-radius: 999px; padding: .35rem .85rem; font-size: .85rem; font-weight: 600; }
+.c-collage { display: grid; grid-template-columns: 1fr 1.2fr 1fr; gap: .6rem; align-items: end; }
+.c-collage figure { margin: 0; overflow: hidden; border-radius: 12px; }
+.c-collage img { width: 100%; height: 100%; object-fit: cover; }
+.c-collage figure:nth-child(1) { aspect-ratio: 3 / 5; }
+.c-collage figure:nth-child(2) { aspect-ratio: 4 / 5; }
+.c-collage figure:nth-child(3) { aspect-ratio: 3 / 5.4; }
+.c-tarifas { padding-block: clamp(3rem, 7vw, 5rem) 0; }
+.c-tarifas__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1rem; margin-bottom: 1.5rem; }
+.c-tarifas h2 { margin: 0; font-weight: 800; font-size: clamp(1.8rem, 1.2rem + 2vw, 2.6rem); line-height: 1; }
+.c-tarifas__head p { margin: 0; color: var(--muted); max-width: 26rem; font-size: .92rem; }
+.c-paquetes { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+.c-paq { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem 1.25rem 1.1rem; display: flex; flex-direction: column; gap: .2rem; }
+.c-paq h3 { margin: 0; font-size: 1.15rem; font-weight: 800; }
+.c-paq__cuando { margin: 0 0 .6rem; font-size: .85rem; color: var(--muted); }
+.c-paq__noches { font-family: 'Kalam', cursive; color: var(--accent); font-size: 1.1rem; }
+.c-tabla { width: 100%; border-collapse: collapse; font-size: .9rem; font-variant-numeric: tabular-nums; }
+.c-tabla th { text-align: left; font-weight: 600; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding: .3rem 0; }
+.c-tabla th:not(:first-child), .c-tabla td:not(:first-child) { text-align: right; }
+.c-tabla td { border-top: 1px dashed var(--line); padding: .5rem 0; }
+.c-precio { font-weight: 700; }
+.c-nd { color: var(--muted); font-size: .8rem; }
+.catalogo--carpas .catalogo__head h2 { font-weight: 800; }
+.catalogo--carpas .grilla { grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1.4rem; }
+.catalogo--carpas .prod { border: 0; border-radius: 18px; box-shadow: 0 1px 0 var(--line), 0 14px 40px oklch(0.4 0.05 270 / .1); }
+.catalogo--carpas .prod__arte { aspect-ratio: 16 / 10.5; }
+.catalogo--carpas .prod__nombre { font-size: 1.6rem; letter-spacing: -.01em; }
+.catalogo--carpas .prod__cat { color: var(--accent-text); font-weight: 600; }
+.catalogo--carpas .op { font-weight: 600; }
+.catalogo--carpas .op.is-on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.c-chacra { padding-block: clamp(2rem, 5vw, 3rem); }
+.c-chacra ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+.c-chacra figure { margin: 0; }
+.c-chacra img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; }
+.c-chacra figcaption { font-family: 'Kalam', cursive; font-size: 1.3rem; margin-top: .4rem; }
+.chacra-raiz .pasos li { border-top-color: var(--accent); }
+
+</style>
+</head>
+<body class="chacra-raiz sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Chacra Raíz. Las fotos, las carpas y las tarifas son de su Instagram. Los precios son los del posteo de verano y se confirman con Santiago.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><img class="c-logo" src="./fotos/logo.png" alt="" width="44" height="44"><span class="c-marca">Chacra Raíz <small>Eco glamping Traslasierra</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu consulta <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="c-hero">
+  <div class="wrap c-hero__in">
+    <div class="c-hero__txt">
+      <p class="c-kicker" data-rise>San Javier · Traslasierra</p>
+      <h1 data-rise>Dormir bajo lona, <em>en el monte</em></h1>
+      <p data-rise>Dos carpas de glamping con deck, pileta, fogón y desayuno. Fijate el precio de tu paquete acá abajo y mandá la consulta con tus fechas.</p>
+      <ul class="c-datos" data-rise><li>Carpa Norte · hasta 4</li><li>Carpa Sur · hasta 6</li><li>Desayuno</li></ul>
+    </div>
+    <div class="c-collage" aria-hidden="true">
+      <figure><img src="./fotos/noche.webp" alt=""></figure>
+      <figure><img src="./fotos/carpa.webp" alt="" style="object-position: 30% 50%"></figure>
+      <figure><img src="./fotos/fogon.webp" alt=""></figure>
+    </div>
+  </div>
+</section>
+<section class="c-tarifas" id="tarifas" aria-labelledby="c-tarifas-tit">
+  <div class="wrap">
+    <div class="c-tarifas__head">
+      <h2 id="c-tarifas-tit" data-reveal>Paquetes de verano</h2>
+      <p data-reveal>Precio total por estadía, según cuántos son y qué carpa eligen. Son los de su posteo de temporada.</p>
+    </div>
+    <div class="c-paquetes">
+      <article class="c-paq" data-reveal>
+        <h3>Escapada de fin de semana</h3>
+        <p class="c-paq__cuando">Viernes y sábado, salida el domingo · <span class="c-paq__noches">2 noches</span></p>
+        <table class="c-tabla">
+          <thead><tr><th scope="col">Personas</th><th scope="col">Norte</th><th scope="col">Sur</th></tr></thead>
+          <tbody><tr><td>2</td><td><span class="c-precio" data-precio="180000">$180.000</span></td><td><span class="c-precio" data-precio="210000">$210.000</span></td></tr><tr><td>4</td><td><span class="c-precio" data-precio="260000">$260.000</span></td><td><span class="c-precio" data-precio="290000">$290.000</span></td></tr><tr><td>6</td><td><span class="c-nd">no entra</span></td><td><span class="c-precio" data-precio="370000">$370.000</span></td></tr></tbody>
+        </table>
+      </article>
+      <article class="c-paq" data-reveal>
+        <h3>Un día más</h3>
+        <p class="c-paq__cuando">Jueves, viernes y sábado, salida el domingo · <span class="c-paq__noches">3 noches</span></p>
+        <table class="c-tabla">
+          <thead><tr><th scope="col">Personas</th><th scope="col">Norte</th><th scope="col">Sur</th></tr></thead>
+          <tbody><tr><td>2</td><td><span class="c-precio" data-precio="250000">$250.000</span></td><td><span class="c-precio" data-precio="290000">$290.000</span></td></tr><tr><td>4</td><td><span class="c-precio" data-precio="370000">$370.000</span></td><td><span class="c-precio" data-precio="410000">$410.000</span></td></tr><tr><td>6</td><td><span class="c-nd">no entra</span></td><td><span class="c-precio" data-precio="530000">$530.000</span></td></tr></tbody>
+        </table>
+      </article>
+      <article class="c-paq" data-reveal>
+        <h3>Verano entre semana</h3>
+        <p class="c-paq__cuando">Domingo, lunes y martes, salida el miércoles · <span class="c-paq__noches">3 noches</span></p>
+        <table class="c-tabla">
+          <thead><tr><th scope="col">Personas</th><th scope="col">Norte</th><th scope="col">Sur</th></tr></thead>
+          <tbody><tr><td>2</td><td><span class="c-precio" data-precio="230000">$230.000</span></td><td><span class="c-precio" data-precio="280000">$280.000</span></td></tr><tr><td>4</td><td><span class="c-precio" data-precio="350000">$350.000</span></td><td><span class="c-precio" data-precio="400000">$400.000</span></td></tr><tr><td>6</td><td><span class="c-nd">no entra</span></td><td><span class="c-precio" data-precio="520000">$520.000</span></td></tr></tbody>
+        </table>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--carpas" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Elegí tu carpa</h2><p class="catalogo__intro" data-reveal>Dos carpas, cada una con su deck. Elegí el paquete, poné las fechas y le llega a Santiago la consulta armada.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="c-chacra" aria-label="La chacra">
+  <div class="wrap">
+    <ul>
+      <li data-reveal><figure><img src="./fotos/pileta.webp" alt="Pileta de la chacra al atardecer" loading="lazy"><figcaption>la pileta</figcaption></figure></li>
+      <li data-reveal><figure><img src="./fotos/desayuno.webp" alt="Bandeja de desayuno con frutas, pan y café" loading="lazy"><figcaption>el desayuno</figcaption></figure></li>
+      <li data-reveal><figure><img src="./fotos/carpa2.webp" alt="Reposeras en el deck de la carpa" loading="lazy"><figcaption>el deck</figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se reserva</h2>
+    <ol>
+      <li data-reveal><h3>Elegís carpa y paquete</h3><p>Norte para hasta 4 personas, Sur para hasta 6.</p></li>
+      <li data-reveal><h3>Ponés fechas y personas</h3><p>La web cuenta las noches y arma el mensaje.</p></li>
+      <li data-reveal><h3>Santiago te responde</h3><p>Por WhatsApp te confirma lugar, precio y cómo señar.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Chacra Raíz, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo consulto?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís la carpa y el paquete, ponés fechas y cuántos son, y la consulta le llega armada a Santiago por WhatsApp.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuántas personas entran?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>La Carpa Norte es para hasta 4 personas y la Carpa Sur para hasta 6.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué tiene la chacra?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Pileta, fogón y desayuno, según lo que muestran en su Instagram.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los paquetes de verano están arriba, con el precio total por estadía. Se confirman al consultar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se reserva?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>La seña y la forma de pago se acuerdan por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Chacra Raíz</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/glampingtraslasierra/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@glampingtraslasierra</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://www.facebook.com/Glampingtraslasierra" target="_blank" rel="noopener"><span class="redes__red">Facebook</span><span class="redes__handle">Glampingtraslasierra</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://linktr.ee/chacra.raiz" target="_blank" rel="noopener"><span class="redes__red">Linktree</span><span class="redes__handle">chacra.raiz</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493544565425" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 3544 56-5425</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Chacra Raíz</strong> · San Javier, Traslasierra, Córdoba · Hace más de 13 años recibiendo viajeros</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    <div class="navidad__deco" aria-hidden="true"><svg viewBox="0 0 200 40" class="n-linea" aria-hidden="true"><path data-nav-trazo d="M0 32 L40 12 L70 26 L110 6 L150 28 L200 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg></div>
+    <p class="navidad__kicker">Navidad en la chacra</p>
+    <h2 id="navidad-tit">Regalá una escapada</h2>
+    <p class="navidad__texto" id="navidad-txt">Una noche en carpa, con fogón y desayuno, para regalar estas fiestas. Elegí la carpa, marcá que es de regalo y lo coordinás por WhatsApp.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Chacra Raíz lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.chacra-raiz .n-linea { width: 100%; height: 2.6rem; color: var(--accent); }
+.chacra-raiz .navidad h2 { font-family: 'Kalam', cursive; color: var(--accent); }
+</style>
+<script type="application/json" id="catalogo-data">{"slug":"chacra-raiz","marca":"Chacra Raíz","mayorista":false,"reserva":{"maxPersonas":6},"textos":{"sumar":"Elegir esta carpa","sumado":"Elegida","titulo":"Tu consulta","vacio":"Todavía no elegiste carpa. Elegí Norte o Sur y volvé acá a poner las fechas.","enviar":"Consultar por WhatsApp","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada al WhatsApp de Chacra Raíz. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"norte","nombre":"Carpa Norte","cat":"","detalle":"Para hasta 4 personas, con deck propio.","sinCantidad":true,"opciones":{"Paquete":["Escapada de fin de semana","Un día más","Verano entre semana","Otras fechas"]},"arte":{"src":"carpa","pos":"35% 50%"}},{"id":"sur","nombre":"Carpa Sur","cat":"","detalle":"Para hasta 6 personas, con deck propio.","sinCantidad":true,"opciones":{"Paquete":["Escapada de fin de semana","Un día más","Verano entre semana","Otras fechas"]},"arte":{"src":"carpa2","pos":"50% 60%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('chacra-raiz');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!quieto) {
+  animate('.c-collage figure', { clipPath: ['inset(100% 0 0 0 round 12px)', 'inset(0% 0 0 0 round 12px)'], duration: 1100, delay: stagger(140, { start: 200 }), ease: 'outExpo' });
+  animate('.c-collage img', { scale: [1.18, 1], duration: 1600, delay: stagger(140, { start: 200 }), ease: 'outQuart' });
+  // Los precios cuentan hasta su valor la primera vez que se ven.
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    io.unobserve(e.target);
+    e.target.querySelectorAll('[data-precio]').forEach((el, i) => {
+      const fin = Number(el.dataset.precio);
+      const o = { v: 0 };
+      animate(o, { v: fin, duration: 900, delay: i * 40, ease: 'outQuart', onUpdate: () => { el.textContent = '$' + (Math.round(o.v / 1000) * 1000).toLocaleString('es-AR'); }, onComplete: () => { el.textContent = '$' + fin.toLocaleString('es-AR'); } });
+    });
+  }), { threshold: .4 });
+  document.querySelectorAll('.c-paq').forEach((p) => io.observe(p));
+}
+</script>
+</body>
+</html>

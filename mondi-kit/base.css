@@ -221,3 +221,8 @@ a { color: inherit; }
 .redes__handle small { font-weight: 400; color: var(--muted); }
 .redes__flecha { grid-area: flecha; font-size: 1.2rem; color: var(--accent-text, var(--accent)); transition: transform .25s cubic-bezier(.25, 1, .5, 1); }
 .redes__lista a:hover .redes__flecha { transform: translate(2px, -2px); }
+/* Consulta de reserva (alojamientos) */
+.fechas { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+.fechas .campo input { min-width: 0; }
+.fechas__noches { margin: -.25rem 0 0; font-size: .85rem; font-weight: 600; color: var(--accent-text, var(--accent)); }
+.linea__quitar { width: auto !important; padding: 0 .7rem; font-size: .8rem; border-radius: 999px; }

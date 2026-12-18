@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rhae Rugs · Alfombras y tapices personalizados</title>
+<meta name="description" content="Rhae Rugs, Rosario: alfombras, felpudos y tapices hechos con lana a pedido. Encargá tu diseño por WhatsApp, con envíos a todo el país.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e0d0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%230e0d0b%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2222%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20fill%3D%22%23c9a24b%22%3ER%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Inter+Tight:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.rhae-rugs {
+  --bg: #0e0d0b; --fg: oklch(0.94 0.02 85); --muted: oklch(0.72 0.02 85);
+  --surface: #171512; --surface-2: #201d18;
+  --line: #2b2721; --line-strong: #4a4336;
+  --accent: #c9a24b; --accent-fg: #0e0d0b; --accent-text: #d9b45f;
+  --radius: 0px; --radius-op: 0px; --radius-btn: 0px;
+  --font-display: 'Cinzel', Georgia, serif; --font-body: 'Inter Tight', system-ui, sans-serif; --font-card: 'Cinzel', Georgia, serif;
+  --card-weight: 700; --display-weight: 700; --arte-bg: #201d18; --ok: oklch(0.7 0.1 150); --ok-fg: #0e0d0b;
+  --aviso-bg: #c9a24b; --aviso-fg: #0e0d0b; --marca-track: .08em;
+}
+.r-logo { font-family: var(--font-display); font-weight: 800; color: var(--accent); font-size: 1.4rem; }
+.r-logo small { font-family: var(--font-body); color: var(--fg); font-weight: 500; font-size: .8rem; letter-spacing: .3em; text-transform: uppercase; margin-left: .2rem; }
+.rhae-rugs .btn-pedido { border-color: var(--accent); color: var(--accent); letter-spacing: .06em; }
+.rhae-rugs .btn-pedido:hover { background: var(--accent); color: var(--bg); }
+.r-hero { position: relative; min-height: min(80vh, 42rem); display: grid; align-items: end; overflow: hidden; }
+.r-hero__foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(.9) contrast(1.05); }
+.r-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #0e0d0b 10%, rgb(14 13 11 / .55) 55%, rgb(14 13 11 / .15)); }
+.r-hero__in { position: relative; z-index: 1; padding-block: 3rem clamp(2.5rem, 6vw, 4.5rem); }
+.r-hero h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(3rem, 1.4rem + 6.5vw, 7rem); line-height: .92; margin: 0; max-width: 11ch; }
+.r-hero p { max-width: 28rem; color: var(--muted); font-size: 1.05rem; margin: 1.2rem 0 0; }
+.r-cuenta { display: flex; gap: 2.5rem; margin-top: 2rem; flex-wrap: wrap; }
+.r-cuenta div { border-left: 1px solid var(--accent); padding-left: 1rem; }
+.r-cuenta b { display: block; font-family: var(--font-display); color: var(--accent); font-size: 2.6rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.r-cuenta span { font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+.catalogo--encargo .catalogo__head h2 { color: var(--accent); font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
+.catalogo--encargo .catalogo__intro { color: var(--muted); max-width: 30rem; margin: .5rem 0 0; }
+.catalogo--encargo .chip { letter-spacing: .08em; text-transform: uppercase; font-size: .72rem; border-radius: 0; }
+.catalogo--encargo .chip.is-on { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.catalogo--encargo .grilla { grid-template-columns: 1fr; gap: 0; counter-reset: enc; border-top: 1px solid var(--line-strong); }
+.catalogo--encargo .prod { counter-increment: enc; background: transparent; border: 0; border-bottom: 1px solid var(--line-strong); padding-block: 1.4rem; display: grid; gap: 1.2rem; }
+@media (min-width: 46rem) { .catalogo--encargo .prod { grid-template-columns: 4rem 15rem 1fr; align-items: center; } }
+.catalogo--encargo .prod::before { content: counter(enc, upper-roman); font-family: var(--font-display); color: var(--accent); font-size: 1.8rem; }
+.catalogo--encargo .prod__arte { aspect-ratio: 1; }
+.catalogo--encargo .prod__info { padding: 0; display: grid; gap: .6rem 1.5rem; }
+@media (min-width: 62rem) { .catalogo--encargo .prod__info { grid-template-columns: 1fr 1fr; align-items: start; } .catalogo--encargo .prod__accion { grid-column: 1 / -1; max-width: 26rem; } }
+.catalogo--encargo .prod__nombre { font-size: 1.6rem; }
+.catalogo--encargo .prod__cat { color: var(--accent-text); }
+.catalogo--encargo .pers input { background: transparent; }
+.catalogo--encargo .sumar { letter-spacing: .08em; text-transform: uppercase; font-size: .8rem; }
+.rhae-rugs .pasos li { border-top: 1px solid var(--accent); }
+
+</style>
+</head>
+<body class="rhae-rugs sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Rhae Rugs. Fotos y datos de su Instagram. Medidas, tiempos y precios se confirman con Rhae al ver tu diseño.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="r-logo">RHAE <small>Rugs</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu encargo <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="r-hero">
+  <img class="r-hero__foto" src="./fotos/textura.webp" alt="">
+  <div class="wrap r-hero__in">
+    <h1 data-split>Arte con lana</h1>
+    <p data-rise>Alfombras, felpudos y tapices personalizados, hechos con lana en Rosario. Vos traés la idea.</p>
+    <div class="r-cuenta" data-rise>
+      <div><b data-cuenta="400">+400</b><span>rugs hechos</span></div>
+      <div><b>AR</b><span>Envíos a todo el país</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="catalogo catalogo--encargo" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Qué te hacemos</h2><p class="catalogo__intro" data-reveal>Todo se hace a pedido. Contá la idea en pocas palabras y mandá la imagen por WhatsApp cuando te respondan.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se encarga</h2>
+    <ol>
+      <li data-reveal><h3>Contás la idea</h3><p>Qué querés, para dónde y de qué tamaño, más o menos.</p></li>
+      <li data-reveal><h3>Rhae te responde</h3><p>Por WhatsApp te confirman diseño, medida, precio y tiempo.</p></li>
+      <li data-reveal><h3>Te llega a tu casa</h3><p>Hacen envíos a todo el país.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Rhae Rugs, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen cualquier diseño?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, hacen alfombras y tapices personalizados. Contás la idea y te confirman si se puede.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, a todo el país.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Tienen algo en stock?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>A veces sí: lo muestran en su Instagram. Preguntá en el encargo.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto tardan?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>El tiempo depende del diseño y se confirma por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se cuida?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Tienen indicaciones de cuidado en su Instagram, y te las pasan con el encargo.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Rhae Rugs</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/rhae.rugs/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@rhae.rugs</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493416387107" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 341 638-7107</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Rhae Rugs</strong> · Alfombras y tapices personalizados · Arte con lana · Rosario · Envíos a todo el país</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Navidad</p>
+    <h2 id="navidad-tit">Un regalo hecho con lana</h2>
+    <p class="navidad__texto" id="navidad-txt">Un felpudo con su nombre o una alfombra a medida. Contá la idea, marcá que es para regalar y Rhae te confirma los tiempos por WhatsApp.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Rhae Rugs lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.rhae-rugs .navidad h2 { color: var(--accent); }
+.rhae-rugs .navidad__caja { border: 1px solid var(--accent); border-radius: 0; }
+</style>
+<script type="application/json" id="catalogo-data">{"slug":"rhae-rugs","marca":"Rhae Rugs","mayorista":false,"textos":{"sumar":"Sumar al encargo","sumado":"Sumado","titulo":"Tu encargo","vacio":"Todavía no sumaste nada. Elegí qué querés que te hagan y contá la idea.","enviar":"Mandar encargo por WhatsApp","demo":"Demo de Mondi Studio: en la versión final el encargo le llega armado al WhatsApp de Rhae Rugs. Sin pagos online ni comisiones."},"entrega":{"envio":true,"retiro":[]},"categorias":[{"id":"alfombras","nombre":"Alfombras"},{"id":"felpudos","nombre":"Felpudos"},{"id":"tapices","nombre":"Tapices"}],"productos":[{"id":"alfombra","nombre":"Alfombra personalizada","cat":"alfombras","detalle":"Con el diseño que quieras, para el living, el cuarto o la oficina.","personalizar":"¿Qué diseño y para qué lugar?","arte":{"src":"living","pos":"50% 70%"}},{"id":"infantil","nombre":"Alfombra para cuarto de chicos","cat":"alfombras","detalle":"Diseños con dibujos, como la de aviones y nubes.","personalizar":"¿Qué dibujo?","arte":{"src":"aviones","pos":"50% 50%"}},{"id":"felpudo","nombre":"Felpudo personalizado","cat":"felpudos","detalle":"Para la entrada, con un nombre, una frase o tu logo.","personalizar":"¿Qué texto o logo?","arte":{"src":"felpudo","pos":"50% 60%"}},{"id":"tapiz","nombre":"Tapiz","cat":"tapices","detalle":"Para colgar en la pared, hecho con la misma técnica.","personalizar":"¿Qué diseño?","arte":{"src":"textura","pos":"40% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('rhae-rugs');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  animate('.r-hero__foto', { scale: [1.15, 1], duration: 2600, ease: 'outQuart' });
+  const b = document.querySelector('[data-cuenta]');
+  const o = { v: 0 };
+  animate(o, { v: 400, duration: 1800, delay: 500, ease: 'outQuart', onUpdate: () => { b.textContent = '+' + Math.round(o.v); } });
+}
+</script>
+</body>
+</html>

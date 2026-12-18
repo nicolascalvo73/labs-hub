@@ -33,6 +33,15 @@ export function iniciar({ arte }) {
     pedido = JSON.parse(localStorage.getItem(storeKey) || '[]').filter((l) => productos.has(l.id));
   } catch { pedido = []; }
   let modo = 'minorista';
+  // Textos por defecto (pedido). Una marca de alojamiento usa data.reserva y data.textos.
+  const reserva = data.reserva || null;
+  const T = {
+    sumar: 'Sumar al pedido', sumado: '¡Sumado!', titulo: 'Tu pedido',
+    vacio: 'Todavía no sumaste nada. Elegí productos del catálogo y armá el pedido acá.',
+    enviar: 'Enviar pedido por WhatsApp', regalo: 'Es para regalar en Navidad',
+    demo: `Demo de Mondi Studio: en la versión final el pedido le llega armado al WhatsApp de ${data.marca}. Sin pagos online ni comisiones.`,
+    ...(data.textos || {}),
+  };
   let io = null;
   const guardar = () => { try { localStorage.setItem(storeKey, JSON.stringify(pedido)); } catch {} };
 
@@ -99,12 +108,12 @@ export function iniciar({ arte }) {
           ${p.detalle ? `<p class="prod__det">${esc(p.detalle)}</p>` : ''}
           ${ops}${pers}
           <div class="prod__accion">
-            <div class="stepper" data-paso="${paso}" data-min="${min}">
+            <div class="stepper" data-paso="${paso}" data-min="${min}"${p.sinCantidad ? ' hidden' : ''}>
               <button type="button" class="stepper__b" data-d="-1" aria-label="Restar">−</button>
               <span class="stepper__n"><span class="stepper__v">${fmtCant(min, p.unidad)}</span></span>
               <button type="button" class="stepper__b" data-d="1" aria-label="Sumar">+</button>
             </div>
-            <button type="button" class="sumar" data-sumar><span class="sumar__t">Sumar al pedido</span></button>
+            <button type="button" class="sumar" data-sumar><span class="sumar__t">${esc(T.sumar)}</span></button>
           </div>
           ${p.minimo && p.unidad !== 'metro' ? `<p class="prod__min">Mínimo ${p.minimo} unidades</p>` : ''}
         </div>
@@ -141,13 +150,13 @@ export function iniciar({ arte }) {
     if (e.target.closest('[data-sumar]')) {
       const btn = e.target.closest('[data-sumar]');
       const st = card.querySelector('.stepper');
-      const cant = Number(st.dataset.valor || st.dataset.min);
+      const cant = p.sinCantidad ? 1 : Number(st.dataset.valor || st.dataset.min);
       const sel = {};
       card.querySelectorAll('.ops').forEach((f) => { sel[f.dataset.op] = f.querySelector('.op.is-on')?.dataset.val; });
       const texto = card.querySelector('[data-pers]')?.value.trim() || '';
       const clave = claveLinea(p, sel, texto);
       const linea = pedido.find((l) => l.clave === clave);
-      if (linea) linea.cant = Math.round((linea.cant + cant) * 10) / 10;
+      if (linea) linea.cant = p.sinCantidad ? 1 : Math.round((linea.cant + cant) * 10) / 10;
       else pedido.push({ clave, id: p.id, sel, texto, cant });
       guardar();
       festejarSuma(btn, card);
@@ -166,7 +175,7 @@ export function iniciar({ arte }) {
   function festejarSuma(btn, card) {
     const t = btn.querySelector('.sumar__t');
     const previo = t.textContent;
-    t.textContent = '¡Sumado!';
+    t.textContent = T.sumado;
     btn.classList.add('is-ok');
     setTimeout(() => { t.textContent = previo; btn.classList.remove('is-ok'); }, 1100);
     if (quiet) return;
@@ -218,7 +227,7 @@ export function iniciar({ arte }) {
     <div class="cajon__velo" data-close-cart></div>
     <aside class="cajon__panel" role="dialog" aria-modal="true" aria-labelledby="cajon-titulo">
       <header class="cajon__top">
-        <h2 id="cajon-titulo">Tu pedido</h2>
+        <h2 id="cajon-titulo">${esc(T.titulo)}</h2>
         <button type="button" class="cajon__x" data-close-cart aria-label="Cerrar">✕</button>
       </header>
       ${data.mayorista ? `
@@ -230,17 +239,24 @@ export function iniciar({ arte }) {
       <ul class="cajon__lista" aria-live="polite"></ul>
       <form class="cajon__form" novalidate>
         <label class="campo"><span>Tu nombre</span><input name="nombre" autocomplete="name" required></label>
+        ${reserva ? `
+        <div class="fechas">
+          <label class="campo"><span>Llegada</span><input type="date" name="llegada" required></label>
+          <label class="campo"><span>Salida</span><input type="date" name="salida" required></label>
+        </div>
+        <p class="fechas__noches" data-noches hidden></p>
+        <label class="campo"><span>¿Cuántas personas?</span><input type="number" name="personas" min="1" max="${Number(reserva.maxPersonas) || 12}" inputmode="numeric" value="2"></label>` : `
         <fieldset class="campo campo--entrega">
           <legend>Entrega</legend>
           ${data.entrega?.envio !== false ? `<label class="radio"><input type="radio" name="entrega" value="envio" checked> Envío a domicilio</label>` : ''}
           ${retiros.map((r, i) => `<label class="radio"><input type="radio" name="entrega" value="retiro:${esc(r)}"${data.entrega?.envio === false && i === 0 ? ' checked' : ''}> Retiro en ${esc(r)}</label>`).join('')}
         </fieldset>
-        <label class="campo" data-localidad><span>Localidad y provincia</span><input name="localidad" autocomplete="address-level2" placeholder="Ej: Villa María, Córdoba"></label>
+        <label class="campo" data-localidad><span>Localidad y provincia</span><input name="localidad" autocomplete="address-level2" placeholder="Ej: Villa María, Córdoba"></label>`}
         <label class="campo"><span>Algo más que quieras aclarar</span><textarea name="nota" rows="2"></textarea></label>
-        <label class="regalo"><input type="checkbox" name="regalo"><span>Es para regalar en Navidad</span></label>
+        <label class="regalo"><input type="checkbox" name="regalo"><span>${esc(T.regalo)}</span></label>
         <p class="cajon__error" role="alert" hidden></p>
-        <button type="submit" class="enviar"><span class="enviar__fill" aria-hidden="true"></span><span class="enviar__t">Enviar pedido por WhatsApp</span></button>
-        <p class="cajon__demo">Demo de Mondi Studio: en la versión final el pedido le llega armado al WhatsApp de ${esc(data.marca)}. Sin pagos online ni comisiones.</p>
+        <button type="submit" class="enviar"><span class="enviar__fill" aria-hidden="true"></span><span class="enviar__t">${esc(T.enviar)}</span></button>
+        <p class="cajon__demo">${esc(T.demo)}</p>
       </form>
     </aside>`;
   document.body.appendChild(cajon);
@@ -259,17 +275,17 @@ export function iniciar({ arte }) {
       <li class="linea" data-clave="${esc(l.clave)}">
         <div class="linea__arte" aria-hidden="true">${arte(p)}</div>
         <div class="linea__txt"><strong>${esc(p.nombre)}</strong>${det ? `<span>${esc(det)}</span>` : ''}</div>
-        <div class="linea__cant">
+        ${p.sinCantidad ? `<div class="linea__cant"><button type="button" class="linea__quitar" data-l="-1" aria-label="Quitar ${esc(p.nombre)}">Quitar</button></div>` : `<div class="linea__cant">
           <button type="button" data-l="-1" aria-label="Restar">−</button>
           <span>${fmtCant(l.cant, p.unidad)}</span>
           <button type="button" data-l="1" aria-label="Sumar">+</button>
-        </div>
+        </div>`}
       </li>`;
   }
 
   function renderCarrito() {
     if (!pedido.length) {
-      lista.innerHTML = `<li class="vacio">Todavía no sumaste nada. Elegí productos del catálogo y armá el pedido acá.</li>`;
+      lista.innerHTML = `<li class="vacio">${esc(T.vacio)}</li>`;
     } else {
       lista.innerHTML = pedido.map(lineaHTML).join('');
     }
@@ -312,7 +328,31 @@ export function iniciar({ arte }) {
     }
   });
 
+  const DIA = 86400000;
+  const fecha = (v) => (v ? new Date(v + 'T12:00:00') : null);
+  const noches = () => {
+    const a = fecha(campo('llegada')?.value);
+    const b = fecha(campo('salida')?.value);
+    return a && b ? Math.round((b - a) / DIA) : 0;
+  };
+  const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+  const fmtFecha = (v) => { const f = fecha(v); return `${DIAS[f.getDay()]} ${f.getDate()}/${f.getMonth() + 1}/${f.getFullYear()}`; };
+  if (reserva) {
+    // No se puede elegir una fecha pasada, y la salida va después de la llegada.
+    const hoy = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+    campo('llegada').min = hoy;
+    campo('salida').min = hoy;
+  }
   form.addEventListener('change', () => {
+    if (reserva) {
+      const ll = campo('llegada').value;
+      if (ll) campo('salida').min = new Date(fecha(ll).getTime() + DIA).toISOString().slice(0, 10);
+      const n = noches();
+      const out = form.querySelector('[data-noches]');
+      out.hidden = n < 1;
+      if (n > 0) { out.textContent = n === 1 ? '1 noche' : `${n} noches`; anim(out, { opacity: [0, 1], y: [-4, 0], duration: 320, ease: 'outQuart' }); }
+      return;
+    }
     const envio = campo('entrega')?.value === 'envio';
     form.querySelector('[data-localidad]').hidden = !envio;
   });
@@ -321,6 +361,25 @@ export function iniciar({ arte }) {
     e.preventDefault();
     const err = form.querySelector('.cajon__error');
     const nombre = campo('nombre').value.trim();
+    if (reserva) {
+      const n = noches();
+      const personas = Number(campo('personas').value);
+      const max = Number(reserva.maxPersonas) || 12;
+      const faltaR = !nombre ? 'Poné tu nombre así saben de quién es la consulta.'
+        : !campo('llegada').value || !campo('salida').value ? 'Elegí las fechas de llegada y salida.'
+        : n < 1 ? 'La salida tiene que ser después de la llegada.'
+        : !(personas >= 1) ? 'Contanos cuántas personas van.'
+        : personas > max ? `Entran hasta ${max} personas. Si son más, contalo en la nota.` : '';
+      if (faltaR) {
+        err.textContent = faltaR;
+        err.hidden = false;
+        anim(err, { x: [0, -6, 6, -3, 0], duration: 360, ease: 'linear' });
+        return;
+      }
+      err.hidden = true;
+      const msgR = armarConsulta({ nombre, personas, n, nota: campo('nota').value.trim(), regalo: campo('regalo').checked });
+      return enviarWA(msgR);
+    }
     const entrega = campo('entrega')?.value || (data.entrega?.envio !== false ? 'envio' : '');
     const localidad = campo('localidad').value.trim();
     const falta = !nombre ? 'Poné tu nombre así la marca sabe de quién es el pedido.' : entrega === 'envio' && !localidad ? 'Contanos a qué localidad hay que enviarlo.' : '';
@@ -332,12 +391,39 @@ export function iniciar({ arte }) {
     }
     err.hidden = true;
     const msg = armarMensaje({ nombre, entrega, localidad, nota: campo('nota').value.trim(), regalo: campo('regalo').checked });
+    enviarWA(msg);
+  });
+
+  function enviarWA(msg) {
     const url = `https://wa.me/${data.whatsapp || ''}?text=${encodeURIComponent(msg)}`;
     const fill = form.querySelector('.enviar__fill');
     const abrir = () => window.open(url, '_blank', 'noopener');
     if (quiet) return abrir();
     animate(fill, { scaleX: [0, 1], duration: 520, ease: 'inOutQuart', onComplete: () => { abrir(); animate(fill, { opacity: [1, 0], duration: 400, onComplete: () => utils.set(fill, { scaleX: 0, opacity: 1 }) }); } });
-  });
+  }
+
+  function armarConsulta({ nombre, personas, n, nota, regalo }) {
+    const lineas = pedido.map((l) => {
+      const p = productos.get(l.id);
+      const det = [...Object.entries(l.sel).map(([k, v]) => `${k}: ${v}`), l.texto ? `${(p.personalizar || 'Nota').replace(/[¿?]/g, '')}: "${l.texto}"` : ''].filter(Boolean).join(', ');
+      return `• ${p.sinCantidad ? '' : `${fmtCant(l.cant, p.unidad)} × `}${p.nombre}${det ? ` (${det})` : ''}`;
+    });
+    return [
+      `Hola ${data.marca}! Quiero consultar disponibilidad:`,
+      '',
+      ...lineas,
+      '',
+      `Nombre: ${nombre}`,
+      `Llegada: ${fmtFecha(campo('llegada').value)}`,
+      `Salida: ${fmtFecha(campo('salida').value)} (${n === 1 ? '1 noche' : `${n} noches`})`,
+      `Personas: ${personas}`,
+      regalo ? 'Es una escapada para regalar.' : '',
+      nota ? `Nota: ${nota}` : '',
+      '',
+      reserva.cierre || '¿Tienen lugar esas fechas? ¿Me pasan el precio y cómo se reserva?',
+      '(Consulta armada desde la web)',
+    ].filter((x, i, arr) => x !== '' || arr[i - 1] !== '').join('\n');
+  }
 
   function armarMensaje({ nombre, entrega, localidad, nota, regalo }) {
     const tipo = data.mayorista && modo === 'mayorista' ? 'un pedido por mayor' : 'este pedido';

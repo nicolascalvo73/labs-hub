@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Domos Kairos · Domos glamping en Villa Giardino</title>
+<meta name="description" content="Domos glamping en Villa Giardino, Córdoba: desayuno incluido y pileta. Consultá disponibilidad por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2d5f60">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2216%22%20fill%3D%22%232d5f60%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2222%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2217%22%20text-anchor%3D%22middle%22%20fill%3D%22%23eda07e%22%3EK%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Josefin+Sans:wght@300;400;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.domos-kairos {
+  --bg: oklch(0.33 0.05 195); --fg: oklch(0.96 0.015 70); --muted: oklch(0.82 0.03 120);
+  --surface: oklch(0.37 0.05 195); --surface-2: oklch(0.41 0.05 195);
+  --line: oklch(0.45 0.045 195); --line-strong: oklch(0.6 0.05 180);
+  --accent: #eda07e; --accent-fg: oklch(0.28 0.05 195); --accent-text: #f2b394;
+  --radius: 999px; --radius-op: 999px; --radius-btn: 999px;
+  --font-display: 'Young Serif', Georgia, serif; --font-body: 'Josefin Sans', system-ui, sans-serif; --font-card: 'Young Serif', Georgia, serif;
+  --card-weight: 400; --display-weight: 400; --arte-bg: oklch(0.41 0.05 195); --ok: oklch(0.8 0.08 160); --ok-fg: oklch(0.28 0.05 195);
+  --aviso-bg: #eda07e; --aviso-fg: oklch(0.28 0.05 195); --marca-track: 0;
+}
+.domos-kairos .marca { display: flex; align-items: center; gap: .6rem; color: var(--accent); font-size: 1.4rem; }
+.domos-kairos .marca small { font-family: var(--font-body); color: var(--fg); font-size: .62rem; letter-spacing: .3em; text-transform: uppercase; display: block; line-height: 1; margin-top: .15rem; }
+.k-logo { width: 42px; height: 42px; border-radius: 50%; }
+.domos-kairos .btn-pedido { border-color: var(--accent); color: var(--accent); }
+.domos-kairos .btn-pedido:hover { background: var(--accent); color: var(--accent-fg); }
+.k-hero { padding-block: clamp(3rem, 9vw, 7rem) clamp(2rem, 5vw, 3.5rem); text-align: center; }
+.k-hero__kicker { font-size: .78rem; letter-spacing: .38em; text-transform: uppercase; margin: 0 0 1.2rem; }
+.k-hero h1 { font-family: var(--font-display); font-weight: 400; color: var(--accent); font-size: clamp(3.4rem, 1.5rem + 8vw, 8.5rem); line-height: .9; margin: 0; }
+.k-hero p { max-width: 30rem; margin: 1.4rem auto 0; font-size: 1.1rem; font-weight: 300; }
+.k-dia { position: relative; padding-block: 1rem clamp(2rem, 5vw, 3rem); }
+.k-dia__eje { position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; background: var(--line-strong); transform-origin: top; }
+.k-dia ol { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(2rem, 6vw, 4.5rem); }
+.k-mom { display: grid; gap: 1rem; position: relative; }
+@media (min-width: 50rem) {
+  .k-mom { grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+  .k-mom:nth-child(even) .k-mom__foto { order: 2; }
+  .k-mom:nth-child(odd) .k-mom__txt { text-align: left; }
+  .k-mom:nth-child(even) .k-mom__txt { text-align: right; }
+}
+.k-mom::before { content: ''; position: absolute; left: 50%; top: 50%; width: 11px; height: 11px; border-radius: 50%; background: var(--accent); transform: translate(-50%, -50%); box-shadow: 0 0 0 6px var(--bg); z-index: 1; }
+@media (max-width: 49.99rem) { .k-dia__eje, .k-mom::before { display: none; } }
+.k-mom__foto { margin: 0; border-radius: 22px; overflow: hidden; background: var(--surface-2); }
+.k-mom__foto img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.k-mom__txt h3 { font-family: var(--font-display); font-weight: 400; color: var(--accent); font-size: clamp(1.8rem, 1.2rem + 2vw, 2.6rem); margin: 0 0 .4rem; }
+.k-mom__txt p { margin: 0; font-weight: 300; font-size: 1.05rem; }
+.catalogo--kairos { border-top: 1px solid var(--line); }
+.catalogo--kairos .catalogo__head { justify-content: center; text-align: center; }
+.catalogo--kairos .catalogo__head h2 { color: var(--accent); font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
+.catalogo--kairos .catalogo__intro { margin: .6rem auto 0; max-width: 28rem; font-weight: 300; }
+.catalogo--kairos .grilla { grid-template-columns: minmax(0, 32rem); justify-content: center; }
+.catalogo--kairos .prod { border-radius: 28px; border-color: var(--line-strong); }
+.catalogo--kairos .prod__arte { aspect-ratio: 16 / 10; }
+.catalogo--kairos .prod__nombre { font-size: 1.8rem; color: var(--accent); }
+.catalogo--kairos .prod__det { color: var(--fg); font-weight: 300; }
+.catalogo--kairos .pers input { background: transparent; }
+
+</style>
+</head>
+<body class="domos-kairos sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Domos Kairos. Logo, fotos y textos de su Instagram. Precios y capacidad se confirman con Kairos.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><img class="k-logo" src="./fotos/logo.png" alt="" width="42" height="42"><span>Kairos <small>Domos glamping</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="k-hero">
+  <div class="wrap">
+    <p class="k-hero__kicker" data-rise>Domos glamping · Villa Giardino</p>
+    <h1 data-split>Giardino se vive</h1>
+    <p data-rise>Desayuno incluido, pileta y noches en el domo. Así es un día en Kairos.</p>
+  </div>
+</section>
+<section class="k-dia" aria-label="Un día en Kairos">
+  <span class="k-dia__eje" aria-hidden="true"></span>
+  <div class="wrap">
+    <ol>
+      <li class="k-mom" data-reveal>
+        <figure class="k-mom__foto"><img src="./fotos/camino.webp" alt="" loading="lazy" style="object-position: 50% 60%"></figure>
+        <div class="k-mom__txt"><h3>La llegada</h3><p>Por el Camino de los Artesanos, entre sierras.</p></div>
+      </li>
+      <li class="k-mom" data-reveal>
+        <figure class="k-mom__foto"><img src="./fotos/atardecer.webp" alt="" loading="lazy" style="object-position: 50% 40%"></figure>
+        <div class="k-mom__txt"><h3>El atardecer</h3><p>Las sierras de Giardino se ponen naranjas.</p></div>
+      </li>
+      <li class="k-mom" data-reveal>
+        <figure class="k-mom__foto"><img src="./fotos/noche.webp" alt="" loading="lazy" style="object-position: 50% 70%"></figure>
+        <div class="k-mom__txt"><h3>La noche</h3><p>El domo iluminado bajo el cielo.</p></div>
+      </li>
+      <li class="k-mom" data-reveal>
+        <figure class="k-mom__foto"><img src="./fotos/sierras.webp" alt="" loading="lazy" style="object-position: 50% 50%"></figure>
+        <div class="k-mom__txt"><h3>La mañana</h3><p>Desayuno incluido y pileta.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="catalogo catalogo--kairos" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Tu noche en el domo</h2><p class="catalogo__intro" data-reveal>Consultanos por disponibilidad para diciembre y enero. Poné las fechas y cuántos son.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Domos Kairos, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Incluye desayuno?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, el desayuno está incluido.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Tiene pileta?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, hay pileta.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde están?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En el Camino de los Artesanos, Villa Giardino, Córdoba.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para qué fechas puedo consultar?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Toman consultas para diciembre y enero. Poné tus fechas y te confirman.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se reserva?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>La seña y la forma de pago se acuerdan por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Domos Kairos</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/domos.kairos/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@domos.kairos</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/543512767476" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 351 276-7476</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Domos Kairos</strong> · Camino de los Artesanos, Villa Giardino, Córdoba · Giardino se vive</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Diciembre y enero</p>
+    <h2 id="navidad-tit">Regalá una noche en Kairos</h2>
+    <p class="navidad__texto" id="navidad-txt">Desayuno incluido, pileta y noche en el domo. Marcá que es para regalar y te confirman disponibilidad por WhatsApp.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Kairos lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.domos-kairos .navidad h2 { color: var(--accent); }
+</style>
+<script type="application/json" id="catalogo-data">{"slug":"domos-kairos","marca":"Domos Kairos","mayorista":false,"reserva":{"maxPersonas":6},"textos":{"sumar":"Quiero este domo","sumado":"Listo","titulo":"Tu consulta","vacio":"Elegí el domo y volvé acá a poner las fechas.","enviar":"Consultar por WhatsApp","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada al WhatsApp de Domos Kairos. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"domo","nombre":"Domo glamping","cat":"","detalle":"Con desayuno incluido y pileta.","sinCantidad":true,"personalizar":"¿Festejan algo?","arte":{"src":"noche","pos":"50% 72%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('domos-kairos');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const eje = document.querySelector('.k-dia__eje');
+if (eje && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // El eje del día se dibuja a medida que bajás.
+  eje.style.transform = 'scaleY(0)';
+  const dia = document.querySelector('.k-dia');
+  let ultimo = 0;
+  const seguir = () => {
+    const r = dia.getBoundingClientRect();
+    const p = Math.min(1, Math.max(0, (window.innerHeight * .6 - r.top) / r.height));
+    if (Math.abs(p - ultimo) < .005) return;
+    ultimo = p;
+    animate(eje, { scaleY: p, duration: 500, ease: 'outQuart' });
+  };
+  window.addEventListener('scroll', seguir, { passive: true });
+  seguir();
+}
+</script>
+</body>
+</html>

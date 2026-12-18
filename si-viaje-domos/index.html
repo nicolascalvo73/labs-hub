@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Si Viaje Domos · Experiencia geodésica en Tanti</title>
+<meta name="description" content="Domos geodésicos y glamping en Tanti, Córdoba. Elegí tu domo, poné las fechas y consultá disponibilidad por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2e3a2c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%232e3a2c%22%2F%3E%3Cpath%20d%3D%22M5%2024%20A11%2011%200%200%201%2027%2024%20Z%20M5%2024%20L11%2014%20L16%2024%20L21%2014%20L27%2024%20M11%2014%20L21%2014%20L16%206.5%20Z%22%20fill%3D%22none%22%20stroke%3D%22%23f1e9dc%22%20stroke-width%3D%221.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.si-viaje-domos {
+  --bg: oklch(0.955 0.016 80); --fg: oklch(0.27 0.025 140); --muted: oklch(0.46 0.02 120);
+  --surface: oklch(0.975 0.012 80); --surface-2: oklch(0.92 0.02 75);
+  --line: oklch(0.86 0.02 75); --line-strong: oklch(0.65 0.03 100);
+  --accent: oklch(0.56 0.12 45); --accent-fg: oklch(0.98 0.01 80); --accent-text: oklch(0.5 0.12 45);
+  --radius: 2px; --radius-op: 2px; --radius-btn: 2px;
+  --font-display: 'Cormorant Garamond', Georgia, serif; --font-body: 'Jost', system-ui, sans-serif; --font-card: 'Cormorant Garamond', Georgia, serif;
+  --card-weight: 500; --display-weight: 500; --arte-bg: oklch(0.9 0.02 75); --ok: oklch(0.45 0.07 140); --ok-fg: #fff;
+  --aviso-bg: oklch(0.27 0.025 140); --aviso-fg: oklch(0.95 0.016 80); --marca-track: 0;
+  font-weight: 300;
+}
+.s-logo em { font-family: var(--font-display); font-size: 1.7rem; font-weight: 500; }
+.s-logo span { font-size: .7rem; letter-spacing: .24em; text-transform: uppercase; font-weight: 400; margin-left: .3rem; }
+.si-viaje-domos .btn-pedido { font-weight: 400; letter-spacing: .06em; }
+.s-hero { padding-block: clamp(2.5rem, 7vw, 5.5rem); position: relative; overflow: hidden; }
+.s-hero__in { display: grid; gap: 2.5rem; align-items: center; }
+@media (min-width: 58rem) { .s-hero__in { grid-template-columns: 1.15fr .85fr; } }
+.s-hero h1 { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: clamp(3.2rem, 1.4rem + 7vw, 7.2rem); line-height: .86; margin: 0; letter-spacing: -.01em; }
+.s-hero__bio { margin: 1.6rem 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; }
+.s-hero__bio li + li::before { content: '·'; margin-right: 1.2rem; color: var(--accent); }
+.s-hero p { max-width: 28rem; font-size: 1.08rem; color: var(--muted); margin: 1.3rem 0 0; }
+.s-prisma { position: relative; width: min(100%, 26rem); justify-self: center; aspect-ratio: 1 / 1.05; }
+.s-prisma img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.s-red { position: absolute; inset: 0; width: 100%; height: 100%; color: var(--fg); pointer-events: none; }
+.catalogo--zigzag .catalogo__head { border-bottom: 1px solid var(--line-strong); padding-bottom: 1.2rem; margin-bottom: 0; }
+.catalogo--zigzag .catalogo__head h2 { font-style: italic; font-size: clamp(2.6rem, 1.5rem + 3.5vw, 4.4rem); }
+.catalogo--zigzag .catalogo__intro { max-width: 26rem; color: var(--muted); margin: .6rem 0 0; }
+.catalogo--zigzag .grilla { display: block; counter-reset: domo; }
+.catalogo--zigzag .prod { counter-increment: domo; display: grid; border: 0; border-bottom: 1px solid var(--line-strong); border-radius: 0; background: transparent; padding-block: clamp(1.5rem, 4vw, 3rem); gap: 1.5rem; }
+@media (min-width: 52rem) {
+  .catalogo--zigzag .prod { grid-template-columns: 1.1fr 1fr; align-items: center; gap: clamp(2rem, 5vw, 4.5rem); }
+  .catalogo--zigzag .prod:nth-child(even) .prod__arte { order: 2; }
+}
+.catalogo--zigzag .prod__arte { aspect-ratio: 5 / 4; border-radius: 0; }
+.catalogo--zigzag .prod__info { padding: 0; gap: .7rem; position: relative; }
+.catalogo--zigzag .prod__info::before { content: counter(domo, decimal-leading-zero); font-family: var(--font-display); font-style: italic; font-size: 1.3rem; color: var(--accent-text); }
+.catalogo--zigzag .prod__nombre { font-style: italic; font-size: clamp(2.2rem, 1.4rem + 2.4vw, 3.4rem); line-height: 1; }
+.catalogo--zigzag .prod__det { font-size: .95rem; max-width: 24rem; }
+.catalogo--zigzag .pers input { background: transparent; border-width: 0 0 1px; border-radius: 0; padding-inline: 0; }
+.catalogo--zigzag .prod__accion { max-width: 20rem; }
+.catalogo--zigzag .sumar { letter-spacing: .08em; text-transform: uppercase; font-weight: 500; font-size: .8rem; }
+.s-mesa { margin: 0 auto clamp(2rem, 6vw, 4rem); width: min(100% - 2.5rem, 34rem); text-align: center; }
+.s-mesa img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
+.s-mesa figcaption { font-family: var(--font-display); font-style: italic; font-size: 1.6rem; margin-top: 1rem; }
+.si-viaje-domos .pasos li { border-top-width: 1px; }
+.si-viaje-domos .pasos li::before { font-style: italic; font-size: 1.6rem; }
+.si-viaje-domos .pasos h3 { font-weight: 500; }
+
+</style>
+</head>
+<body class="si-viaje-domos sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Si Viaje Domos. Las fotos y los nombres de los domos son de su Instagram. Falta asignar la foto real de cada domo.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="s-logo"><em>Si Viaje</em> <span>Domos &amp; Glamping</span></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu consulta <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="s-hero">
+  <div class="wrap s-hero__in">
+    <div>
+      <h1 data-split>Experiencia geodésica</h1>
+      <ul class="s-hero__bio" data-rise><li>Glamping</li><li>Relax &amp; naturaleza</li><li>Trekking</li></ul>
+      <p data-rise>Domos en las sierras de Tanti, abiertos todos los días. Elegí el domo y mandá tus fechas: te responden por WhatsApp.</p>
+    </div>
+    <div class="s-prisma" aria-hidden="true">
+      <img src="./fotos/ventana.webp" alt="" style="object-position: 50% 70%">
+      <svg class="s-red" viewBox="0 0 100 105" preserveAspectRatio="none"><g fill="none" stroke="currentColor" stroke-width=".35">
+        <path pathLength="1" d="M50 0 L100 105 L0 105 Z"/><path pathLength="1" d="M25 52.5 L75 52.5 L50 105 Z"/><path pathLength="1" d="M37.5 26.25 L62.5 26.25 L50 52.5 Z M12.5 78.75 L37.5 78.75 L25 52.5 Z M62.5 78.75 L87.5 78.75 L75 52.5 Z"/>
+      </g></svg>
+    </div>
+  </div>
+</section>
+
+<section class="catalogo catalogo--zigzag" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Los domos</h2><p class="catalogo__intro" data-reveal>Cada domo lleva el nombre de un lugar. Elegí el tuyo, contá si festejan algo y mandá las fechas.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<figure class="s-mesa" data-reveal><img src="./fotos/mesa.webp" alt="Mesa con copas y una nota de bienvenida junto a la ventana del domo" loading="lazy"><figcaption>Relax &amp; naturaleza en las sierras de Tanti.</figcaption></figure>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Para consultar</h2>
+    <ol>
+      <li data-reveal><h3>Elegís el domo</h3><p>O más de uno, si viajan en grupo.</p></li>
+      <li data-reveal><h3>Ponés las fechas</h3><p>Llegada, salida y cuántos son. Las noches se cuentan solas.</p></li>
+      <li data-reveal><h3>Llega por WhatsApp</h3><p>Si Viaje te responde con disponibilidad, precio y cómo reservar.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Si Viaje Domos, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo consulto?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís el domo, ponés fechas y cuántos son, y la consulta llega armada por WhatsApp.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde están?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Tanti, en las sierras de Córdoba.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Abren todo el año?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Su Instagram dice que abren todos los días.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuántas personas entran en cada domo?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>La capacidad de cada domo se confirma al consultar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se reserva?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>La seña y la forma de pago se acuerdan por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Si Viaje Domos</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/siviajedomosglamping/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@siviajedomosglamping</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Si Viaje Domos</strong> · Tanti, Córdoba · Abierto todos los días</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Navidad</p>
+    <h2 id="navidad-tit">Una noche en un domo, de regalo</h2>
+    <p class="navidad__texto" id="navidad-txt">Elegí el domo, marcá que es para regalar y Si Viaje te confirma fechas por WhatsApp.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Si Viaje lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.si-viaje-domos .navidad h2 { font-style: italic; font-size: clamp(2.2rem, 1.6rem + 2.4vw, 3rem); }
+.si-viaje-domos .navidad__caja { border-radius: 2px; }
+</style>
+<script type="application/json" id="catalogo-data">{"slug":"si-viaje-domos","marca":"Si Viaje Domos","mayorista":false,"reserva":{"maxPersonas":8},"textos":{"sumar":"Elegir este domo","sumado":"Elegido","titulo":"Tu consulta","vacio":"Todavía no elegiste domo. Elegí uno del listado y volvé acá a poner las fechas.","enviar":"Consultar por WhatsApp","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada al WhatsApp de Si Viaje. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"bali","nombre":"Domo Balí","cat":"","sinCantidad":true,"personalizar":"¿Festejan algo?","arte":{"src":"domo","pos":"50% 45%"}},{"id":"alaska","nombre":"Domo Alaska","cat":"","sinCantidad":true,"personalizar":"¿Festejan algo?","arte":{"src":"domos","pos":"50% 50%"}},{"id":"costa-rica","nombre":"Domo Costa Rica","cat":"","sinCantidad":true,"personalizar":"¿Festejan algo?","arte":{"src":"cocina","pos":"50% 40%"}},{"id":"montanita","nombre":"Domo Montañita","cat":"","sinCantidad":true,"personalizar":"¿Festejan algo?","arte":{"src":"aereo","pos":"50% 45%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('si-viaje-domos');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+const red = document.querySelectorAll('.s-red path');
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) { red.forEach((p) => { p.style.strokeDasharray = 'none'; }); }
+else {
+  red.forEach((p) => { p.style.strokeDasharray = '1'; p.style.strokeDashoffset = '1'; });
+  animate(red, { strokeDashoffset: [1, 0], duration: 1400, delay: stagger(220, { start: 300 }), ease: 'inOutQuart' });
+  animate('.s-prisma img', { clipPath: ['polygon(50% 0, 50% 0, 50% 0)', 'polygon(50% 0, 100% 100%, 0 100%)'], duration: 1300, delay: 150, ease: 'outExpo' });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muna · Alfombras hechas a mano</title>
+<meta name="description" content="Muna, Rosario: alfombras y tapices artesanales hechos a mano, con diseños personalizados y envíos a todo el país. Encargá por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f3e6f2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2212%22%20fill%3D%22%23f6c6dc%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2222%22%20font-family%3D%22Arial%20Rounded%20MT%20Bold%2CArial%22%20font-weight%3D%22700%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%20fill%3D%22%235b3a7a%22%3Em%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.muna-alfombras {
+  --bg: oklch(0.95 0.025 330); --fg: oklch(0.32 0.08 310); --muted: oklch(0.5 0.06 310);
+  --surface: oklch(0.99 0.01 330); --surface-2: oklch(0.92 0.04 330);
+  --line: oklch(0.88 0.04 330); --line-strong: oklch(0.72 0.07 320);
+  --accent: oklch(0.7 0.14 355); --accent-fg: #fff; --accent-text: oklch(0.55 0.15 355);
+  --menta: oklch(0.88 0.07 170); --manteca: oklch(0.93 0.08 95); --cielo: oklch(0.88 0.06 240);
+  --radius: 28px; --radius-op: 999px; --radius-btn: 999px;
+  --font-display: 'Fredoka', system-ui, sans-serif; --font-body: 'Fredoka', system-ui, sans-serif; --font-card: 'Fredoka', system-ui, sans-serif;
+  --card-weight: 600; --display-weight: 600; --arte-bg: oklch(0.92 0.04 330); --ok: oklch(0.6 0.1 165); --ok-fg: #fff;
+  --aviso-bg: oklch(0.32 0.08 310); --aviso-fg: oklch(0.96 0.02 330); --marca-track: 0;
+}
+.mu-logo { font-weight: 700; font-size: 1.6rem; color: var(--fg); }
+.mu-logo small { font-weight: 500; font-size: .85rem; color: var(--accent-text); }
+.mu-hero { padding-block: clamp(2.5rem, 7vw, 5rem); overflow: hidden; }
+.mu-hero__in { display: grid; gap: 2.5rem; align-items: center; }
+@media (min-width: 56rem) { .mu-hero__in { grid-template-columns: 1fr 1fr; } }
+.mu-hero h1 { font-weight: 700; font-size: clamp(3rem, 1.4rem + 6vw, 6.4rem); line-height: .92; margin: 0; letter-spacing: -.01em; }
+.mu-hero h1 span { color: var(--accent); }
+.mu-hero p { font-size: 1.12rem; color: var(--muted); max-width: 28rem; margin: 1.2rem 0 1.5rem; }
+.mu-tags { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; margin: 0; padding: 0; }
+.mu-tags li { padding: .45rem 1rem; border-radius: 999px; font-weight: 600; font-size: .9rem; }
+.mu-tags li:nth-child(1) { background: var(--menta); }
+.mu-tags li:nth-child(2) { background: var(--manteca); }
+.mu-tags li:nth-child(3) { background: var(--cielo); }
+.mu-pila { position: relative; height: clamp(20rem, 45vw, 28rem); }
+.mu-pila img { position: absolute; object-fit: cover; box-shadow: 0 18px 40px oklch(0.4 0.08 310 / .22); border: 6px solid #fff; }
+.mu-pila .a { width: 62%; aspect-ratio: 3 / 4; left: 4%; top: 2%; border-radius: 46% 54% 40% 60% / 50% 42% 58% 50%; }
+.mu-pila .b { width: 48%; aspect-ratio: 3 / 4; right: 2%; bottom: 0; border-radius: 30px; }
+.catalogo--stickers .catalogo__head h2 { font-size: clamp(2.4rem, 1.4rem + 3.4vw, 4rem); }
+.catalogo--stickers .catalogo__intro { color: var(--muted); max-width: 30rem; margin: .5rem 0 0; }
+.catalogo--stickers .chip { font-weight: 600; background: var(--surface); border-color: transparent; }
+.catalogo--stickers .chip.is-on { background: var(--fg); color: #fff; }
+.catalogo--stickers .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: 1.8rem 1.4rem; padding-top: .5rem; }
+.catalogo--stickers .prod { border: 0; padding: .7rem; box-shadow: 0 10px 30px oklch(0.4 0.08 310 / .12); transition: rotate .4s cubic-bezier(.25,1,.5,1), translate .4s cubic-bezier(.25,1,.5,1); }
+.catalogo--stickers .prod:nth-child(3n+1) { rotate: -1.6deg; }
+.catalogo--stickers .prod:nth-child(3n+2) { rotate: 1.2deg; }
+.catalogo--stickers .prod:nth-child(3n) { rotate: -.6deg; }
+.catalogo--stickers .prod:hover { rotate: 0deg; translate: 0 -4px; }
+.catalogo--stickers .prod__arte { border-radius: 22px; aspect-ratio: 1; }
+.catalogo--stickers .prod__info { padding: .9rem .5rem .4rem; }
+.catalogo--stickers .prod__nombre { font-size: 1.3rem; }
+.catalogo--stickers .prod__cat { color: var(--accent-text); font-weight: 600; letter-spacing: .06em; }
+.catalogo--stickers .pers input { background: var(--surface-2); border-color: transparent; border-radius: 14px; }
+.mu-cuidado { padding-block: clamp(2.5rem, 6vw, 4rem); }
+.mu-cuidado__in { background: var(--menta); border-radius: 36px; padding: clamp(1.5rem, 4vw, 2.75rem); display: grid; gap: 1.5rem; align-items: center; }
+@media (min-width: 50rem) { .mu-cuidado__in { grid-template-columns: 1.2fr 1fr; } }
+.mu-cuidado h2 { margin: 0 0 .5rem; font-size: clamp(1.8rem, 1.2rem + 2vw, 2.6rem); line-height: 1; }
+.mu-cuidado p { margin: 0; }
+.mu-cuidado img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 24px; }
+.muna-alfombras .pasos li { border-top: 3px dotted var(--accent); }
+
+</style>
+</head>
+<body class="muna-alfombras sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Muna. Fotos y datos de su Instagram. Muna hoy toma encargos por mensaje de Instagram: falta confirmar el WhatsApp. Medidas y precios a confirmar.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="mu-logo">muna <small>alfombras</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu encargo <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="mu-hero">
+  <div class="wrap mu-hero__in">
+    <div>
+      <h1 data-rise>Alfombras <span>hechas a mano</span> en Rosario</h1>
+      <p data-rise>Diseños personalizados, de tu mascota a una flor. Elegí la idea, contá cómo la querés y Muna te responde.</p>
+      <ul class="mu-tags" data-rise><li>Hecho a mano</li><li>Diseños personalizados</li><li>Envíos a todo el país</li></ul>
+    </div>
+    <div class="mu-pila" aria-hidden="true">
+      <img class="a" src="./fotos/gato.webp" alt="">
+      <img class="b" src="./fotos/girasol.webp" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="catalogo catalogo--stickers" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Elegí la idea</h2><p class="catalogo__intro" data-reveal>Cualquier idea puede convertirse en algo único. Elegí un punto de partida y contá cómo la querés.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="mu-cuidado" aria-labelledby="mu-cuidado-tit">
+  <div class="wrap">
+    <div class="mu-cuidado__in" data-reveal>
+      <div>
+        <h2 id="mu-cuidado-tit">Y después, a cuidarla</h2>
+        <p>En su Instagram tienen una guía de limpieza para que la alfombra dure. Cuando te confirmen el encargo, pedila por WhatsApp.</p>
+      </div>
+      <img src="./fotos/organica.webp" alt="Alfombra de forma orgánica en rosa y fucsia sobre piso de madera" loading="lazy">
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo encargar</h2>
+    <ol>
+      <li data-reveal><h3>Elegís un modelo</h3><p>O un punto de partida para tu propio diseño.</p></li>
+      <li data-reveal><h3>Contás la idea</h3><p>Forma, colores y para dónde la querés.</p></li>
+      <li data-reveal><h3>Muna te responde</h3><p>Te confirman medida, precio y tiempo. Envían a todo el país.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Muna, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo encargo?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís un modelo, contás la idea y Muna te responde. Hoy toman los encargos por mensaje de Instagram.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, a todo el país.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Tienen alfombras listas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>A veces tienen stock, que muestran en su Instagram.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto tarda una alfombra?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>El tiempo depende del diseño y se confirma al encargar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se limpia?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Tienen una guía de limpieza en su Instagram.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Muna</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/muna.alfombras/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@muna.alfombras</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Muna</strong> · Alfombras y tapices artesanales · Hecho a mano · Rosario · Envíos a todo el país</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Navidad</p>
+    <h2 id="navidad-tit">Una alfombra para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">La de su mascota, una flor o la idea que tengas. Marcá que es para regalo y Muna te confirma si llega para las fiestas.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Muna lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.muna-alfombras .navidad__caja { border-radius: 32px; }
+</style>
+<script type="application/json" id="catalogo-data">{"slug":"muna-alfombras","marca":"Muna","mayorista":false,"textos":{"sumar":"Quiero una así","sumado":"Sumada","titulo":"Tu encargo","vacio":"Todavía no elegiste ninguna. Elegí un modelo y contá tu idea.","enviar":"Mandar encargo por WhatsApp","demo":"Demo de Mondi Studio: en la versión final el encargo le llega armado al WhatsApp de Muna. Sin pagos online ni comisiones."},"entrega":{"envio":true,"retiro":[]},"categorias":[{"id":"formas","nombre":"Con forma"},{"id":"rectangulares","nombre":"Rectangulares"},{"id":"minis","nombre":"Minis"}],"productos":[{"id":"mascota","nombre":"Alfombra de tu mascota","cat":"formas","detalle":"Con la forma y los colores de tu perro o tu gato.","personalizar":"¿Cómo es tu mascota?","arte":{"src":"gato","pos":"50% 45%"}},{"id":"girasol","nombre":"Alfombra girasol","cat":"formas","detalle":"Flor amarilla con centro oscuro.","personalizar":"¿Algún cambio de color?","arte":{"src":"girasol","pos":"50% 40%"}},{"id":"organica","nombre":"Alfombra orgánica","cat":"formas","detalle":"Formas curvas en los colores que elijas.","personalizar":"¿Qué colores?","arte":{"src":"organica","pos":"50% 50%"}},{"id":"living","nombre":"Alfombra para el living","cat":"rectangulares","detalle":"Rectangular, con diseño de líneas o el que quieras.","personalizar":"¿Medida aproximada?","arte":{"src":"living","pos":"50% 60%"}},{"id":"minis","nombre":"Minis","cat":"minis","detalle":"Alfombritas chicas con personajes o flores.","personalizar":"¿Qué personaje?","arte":{"src":"minis","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('muna-alfombras');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  animate('.mu-pila .a', { rotate: [-14, -4], y: [40, 0], opacity: [0, 1], duration: 1200, delay: 200, ease: 'outExpo' });
+  animate('.mu-pila .b', { rotate: [16, 5], y: [60, 0], opacity: [0, 1], duration: 1200, delay: 380, ease: 'outExpo' });
+}
+</script>
+</body>
+</html>
