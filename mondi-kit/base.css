@@ -237,7 +237,7 @@ a { color: inherit; }
 .radio { min-height: 2.75rem; }
 .prod__cat { font-size: .75rem; }
 .pers { font-size: .8125rem; }
-.pers input { min-height: 2.75rem; font-size: 1rem; }
+.pers input { min-height: 2.75rem; font-size: 1rem; width: 100%; min-width: 0; }
 
 /* Botón de pedido abajo, al alcance del pulgar (solo en celular y con algo cargado) */
 .flota {
