@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Moradío · Cabañas con pileta privada en San Marcos Sierras</title>
+<meta name="description" content="El Moradío, San Marcos Sierras: cabañas con pileta privada, pet friendly, rodeadas de una reserva y con vista al Cerro Uritorco. Consultá disponibilidad.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#efe6d8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%231f6fd0%22%2F%3E%3Cpath%20d%3D%22M4%2022%20L12%2012%20L17%2017%20L21%2013%20L28%2022%20Z%22%20fill%3D%22%23efe6d8%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%2223%22%20width%3D%2220%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%233ec1e6%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.el-moradio {
+  --bg: #efe6d8; --fg: #1d1b17; --muted: #6a6052; --surface: #fbf7f0; --surface-2: #e6dac6;
+  --line: #ddd0bb; --line-strong: #bba98d; --accent: #1f6fd0; --accent-fg: #fff; --accent-text: #1f6fd0;
+  --radius: 6px; --radius-op: 999px; --font-display: 'Instrument Serif', Georgia, serif; --font-body: 'Archivo', system-ui, sans-serif;
+  --font-card: 'Instrument Serif', Georgia, serif; --card-weight: 400; --display-weight: 400; --arte-bg: #e6dac6; --ok: #55643c;
+  --aviso-bg: #1f6fd0; --aviso-fg: #fff;
+}
+.mo-logo { font-family: var(--font-display); font-size: 1.45rem; color: #1d1b17; line-height: 1; }
+.mo-logo small { display: block; font-family: var(--font-body); font-size: .62rem; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin-top: .2rem; }
+.mo-hero { position: relative; min-height: clamp(32rem, 90svh, 48rem); display: grid; align-items: end; overflow: hidden; color: #fff; }
+.mo-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.mo-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #0000 35%, #10213acc); }
+.mo-hero__in { position: relative; z-index: 1; padding-block: 3rem 2.6rem; }
+.mo-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(3rem, 1.4rem + 7.4vw, 7rem); line-height: .9; margin: 0 0 1rem; max-width: 11ch; }
+.mo-hero h1 em { color: #3ec1e6; }
+.mo-hero__sub { margin: 0; max-width: 29rem; font-size: 1.05rem; }
+.mo-sello { position: absolute; z-index: 2; top: 1.2rem; right: 1rem; width: clamp(6.5rem, 24vw, 9rem); aspect-ratio: 1; }
+.mo-sello svg { width: 100%; height: 100%; display: block; }
+.mo-sello text { fill: #fff; font: 700 9.5px 'Archivo', sans-serif; letter-spacing: .14em; text-transform: uppercase; }
+.mo-sello circle { fill: #1f6fd0; }
+.mo-tuyo { padding-block: clamp(2.4rem, 6vw, 4rem); }
+.mo-fila { display: grid; gap: .9rem; padding-block: 1.4rem; border-top: 1px solid var(--line-strong); }
+@media (min-width: 50rem) { .mo-fila { grid-template-columns: 1fr 1fr; align-items: center; gap: 2rem; } }
+.mo-fila h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(3rem, 1.6rem + 6vw, 6rem); line-height: .9; margin: 0 0 .5rem; }
+.mo-fila h2 span { color: #1f6fd0; font-style: italic; }
+.mo-fila p { margin: 0; color: var(--muted); max-width: 24rem; }
+.mo-fila figure { margin: 0; overflow: hidden; aspect-ratio: 4 / 3; border-radius: 6px; }
+.mo-fila img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mo-rio { position: relative; }
+.mo-rio__foto { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+.mo-rio__foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mo-rio__foto::after { content: ''; position: absolute; inset: 0; background: #0b1a2a55; }
+.mo-rio__textos { position: relative; margin-top: -100svh; padding: 30svh 0 20svh; display: grid; gap: 50svh; }
+.mo-rio__textos p { margin: 0 auto; width: min(88%, 28rem); background: #fbf7f0f2; color: #1d1b17; padding: 1.2rem 1.3rem; border-radius: 6px; font-family: var(--font-display); font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.2rem); line-height: 1.1; }
+.mo-rio__textos small { display: block; font-family: var(--font-body); font-size: .9rem; color: var(--muted); margin-top: .5rem; }
+.catalogo--moradio .catalogo__head h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.4rem, 1.5rem + 3.4vw, 4rem); }
+.catalogo--moradio .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--moradio .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.catalogo--moradio .prod { background: var(--surface); border: 1px solid var(--line); }
+.catalogo--moradio .prod__arte { aspect-ratio: 4 / 3; }
+.catalogo--moradio .sumar { background: #1f6fd0; color: #fff; }
+
+</style>
+</head>
+<body class="el-moradio sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para El Moradío. Fotos y textos de su Instagram. Capacidad, precios y disponibilidad se confirman con El Moradío.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="mo-logo">El Moradío <small>San Marcos Sierras</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="mo-hero">
+  <img src="./fotos/pileta-casa.webp" alt="La pileta privada frente a una de las cabañas de El Moradío">
+  <div class="mo-sello" aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="58"/><path id="mo-arco" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0" fill="none"/><text><textPath href="#mo-arco">Pileta privada · en cada cabaña ·</textPath></text></svg></div>
+  <div class="wrap mo-hero__in">
+    <h1 data-rise>Cada cabaña, <em>su pileta</em></h1>
+    <p class="mo-hero__sub" data-rise>Privacidad y relax en San Marcos Sierras, rodeados de una reserva y con vista al Cerro Uritorco. Tu perro también viene.</p>
+  </div>
+</section>
+<section class="mo-tuyo" aria-label="Lo que es tuyo">
+  <div class="wrap">
+    <article class="mo-fila" data-reveal><div><h2>Tu <span>pileta</span></h2><p>Cada cabaña tiene la suya. Nadie más la usa.</p></div><figure><img src="./fotos/pileta-cabana.webp" alt="" loading="lazy" style="object-position: 50% 70%"></figure></article>
+    <article class="mo-fila" data-reveal><div><h2>Tu <span>perro</span></h2><p>Las mascotas son bienvenidas. Acá también se relajan.</p></div><figure><img src="./fotos/galeria.webp" alt="" loading="lazy" style="object-position: 45% 60%"></figure></article>
+    <article class="mo-fila" data-reveal><div><h2>Tu <span>silencio</span></h2><p>Rodeados de una reserva, con privacidad y vista al Uritorco.</p></div><figure><img src="./fotos/mesa-hamaca.webp" alt="" loading="lazy" style="object-position: 50% 60%"></figure></article>
+  </div>
+</section>
+<section class="mo-rio" aria-label="El río">
+  <div class="mo-rio__foto"><img src="./fotos/rio-dorado.webp" alt="El río de San Marcos Sierras al atardecer" loading="lazy"></div>
+  <div class="mo-rio__textos">
+    <p>Un pueblito rodeado de ríos y cerros.<small>San Marcos Sierras, en el norte del valle de Punilla.</small></p>
+    <p>A la mañana, la pileta. A la tarde, el río.<small>Para ir en familia o con amigos.</small></p>
+  </div>
+</section>
+<section class="catalogo catalogo--moradio" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Consultá tu cabaña</h2><p class="catalogo__intro" data-reveal>Poné las fechas, cuántos son y si viene tu perro. La consulta les llega lista para responder.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la cabaña</h3><p>Y en la nota contás si viajan con mascota.</p></li>
+      <li data-reveal><h3>Ponés fechas y personas</h3><p>Llegada, salida y cuántos son.</p></li>
+      <li data-reveal><h3>Te responden</h3><p>Con disponibilidad, precio y cómo se reserva.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a El Moradío, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cada cabaña tiene pileta?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, cada cabaña tiene su propia pileta.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Puedo ir con mi perro?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, las mascotas son bienvenidas.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde quedan?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En La Gramilla s/n, San Marcos Sierras, Córdoba, con vista al Cerro Uritorco.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para cuántas personas son?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>La capacidad de cada cabaña te la confirman al consultar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se reserva?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Mandás la consulta con fechas y personas, y te responden con precio y forma de reserva.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a El Moradío</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/elmoradiodesanmarcos/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@elmoradiodesanmarcos</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>El Moradío</strong> · Cabañas con pileta privada · Mascotas sí · La Gramilla s/n, San Marcos Sierras, Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Verano en San Marcos</p>
+    <h2 id="navidad-tit">Unos días con pileta propia</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te responden con fechas y precio.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y El Moradío lo ve en el mensaje.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"el-moradio","marca":"El Moradío","mayorista":false,"reserva":{"maxPersonas":8},"textos":{"sumar":"Quiero esta","sumado":"Listo","titulo":"Tu consulta","vacio":"Elegí la cabaña y volvé acá a poner las fechas.","enviar":"Mandar consulta","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada a El Moradío por WhatsApp. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"cabana","nombre":"Cabaña con pileta privada","cat":"San Marcos Sierras","detalle":"Galería, parrilla y pileta propia. Mascotas sí.","sinCantidad":true,"arte":{"src":"cabana-hamaca","pos":"50% 70%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('el-moradio');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  animate('.mo-hero > img', { scale: [1.1, 1], duration: 2600, ease: 'outQuart' });
+  // El sello gira despacio, sin parar.
+  animate('.mo-sello svg', { rotate: 360, duration: 26000, ease: 'linear', loop: true });
+}
+</script>
+</body>
+</html>
