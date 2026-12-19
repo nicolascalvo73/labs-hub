@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GAVA · Mates pintados a mano en Córdoba</title>
+<meta name="description" content="GAVA, Independencia 350, Córdoba: mates pintados a mano, grabados, materas, bolsos materos y personalizados. Elegí y mandá tu pedido por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2215%22%20fill%3D%22%23141414%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2221%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20letter-spacing%3D%221%22%3EGAVA%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Archivo:wght@400;500;600;800&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.gava {
+  --bg: #fbfaf7; --fg: #141414; --muted: #5b5852; --surface: #fff; --surface-2: #f1eee8;
+  --line: #e7e2d9; --line-strong: #c9c2b5; --accent: #141414; --accent-fg: #fff; --accent-text: #c8362f;
+  --radius: 8px; --radius-op: 999px; --font-display: 'Archivo', system-ui, sans-serif; --font-body: 'Archivo', system-ui, sans-serif;
+  --font-card: 'Archivo', system-ui, sans-serif; --card-weight: 800; --display-weight: 800; --arte-bg: #f1eee8; --ok: #2e6b4f;
+  --aviso-bg: #141414; --aviso-fg: #fff;
+}
+.gv-logo { display: inline-flex; align-items: center; gap: .55rem; font-weight: 800; letter-spacing: .3em; font-size: 1.05rem; }
+.gv-logo img { border-radius: 50%; }
+.gv-trazo { display: block; width: min(16rem, 70%); height: .9rem; margin-top: .2rem; }
+.gv-hero { padding-block: clamp(1.5rem, 4vw, 3.5rem); }
+.gv-hero__in { display: grid; gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+@media (min-width: 54rem) { .gv-hero__in { grid-template-columns: 1.1fr .9fr; } }
+.gv-mano { font-family: 'Caveat Brush', cursive; font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2.2rem); color: #c8362f; margin: 0 0 .3rem; }
+.gv-hero h1 { font-weight: 800; font-size: clamp(2.8rem, 1.3rem + 6.5vw, 6.4rem); line-height: .88; letter-spacing: -.03em; margin: 0; text-transform: uppercase; }
+.gv-hero p { color: var(--muted); font-size: 1.06rem; max-width: 30rem; margin: 1.2rem 0 1.4rem; }
+.gv-dire { display: inline-flex; align-items: center; gap: .5rem; padding: .55rem 1rem; border: 2px solid var(--fg); border-radius: 999px; font-weight: 600; }
+.gv-vidriera { margin: 0; position: relative; aspect-ratio: 4 / 5; border-radius: 18px; overflow: hidden; }
+.gv-vidriera img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; }
+.gv-vidriera figcaption { position: absolute; right: .8rem; bottom: .8rem; background: #fff; padding: .4rem .7rem; border-radius: 6px; font-family: 'Caveat Brush', cursive; font-size: 1.25rem; transform: rotate(-3deg); }
+.gv-tiras { padding-block: clamp(1.5rem, 4vw, 2.5rem); background: #141414; color: #fff; }
+.gv-tiras__in { display: grid; gap: 1rem; }
+@media (min-width: 52rem) { .gv-tiras__in { grid-template-columns: repeat(3, 1fr); } }
+.gv-tira { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; align-items: center; }
+.gv-tira img { width: 5.5rem; height: 5.5rem; object-fit: cover; border-radius: 50%; border: 3px solid #fff; }
+.gv-tira b { display: block; font-family: 'Caveat Brush', cursive; font-weight: 400; font-size: 1.6rem; line-height: 1; color: #f2c14e; }
+.gv-tira span { font-size: .92rem; opacity: .85; }
+.catalogo--pincel .catalogo__head h2 { font-weight: 800; text-transform: uppercase; letter-spacing: -.02em; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
+.catalogo--pincel .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--pincel .prod { border-radius: 14px; border: 2px solid var(--fg); background: #fff; }
+.catalogo--pincel .prod__arte { aspect-ratio: 1; border-radius: 0; border-bottom: 2px solid var(--fg); }
+.catalogo--pincel .prod__cat { font-family: 'Caveat Brush', cursive; text-transform: none; letter-spacing: 0; font-size: 1.15rem; color: #c8362f; }
+.catalogo--pincel .prod__nombre { text-transform: uppercase; font-size: 1.05rem; letter-spacing: -.01em; }
+.catalogo--pincel .sumar { border-radius: 999px; background: var(--fg); color: #fff; font-weight: 700; }
+.catalogo--pincel .op.is-on { background: #c8362f; border-color: #c8362f; color: #fff; }
+
+</style>
+</head>
+<body class="gava">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para GAVA. Fotos y productos de su Instagram. Diseños, stock y precios se confirman con GAVA al recibir el pedido.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="gv-logo"><img src="./fotos/logo.png" width="38" height="38" alt=""><span>GAVA</span></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="gv-hero">
+  <div class="wrap gv-hero__in">
+    <div>
+      <p class="gv-mano" data-rise>pintado a mano</p>
+      <h1 data-split>Mates con firma cordobesa</h1>
+      <svg class="gv-trazo" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 15 C 60 6, 120 20, 180 11 S 270 8, 296 13" fill="none" stroke="#c8362f" stroke-width="9" stroke-linecap="round"/></svg>
+      <p data-rise>Mates pintados y grabados, materas de cuero, bolsos materos y recuerdos de Córdoba. Elegís acá y el pedido le llega a GAVA por WhatsApp, como ya les compran por el catálogo.</p>
+      <span class="gv-dire" data-rise>Independencia 350, Córdoba</span>
+    </div>
+    <figure class="gv-vidriera" data-rise><img src="./fotos/vidriera.webp" alt="La vidriera del local de GAVA decorada para Navidad"><figcaption>¡Pasá a verlos!</figcaption></figure>
+  </div>
+</section>
+<section class="gv-tiras" aria-label="Lo que hacen">
+  <div class="wrap gv-tiras__in">
+    <div class="gv-tira" data-reveal><img src="./fotos/matera-flores.webp" alt="" loading="lazy" style="object-position: 30% 80%"><p><b>Personalizados</b><span>Con el nombre, el dibujo o los colores que quieras.</span></p></div>
+    <div class="gv-tira" data-reveal><img src="./fotos/mates-empresa.webp" alt="" loading="lazy"><p><b>Para empresas</b><span>Mates grabados con tu logo para regalos y eventos.</span></p></div>
+    <div class="gv-tira" data-reveal><img src="./fotos/vidriera.webp" alt="" loading="lazy" style="object-position: 40% 55%"><p><b>Vidrieras pintadas</b><span>También pintan vidrieras de locales.</span></p></div>
+  </div>
+</section>
+
+<section class="catalogo catalogo--pincel catalogo--celu2" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Elegí tu mate</h2><p class="catalogo__intro" data-reveal>Todo pintado o grabado a mano en Córdoba. Si lo querés con un nombre o un dibujo, contalo en el pedido.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se compra</h2>
+    <ol>
+      <li data-reveal><h3>Elegís del catálogo</h3><p>Todos los productos ordenados, con sus variantes, sin bajar fotos de un chat.</p></li>
+      <li data-reveal><h3>Armás el pedido</h3><p>Sumás cantidades, elegís entrega y dejás tus datos en un solo lugar.</p></li>
+      <li data-reveal><h3>Llega por WhatsApp</h3><p>GAVA recibe el pedido completo y te confirma precio, stock y pago.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a GAVA, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís los productos en el catálogo, los sumás a tu pedido y lo mandás por WhatsApp. GAVA te responde por ahí para confirmar stock, precio y forma de pago.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde está el local?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Independencia 350, Córdoba Capital.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen personalizados?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí: mates pintados con el dibujo o el nombre que quieras, y grabados con logo para empresas y eventos.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Pintan vidrieras?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, también pintan vidrieras de locales. Pedilo como encargo y contá la idea.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Se coordina por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a GAVA</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/gava.ok/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@gava.ok</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493513082468" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 351 308-2468</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>GAVA</strong> · Pintado a mano · Mates, materas y recuerdos de Córdoba · Independencia 350, Córdoba Capital</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Navidad</p>
+    <h2 id="navidad-tit">Un mate pintado para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Con el nombre o el dibujo que quieras. Marcá que es para regalar y GAVA te confirma si llega para las fiestas.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y GAVA lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"gava","marca":"GAVA","mayorista":false,"textos":{"regalo":"Es para regalar","enviar":"Mandar pedido por WhatsApp","demo":"Demo de Mondi Studio: en la versión final el pedido le llega armado al WhatsApp de GAVA. Sin pagos online ni comisiones."},"entrega":{"envio":true,"retiro":["Local de Independencia 350, Córdoba"]},"categorias":[{"id":"mates","nombre":"Mates"},{"id":"materas","nombre":"Materas y bolsos"},{"id":"acomp","nombre":"Acompañamientos"},{"id":"encargos","nombre":"Encargos"}],"productos":[{"id":"mate-pintado","nombre":"Mate pintado a mano","cat":"mates","detalle":"Con flores, como el de la matera, o con el dibujo que pidas.","personalizar":"¿Qué dibujo o nombre?","arte":{"src":"matera-flores","pos":"35% 80%"}},{"id":"mate-cordoba","nombre":"Mate grabado Córdoba","cat":"mates","detalle":"De madera, con la estampilla de Córdoba, el sol o el mapa.","opciones":{"Grabado":["Estampilla","Sol","Mapa"]},"arte":{"src":"grabados","pos":"50% 50%"}},{"id":"mate-vaca","nombre":"Mate forrado en cuero","cat":"mates","detalle":"Con virola de alpaca y cuero manchado tipo vaca.","arte":{"src":"mate-vaca","pos":"55% 55%"}},{"id":"set-cordoba","nombre":"Mate y bolsita Córdoba","cat":"mates","detalle":"Mate grabado con su bolsita de cuero, para regalar.","arte":{"src":"mate-cordoba","pos":"50% 60%"}},{"id":"matera","nombre":"Matera de cuero pintada","cat":"materas","detalle":"Cuero con flores pintadas a mano y manija.","arte":{"src":"matera-flores","pos":"65% 55%"}},{"id":"bolso-matero","nombre":"Bolso matero de corderoy","cat":"materas","detalle":"Con lugar para el termo y bolsillos al frente.","arte":{"src":"bolso-matero","pos":"45% 55%"}},{"id":"set-viaje","nombre":"Set matero de viaje","cat":"materas","detalle":"Estuche con termo, mate y bombilla, todo en su lugar.","arte":{"src":"set-viaje","pos":"50% 45%"}},{"id":"cuchillos","nombre":"Cuchillo artesanal","cat":"acomp","detalle":"Mango de madera y vaina de cuero, en varios tamaños.","personalizar":"¿Para asado o de regalo?","arte":{"src":"cuchillos","pos":"50% 50%"}},{"id":"empresas","nombre":"Mates para empresas","cat":"encargos","detalle":"Grabados con tu logo, para eventos o regalos de fin de año.","sinCantidad":true,"personalizar":"¿Cuántos y para cuándo?","arte":{"src":"mates-empresa","pos":"50% 50%"}},{"id":"vidriera","nombre":"Vidriera pintada","cat":"encargos","detalle":"Te pintan la vidriera del local a mano.","sinCantidad":true,"personalizar":"¿Qué local y qué idea tenés?","arte":{"src":"vidriera","pos":"50% 45%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('gava');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, svg } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // La pincelada se pinta sola debajo del título.
+  try { animate(svg.createDrawable('.gv-trazo path'), { draw: ['0 0', '0 1'], duration: 1100, delay: 600, ease: 'inOutQuad' }); } catch (e) {}
+  animate('.gv-vidriera figcaption', { rotate: [-9, -3], opacity: [0, 1], duration: 900, delay: 900, ease: 'outQuart' });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amanecer Serrano · Cabañas con pileta en Bialet Massé</title>
+<meta name="description" content="Cabañas Amanecer Serrano, Bialet Massé: cuatro cabañas de dos habitaciones para hasta 6 personas, con pileta, quincho y juegos para los chicos, a 35 minutos de Córdoba. Consultá por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f2a44">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%231f2a44%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2220%22%20r%3D%227%22%20fill%3D%22%23f6c453%22%2F%3E%3Cpath%20d%3D%22M0%2022%20L10%2014%20L16%2019%20L22%2013%20L32%2021%20V32%20H0%20Z%22%20fill%3D%22%232f5d46%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.amanecer-serrano {
+  --bg: #f7efe2; --fg: #1c2420; --muted: #5e655d; --surface: #fffaf2; --surface-2: #efe3cf;
+  --line: #e6d8c1; --line-strong: #cdb894; --accent: #2f5d46; --accent-fg: #fff; --accent-text: #2f5d46;
+  --radius: 14px; --radius-op: 999px; --font-display: 'Libre Caslon Text', Georgia, serif; --font-body: 'Work Sans', system-ui, sans-serif;
+  --font-card: 'Libre Caslon Text', Georgia, serif; --card-weight: 700; --display-weight: 400; --arte-bg: #efe3cf; --ok: #2f5d46;
+  --aviso-bg: #1f2a44; --aviso-fg: #f7efe2;
+}
+.amanecer-serrano .barra { background: #1f2a44; border-color: #1f2a44; }
+.amanecer-serrano .barra .btn-pedido { color: #f7efe2; border-color: #f7efe2; }
+.as-logo { display: inline-flex; align-items: center; gap: .55rem; font-family: var(--font-display); font-size: 1.2rem; color: #f7efe2; }
+.as-logo img { border-radius: 50%; background: #fff; }
+.as-hero { position: relative; overflow: hidden; color: #fff; min-height: clamp(32rem, 86svh, 44rem); display: grid; align-items: start; }
+.as-cielo { position: absolute; inset: 0; background: linear-gradient(180deg, #1f2a44 0%, #3b3f6b 45%, #b9766a 75%, #f2a65a 100%); }
+.as-cielo--dia { background: linear-gradient(180deg, #7fb2d9 0%, #b9d6ea 50%, #f6e2b8 85%, #f7efe2 100%); opacity: 0; }
+.as-sol { position: absolute; left: 50%; bottom: 18%; width: clamp(7rem, 20vw, 11rem); aspect-ratio: 1; margin-left: calc(clamp(7rem, 20vw, 11rem) / -2); border-radius: 50%; background: radial-gradient(circle, #fff6d6 0%, #f6c453 55%, #f6c45300 72%); }
+.as-sierras { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 40%; }
+.as-hero__in { position: relative; z-index: 2; padding-block: clamp(2.5rem, 7vw, 5rem); text-align: center; }
+.as-hero__in p:first-child { font-size: .8rem; letter-spacing: .28em; text-transform: uppercase; margin: 0 0 1rem; }
+.as-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.6rem, 1.3rem + 5.5vw, 5.6rem); line-height: .98; margin: 0 auto 1rem; max-width: 14ch; }
+.as-hero h1 em { font-style: italic; }
+.as-hero__sub { max-width: 30rem; margin: 0 auto; font-size: 1.06rem; opacity: .92; }
+.as-hoy { padding-block: clamp(2.5rem, 6vw, 4rem); }
+.as-hoy h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.8rem, 1.2rem + 2vw, 2.8rem); margin: 0 0 1.4rem; }
+.as-hoy__grid { display: grid; gap: .8rem; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 52rem) { .as-hoy__grid { grid-template-columns: repeat(4, 1fr); gap: 1rem; } }
+.as-plan { margin: 0; border-radius: 18px; overflow: hidden; background: var(--surface); border: 1px solid var(--line); }
+.as-plan img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.as-plan figcaption { padding: .8rem .9rem 1rem; }
+.as-plan b { display: block; font-family: var(--font-display); font-size: 1.15rem; }
+.as-plan span { color: var(--muted); font-size: .88rem; }
+.as-juegos { margin: 1.4rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
+.as-juegos li { padding: .45rem .9rem; border-radius: 999px; background: #2f5d46; color: #fff; font-size: .9rem; font-weight: 500; }
+.catalogo--alba .catalogo__head h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
+.catalogo--alba .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--alba .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.catalogo--alba .prod { background: var(--surface); border-radius: 18px; }
+.catalogo--alba .prod__arte { aspect-ratio: 16 / 10; border-radius: 18px 18px 0 0; }
+.catalogo--alba .sumar { border-radius: 999px; background: #2f5d46; color: #fff; }
+
+</style>
+</head>
+<body class="amanecer-serrano sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Amanecer Serrano. Fotos y datos de su Instagram. Precios y disponibilidad se confirman con Amanecer Serrano.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="as-logo"><img src="./fotos/logo.png" width="38" height="38" alt=""><span>Amanecer Serrano</span></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="as-hero">
+  <div class="as-cielo" aria-hidden="true"></div>
+  <div class="as-cielo as-cielo--dia" aria-hidden="true"></div>
+  <div class="as-sol" aria-hidden="true"></div>
+  <svg class="as-sierras" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 170 L160 110 L300 160 L470 70 L640 150 L800 90 L980 160 L1150 80 L1300 140 L1440 100 V320 H0 Z" fill="#3c5a4c"/>
+    <path d="M0 230 L200 170 L380 220 L560 160 L760 225 L940 175 L1120 230 L1300 180 L1440 210 V320 H0 Z" fill="#2f5d46"/>
+    <path d="M0 290 C 300 250, 600 300, 900 270 S 1300 260, 1440 280 V320 H0 Z" fill="#f7efe2"/>
+  </svg>
+  <div class="wrap as-hero__in">
+    <p data-rise>Bialet Massé · Sierras de Córdoba</p>
+    <h1 data-split>Te merecés un descanso <em>en las sierras</em></h1>
+    <p class="as-hero__sub" data-rise>Cuatro cabañas con pileta, quincho y parque, a 35 minutos de Córdoba. Elegís, ponés las fechas y la consulta les llega por WhatsApp.</p>
+  </div>
+</section>
+<section class="as-hoy" aria-labelledby="as-hoy-tit">
+  <div class="wrap">
+    <h2 id="as-hoy-tit" data-reveal>Lo que hay para hacer hoy</h2>
+    <div class="as-hoy__grid">
+      <figure class="as-plan" data-reveal><img src="./fotos/pileta.webp" alt="Pileta amplia entre palmeras con las sierras de fondo" loading="lazy"><figcaption><b>Pileta</b><span>súper amplia, con vista</span></figcaption></figure>
+      <figure class="as-plan" data-reveal><img src="./fotos/fuego.webp" alt="Fuego encendido en el asador" loading="lazy" style="object-position: 50% 45%"><figcaption><b>Quincho</b><span>con asador</span></figcaption></figure>
+      <figure class="as-plan" data-reveal><img src="./fotos/ventana.webp" alt="Vista a las sierras desde una ventana de la cabaña" loading="lazy"><figcaption><b>La vista</b><span>a las sierras</span></figcaption></figure>
+      <figure class="as-plan" data-reveal><img src="./fotos/sierras.webp" alt="Sierras verdes bajo un cielo azul" loading="lazy" style="object-position: 50% 60%"><figcaption><b>Las sierras</b><span>alrededor del complejo</span></figcaption></figure>
+    </div>
+    <ul class="as-juegos" data-reveal><li>Saltarín</li><li>Metegol</li><li>Ping pong</li><li>Estacionamiento propio</li></ul>
+  </div>
+</section>
+<section class="catalogo catalogo--alba" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Tu cabaña</h2><p class="catalogo__intro" data-reveal>Las cuatro cabañas son iguales: dos habitaciones, cocina equipada y lugar para hasta 6. Si vienen en grupo, pedí más de una.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís</h3><p>Una cabaña, o varias si vienen en grupo.</p></li>
+      <li data-reveal><h3>Ponés fechas y personas</h3><p>Cuándo llegan, cuándo se van y cuántos son.</p></li>
+      <li data-reveal><h3>Te responden por WhatsApp</h3><p>Con disponibilidad, precio y cómo se reserva.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Amanecer Serrano, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para cuántas personas es cada cabaña?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Para hasta 6 personas: tienen dos habitaciones y cocina equipada.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué hay en el complejo?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Pileta súper amplia, quincho con asador, parque, estacionamiento propio y juegos para los chicos: saltarín, metegol y ping pong.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde queda?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Bialet Massé, a 35 minutos de Córdoba Capital, con vista a las sierras.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Podemos venir en grupo?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, son cuatro cabañas. Elegí &quot;Varias cabañas&quot; y contá cuántas necesitan.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se reserva?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Mandás la consulta con fechas y personas y te responden por WhatsApp con precio y forma de reserva.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Amanecer Serrano</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/amanecerserrano.bm/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@amanecerserrano.bm</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493516121972" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 351 612-1972</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Amanecer Serrano</strong> · Cabañas en Bialet Massé · Pileta, quincho y parque · A 35 minutos de Córdoba Capital</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Verano en las sierras</p>
+    <h2 id="navidad-tit">Una escapada para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Elegí la cabaña, marcá que es para regalar y te responden por WhatsApp con fechas y precio.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Amanecer Serrano lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"amanecer-serrano","marca":"Amanecer Serrano","mayorista":false,"reserva":{"maxPersonas":24},"textos":{"sumar":"Quiero esta","sumado":"Listo","titulo":"Tu consulta","vacio":"Elegí la cabaña y volvé acá a poner las fechas.","enviar":"Consultar por WhatsApp","regalo":"Es una estadía para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada al WhatsApp de Amanecer Serrano. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"cabana","nombre":"Cabaña","cat":"Hasta 6 personas","detalle":"Dos habitaciones, cocina equipada y todo el complejo para disfrutar.","sinCantidad":true,"arte":{"src":"pileta","pos":"50% 50%"}},{"id":"grupo","nombre":"Varias cabañas","cat":"Grupos y familias","detalle":"Para venir con amigos o la familia grande. Contá cuántas necesitan.","sinCantidad":true,"personalizar":"¿Cuántas cabañas?","arte":{"src":"quincho","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('amanecer-serrano');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // Amanece: el sol sube detrás de las sierras y el cielo se aclara.
+  animate('.as-sol', { translateY: ['55%', '-10%'], duration: 3600, ease: 'outCubic' });
+  animate('.as-cielo--dia', { opacity: [0, .55], duration: 3600, delay: 400, ease: 'inOutSine' });
+} else {
+  document.querySelector('.as-cielo--dia')?.style.setProperty('opacity', '.55');
+}
+</script>
+</body>
+</html>
