@@ -25,8 +25,9 @@
 .sp-rayas { height: 16px; background: repeating-linear-gradient(90deg, #d83a2c 0 22px, #fff 22px 34px, #2440a8 34px 56px, #fff 56px 68px, #4f9a3a 68px 90px, #fff 90px 102px); }
 .sp-hero { padding-block: clamp(1.8rem, 5vw, 3.2rem); }
 .sp-hero__in { display: grid; gap: 1.6rem; }
+.sp-hero__in > * { min-width: 0; }
 @media (min-width: 56rem) { .sp-hero__in { grid-template-columns: 1.05fr 1fr; align-items: center; } }
-.sp-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.6rem, 1.2rem + 6.4vw, 5.8rem); line-height: .92; margin: 0 0 1rem; }
+.sp-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2rem, .9rem + 5.2vw, 5rem); line-height: .98; margin: 0 0 1rem; overflow-wrap: break-word; }
 .sp-hero h1 span:nth-child(1) { color: #d83a2c; } .sp-hero h1 span:nth-child(2) { color: #2440a8; } .sp-hero h1 span:nth-child(3) { color: #4f9a3a; }
 .sp-hero__sub { margin: 0; max-width: 30rem; font-size: 1.05rem; color: var(--muted); }
 .sp-mosaico { display: grid; grid-template-columns: 1.2fr 1fr; grid-template-rows: 1fr 1fr; gap: .7rem; aspect-ratio: 1; }
