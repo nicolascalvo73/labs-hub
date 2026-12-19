@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8late · Bombones premium hechos en Córdoba</title>
+<meta name="description" content="8late, chocolate artesanal de Barrio Urca, Córdoba: bombones premium hechos por jóvenes con discapacidad. Cajas para regalar y convenios con empresas. Pedí por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f7efe4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%233b2117%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%229%22%20height%3D%229%22%20rx%3D%223%22%20fill%3D%22%23c99a4b%22%2F%3E%3Crect%20x%3D%2217%22%20y%3D%226%22%20width%3D%229%22%20height%3D%229%22%20rx%3D%223%22%20fill%3D%22%238a5a3c%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%2217%22%20width%3D%229%22%20height%3D%229%22%20rx%3D%223%22%20fill%3D%22%238a5a3c%22%2F%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%229%22%20height%3D%229%22%20rx%3D%223%22%20fill%3D%22%23c99a4b%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Outfit:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.ocholate {
+  --bg: #f7efe4; --fg: #22140d; --muted: #74594a; --surface: #fffaf3; --surface-2: #f0e2d1;
+  --line: #e7d6c2; --line-strong: #c9a98a; --accent: #3b2117; --accent-fg: #f7efe4; --accent-text: #8a5a3c;
+  --radius: 12px; --radius-op: 999px; --font-display: 'Playfair Display', Georgia, serif; --font-body: 'Outfit', system-ui, sans-serif;
+  --font-card: 'Playfair Display', Georgia, serif; --card-weight: 600; --display-weight: 800; --arte-bg: #f0e2d1; --ok: #8a5a3c;
+  --aviso-bg: #3b2117; --aviso-fg: #c99a4b;
+}
+.ol-logo { display: inline-flex; align-items: center; gap: .5rem; font-family: var(--font-display); font-weight: 800; font-size: 1.3rem; color: #3b2117; }
+.ol-logo img { border-radius: 50%; }
+.ol-hero { padding-block: clamp(1.6rem, 5vw, 3rem); }
+.ol-hero__in { display: grid; gap: 1.6rem; }
+@media (min-width: 56rem) { .ol-hero__in { grid-template-columns: 1fr 1fr; align-items: center; } }
+.ol-hero__k { font-size: .78rem; letter-spacing: .24em; text-transform: uppercase; color: #8a5a3c; margin: 0 0 .8rem; font-weight: 600; }
+.ol-hero h1 { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.6rem, 1.3rem + 5.8vw, 5.4rem); line-height: .95; margin: 0 0 1rem; }
+.ol-hero h1 em { font-weight: 600; color: #c99a4b; }
+.ol-hero__sub { margin: 0; max-width: 30rem; color: var(--muted); font-size: 1.05rem; }
+.ol-caja { background: #3b2117; padding: 12px; border-radius: 18px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; box-shadow: 0 30px 50px -30px #3b2117cc; }
+.ol-caja span { aspect-ratio: 1; border-radius: 12px; overflow: hidden; background: #2a160e; box-shadow: inset 0 3px 8px #0008; }
+.ol-caja img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ol-historia { background: #3b2117; color: #f7efe4; padding-block: clamp(2.6rem, 7vw, 4.4rem); }
+.ol-historia__in { display: grid; gap: 1.4rem; }
+@media (min-width: 50rem) { .ol-historia__in { grid-template-columns: 1fr 1.1fr; align-items: center; } }
+.ol-historia h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(2rem, 1.2rem + 3vw, 3.2rem); line-height: 1.05; margin: 0 0 1rem; }
+.ol-historia h2 em { color: #c99a4b; }
+.ol-historia p { margin: 0 0 .8rem; color: #e8d9c9; max-width: 32rem; }
+.ol-historia figure { margin: 0; border-radius: 16px; overflow: hidden; aspect-ratio: 4 / 3; }
+.ol-historia img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ol-sellos { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.ol-sellos li { border: 1px solid #c99a4b; color: #c99a4b; border-radius: 999px; padding: .4rem .85rem; font-size: .88rem; }
+.catalogo--bombonera .catalogo__head h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
+.catalogo--bombonera .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--bombonera .prod { background: var(--surface); border: 1px solid var(--line); }
+.catalogo--bombonera .prod__arte { border-radius: 10px; margin: 8px; box-shadow: inset 0 0 0 6px #3b2117; }
+.catalogo--bombonera .sumar { background: #3b2117; color: #f7efe4; }
+
+</style>
+</head>
+<body class="ocholate">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para 8late. Fotos y textos de su Instagram. Precios, sabores y stock se confirman con 8late.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="ol-logo"><img src="./fotos/logo.png" alt="" width="34" height="34">8late</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu caja <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="ol-hero">
+  <div class="wrap ol-hero__in">
+    <div>
+      <p class="ol-hero__k" data-rise>Chocolate artesanal · Córdoba</p>
+      <h1 data-rise>Bombones premium, <em>hechos con inclusión</em></h1>
+      <p class="ol-hero__sub" data-rise>Los hacen jóvenes con discapacidad en Barrio Urca. Elegís la caja y el pedido les llega por WhatsApp.</p>
+    </div>
+    <div class="ol-caja" aria-label="Caja de bombones de 8late">
+      <span><img src="./fotos/caja-grande.webp" alt="" style="object-position: 30% 35%"></span>
+      <span><img src="./fotos/petalos.webp" alt="" style="object-position: 50% 60%"></span>
+      <span><img src="./fotos/tableta.webp" alt="" style="object-position: 50% 50%"></span>
+      <span><img src="./fotos/huevos-dorado.webp" alt="" style="object-position: 35% 55%"></span>
+      <span><img src="./fotos/caja-larga.webp" alt="" style="object-position: 50% 55%"></span>
+      <span><img src="./fotos/huevos.webp" alt="" style="object-position: 55% 55%"></span>
+      <span><img src="./fotos/petalos.webp" alt="" style="object-position: 35% 80%"></span>
+      <span><img src="./fotos/caja-grande.webp" alt="" style="object-position: 75% 70%"></span>
+      <span><img src="./fotos/tableta.webp" alt="" style="object-position: 20% 80%"></span>
+    </div>
+  </div>
+</section>
+<section class="ol-historia" aria-labelledby="ol-hist-tit">
+  <div class="wrap ol-historia__in">
+    <figure data-reveal><img src="./fotos/caja-larga.webp" alt="Caja larga de bombones de 8late" loading="lazy"></figure>
+    <div>
+      <h2 id="ol-hist-tit" data-reveal>Cada bombón es <em>un trabajo</em></h2>
+      <p data-reveal>8late es un proyecto de Fundación Contener que promueve la inclusión laboral: los bombones los hacen jóvenes con discapacidad.</p>
+      <p data-reveal>También arman convenios con empresas para regalos de fin de año o eventos.</p>
+      <ul class="ol-sellos" data-reveal><li>Inclusión laboral</li><li>Hecho en Córdoba</li><li>Convenios con empresas</li></ul>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--bombonera" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Armá tu pedido</h2><p class="catalogo__intro" data-reveal>Elegí las cajas y cuántas. El pedido les llega armado por WhatsApp.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se compra</h2>
+    <ol>
+      <li data-reveal><h3>Elegís del catálogo</h3><p>Todos los productos ordenados, con sus variantes, sin bajar fotos de un chat.</p></li>
+      <li data-reveal><h3>Armás el pedido</h3><p>Sumás cantidades, elegís entrega y dejás tus datos en un solo lugar.</p></li>
+      <li data-reveal><h3>Llega por WhatsApp</h3><p>8late recibe el pedido completo y te confirma precio, stock y pago.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a 8late, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís los productos en el catálogo, los sumás a tu pedido y lo mandás por WhatsApp. 8late te responde por ahí para confirmar stock, precio y forma de pago.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Quién hace los bombones?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Jóvenes con discapacidad. 8late promueve la inclusión laboral.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen regalos para empresas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, tienen convenios con empresas. Sumá &quot;Regalos para empresas&quot; con la cantidad y la fecha.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde retiro?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En el local de Marcos Sastre 1188, Local C, Barrio Urca, Córdoba.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a 8late</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/ocholatecba/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@ocholatecba</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493512094985" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 351 209-4985</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>8late</strong> · Chocolate artesanal · Inclusión laboral · Marcos Sastre 1188, Local C, Barrio Urca, Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Navidad</p>
+    <h2 id="navidad-tit">Una caja de bombones para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Armá el pedido, marcalo como regalo y 8late te confirma por WhatsApp cuándo retirarlo.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y 8late lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"ocholate","marca":"8late","mayorista":false,"textos":{"regalo":"Es para regalar","enviar":"Mandar pedido por WhatsApp","demo":"Demo de Mondi Studio: en la versión final el pedido le llega armado al WhatsApp de 8late. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":["Local de Marcos Sastre 1188, Barrio Urca, Córdoba"]},"categorias":[{"id":"cajas","nombre":"Cajas de bombones"},{"id":"chocolate","nombre":"Chocolate"},{"id":"empresas","nombre":"Empresas"}],"productos":[{"id":"caja-surtida","nombre":"Caja de bombones surtidos","cat":"cajas","detalle":"Bombones rellenos y bañados, surtidos.","arte":{"src":"caja-grande","pos":"50% 50%"}},{"id":"caja-larga","nombre":"Caja larga de bombones","cat":"cajas","detalle":"Una fila de bombones, para un regalo chico.","arte":{"src":"caja-larga","pos":"50% 55%"}},{"id":"caja-flores","nombre":"Caja de bombones flor","cat":"cajas","detalle":"Bombones con forma de flor.","arte":{"src":"petalos","pos":"50% 60%"}},{"id":"tableta","nombre":"Tableta de chocolate","cat":"chocolate","detalle":"Tableta artesanal con relieve.","arte":{"src":"tableta","pos":"50% 50%"}},{"id":"empresas","nombre":"Regalos para empresas","cat":"empresas","detalle":"Cajas para fin de año o eventos, por convenio.","sinCantidad":true,"personalizar":"¿Cuántas cajas y para cuándo?","arte":{"src":"caja-grande","pos":"50% 30%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('ocholate');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // La caja se llena casillero por casillero.
+  animate('.ol-caja span', { opacity: [0, 1], scale: [.86, 1], delay: stagger(70, { grid: [3, 3], from: 'center', start: 250 }), duration: 650, ease: 'outQuart' });
+}
+</script>
+</body>
+</html>

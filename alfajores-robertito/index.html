@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alfajores Robertito · Alfajores artesanales de fábrica familiar</title>
+<meta name="description" content="Alfajores Robertito, fábrica familiar de Villa Cura Brochero y Mina Clavero: colaciones, alfajores de chocolate y conitos. Envíos a todo el país.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f2c230">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23f2c230%22%2F%3E%3Cellipse%20cx%3D%2216%22%20cy%3D%2212%22%20rx%3D%2210%22%20ry%3D%224%22%20fill%3D%22%233e2416%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%2212%22%20width%3D%2220%22%20height%3D%225%22%20fill%3D%22%23a8642b%22%2F%3E%3Cellipse%20cx%3D%2216%22%20cy%3D%2218%22%20rx%3D%2210%22%20ry%3D%224%22%20fill%3D%22%233e2416%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Rubik:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.alfajores-robertito {
+  --bg: #fbf4e4; --fg: #2a1a10; --muted: #6e5843; --surface: #fff; --surface-2: #f6e8c8;
+  --line: #ecdcb6; --line-strong: #cdb07a; --accent: #3e2416; --accent-fg: #f2c230; --accent-text: #a8642b;
+  --radius: 8px; --radius-op: 6px; --font-display: 'Abril Fatface', Georgia, serif; --font-body: 'Rubik', system-ui, sans-serif;
+  --font-card: 'Rubik', system-ui, sans-serif; --card-weight: 700; --display-weight: 400; --arte-bg: #f6e8c8; --ok: #2f6b3f;
+  --aviso-bg: #3e2416; --aviso-fg: #f2c230;
+}
+.rb-logo { display: inline-flex; align-items: center; gap: .5rem; font-family: var(--font-display); font-size: 1.35rem; color: #3e2416; }
+.rb-logo img { border-radius: 50%; }
+.rb-hero { background: #f2c230; color: #3e2416; padding-block: clamp(2rem, 6vw, 3.6rem) 0; overflow: hidden; }
+.rb-hero__k { display: inline-block; border: 2px solid #3e2416; border-radius: 6px; padding: .35rem .7rem; font-weight: 700; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 1rem; }
+.rb-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.8rem, 1.3rem + 7vw, 6.6rem); line-height: .92; margin: 0 0 1rem; max-width: 12ch; }
+.rb-hero__sub { margin: 0 0 1.8rem; max-width: 30rem; font-size: 1.05rem; font-weight: 500; }
+.rb-cinta { position: relative; background: #3e2416; padding: 14px 0; overflow: hidden; }
+.rb-cinta::before, .rb-cinta::after { content: ''; position: absolute; left: 0; right: 0; height: 4px; background: repeating-linear-gradient(90deg, #f2c230 0 14px, transparent 14px 26px); }
+.rb-cinta::before { top: 4px; } .rb-cinta::after { bottom: 4px; }
+.rb-cinta__track { display: flex; gap: 14px; width: max-content; }
+.rb-cinta figure { margin: 0; width: clamp(11rem, 42vw, 15rem); flex: none; background: #fbf4e4; border-radius: 6px; padding: 6px 6px 8px; }
+.rb-cinta img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 4px; display: block; }
+.rb-cinta figcaption { font-weight: 700; font-size: .85rem; margin-top: .4rem; color: #3e2416; }
+.rb-receta { padding-block: clamp(2.4rem, 6vw, 4rem); }
+.rb-receta__in { display: grid; gap: 1.4rem; }
+@media (min-width: 50rem) { .rb-receta__in { grid-template-columns: 1fr 1fr; align-items: center; } }
+.rb-etiqueta { background: #fff; border: 2px dashed #a8642b; border-radius: 14px; padding: clamp(1.3rem, 4vw, 2rem); transform: rotate(-1.2deg); }
+.rb-etiqueta p:first-child { font-weight: 700; font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; color: #a8642b; margin: 0 0 .5rem; }
+.rb-etiqueta h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3rem); margin: 0 0 .7rem; line-height: 1; }
+.rb-etiqueta p { margin: 0 0 .5rem; }
+.rb-locales { display: grid; gap: .7rem; }
+.rb-local { display: grid; grid-template-columns: auto 1fr; gap: .8rem; align-items: center; background: var(--surface-2); border-radius: 12px; padding: .9rem 1rem; }
+.rb-local b { display: block; font-size: 1.05rem; } .rb-local span { color: var(--muted); font-size: .92rem; }
+.rb-local i { width: 40px; height: 40px; border-radius: 50%; background: #3e2416; color: #f2c230; display: grid; place-items: center; font-style: normal; font-weight: 700; }
+.rb-receta figure { margin: 0; border-radius: 14px; overflow: hidden; aspect-ratio: 4 / 3; }
+.rb-receta figure img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.catalogo--fabrica .catalogo__head h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
+.catalogo--fabrica .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--fabrica .prod { background: var(--surface); border: 2px solid #3e2416; box-shadow: 4px 4px 0 #f2c230; }
+.catalogo--fabrica .sumar { background: #f2c230; color: #3e2416; border: 2px solid #3e2416; }
+
+</style>
+</head>
+<body class="alfajores-robertito">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Alfajores Robertito. Fotos y textos de su Instagram. Precios, presentaciones y envíos se confirman con Alfajores Robertito.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="rb-logo"><img src="./fotos/logo.png" alt="" width="34" height="34">Robertito</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="rb-hero">
+  <div class="wrap">
+    <p class="rb-hero__k" data-rise>Fábrica familiar · Traslasierra</p>
+    <h1 data-split>Tradición, calidad y amor</h1>
+    <p class="rb-hero__sub" data-rise>Colaciones, alfajores de chocolate y conitos hechos en la fábrica de la familia. Envíos a todo el país.</p>
+  </div>
+  <div class="rb-cinta" aria-label="Así se hacen los alfajores">
+    <div class="rb-cinta__track">
+      <figure><img src="./fotos/tapitas.webp" alt="Las tapitas, una por una"><figcaption>Las tapitas, una por una</figcaption></figure>
+      <figure><img src="./fotos/colacion.webp" alt="Mucho dulce de leche"><figcaption>Mucho dulce de leche</figcaption></figure>
+      <figure><img src="./fotos/bandeja.webp" alt="Baño de chocolate"><figcaption>Baño de chocolate</figcaption></figure>
+      <figure><img src="./fotos/conitos.webp" alt="Conitos de dulce"><figcaption>Conitos de dulce</figcaption></figure>
+      <figure><img src="./fotos/colacion-mano.webp" alt="Colación recién cortada"><figcaption>Colación recién cortada</figcaption></figure>
+      <figure><img src="./fotos/chocolate.webp" alt="Alfajor de chocolate"><figcaption>Alfajor de chocolate</figcaption></figure>
+      <figure aria-hidden="true"><img src="./fotos/tapitas.webp" alt=""><figcaption>Las tapitas, una por una</figcaption></figure>
+      <figure aria-hidden="true"><img src="./fotos/colacion.webp" alt=""><figcaption>Mucho dulce de leche</figcaption></figure>
+      <figure aria-hidden="true"><img src="./fotos/bandeja.webp" alt=""><figcaption>Baño de chocolate</figcaption></figure>
+      <figure aria-hidden="true"><img src="./fotos/conitos.webp" alt=""><figcaption>Conitos de dulce</figcaption></figure>
+      <figure aria-hidden="true"><img src="./fotos/colacion-mano.webp" alt=""><figcaption>Colación recién cortada</figcaption></figure>
+      <figure aria-hidden="true"><img src="./fotos/chocolate.webp" alt=""><figcaption>Alfajor de chocolate</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="rb-receta" aria-labelledby="rb-rec-tit">
+  <div class="wrap rb-receta__in">
+    <div class="rb-etiqueta" data-reveal>
+      <p>Receta familiar</p>
+      <h2 id="rb-rec-tit">La receta de la abuela</h2>
+      <p>Los alfajores se siguen haciendo como en casa, en la fábrica de la familia.</p>
+      <div class="rb-locales">
+        <div class="rb-local"><i>1</i><div><b>Villa Cura Brochero</b><span>Tucumán 182, la fábrica</span></div></div>
+        <div class="rb-local"><i>2</i><div><b>Mina Clavero</b><span>Av. San Martín 1125</span></div></div>
+      </div>
+    </div>
+    <figure data-reveal><img src="./fotos/local.webp" alt="Estanterías del local de Alfajores Robertito" loading="lazy"></figure>
+  </div>
+</section>
+<section class="catalogo catalogo--fabrica" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>De la fábrica a tu casa</h2><p class="catalogo__intro" data-reveal>Elegí qué querés y cuántos. El pedido les llega armado y te confirman el envío.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se compra</h2>
+    <ol>
+      <li data-reveal><h3>Elegís del catálogo</h3><p>Todos los productos ordenados, con sus variantes, sin bajar fotos de un chat.</p></li>
+      <li data-reveal><h3>Armás el pedido</h3><p>Sumás cantidades, elegís entrega y dejás tus datos en un solo lugar.</p></li>
+      <li data-reveal><h3>Llega por WhatsApp</h3><p>Alfajores Robertito recibe el pedido completo y te confirma precio, stock y pago.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Alfajores Robertito, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís los productos en el catálogo, los sumás a tu pedido y lo mandás por WhatsApp. Alfajores Robertito te responde por ahí para confirmar stock, precio y forma de pago.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, a todo el país.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde los compro en persona?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En la fábrica de Tucumán 182, Villa Cura Brochero, y en Av. San Martín 1125, Mina Clavero.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Venden por mayor?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Consultalo en el pedido y te responden.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Alfajores Robertito</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/alfajores.robertito/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@alfajores.robertito</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Alfajores Robertito</strong> · Fábrica familiar · Tucumán 182, Villa Cura Brochero · Av. San Martín 1125, Mina Clavero · Envíos a todo el país</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Navidad</p>
+    <h2 id="navidad-tit">Colaciones para las fiestas</h2>
+    <p class="navidad__texto" id="navidad-txt">Armá el pedido, marcalo como regalo y te confirman el envío a cualquier parte del país.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Alfajores Robertito lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"alfajores-robertito","marca":"Alfajores Robertito","mayorista":false,"textos":{"regalo":"Es para regalar","enviar":"Mandar pedido","demo":"Demo de Mondi Studio: en la versión final el pedido le llega armado a Alfajores Robertito por WhatsApp. Sin pagos online ni comisiones."},"entrega":{"envio":true,"retiro":["Fábrica de Tucumán 182, Villa Cura Brochero","Local de Av. San Martín 1125, Mina Clavero"]},"categorias":[{"id":"colaciones","nombre":"Colaciones"},{"id":"alfajores","nombre":"Alfajores"},{"id":"conitos","nombre":"Conitos"}],"productos":[{"id":"caja-colaciones","nombre":"Caja de colaciones","cat":"colaciones","detalle":"La clásica de Traslasierra, en su caja de la fábrica.","arte":{"src":"caja-colaciones","pos":"40% 55%"}},{"id":"colacion","nombre":"Colación","cat":"colaciones","detalle":"Con mucho dulce de leche y su glaseado.","arte":{"src":"colacion","pos":"50% 50%"}},{"id":"alfajor-chocolate","nombre":"Alfajor de chocolate","cat":"alfajores","detalle":"Bañado en chocolate, relleno de dulce de leche.","arte":{"src":"bandeja","pos":"50% 50%"}},{"id":"conitos","nombre":"Conitos de dulce de leche","cat":"conitos","detalle":"Base de masa y montaña de dulce, bañados.","arte":{"src":"conitos","pos":"50% 55%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('alfajores-robertito');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // La cinta de la fábrica avanza sola, sin cortes.
+  animate('.rb-cinta__track', { translateX: ['0%', '-50%'], duration: 38000, ease: 'linear', loop: true });
+}
+</script>
+</body>
+</html>

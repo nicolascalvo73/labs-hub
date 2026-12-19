@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Despertar de los Sueños · Escapadas en Tanti con jacuzzi al aire libre</title>
+<meta name="description" content="Despertar de los Sueños, Tanti, Córdoba: cabañas modernas con deck y jacuzzi al aire libre, pet friendly, masajes y cabalgatas. Consultá por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#141414">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23141414%22%2F%3E%3Cpath%20d%3D%22M5%2022%20H27%22%20stroke%3D%22%239fb39a%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M10%2022%20A6%206%200%200%201%2022%2022%22%20fill%3D%22%23e2b26a%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.despertar-de-los-suenos {
+  --bg: #141414; --fg: #f1efe9; --muted: #b3b5ae; --surface: #1f1f1d; --surface-2: #2a2a27;
+  --line: #34342f; --line-strong: #4b4b44; --accent: #9fb39a; --accent-fg: #141414; --accent-text: #9fb39a;
+  --radius: 4px; --radius-op: 4px; --font-display: 'Cormorant Garamond', Georgia, serif; --font-body: 'Manrope', system-ui, sans-serif;
+  --font-card: 'Cormorant Garamond', Georgia, serif; --card-weight: 600; --display-weight: 500; --arte-bg: #2a2a27; --ok: #9fb39a;
+  --aviso-bg: #9fb39a; --aviso-fg: #141414;
+}
+.ds-logo { font-family: var(--font-display); font-weight: 600; font-size: 1.3rem; color: #f1efe9; }
+.ds-logo i { font-weight: 500; color: #9fb39a; }
+.ds-hero { position: relative; min-height: clamp(32rem, 88svh, 46rem); display: grid; align-items: end; overflow: hidden; }
+.ds-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.ds-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #14141433 0%, #141414 92%); }
+.ds-hero__in { position: relative; z-index: 1; padding-block: 3rem 2.6rem; }
+.ds-hero__k { font-size: .78rem; letter-spacing: .3em; text-transform: uppercase; color: #9fb39a; margin: 0 0 .9rem; }
+.ds-hero h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(3rem, 1.5rem + 7vw, 6.6rem); line-height: .9; margin: 0 0 1rem; }
+.ds-hero h1 em { color: #e2b26a; }
+.ds-hero__sub { margin: 0; max-width: 30rem; color: #c9cec4; }
+.ds-sellos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); border-block: 1px solid var(--line); }
+@media (min-width: 50rem) { .ds-sellos { grid-template-columns: repeat(4, 1fr); } }
+.ds-sellos div { background: #141414; padding: 1.2rem 1.25rem; }
+.ds-sellos b { display: block; font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; color: #f1efe9; }
+.ds-sellos span { font-size: .88rem; color: var(--muted); }
+.ds-dia { position: relative; padding-block: clamp(2.4rem, 6vw, 4rem); }
+.ds-cielo { position: absolute; inset: 0; background: linear-gradient(180deg, #141414, #2f342c 45%, #141414); opacity: 0; pointer-events: none; }
+.ds-dia .wrap { position: relative; }
+.ds-dia h2 { font-family: var(--font-display); font-weight: 500; font-size: clamp(2rem, 1.3rem + 2.8vw, 3.2rem); margin: 0 0 1.6rem; }
+.ds-franja { display: grid; gap: .9rem; padding-block: 1.1rem; border-top: 1px solid var(--line); }
+@media (min-width: 50rem) { .ds-franja { grid-template-columns: 6rem 1fr 1.3fr; align-items: center; gap: 1.6rem; } }
+.ds-franja time { font-family: var(--font-display); font-size: 1.6rem; color: #e2b26a; }
+.ds-franja h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.7rem; margin: 0 0 .2rem; }
+.ds-franja p { margin: 0; color: var(--muted); }
+.ds-franja figure { margin: 0; overflow: hidden; aspect-ratio: 16 / 10; }
+.ds-franja img { width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(.9); }
+.ds-promo { margin-block: clamp(1.6rem, 4vw, 2.6rem); }
+.ds-promo__in { border: 1px solid #e2b26a; padding: clamp(1.3rem, 4vw, 2rem); display: grid; gap: .5rem; }
+.ds-promo p:first-child { font-size: .78rem; letter-spacing: .24em; text-transform: uppercase; color: #e2b26a; margin: 0; }
+.ds-promo h2 { font-family: var(--font-display); font-weight: 500; font-size: clamp(1.8rem, 1.2rem + 2.4vw, 2.6rem); margin: 0; }
+.ds-promo p:last-child { margin: 0; color: var(--muted); }
+.catalogo--contenedor .catalogo__head h2 { font-family: var(--font-display); font-weight: 500; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
+.catalogo--contenedor .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--contenedor .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+.catalogo--contenedor .prod { background: var(--surface); border: 1px solid var(--line); }
+.catalogo--contenedor .sumar { background: #9fb39a; color: #141414; }
+
+</style>
+</head>
+<body class="despertar-de-los-suenos sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Despertar de los Sueños. Fotos y textos de su Instagram. Precios, promos y disponibilidad se confirman con Despertar de los Sueños.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="ds-logo">Despertar <i>de los sueños</i></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="ds-hero">
+  <img src="./fotos/deck.webp" alt="Cabaña negra con deck de madera entre árboles, en Tanti">
+  <div class="wrap ds-hero__in">
+    <p class="ds-hero__k" data-rise>Escapadas en Tanti, Córdoba</p>
+    <h1 data-rise>Despertar <em>de los sueños</em></h1>
+    <p class="ds-hero__sub" data-rise>Naturaleza, confort y relax. Cabañas con deck y jacuzzi al aire libre, y tu mascota también viene.</p>
+  </div>
+</section>
+<div class="ds-sellos" aria-label="Lo que tienen">
+  <div data-reveal><b>Jacuzzi</b><span>al aire libre</span></div>
+  <div data-reveal><b>Pet friendly</b><span>tu mascota también viaja</span></div>
+  <div data-reveal><b>Masajes</b><span>para sumar a la estadía</span></div>
+  <div data-reveal><b>Cabalgatas</b><span>por los alrededores</span></div>
+</div>
+<section class="ds-dia" aria-labelledby="ds-dia-tit">
+  <div class="ds-cielo" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 id="ds-dia-tit" data-reveal>Un día acá</h2>
+    <article class="ds-franja" data-reveal><time>07:30</time><div><h3>Despertar</h3><p>Cama grande, ventanal y el monte del otro lado del vidrio.</p></div><figure><img src="./fotos/dormitorio.webp" alt="" loading="lazy" style="object-position: 50% 50%"></figure></article>
+    <article class="ds-franja" data-reveal><time>10:00</time><div><h3>Desayuno</h3><p>Cocina equipada para tomarse el tiempo.</p></div><figure><img src="./fotos/cocina.webp" alt="" loading="lazy" style="object-position: 50% 50%"></figure></article>
+    <article class="ds-franja" data-reveal><time>16:00</time><div><h3>Cabalgata</h3><p>Salidas a caballo por los alrededores de Tanti.</p></div><figure><img src="./fotos/caballos.webp" alt="" loading="lazy" style="object-position: 50% 45%"></figure></article>
+    <article class="ds-franja" data-reveal><time>20:00</time><div><h3>Jacuzzi afuera</h3><p>Agua caliente al aire libre con la vista de las sierras.</p></div><figure><img src="./fotos/jacuzzi-vista.webp" alt="" loading="lazy" style="object-position: 50% 55%"></figure></article>
+  </div>
+</section>
+<section class="ds-promo" aria-label="Promos para dos">
+  <div class="wrap"><div class="ds-promo__in" data-reveal>
+    <p>Para dos</p>
+    <h2>Escapadas en pareja</h2>
+    <p>Publican promos para dos personas. Pedí la vigente en la consulta y te la pasan por WhatsApp.</p>
+  </div></div>
+</section>
+<section class="catalogo catalogo--contenedor" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Armá tu escapada</h2><p class="catalogo__intro" data-reveal>Elegí la cabaña y lo que quieras sumar. La consulta llega por WhatsApp con fechas y personas.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís cabaña y extras</h3><p>Masajes o cabalgata, si querés sumarlos.</p></li>
+      <li data-reveal><h3>Ponés fechas y personas</h3><p>Y si viajás con tu mascota, lo marcás en la nota.</p></li>
+      <li data-reveal><h3>Te responden por WhatsApp</h3><p>Con disponibilidad, promos vigentes y cómo se reserva.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Despertar de los Sueños, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Puedo ir con mi mascota?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, son pet friendly.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿El jacuzzi es privado?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Las cabañas tienen jacuzzi al aire libre. Los detalles te los confirman por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Se pueden sumar masajes o cabalgatas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, sumalos a la consulta y te dicen disponibilidad y precio.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Tienen promos para parejas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Publican promos para dos. Preguntá por la vigente.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde quedan?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Tanti, Córdoba.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Despertar de los Sueños</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/despertardelossuenos/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@despertardelossuenos</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493518155889" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 351 815-5889</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Despertar de los Sueños</strong> · Naturaleza · Confort · Relax · Pet friendly · Tanti, Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Para regalar</p>
+    <h2 id="navidad-tit">Una escapada para dos en Tanti</h2>
+    <p class="navidad__texto" id="navidad-txt">Jacuzzi afuera, masajes y sierras. Marcalo como regalo y te responden por WhatsApp con la promo vigente.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Despertar de los Sueños lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"despertar-de-los-suenos","marca":"Despertar de los Sueños","mayorista":false,"reserva":{"maxPersonas":6},"textos":{"sumar":"Sumar","sumado":"Sumado","titulo":"Tu escapada","vacio":"Elegí la cabaña y lo que quieras sumar.","enviar":"Consultar por WhatsApp","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada al WhatsApp de Despertar de los Sueños. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[{"id":"cabana","nombre":"Cabaña"},{"id":"extras","nombre":"Para sumar"}],"productos":[{"id":"cabana","nombre":"Cabaña con jacuzzi","cat":"cabana","detalle":"Deck, cocina equipada y jacuzzi al aire libre. Pet friendly.","sinCantidad":true,"arte":{"src":"jacuzzi","pos":"50% 55%"}},{"id":"promo-dos","nombre":"Promo para dos","cat":"cabana","detalle":"Preguntá por la promo vigente para parejas.","sinCantidad":true,"arte":{"src":"buda","pos":"45% 55%"}},{"id":"masajes","nombre":"Masajes","cat":"extras","detalle":"Para sumar durante la estadía.","sinCantidad":true,"arte":{"src":"buda","pos":"30% 70%"}},{"id":"cabalgata","nombre":"Cabalgata","cat":"extras","detalle":"Salida a caballo por los alrededores.","sinCantidad":true,"arte":{"src":"caballos","pos":"50% 45%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('despertar-de-los-suenos');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!quieto) animate('.ds-hero > img', { scale: [1.12, 1], opacity: [.4, 1], duration: 2800, ease: 'outQuart' });
+// Al llegar al día, el fondo amanece un poco.
+const cielo = document.querySelector('.ds-cielo'), dia = document.querySelector('.ds-dia');
+if (cielo && dia) {
+  if (quieto || typeof IntersectionObserver === 'undefined') cielo.style.opacity = '1';
+  else {
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { io.unobserve(e.target); animate(cielo, { opacity: [0, 1], duration: 1600, ease: 'outQuart' }); } }, { threshold: .15 });
+    io.observe(dia);
+  }
+}
+</script>
+</body>
+</html>

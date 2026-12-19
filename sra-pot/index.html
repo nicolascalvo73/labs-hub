@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sra. Pot · Cerámica utilitaria, piezas únicas</title>
+<meta name="description" content="Sra. Pot, cerámica utilitaria hecha en Argentina: tazas, platos, fuentes, mantequeras y candeleros pintados a mano. Piezas únicas. Pedidos por mensaje.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fbf6ee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23fbf6ee%22%2F%3E%3Cpath%20d%3D%22M7%2010%20H21%20V22%20a4%204%200%200%201%20-4%204%20H11%20a4%204%200%200%201%20-4%20-4%20Z%22%20fill%3D%22%232440a8%22%2F%3E%3Cpath%20d%3D%22M7%2014%20H21%20M7%2018%20H21%20M7%2022%20H21%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M21%2013%20a4%204%200%200%201%200%208%22%20fill%3D%22none%22%20stroke%3D%22%23d83a2c%22%20stroke-width%3D%223%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chango&family=Space+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.sra-pot {
+  --bg: #fbf6ee; --fg: #161616; --muted: #5e5a52; --surface: #fff; --surface-2: #f2ead9;
+  --line: #e9dfcc; --line-strong: #c9b998; --accent: #2440a8; --accent-fg: #fff; --accent-text: #2440a8;
+  --radius: 20px; --radius-op: 999px; --font-display: 'Chango', system-ui, sans-serif; --font-body: 'Space Grotesk', system-ui, sans-serif;
+  --font-card: 'Space Grotesk', system-ui, sans-serif; --card-weight: 700; --display-weight: 400; --arte-bg: #f2ead9; --ok: #4f9a3a;
+  --aviso-bg: #161616; --aviso-fg: #fff;
+}
+.sp-logo { display: inline-flex; align-items: center; gap: .5rem; font-family: var(--font-display); font-size: 1.05rem; color: #161616; }
+.sp-logo img { border-radius: 50%; }
+.sp-rayas { height: 16px; background: repeating-linear-gradient(90deg, #d83a2c 0 22px, #fff 22px 34px, #2440a8 34px 56px, #fff 56px 68px, #4f9a3a 68px 90px, #fff 90px 102px); }
+.sp-hero { padding-block: clamp(1.8rem, 5vw, 3.2rem); }
+.sp-hero__in { display: grid; gap: 1.6rem; }
+@media (min-width: 56rem) { .sp-hero__in { grid-template-columns: 1.05fr 1fr; align-items: center; } }
+.sp-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.6rem, 1.2rem + 6.4vw, 5.8rem); line-height: .92; margin: 0 0 1rem; }
+.sp-hero h1 span:nth-child(1) { color: #d83a2c; } .sp-hero h1 span:nth-child(2) { color: #2440a8; } .sp-hero h1 span:nth-child(3) { color: #4f9a3a; }
+.sp-hero__sub { margin: 0; max-width: 30rem; font-size: 1.05rem; color: var(--muted); }
+.sp-mosaico { display: grid; grid-template-columns: 1.2fr 1fr; grid-template-rows: 1fr 1fr; gap: .7rem; aspect-ratio: 1; }
+.sp-mosaico img { width: 100%; height: 100%; object-fit: cover; border-radius: 22px; display: block; }
+.sp-mosaico img:first-child { grid-row: span 2; border-radius: 999px 999px 22px 22px; }
+.sp-estante { padding-block: clamp(2.4rem, 6vw, 4rem); background: #161616; color: #fff; overflow: hidden; }
+.sp-estante h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.8rem, 1.1rem + 2.6vw, 2.8rem); margin: 0 0 .4rem; }
+.sp-estante > .wrap > p { margin: 0 0 1.6rem; color: #cfcac0; }
+.sp-repisa { display: flex; gap: .9rem; align-items: end; overflow-x: auto; padding: 0 max(1.25rem, calc((100vw - 72rem) / 2)) 14px; border-bottom: 10px solid #f2c94c; scrollbar-width: none; }
+.sp-repisa::-webkit-scrollbar { display: none; }
+.sp-repisa figure { margin: 0; flex: none; width: clamp(8.5rem, 30vw, 12rem); }
+.sp-repisa figure:nth-child(even) { width: clamp(7rem, 24vw, 10rem); }
+.sp-repisa img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 16px 16px 4px 4px; display: block; }
+.sp-repisa figcaption { font-size: .82rem; margin-top: .4rem; color: #e9e4da; }
+.catalogo--vajilla .catalogo__head h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2rem, 1.3rem + 3vw, 3.4rem); }
+.catalogo--vajilla .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--vajilla .prod { position: relative; background: var(--surface); border: 2px solid #161616; }
+.catalogo--vajilla .prod::before { content: 'pieza única'; position: absolute; z-index: 2; top: .6rem; right: .6rem; background: #f2c94c; color: #161616; font-weight: 700; font-size: .72rem; padding: .3rem .55rem; border-radius: 999px; transform: rotate(6deg); transition: transform .3s; }
+.catalogo--vajilla .prod:hover::before { transform: rotate(-4deg); }
+.catalogo--vajilla .sumar { background: #2440a8; color: #fff; }
+
+</style>
+</head>
+<body class="sra-pot">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Sra. Pot. Fotos y textos de su Instagram. Precios y piezas disponibles se confirman con Sra. Pot.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="sp-logo"><img src="./fotos/logo.png" alt="" width="34" height="34">sra. pot</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<div class="sp-rayas" aria-hidden="true"></div>
+<section class="sp-hero">
+  <div class="wrap sp-hero__in">
+    <div>
+      <h1 data-rise><span>Tazas,</span> <span>platos</span> <span>y fuentes</span> para usar todos los días</h1>
+      <p class="sp-hero__sub" data-rise>Cerámica utilitaria pintada a mano. Cada pieza es única. Elegís lo que te gusta y el pedido le llega por mensaje.</p>
+    </div>
+    <div class="sp-mosaico" data-reveal>
+      <img src="./fotos/taza.webp" alt="Taza celeste a rayas con asa roja" style="object-position: 40% 50%">
+      <img src="./fotos/mantequeras.webp" alt="Tres mantequeras pintadas a rayas">
+      <img src="./fotos/taza-cara.webp" alt="Taza amarilla con una cara pintada" style="object-position: 50% 60%">
+    </div>
+  </div>
+</section>
+<section class="sp-estante" aria-labelledby="sp-est-tit">
+  <div class="wrap">
+    <h2 id="sp-est-tit" data-reveal>La repisa</h2>
+    <p data-reveal>Deslizá para ver más piezas del taller.</p>
+  </div>
+  <div class="sp-repisa">
+    <figure><img src="./fotos/tazas.webp" alt="Tazas a rayas" loading="lazy"><figcaption>Tazas a rayas</figcaption></figure>
+    <figure><img src="./fotos/cono.webp" alt="Cono con picos" loading="lazy"><figcaption>Cono con picos</figcaption></figure>
+    <figure><img src="./fotos/plato.webp" alt="Plato hondo" loading="lazy"><figcaption>Plato hondo</figcaption></figure>
+    <figure><img src="./fotos/candelero.webp" alt="Candeleros" loading="lazy"><figcaption>Candeleros</figcaption></figure>
+    <figure><img src="./fotos/conos.webp" alt="Conos de colores" loading="lazy"><figcaption>Conos de colores</figcaption></figure>
+    <figure><img src="./fotos/fuente.webp" alt="Fuente con cuencos" loading="lazy"><figcaption>Fuente con cuencos</figcaption></figure>
+  </div>
+</section>
+<section class="catalogo catalogo--vajilla catalogo--celu2" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Elegí tus piezas</h2><p class="catalogo__intro" data-reveal>Cada pieza es única, así que puede variar el dibujo o el color. El pedido le llega por mensaje y te dice cuáles hay.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se compra</h2>
+    <ol>
+      <li data-reveal><h3>Elegís del catálogo</h3><p>Todos los productos ordenados, con sus variantes, sin bajar fotos de un chat.</p></li>
+      <li data-reveal><h3>Armás el pedido</h3><p>Sumás cantidades, elegís entrega y dejás tus datos en un solo lugar.</p></li>
+      <li data-reveal><h3>Llega por WhatsApp</h3><p>Sra. Pot recibe el pedido completo y te confirma precio, stock y pago.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Sra. Pot, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís los productos en el catálogo, los sumás a tu pedido y lo mandás por WhatsApp. Sra. Pot te responde por ahí para confirmar stock, precio y forma de pago.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Las piezas son todas iguales?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>No, cada pieza es única. Puede variar el dibujo o el color.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Consultalo en el pedido y te dicen cómo llega.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Sra. Pot</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/srapotceramica/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@srapotceramica</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Sra. Pot</strong> · Cerámica utilitaria · Piezas únicas · Argentina</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Navidad</p>
+    <h2 id="navidad-tit">Una taza única para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Elegí las piezas, marcalas como regalo y te dicen cuáles hay disponibles.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Sra. Pot lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"sra-pot","marca":"Sra. Pot","mayorista":false,"textos":{"regalo":"Es para regalar","enviar":"Mandar pedido","demo":"Demo de Mondi Studio: en la versión final el pedido le llega armado a Sra. Pot por WhatsApp. Sin pagos online ni comisiones."},"entrega":{"envio":true,"retiro":[]},"categorias":[{"id":"tazas","nombre":"Tazas"},{"id":"mesa","nombre":"Para la mesa"},{"id":"deco","nombre":"Deco"}],"productos":[{"id":"taza-rayas","nombre":"Taza a rayas","cat":"tazas","detalle":"Rayas de colores y asa grande.","opciones":{"Colores":["Celeste y rojo","Verde","Amarillo y bordó","Que me sorprenda"]},"arte":{"src":"tazas","pos":"50% 40%"}},{"id":"taza-cara","nombre":"Taza con cara","cat":"tazas","detalle":"Cada una con su cara, ninguna igual.","arte":{"src":"taza-cara","pos":"50% 60%"}},{"id":"mantequera","nombre":"Mantequera","cat":"mesa","detalle":"Con tapa pintada a rayas o cuadros.","arte":{"src":"mantequeras","pos":"40% 60%"}},{"id":"plato","nombre":"Plato hondo","cat":"mesa","detalle":"Con dibujos de colores y bolitas en el borde.","arte":{"src":"plato","pos":"50% 50%"}},{"id":"fuente","nombre":"Fuente con cuencos","cat":"mesa","detalle":"Fuente cuadriculada y cuencos de colores para picar.","arte":{"src":"fuente","pos":"50% 55%"}},{"id":"candelero","nombre":"Candelero","cat":"deco","detalle":"A rayas, con picos de color.","arte":{"src":"candelero","pos":"50% 50%"}},{"id":"cono","nombre":"Cono con picos","cat":"deco","detalle":"Pieza decorativa sobre base a rayas.","arte":{"src":"cono","pos":"50% 45%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('sra-pot');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  animate('.sp-rayas', { backgroundPositionX: ['0px', '102px'], duration: 2400, ease: 'linear', loop: true });
+  // Las piezas se acomodan en la repisa al aparecer.
+  const repisa = document.querySelector('.sp-repisa');
+  if (repisa && typeof IntersectionObserver !== 'undefined') {
+    const io = new IntersectionObserver(([e]) => { if (!e.isIntersecting) return; io.unobserve(e.target);
+      animate('.sp-repisa figure', { translateY: [40, 0], opacity: [0, 1], delay: stagger(90), duration: 700, ease: 'outQuart' }); }, { threshold: .2 });
+    io.observe(repisa);
+  }
+}
+</script>
+</body>
+</html>

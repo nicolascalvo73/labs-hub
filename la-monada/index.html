@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cabañas La Monada · Cabañas con pileta y asadores en Tanti</title>
+<meta name="description" content="Cabañas La Monada, Tanti, Córdoba: naturaleza y confort, con pileta, asadores, wifi y cochera. Consultá disponibilidad por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f5efe3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%232f6b4a%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2217%22%20r%3D%228%22%20fill%3D%22%236b3d1e%22%2F%3E%3Ccircle%20cx%3D%229%22%20cy%3D%2214%22%20r%3D%223%22%20fill%3D%22%236b3d1e%22%2F%3E%3Ccircle%20cx%3D%2223%22%20cy%3D%2214%22%20r%3D%223%22%20fill%3D%22%236b3d1e%22%2F%3E%3Cellipse%20cx%3D%2216%22%20cy%3D%2219%22%20rx%3D%225%22%20ry%3D%224%22%20fill%3D%22%23e9c9a0%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.la-monada {
+  --bg: #f5efe3; --fg: #22180f; --muted: #6c5d4c; --surface: #fffaf1; --surface-2: #eee3cf;
+  --line: #e4d7c1; --line-strong: #c4ad86; --accent: #2f6b4a; --accent-fg: #fff; --accent-text: #2f6b4a;
+  --radius: 22px; --radius-op: 999px; --font-display: 'Bricolage Grotesque', system-ui, sans-serif; --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-card: 'Bricolage Grotesque', system-ui, sans-serif; --card-weight: 800; --display-weight: 800; --arte-bg: #eee3cf; --ok: #2f6b4a;
+  --aviso-bg: #6b3d1e; --aviso-fg: #fff;
+}
+.lm-logo { display: inline-flex; align-items: center; gap: .5rem; font-family: var(--font-display); font-weight: 800; font-size: 1.2rem; color: #6b3d1e; }
+.lm-logo img { border-radius: 50%; }
+.lm-hero { padding-block: clamp(1.6rem, 5vw, 3rem) 0; }
+.lm-hero h1 { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.8rem, 1.3rem + 7vw, 6.4rem); line-height: .9; letter-spacing: -.02em; margin: 0 0 .9rem; }
+.lm-hero h1 span { color: #2f6b4a; }
+.lm-hero__sub { margin: 0 0 1.4rem; max-width: 30rem; color: var(--muted); font-size: 1.05rem; }
+.lm-hero figure { margin: 0; border-radius: 28px; overflow: hidden; aspect-ratio: 4 / 5; }
+@media (min-width: 50rem) { .lm-hero figure { aspect-ratio: 16 / 8; } }
+.lm-hero figure img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; display: block; }
+.lm-turnos { padding-block: clamp(2.4rem, 6vw, 4rem); transition: background-color .6s, color .6s; }
+.lm-turnos.es-noche { background: #14213a; color: #eef1f7; }
+.lm-turnos__cab { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; justify-content: space-between; margin-bottom: 1.4rem; }
+.lm-turnos h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3rem); margin: 0; }
+.lm-switch { display: inline-grid; grid-template-columns: 1fr 1fr; background: var(--surface-2); border-radius: 999px; padding: 4px; position: relative; }
+.es-noche .lm-switch { background: #24335a; }
+.lm-switch button { position: relative; z-index: 1; min-height: 44px; padding: 0 1.2rem; border: 0; background: none; font: inherit; font-weight: 700; color: inherit; cursor: pointer; border-radius: 999px; }
+.lm-switch__bola { position: absolute; top: 4px; bottom: 4px; left: 4px; width: calc(50% - 4px); border-radius: 999px; background: #fff; }
+.es-noche .lm-switch__bola { background: #f2c14e; }
+.es-noche .lm-switch button[aria-pressed="true"] { color: #14213a; }
+.lm-par { display: grid; gap: .8rem; }
+@media (min-width: 50rem) { .lm-par { grid-template-columns: 1fr 1fr; } }
+.lm-par figure { margin: 0; position: relative; border-radius: 22px; overflow: hidden; aspect-ratio: 4 / 5; }
+.lm-par img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity .6s; }
+.lm-par img.noche { opacity: 0; }
+.es-noche .lm-par img.noche { opacity: 1; }
+.lm-par figcaption { position: absolute; left: .8rem; bottom: .8rem; background: #fffffff0; color: #22180f; font-weight: 700; padding: .4rem .8rem; border-radius: 999px; font-size: .9rem; }
+.lm-tiene { padding-block: clamp(2.4rem, 6vw, 4rem); }
+.lm-tiene__in { display: grid; gap: 1.4rem; }
+@media (min-width: 50rem) { .lm-tiene__in { grid-template-columns: 1fr 1fr; align-items: center; } }
+.lm-tiene h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3rem); margin: 0 0 1rem; }
+.lm-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+.lm-lista li { display: flex; gap: .8rem; align-items: center; font-size: 1.15rem; font-weight: 500; padding: .7rem 0; border-bottom: 1px solid var(--line); }
+.lm-lista svg { flex: none; width: 28px; height: 28px; }
+.lm-lista circle { fill: #2f6b4a; } .lm-lista path { fill: none; stroke: #fff; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.lm-tiene figure { margin: 0; border-radius: 22px; overflow: hidden; aspect-ratio: 4 / 3; }
+.lm-tiene figure img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.catalogo--monada .catalogo__head h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
+.catalogo--monada .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--monada .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.catalogo--monada .prod { background: var(--surface); }
+.catalogo--monada .prod__arte { aspect-ratio: 4 / 3; }
+.catalogo--monada .sumar { background: #2f6b4a; color: #fff; }
+
+</style>
+</head>
+<body class="la-monada">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Cabañas La Monada. Fotos y textos de su Instagram. Precios y disponibilidad se confirman con La Monada.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="lm-logo"><img src="./fotos/logo.png" alt="" width="34" height="34">La Monada</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="lm-hero">
+  <div class="wrap">
+    <h1 data-rise>Naturaleza <span>+ confort</span> en Tanti</h1>
+    <p class="lm-hero__sub" data-rise>Cabañas con pileta, asadores, wifi y cochera en Barrio Los Chañares. Elegís las fechas y la consulta les llega por WhatsApp.</p>
+    <figure data-reveal><img src="./fotos/cabana.webp" alt="Una de las cabañas de La Monada, con el parque al frente"></figure>
+  </div>
+</section>
+<section class="lm-turnos" id="turnos" aria-labelledby="lm-turnos-tit">
+  <div class="wrap">
+    <div class="lm-turnos__cab">
+      <h2 id="lm-turnos-tit" data-reveal>De día y de noche</h2>
+      <div class="lm-switch" role="group" aria-label="Ver de día o de noche">
+        <span class="lm-switch__bola" aria-hidden="true"></span>
+        <button type="button" aria-pressed="true" data-turno="dia">De día</button>
+        <button type="button" aria-pressed="false" data-turno="noche">De noche</button>
+      </div>
+    </div>
+    <div class="lm-par">
+      <figure data-reveal><img src="./fotos/palmera.webp" alt="La pileta de día, con una palmera" loading="lazy"><img class="noche" src="./fotos/pileta-noche.webp" alt="La pileta iluminada de noche" loading="lazy"><figcaption>La pileta</figcaption></figure>
+      <figure data-reveal><img src="./fotos/quincho.webp" alt="El quincho de día" loading="lazy"><img class="noche" src="./fotos/quincho-noche.webp" alt="El quincho iluminado de noche" loading="lazy"><figcaption>El quincho</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="lm-tiene" aria-labelledby="lm-tiene-tit">
+  <div class="wrap lm-tiene__in">
+    <div>
+      <h2 id="lm-tiene-tit" data-reveal>Lo que tiene el complejo</h2>
+      <ul class="lm-lista">
+        <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14"/><path d="M8 14.5 L12.2 18.5 L20 10"/></svg>Pileta</li>
+        <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14"/><path d="M8 14.5 L12.2 18.5 L20 10"/></svg>Asadores</li>
+        <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14"/><path d="M8 14.5 L12.2 18.5 L20 10"/></svg>Wifi</li>
+        <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14"/><path d="M8 14.5 L12.2 18.5 L20 10"/></svg>Cocheras</li>
+        <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14"/><path d="M8 14.5 L12.2 18.5 L20 10"/></svg>Quincho</li>
+        <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14"/><path d="M8 14.5 L12.2 18.5 L20 10"/></svg>Parque con vista</li>
+      </ul>
+    </div>
+    <figure data-reveal><img src="./fotos/mesa.webp" alt="Mesa de madera en la galería de una cabaña" loading="lazy"></figure>
+  </div>
+</section>
+<section class="catalogo catalogo--monada" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Consultá tu cabaña</h2><p class="catalogo__intro" data-reveal>Elegí fechas y cuántos son. La consulta les llega por WhatsApp, lista para responder.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la cabaña</h3><p>Y si querés, contás algo en la nota.</p></li>
+      <li data-reveal><h3>Ponés fechas y personas</h3><p>Llegada, salida y cuántos son.</p></li>
+      <li data-reveal><h3>Te responden por WhatsApp</h3><p>Con disponibilidad, precio y cómo se reserva.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Cabañas La Monada, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde quedan?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Av. San Luis 1154, Barrio Los Chañares, Tanti, Córdoba.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué tiene el complejo?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Pileta, asadores, wifi, cocheras y quincho.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para cuántas personas son las cabañas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>La capacidad de cada cabaña te la confirman por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se reserva?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Mandás la consulta con fechas y personas, y te responden con precio y forma de reserva.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Cabañas La Monada</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/complejolamonada/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@complejolamonada</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493471615049" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">3471 615049</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493471602631" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">3471 602631</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Cabañas La Monada</strong> · Naturaleza + confort en un mismo lugar · Av. San Luis 1154, Barrio Los Chañares, Tanti, Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Verano en Tanti</p>
+    <h2 id="navidad-tit">Pileta, asado y sierras</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te responden por WhatsApp con fechas y precio.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y La Monada lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"la-monada","marca":"Cabañas La Monada","mayorista":false,"reserva":{"maxPersonas":8},"textos":{"sumar":"Quiero esta","sumado":"Listo","titulo":"Tu consulta","vacio":"Elegí la cabaña y volvé acá a poner las fechas.","enviar":"Consultar por WhatsApp","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada al WhatsApp de La Monada. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"cabana","nombre":"Cabaña en La Monada","cat":"Tanti","detalle":"Con acceso a la pileta, asadores, wifi y cochera.","sinCantidad":true,"arte":{"src":"cabana","pos":"50% 55%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('la-monada');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, svg, stagger } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const sec = document.getElementById('turnos'), bola = document.querySelector('.lm-switch__bola');
+document.querySelectorAll('[data-turno]').forEach((b) => b.addEventListener('click', () => {
+  const noche = b.dataset.turno === 'noche';
+  sec.classList.toggle('es-noche', noche);
+  document.querySelectorAll('[data-turno]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  if (quieto) bola.style.transform = noche ? 'translateX(100%)' : 'none';
+  else animate(bola, { translateX: noche ? '100%' : '0%', duration: 420, ease: 'outQuart' });
+}));
+// Los tildes se dibujan al aparecer la lista.
+const lista = document.querySelector('.lm-lista');
+if (lista && !quieto && typeof IntersectionObserver !== 'undefined') {
+  const io = new IntersectionObserver(([e]) => {
+    if (!e.isIntersecting) return; io.unobserve(e.target);
+    try { animate(svg.createDrawable('.lm-lista path'), { draw: ['0 0', '0 1'], delay: stagger(140), duration: 500, ease: 'outQuart' }); } catch (err) {}
+  }, { threshold: .3 });
+  io.observe(lista);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumos · Velas de soja artesanales en Mendoza</title>
+<meta name="description" content="Lumos, velas de soja 100% artesanales de Mendoza: de molde y en frascos, para vos o para eventos. Pedí o pedí presupuesto por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1d1713">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%231d1713%22%2F%3E%3Cpath%20d%3D%22M16%205%20C%2020%2010%2C%2019%2014%2C%2016%2015%20C%2013%2014%2C%2012%2010%2C%2016%205%20Z%22%20fill%3D%22%23f0b35a%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%2217%22%20width%3D%2212%22%20height%3D%2210%22%20rx%3D%222%22%20fill%3D%22%23f3ece2%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.lumos-velas {
+  --bg: #f3ece2; --fg: #2b221c; --muted: #6f625a; --surface: #fffaf4; --surface-2: #efe4d6;
+  --line: #e6d9c8; --line-strong: #c9b49a; --accent: #2b221c; --accent-fg: #f3ece2; --accent-text: #9a6a2e;
+  --radius: 16px; --radius-op: 999px; --font-display: 'Italiana', Georgia, serif; --font-body: 'Jost', system-ui, sans-serif;
+  --font-card: 'Jost', system-ui, sans-serif; --card-weight: 500; --display-weight: 400; --arte-bg: #efe4d6; --ok: #8fa58c;
+  --aviso-bg: #efc9bd; --aviso-fg: #2b221c;
+}
+.lu-logo { display: inline-flex; align-items: center; gap: .5rem; font-family: var(--font-display); font-size: 1.5rem; color: #2b221c; }
+.lu-logo img { border-radius: 50%; }
+.lu-hero { position: relative; background: #1d1713; color: #f3ece2; overflow: hidden; padding-block: clamp(2.4rem, 7vw, 4.6rem); }
+.lu-halo { position: absolute; width: 140vmax; height: 140vmax; left: 50%; top: 62%; translate: -50% -50%; background: radial-gradient(circle, #f0b35a55 0%, #f0b35a18 22%, transparent 45%); pointer-events: none; }
+.lu-hero__in { position: relative; display: grid; gap: 1.6rem; }
+@media (min-width: 56rem) { .lu-hero__in { grid-template-columns: 1fr 1fr; align-items: center; } }
+.lu-hero__k { font-size: .78rem; letter-spacing: .3em; text-transform: uppercase; color: #f0b35a; margin: 0 0 .9rem; }
+.lu-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.9rem, 1.4rem + 6.4vw, 6rem); line-height: .95; margin: 0 0 1rem; }
+.lu-hero__sub { margin: 0; max-width: 29rem; color: #ddd0c2; }
+.lu-hero figure { margin: 0; border-radius: 999px 999px 18px 18px; overflow: hidden; aspect-ratio: 3 / 4; max-width: 26rem; justify-self: center; width: 100%; }
+.lu-hero figure img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.lu-caminos { padding-block: clamp(2.4rem, 6vw, 4rem); }
+.lu-caminos h2, .lu-eventos h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2rem, 1.3rem + 2.8vw, 3.2rem); margin: 0 0 1.4rem; }
+.lu-dos { display: grid; gap: 1rem; }
+@media (min-width: 50rem) { .lu-dos { grid-template-columns: 1fr 1fr; } }
+.lu-camino { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; align-items: center; text-decoration: none; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: .8rem; min-height: 44px; }
+.lu-camino img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 14px; display: block; }
+.lu-camino b { display: block; font-family: var(--font-display); font-size: 1.7rem; font-weight: 400; }
+.lu-camino span { color: var(--muted); font-size: .95rem; }
+.lu-eventos { background: #efc9bd; padding-block: clamp(2.4rem, 6vw, 4rem); }
+.lu-eventos__in { display: grid; gap: 1.2rem; }
+@media (min-width: 50rem) { .lu-eventos__in { grid-template-columns: 1fr 1fr; align-items: center; } }
+.lu-eventos figure { margin: 0; border-radius: 18px; overflow: hidden; aspect-ratio: 1; }
+.lu-eventos img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.lu-eventos p { margin: 0 0 .8rem; max-width: 30rem; }
+.catalogo--llama .catalogo__head h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
+.catalogo--llama .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--llama .prod { background: var(--surface); }
+.catalogo--llama .prod__arte { border-radius: 999px 999px 12px 12px; margin: 10px 10px 0; }
+.catalogo--llama .sumar { background: #2b221c; color: #f3ece2; }
+
+</style>
+</head>
+<body class="lumos-velas">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Lumos. Fotos y textos de su Instagram. Precios, aromas y stock se confirman con Lumos.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="lu-logo"><img src="./fotos/logo.png" alt="" width="34" height="34">Lumos</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="lu-hero">
+  <div class="lu-halo" aria-hidden="true"></div>
+  <div class="wrap lu-hero__in">
+    <div>
+      <p class="lu-hero__k" data-rise>Velas artesanales · Mendoza</p>
+      <h1 data-split>Luz hecha a mano</h1>
+      <p class="lu-hero__sub" data-rise>Velas de soja 100% artesanales, de molde y en frascos. Para tu casa, para regalar o para tu evento.</p>
+    </div>
+    <figure data-reveal><img src="./fotos/vela-encendida.webp" alt="Vela de Lumos encendida en un vaso de cerámica"></figure>
+  </div>
+</section>
+<section class="lu-caminos" aria-labelledby="lu-cam-tit">
+  <div class="wrap">
+    <h2 id="lu-cam-tit" data-reveal>Dos formas de vela</h2>
+    <div class="lu-dos">
+      <a class="lu-camino" href="#catalogo" data-cat-ir="molde" data-reveal><img src="./fotos/arco.webp" alt="" loading="lazy"><div><b>De molde</b><span>Burbujas, arcos, rostros y velas finas.</span></div></a>
+      <a class="lu-camino" href="#catalogo" data-cat-ir="frasco" data-reveal><img src="./fotos/frasco.webp" alt="" loading="lazy"><div><b>En frasco</b><span>Vidrio o cerámica, para encender en casa.</span></div></a>
+    </div>
+  </div>
+</section>
+<section class="lu-eventos" aria-labelledby="lu-ev-tit">
+  <div class="wrap lu-eventos__in">
+    <figure data-reveal><img src="./fotos/souvenirs.webp" alt="Velas de arco envueltas en tul como souvenirs" loading="lazy"></figure>
+    <div>
+      <h2 id="lu-ev-tit" data-reveal>Para tu evento</h2>
+      <p data-reveal>Hacen velas para eventos, como souvenirs envueltos y listos para entregar.</p>
+      <p data-reveal>Sumá "Velas para eventos" al pedido con la cantidad y la fecha, y te pasan el presupuesto por WhatsApp.</p>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--llama" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Elegí tus velas</h2><p class="catalogo__intro" data-reveal>Velas de soja hechas a mano. El pedido les llega armado por WhatsApp y te confirman aromas y entrega.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se compra</h2>
+    <ol>
+      <li data-reveal><h3>Elegís del catálogo</h3><p>Todos los productos ordenados, con sus variantes, sin bajar fotos de un chat.</p></li>
+      <li data-reveal><h3>Armás el pedido</h3><p>Sumás cantidades, elegís entrega y dejás tus datos en un solo lugar.</p></li>
+      <li data-reveal><h3>Llega por WhatsApp</h3><p>Lumos recibe el pedido completo y te confirma precio, stock y pago.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Lumos, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís los productos en el catálogo, los sumás a tu pedido y lo mandás por WhatsApp. Lumos te responde por ahí para confirmar stock, precio y forma de pago.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿De qué son las velas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>De cera de soja, 100% artesanales.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen velas para eventos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí. Sumá &quot;Velas para eventos&quot; con la cantidad y la fecha, y te pasan el presupuesto.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde están?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Mendoza. La entrega se coordina por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Lumos</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/lumos__velas/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@lumos__velas</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5492615400429" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">261 540-0429</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Lumos</strong> · Velas de soja 100% artesanales · Venta minorista y eventos · Mendoza</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Navidad</p>
+    <h2 id="navidad-tit">Velas para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Armá el pedido, marcalo como regalo y Lumos te confirma aromas y entrega por WhatsApp.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Lumos lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"lumos-velas","marca":"Lumos","mayorista":false,"textos":{"regalo":"Es para regalar","enviar":"Mandar pedido por WhatsApp","demo":"Demo de Mondi Studio: en la versión final el pedido le llega armado al WhatsApp de Lumos. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":["Coordinar en Mendoza"]},"categorias":[{"id":"molde","nombre":"De molde"},{"id":"frasco","nombre":"En frasco"},{"id":"eventos","nombre":"Eventos"}],"productos":[{"id":"burbuja","nombre":"Vela burbuja","cat":"molde","detalle":"El cubo de burbujas, en cera de soja.","arte":{"src":"burbuja-rostro","pos":"25% 55%"}},{"id":"rostro","nombre":"Vela rostro","cat":"molde","detalle":"Perfil de cara en relieve.","arte":{"src":"burbuja-rostro","pos":"85% 50%"}},{"id":"arco","nombre":"Vela arco","cat":"molde","detalle":"Arcoíris en relieve, en varios colores.","opciones":{"Color":["Natural","Verde","Rosa","Lila","Amarillo"]},"arte":{"src":"arco","pos":"50% 50%"}},{"id":"finas","nombre":"Velas finas","cat":"molde","detalle":"El par, atado con cinta.","arte":{"src":"velas-finas","pos":"50% 50%"}},{"id":"frasco-vidrio","nombre":"Vela en frasco de vidrio","cat":"frasco","detalle":"Frasco tallado con tapa.","arte":{"src":"frasco","pos":"35% 80%"}},{"id":"frasco-negro","nombre":"Vela en frasco negro","cat":"frasco","detalle":"Frasco con relieve y tapa.","arte":{"src":"fosforo","pos":"55% 70%"}},{"id":"frasco-acanalado","nombre":"Vela en vaso acanalado","cat":"frasco","detalle":"Vidrio acanalado, de a una o el par.","arte":{"src":"frascos","pos":"50% 70%"}},{"id":"eventos","nombre":"Velas para eventos","cat":"eventos","detalle":"Souvenirs envueltos, con presupuesto.","sinCantidad":true,"personalizar":"¿Cuántas, qué evento y para qué fecha?","arte":{"src":"souvenirs","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('lumos-velas');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // La luz respira despacio, como una llama.
+  animate('.lu-halo', { opacity: [.75, 1], scale: [.97, 1.03], duration: 2600, alternate: true, loop: true, ease: 'inOutSine' });
+}
+// Los dos caminos llevan al catálogo filtrado.
+document.querySelectorAll('[data-cat-ir]').forEach((a) => a.addEventListener('click', () => {
+  const b = document.querySelector('#filtros [data-cat="' + a.dataset.catIr + '"]');
+  if (b) setTimeout(() => b.click(), 300);
+}));
+</script>
+</body>
+</html>

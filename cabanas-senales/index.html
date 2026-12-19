@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cabañas Señales · Cabañas de montaña al pie del Uritorco</title>
+<meta name="description" content="Cabañas Señales, Capilla del Monte: cabañas de montaña al pie del cerro Uritorco, con pileta y el Loft Agua con vista única. Consultá por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1b1830">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%231b1830%22%2F%3E%3Cpath%20d%3D%22M3%2027%20L13%2013%20L18%2019%20L22%2015%20L29%2027%20Z%22%20fill%3D%22%23c98a5b%22%2F%3E%3Ccircle%20cx%3D%2223%22%20cy%3D%227%22%20r%3D%222%22%20fill%3D%22%23f6d98b%22%2F%3E%3Ccircle%20cx%3D%229%22%20cy%3D%226%22%20r%3D%221.2%22%20fill%3D%22%23f6d98b%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.cabanas-senales {
+  --bg: #f4ebe0; --fg: #231d18; --muted: #6e5e50; --surface: #fffaf3; --surface-2: #efe1d0;
+  --line: #e5d5c2; --line-strong: #caa98b; --accent: #3a3166; --accent-fg: #fff; --accent-text: #3a3166;
+  --radius: 16px; --radius-op: 999px; --font-display: 'Gloock', Georgia, serif; --font-body: 'Figtree', system-ui, sans-serif;
+  --font-card: 'Gloock', Georgia, serif; --card-weight: 400; --display-weight: 400; --arte-bg: #efe1d0; --ok: #3a3166;
+  --aviso-bg: #1b1830; --aviso-fg: #f6d98b;
+}
+.sn-logo { display: inline-flex; align-items: center; gap: .5rem; font-family: var(--font-display); font-size: 1.3rem; color: #3a3166; }
+.sn-logo img { border-radius: 50%; }
+.sn-cielo { background: radial-gradient(120% 90% at 70% 0%, #3a3166, #1b1830 60%); color: #f4ebe0; padding-block: clamp(2.4rem, 7vw, 4.6rem) 0; overflow: hidden; }
+.sn-cielo__k { font-size: .78rem; letter-spacing: .28em; text-transform: uppercase; color: #f6d98b; margin: 0 0 .9rem; }
+.sn-cielo h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.7rem, 1.3rem + 6.4vw, 6rem); line-height: .95; margin: 0 0 1rem; max-width: 13ch; }
+.sn-cielo__sub { margin: 0 0 1.6rem; max-width: 30rem; color: #d9d3e8; }
+.sn-mapa { width: 100%; max-width: 560px; height: auto; display: block; margin: 0 0 -.4rem; }
+.sn-mapa .ln { fill: none; stroke: #f6d98b; stroke-width: 1.2; stroke-dasharray: 3 5; opacity: .7; }
+.sn-mapa .st { fill: #f6d98b; transform-box: fill-box; transform-origin: center; }
+.sn-mapa text { fill: #f4ebe0; font: 500 13px 'Figtree', sans-serif; }
+.sn-cerro { display: block; width: 100%; height: clamp(60px, 12vw, 130px); }
+.sn-senales { padding-block: clamp(2.2rem, 6vw, 4rem); }
+.sn-senales h2, .sn-loft h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3rem); margin: 0 0 1.2rem; }
+.sn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+@media (min-width: 50rem) { .sn-grid { grid-template-columns: repeat(4, 1fr); } }
+.sn-card { margin: 0; }
+.sn-card img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 999px 999px 16px 16px; display: block; }
+.sn-card figcaption { margin-top: .6rem; }
+.sn-card b { display: block; font-family: var(--font-display); font-weight: 400; font-size: 1.25rem; }
+.sn-card span { font-size: .92rem; color: var(--muted); }
+.sn-loft { background: #c98a5b; color: #231d18; padding-block: clamp(2.4rem, 6vw, 4rem); }
+.sn-loft__in { display: grid; gap: 1.2rem; }
+@media (min-width: 50rem) { .sn-loft__in { grid-template-columns: 1.2fr 1fr; align-items: center; } }
+.sn-loft figure { margin: 0; border-radius: 20px; overflow: hidden; aspect-ratio: 4 / 5; }
+@media (min-width: 50rem) { .sn-loft figure { aspect-ratio: 4 / 3; } }
+.sn-loft img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sn-loft__k { display: inline-block; background: #1b1830; color: #f6d98b; border-radius: 999px; padding: .35rem .8rem; font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; margin: 0 0 .8rem; }
+.sn-loft p { margin: 0 0 .7rem; }
+.catalogo--senales .catalogo__head h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
+.catalogo--senales .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--senales .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+.catalogo--senales .prod { background: var(--surface); }
+.catalogo--senales .prod__arte { aspect-ratio: 4 / 3; border-radius: 999px 999px 0 0; }
+.catalogo--senales .sumar { background: #3a3166; color: #fff; }
+
+</style>
+</head>
+<body class="cabanas-senales sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Cabañas Señales. Fotos y textos de su Instagram. Precios y disponibilidad se confirman con Cabañas Señales.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="sn-logo"><img src="./fotos/logo.png" alt="" width="34" height="34">Señales</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="sn-cielo">
+  <div class="wrap">
+    <p class="sn-cielo__k" data-rise>Capilla del Monte · Córdoba</p>
+    <h1 data-split>Al pie del Uritorco</h1>
+    <p class="sn-cielo__sub" data-rise>Cabañas de montaña para buscar conexión y energía. Elegís las fechas y la consulta les llega por WhatsApp.</p>
+    <svg class="sn-mapa" viewBox="0 0 560 130" role="img" aria-label="Mapa de estrellas con lo que tiene el lugar: pileta, galería, patio y fuego">
+      <path class="ln" d="M80 70 L205 30 L330 85 L470 40"/>
+      <circle class="st" cx="80" cy="70" r="4"/><text x="89" y="88">Pileta</text>
+      <circle class="st" cx="205" cy="30" r="4"/><text x="214" y="48">Galería</text>
+      <circle class="st" cx="330" cy="85" r="4"/><text x="339" y="103">Patio</text>
+      <circle class="st" cx="470" cy="40" r="4"/><text x="479" y="58">Fuego</text>
+    </svg>
+  </div>
+  <svg class="sn-cerro" viewBox="0 0 1200 130" preserveAspectRatio="none" aria-hidden="true"><path d="M0 130 L0 95 L180 70 L360 92 L560 18 L700 60 L820 48 L1000 88 L1200 74 L1200 130 Z" fill="#f4ebe0"/></svg>
+</section>
+<section class="sn-senales" aria-labelledby="sn-sen-tit">
+  <div class="wrap">
+    <h2 id="sn-sen-tit" data-reveal>Las señales del lugar</h2>
+    <div class="sn-grid">
+      <figure class="sn-card" data-reveal><img src="./fotos/pileta.webp" alt="Pileta de Cabañas Señales" loading="lazy"><figcaption><b>Pileta</b><span>Con el cerro de fondo.</span></figcaption></figure>
+      <figure class="sn-card" data-reveal><img src="./fotos/galeria.webp" alt="Galería de Cabañas Señales" loading="lazy"><figcaption><b>Galería</b><span>Hamaca paraguaya y mesa de madera.</span></figcaption></figure>
+      <figure class="sn-card" data-reveal><img src="./fotos/patio.webp" alt="Patio de Cabañas Señales" loading="lazy"><figcaption><b>Patio</b><span>Adobe, madera y plantas.</span></figcaption></figure>
+      <figure class="sn-card" data-reveal><img src="./fotos/fuego.webp" alt="Fuego de Cabañas Señales" loading="lazy"><figcaption><b>Fuego</b><span>La parrilla prendida a la noche.</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="sn-loft" aria-labelledby="sn-loft-tit">
+  <div class="wrap sn-loft__in">
+    <figure data-reveal><img src="./fotos/loft-agua.webp" alt="Galería del Loft Agua con hamaca paraguaya y vista a las sierras" loading="lazy"></figure>
+    <div>
+      <p class="sn-loft__k" data-reveal>El más elegido</p>
+      <h2 id="sn-loft-tit" data-reveal>Loft Agua</h2>
+      <p data-reveal>Vista única a las sierras, hamaca paraguaya y parrilla en la galería.</p>
+      <p data-reveal>Es el espacio que más eligen quienes se quedan en Señales.</p>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--senales" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Elegí dónde quedarte</h2><p class="catalogo__intro" data-reveal>Cabañas para 2 y para 4. Poné las fechas y la consulta les llega por WhatsApp.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís el espacio</h3><p>El Loft Agua o una cabaña, según cuántos son.</p></li>
+      <li data-reveal><h3>Ponés fechas y personas</h3><p>Llegada, salida y cuántos son.</p></li>
+      <li data-reveal><h3>Te responden por WhatsApp</h3><p>Con disponibilidad, precio y cómo se reserva.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Cabañas Señales, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde quedan?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Capilla del Monte, al pie del cerro Uritorco.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué es el Loft Agua?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Es su espacio más elegido, con vista única, hamaca paraguaya y parrilla.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para cuántas personas hay lugar?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Tienen cabañas para 2 y para 4 personas.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Tienen pileta?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se reserva?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>La seña y la forma de pago se acuerdan por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Cabañas Señales</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/cabanassenales.cdm/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@cabanassenales.cdm</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493548585465" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">3548 585465</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Cabañas Señales</strong> · Cabañas de montaña · Conexión y energía · Al pie del cerro Uritorco, Capilla del Monte, Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Para regalar</p>
+    <h2 id="navidad-tit">Unos días al pie del Uritorco</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te responden por WhatsApp con fechas y precio.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Cabañas Señales lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"cabanas-senales","marca":"Cabañas Señales","mayorista":false,"reserva":{"maxPersonas":4},"textos":{"sumar":"Quiero este","sumado":"Listo","titulo":"Tu consulta","vacio":"Elegí el espacio y volvé acá a poner las fechas.","enviar":"Consultar por WhatsApp","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada al WhatsApp de Cabañas Señales. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"loft-agua","nombre":"Loft Agua","cat":"El más elegido","detalle":"Vista única, hamaca paraguaya y parrilla en la galería.","sinCantidad":true,"arte":{"src":"loft-agua","pos":"50% 55%"}},{"id":"cabana-2","nombre":"Cabaña para 2","cat":"Cabañas","detalle":"Estilo de montaña, con acceso a la pileta.","sinCantidad":true,"arte":{"src":"mate","pos":"50% 60%"}},{"id":"cabana-4","nombre":"Cabaña para 4","cat":"Cabañas","detalle":"Para familia o amigos, con acceso a la pileta.","sinCantidad":true,"arte":{"src":"patio","pos":"50% 55%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('cabanas-senales');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, svg, stagger } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // Las estrellas aparecen y la línea las une.
+  animate('.sn-mapa .st', { scale: [0, 1], opacity: [0, 1], delay: stagger(220, { start: 500 }), duration: 600, ease: 'outQuart' });
+  try { animate(svg.createDrawable('.sn-mapa .ln'), { draw: ['0 0', '0 1'], delay: 700, duration: 1600, ease: 'inOutQuad' }); } catch (e) {}
+}
+</script>
+</body>
+</html>
