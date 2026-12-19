@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Piedrera · Refugio serrano en San Javier, Traslasierra</title>
+<meta name="description" content="La Piedrera, refugio serrano en San Javier, Traslasierra: casitas equipadas con minipiscina de uso exclusivo y vista a las sierras. Consultá disponibilidad.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fbf4ec">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23fbf4ec%22%2F%3E%3Cellipse%20cx%3D%2216%22%20cy%3D%2224%22%20rx%3D%2211%22%20ry%3D%224%22%20fill%3D%22%235b3a24%22%2F%3E%3Cellipse%20cx%3D%2217%22%20cy%3D%2215%22%20rx%3D%228%22%20ry%3D%226%22%20fill%3D%22%235b3a24%22%2F%3E%3Cellipse%20cx%3D%2215%22%20cy%3D%227%22%20rx%3D%224%22%20ry%3D%223%22%20fill%3D%22%235b3a24%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sniglet:wght@400;800&family=Nunito+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.la-piedrera {
+  --bg: #fbf4ec; --fg: #2c2018; --muted: #6e5c4e; --surface: #ffffff; --surface-2: #f1e5d7;
+  --line: #eadccb; --line-strong: #cdb397; --accent: #5b3a24; --accent-fg: #fff; --accent-text: #5b3a24;
+  --radius: 26px; --radius-op: 999px; --font-display: 'Sniglet', system-ui, sans-serif; --font-body: 'Nunito Sans', system-ui, sans-serif;
+  --font-card: 'Sniglet', system-ui, sans-serif; --card-weight: 800; --display-weight: 800; --arte-bg: #f1e5d7; --ok: #6f7d5c;
+  --aviso-bg: #5b3a24; --aviso-fg: #fbf4ec;
+}
+.lp-logo { display: inline-flex; align-items: center; gap: .5rem; font-family: var(--font-display); font-weight: 800; font-size: 1.25rem; color: #5b3a24; }
+.lp-logo img { border-radius: 50%; }
+.lp-hero { padding-block: clamp(1.6rem, 5vw, 3rem) clamp(2rem, 5vw, 3rem); overflow: hidden; }
+.lp-hero__in { display: grid; gap: 1.4rem; }
+@media (min-width: 56rem) { .lp-hero__in { grid-template-columns: 1fr 1.1fr; align-items: center; } }
+.lp-hero__k { font-weight: 700; font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; color: #b9805a; margin: 0 0 .8rem; }
+.lp-hero h1 { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.6rem, 1.3rem + 6vw, 5.6rem); line-height: .95; margin: 0 0 1rem; color: #5b3a24; }
+.lp-hero__sub { margin: 0; max-width: 30rem; color: var(--muted); font-size: 1.05rem; }
+.lp-pilon { position: relative; aspect-ratio: 1 / 1.05; }
+.lp-pilon img { position: absolute; object-fit: cover; display: block; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.lp-pilon img:nth-child(1) { left: 26%; top: 0; width: 46%; height: 30%; }
+.lp-pilon img:nth-child(2) { left: 6%; top: 26%; width: 82%; height: 44%; }
+.lp-pilon img:nth-child(3) { left: 0; top: 66%; width: 100%; height: 34%; }
+.lp-linea { width: 100%; max-width: 560px; height: 40px; display: block; margin-bottom: .4rem; }
+.lp-linea path { fill: none; stroke: #5b3a24; stroke-width: 2.5; stroke-linecap: round; }
+.lp-pila { padding-block: clamp(2.4rem, 6vw, 4rem); }
+.lp-pila h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.9rem, 1.2rem + 2.8vw, 3rem); margin: 0 0 1.6rem; color: #5b3a24; }
+.lp-capa { display: grid; gap: 1rem; align-items: center; margin-bottom: clamp(1.8rem, 5vw, 3rem); }
+@media (min-width: 50rem) { .lp-capa { grid-template-columns: 1.1fr 1fr; } .lp-capa:nth-child(odd) figure { order: 2; } }
+.lp-capa figure { margin: 0; aspect-ratio: 5 / 4; }
+.lp-capa img { width: 100%; height: 100%; object-fit: cover; display: block; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.lp-capa h3 { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2.1rem); margin: 0 0 .3rem; color: #5b3a24; }
+.lp-capa p { margin: 0; color: var(--muted); }
+.lp-agenda { background: #5b3a24; color: #fbf4ec; padding-block: clamp(2rem, 5vw, 3rem); }
+.lp-agenda__in { display: grid; gap: .6rem; }
+.lp-agenda p:first-child { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.8rem, 1.2rem + 2.4vw, 2.8rem); margin: 0; }
+.lp-agenda p { margin: 0; color: #ead8c6; max-width: 34rem; }
+.catalogo--piedras .catalogo__head h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); color: #5b3a24; }
+.catalogo--piedras .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--piedras .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.catalogo--piedras .prod { background: var(--surface); }
+.catalogo--piedras .prod__arte { aspect-ratio: 4 / 3; }
+.catalogo--piedras .sumar { background: #5b3a24; color: #fff; }
+
+</style>
+</head>
+<body class="la-piedrera sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para La Piedrera. Fotos y textos de su Instagram. Capacidad, precios y disponibilidad se confirman con La Piedrera.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="lp-logo"><img src="./fotos/logo.png" alt="" width="36" height="36">La Piedrera</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="lp-hero">
+  <div class="wrap lp-hero__in">
+    <div>
+      <svg class="lp-linea" viewBox="0 0 560 40" aria-hidden="true"><path d="M2 36 C 60 30, 110 34, 170 22 S 250 4, 300 16 S 380 34, 430 24 S 520 14, 558 30"/></svg>
+      <p class="lp-hero__k" data-rise>San Javier · Traslasierra</p>
+      <h1 data-split>Habitar el paisaje</h1>
+      <p class="lp-hero__sub" data-rise>Un refugio serrano entre piedras, monte y sierras. Casitas equipadas, cada una con su minipiscina de uso exclusivo.</p>
+    </div>
+    <div class="lp-pilon" aria-label="Fotos de La Piedrera apiladas como piedras">
+      <img src="./fotos/pileta-monte.webp" alt="Minipiscina entre algarrobos" style="-webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M12%2040%20C%208%2014%2C%2040%202%2C%2066%206%20C%2092%2010%2C%2099%2032%2C%2094%2056%20C%2089%2082%2C%2062%2097%2C%2036%2093%20C%2012%2089%2C%2015%2066%2C%2012%2040%20Z'%2F%3E%3C%2Fsvg%3E"); mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M12%2040%20C%208%2014%2C%2040%202%2C%2066%206%20C%2092%2010%2C%2099%2032%2C%2094%2056%20C%2089%2082%2C%2062%2097%2C%2036%2093%20C%2012%2089%2C%2015%2066%2C%2012%2040%20Z'%2F%3E%3C%2Fsvg%3E"); object-position: 50% 55%">
+      <img src="./fotos/casa.webp" alt="Casita blanca con galería" style="-webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M6%2050%20C%204%2022%2C%2030%206%2C%2058%208%20C%2086%2010%2C%2098%2030%2C%2096%2054%20C%2094%2080%2C%2070%2094%2C%2044%2092%20C%2018%2090%2C%208%2076%2C%206%2050%20Z'%2F%3E%3C%2Fsvg%3E"); mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M6%2050%20C%204%2022%2C%2030%206%2C%2058%208%20C%2086%2010%2C%2098%2030%2C%2096%2054%20C%2094%2080%2C%2070%2094%2C%2044%2092%20C%2018%2090%2C%208%2076%2C%206%2050%20Z'%2F%3E%3C%2Fsvg%3E"); object-position: 50% 55%">
+      <img src="./fotos/minipileta.webp" alt="Minipiscina con el monte y las sierras de fondo" style="-webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M10%2030%20C%2018%208%2C%2052%204%2C%2076%2012%20C%2096%2020%2C%2098%2050%2C%2090%2072%20C%2080%2094%2C%2046%2098%2C%2024%2088%20C%204%2078%2C%204%2050%2C%2010%2030%20Z'%2F%3E%3C%2Fsvg%3E"); mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M10%2030%20C%2018%208%2C%2052%204%2C%2076%2012%20C%2096%2020%2C%2098%2050%2C%2090%2072%20C%2080%2094%2C%2046%2098%2C%2024%2088%20C%204%2078%2C%204%2050%2C%2010%2030%20Z'%2F%3E%3C%2Fsvg%3E"); object-position: 50% 62%">
+    </div>
+  </div>
+</section>
+<section class="lp-pila" aria-labelledby="lp-pila-tit">
+  <div class="wrap">
+    <h2 id="lp-pila-tit" data-reveal>Piedra sobre piedra</h2>
+    <article class="lp-capa" data-reveal><figure><img src="./fotos/casa-pileta.webp" alt="" loading="lazy" style="object-position: 55% 60%; -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M12%2040%20C%208%2014%2C%2040%202%2C%2066%206%20C%2092%2010%2C%2099%2032%2C%2094%2056%20C%2089%2082%2C%2062%2097%2C%2036%2093%20C%2012%2089%2C%2015%2066%2C%2012%2040%20Z'%2F%3E%3C%2Fsvg%3E"); mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M12%2040%20C%208%2014%2C%2040%202%2C%2066%206%20C%2092%2010%2C%2099%2032%2C%2094%2056%20C%2089%2082%2C%2062%2097%2C%2036%2093%20C%2012%2089%2C%2015%2066%2C%2012%2040%20Z'%2F%3E%3C%2Fsvg%3E")"></figure><div><h3>Tu casita, tu minipiscina</h3><p>De uso exclusivo para cada casita, con las sierras de fondo.</p></div></article>
+    <article class="lp-capa" data-reveal><figure><img src="./fotos/dormitorio.webp" alt="" loading="lazy" style="object-position: 45% 50%; -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M6%2050%20C%204%2022%2C%2030%206%2C%2058%208%20C%2086%2010%2C%2098%2030%2C%2096%2054%20C%2094%2080%2C%2070%2094%2C%2044%2092%20C%2018%2090%2C%208%2076%2C%206%2050%20Z'%2F%3E%3C%2Fsvg%3E"); mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M6%2050%20C%204%2022%2C%2030%206%2C%2058%208%20C%2086%2010%2C%2098%2030%2C%2096%2054%20C%2094%2080%2C%2070%2094%2C%2044%2092%20C%2018%2090%2C%208%2076%2C%206%2050%20Z'%2F%3E%3C%2Fsvg%3E")"></figure><div><h3>Despertar mirando el monte</h3><p>Ventanal, cama grande y ropa blanca lista.</p></div></article>
+    <article class="lp-capa" data-reveal><figure><img src="./fotos/cocina.webp" alt="" loading="lazy" style="object-position: 45% 55%; -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M10%2030%20C%2018%208%2C%2052%204%2C%2076%2012%20C%2096%2020%2C%2098%2050%2C%2090%2072%20C%2080%2094%2C%2046%2098%2C%2024%2088%20C%204%2078%2C%204%2050%2C%2010%2030%20Z'%2F%3E%3C%2Fsvg%3E"); mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M10%2030%20C%2018%208%2C%2052%204%2C%2076%2012%20C%2096%2020%2C%2098%2050%2C%2090%2072%20C%2080%2094%2C%2046%2098%2C%2024%2088%20C%204%2078%2C%204%2050%2C%2010%2030%20Z'%2F%3E%3C%2Fsvg%3E")"></figure><div><h3>Equipada para quedarse</h3><p>Anafe, pava, heladera y vajilla para unos días sin apuro.</p></div></article>
+    <article class="lp-capa" data-reveal><figure><img src="./fotos/galeria.webp" alt="" loading="lazy" style="object-position: 50% 60%; -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M12%2040%20C%208%2014%2C%2040%202%2C%2066%206%20C%2092%2010%2C%2099%2032%2C%2094%2056%20C%2089%2082%2C%2062%2097%2C%2036%2093%20C%2012%2089%2C%2015%2066%2C%2012%2040%20Z'%2F%3E%3C%2Fsvg%3E"); mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M12%2040%20C%208%2014%2C%2040%202%2C%2066%206%20C%2092%2010%2C%2099%2032%2C%2094%2056%20C%2089%2082%2C%2062%2097%2C%2036%2093%20C%2012%2089%2C%2015%2066%2C%2012%2040%20Z'%2F%3E%3C%2Fsvg%3E")"></figure><div><h3>La galería</h3><p>Sombra de cañas, piso de ladrillo y el monte enfrente.</p></div></article>
+  </div>
+</section>
+<section class="lp-agenda" aria-label="Agenda abierta">
+  <div class="wrap lp-agenda__in" data-reveal>
+    <p>Agenda abierta</p>
+    <p>En pareja, con amigos o para cambiar de aire. Elegí tus fechas abajo y consultá disponibilidad.</p>
+  </div>
+</section>
+<section class="catalogo catalogo--piedras" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Consultá tu casita</h2><p class="catalogo__intro" data-reveal>Agenda abierta. Poné las fechas y cuántos son, y la consulta les llega lista para responder.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la casita</h3><p>Y si querés, contás algo en la nota: si es una escapada en pareja o con amigos.</p></li>
+      <li data-reveal><h3>Ponés fechas y personas</h3><p>Llegada, salida y cuántos son.</p></li>
+      <li data-reveal><h3>Te responden</h3><p>Con disponibilidad, precio y cómo se reserva.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a La Piedrera, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde quedan?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En San Javier, Traslasierra, Córdoba.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cada casita tiene su pileta?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, cada casita tiene una minipiscina de uso exclusivo.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué tienen las casitas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Están equipadas: dormitorio, cocina con anafe y heladera, aire acondicionado y galería.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para cuántas personas son?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>La capacidad de cada casita te la confirman al consultar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se reserva?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Mandás la consulta con fechas y personas, y te responden con precio y forma de reserva.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a La Piedrera</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/lapiedrera.trasla/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@lapiedrera.trasla</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>La Piedrera</strong> · Refugio serrano · Habitar el paisaje · San Javier, Traslasierra, Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Agenda abierta</p>
+    <h2 id="navidad-tit">Unos días en Traslasierra</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te responden con fechas y precio.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y La Piedrera lo ve en el mensaje.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"la-piedrera","marca":"La Piedrera","mayorista":false,"reserva":{"maxPersonas":6},"textos":{"sumar":"Quiero esta","sumado":"Listo","titulo":"Tu consulta","vacio":"Elegí la casita y volvé acá a poner las fechas.","enviar":"Mandar consulta","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada a La Piedrera por WhatsApp. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"casita","nombre":"Casita con minipiscina","cat":"Refugio serrano","detalle":"Equipada, con minipiscina de uso exclusivo y vista a las sierras.","sinCantidad":true,"arte":{"src":"casa-pileta","pos":"55% 60%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('la-piedrera');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, svg, stagger } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // Las piedras caen y se apilan, de abajo hacia arriba.
+  animate('.lp-pilon img', { translateY: [-40, 0], opacity: [0, 1], delay: stagger(220, { from: 'last', start: 250 }), duration: 900, ease: 'outQuart' });
+  try { animate(svg.createDrawable('.lp-linea path'), { draw: ['0 0', '0 1'], duration: 1600, ease: 'inOutQuad' }); } catch (e) {}
+}
+</script>
+</body>
+</html>
