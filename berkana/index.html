@@ -44,7 +44,7 @@
 .bk-plazo p { margin: 0; color: var(--muted); }
 .bk-fecha { display: flex; align-items: baseline; gap: .7rem; font-family: var(--font-display); }
 .bk-fecha b { font-size: clamp(3rem, 2rem + 4vw, 4.6rem); line-height: .9; color: var(--accent-text); font-weight: 700; font-variant-numeric: tabular-nums; }
-.bk-fecha span { font-size: 1.3rem; text-transform: capitalize; }
+.bk-fecha span { font-size: 1.3rem; }
 .catalogo--salon .catalogo__head h2 { font-family: var(--font-display); font-weight: 500; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
 .catalogo--salon .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
 .catalogo--salon .grilla { gap: clamp(1rem, 3vw, 2rem); }
@@ -187,7 +187,7 @@ import { animate } from '/mondi-kit/anime.esm.min.js';
 // Fecha más cercana posible: hoy + 10 días.
 const d = new Date(); d.setDate(d.getDate() + 10);
 const dia = document.querySelector('[data-bk-dia]'), mes = document.querySelector('[data-bk-mes]');
-if (mes) mes.textContent = d.toLocaleDateString('es-AR', { weekday: 'long' }) + ' ' + d.toLocaleDateString('es-AR', { month: 'long' });
+if (mes) mes.textContent = 'de ' + d.toLocaleDateString('es-AR', { month: 'long' }) + ', ' + d.toLocaleDateString('es-AR', { weekday: 'long' });
 const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
 if (dia) {
   if (quieto || typeof IntersectionObserver === 'undefined') dia.textContent = d.getDate();

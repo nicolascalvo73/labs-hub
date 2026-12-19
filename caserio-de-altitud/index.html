@@ -32,7 +32,7 @@
 .ca-coord { font-size: .78rem; letter-spacing: .24em; text-transform: uppercase; margin: 0 0 1rem; color: #cfc6b6; }
 .ca-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.8rem, 1.4rem + 6vw, 6rem); line-height: .93; margin: 0 0 1.2rem; }
 .ca-hero p { color: #cfc6b6; font-size: 1.08rem; max-width: 30rem; margin: 0; }
-.ca-hero__foto { margin: 0; position: relative; aspect-ratio: 4 / 5; max-height: 34rem; overflow: hidden; border-radius: 4px; box-shadow: 0 30px 60px -30px #000; }
+.ca-hero__foto { margin: 0; position: relative; width: 100%; aspect-ratio: 4 / 5; max-height: 34rem; overflow: hidden; border-radius: 4px; box-shadow: 0 30px 60px -30px #000; }
 .ca-hero__foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; }
 .ca-hero__foto figcaption { position: absolute; left: .8rem; bottom: .7rem; background: #f3efe6; color: #1d241f; font-size: .78rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding: .35rem .6rem; border-radius: 2px; }
 .ca-incluye { background: var(--surface-2); }
@@ -59,7 +59,7 @@
   .ca-galeria .g1 { grid-column: span 6; }
   .ca-galeria .g2, .ca-galeria .g3 { grid-column: span 3; aspect-ratio: 3 / 4; }
   .ca-galeria .g4, .ca-galeria .g5 { grid-column: span 3; }
-  .ca-hero__foto { max-height: 26rem; }
+  .ca-hero__foto { aspect-ratio: 4 / 3; max-height: none; }
 }
 .catalogo--carta .catalogo__head h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
 .catalogo--carta .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
