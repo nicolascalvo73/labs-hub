@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solo x Ti · Sets materos, bolsos y mochilas, hechos para vos</title>
+<meta name="description" content="Solo x Ti Design, San Rafael, Mendoza: sets materos, bolsos, mochilas y regalos personalizados. Elegí y mandá tu pedido por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fbf6ee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2216%22%20fill%3D%22%232f4566%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2214%22%20r%3D%224%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2214%22%20r%3D%224%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2214%22%20r%3D%221.8%22%20fill%3D%22%2322232b%22%2F%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2214%22%20r%3D%221.8%22%20fill%3D%22%2322232b%22%2F%3E%3Cpath%20d%3D%22M14.5%2019%20L16%2021%20L17.5%2019%20Z%22%20fill%3D%22%23f2b233%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,500&family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.solo-x-ti {
+  --bg: #fbf6ee; --fg: #22232b; --muted: #5d5f6b; --surface: #fff; --surface-2: #f3ead9;
+  --line: #e7dfd1; --line-strong: #cfc3ae; --accent: #2f4566; --accent-fg: #fff; --accent-text: #e0357a;
+  --radius: 18px; --radius-op: 999px; --font-display: 'Fraunces', Georgia, serif; --font-body: 'Nunito', system-ui, sans-serif;
+  --font-card: 'Fraunces', Georgia, serif; --card-weight: 600; --display-weight: 800; --arte-bg: #f3ead9; --ok: #6c8a4a;
+  --aviso-bg: #2f4566; --aviso-fg: #fff;
+}
+.sx-logo { display: inline-flex; align-items: center; gap: .55rem; font-family: var(--font-display); font-weight: 800; font-size: 1.25rem; color: #2f4566; }
+.sx-logo img { border-radius: 50%; }
+.sx-logo small { font-family: var(--font-display); font-style: italic; font-weight: 500; color: #e0357a; font-size: .95rem; }
+.sx-hero { padding-block: clamp(2rem, 5vw, 4rem) clamp(2rem, 5vw, 3.5rem); background-image: linear-gradient(#ece3d4 1px, transparent 1px); background-size: 100% 2rem; }
+.sx-hero__in { display: grid; gap: 2rem; align-items: center; }
+@media (min-width: 54rem) { .sx-hero__in { grid-template-columns: 1fr 1fr; } }
+.sx-hola { display: inline-flex; align-items: center; gap: .5rem; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: .35rem .9rem .35rem .4rem; font-weight: 700; font-size: .9rem; margin: 0 0 1.2rem; }
+.sx-hola svg { width: 1.8rem; height: 1.8rem; }
+.sx-hero h1 { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.5rem, 1.3rem + 5vw, 5rem); line-height: .98; margin: 0 0 1.2rem; color: #2f4566; letter-spacing: -.01em; }
+.sx-hero h1 em { font-style: italic; font-weight: 500; color: #e0357a; }
+.sx-hero p { font-size: 1.08rem; color: var(--muted); max-width: 30rem; margin: 0; }
+.sx-pila { position: relative; height: clamp(20rem, 60vw, 30rem); }
+.sx-pila figure { position: absolute; margin: 0; width: 58%; aspect-ratio: 4 / 5; border-radius: 22px; overflow: hidden; box-shadow: 0 20px 40px -22px #2f456688; border: 6px solid #fff; }
+.sx-pila img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sx-pila .f1 { left: 0; top: 6%; rotate: -5deg; }
+.sx-pila .f2 { right: 0; top: 0; rotate: 4deg; }
+.sx-pila .f3 { left: 24%; bottom: 0; width: 46%; rotate: -1deg; }
+.sx-cats { padding-block: clamp(1.5rem, 4vw, 3rem); }
+.sx-cats ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: .8rem; }
+@media (min-width: 52rem) { .sx-cats ul { grid-template-columns: repeat(4, 1fr); gap: 1.2rem; } }
+.sx-cat { position: relative; display: block; width: 100%; min-height: 9.5rem; border: 0; padding: 0; border-radius: 20px; overflow: hidden; cursor: pointer; text-align: left; background: #2f4566; color: #fff; font: inherit; }
+.sx-cat img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .82; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+.sx-cat:hover img { transform: scale(1.05); }
+.sx-cat::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, #1b2740d9); }
+.sx-cat b { position: absolute; left: .9rem; bottom: .8rem; z-index: 1; font-family: var(--font-display); font-weight: 800; font-size: 1.2rem; line-height: 1.05; }
+.sx-cat b small { display: block; font-family: var(--font-body); font-weight: 600; font-size: .78rem; opacity: .85; }
+.catalogo--cuaderno .catalogo__head h2 { font-family: var(--font-display); font-weight: 800; color: #2f4566; font-size: clamp(2rem, 1.3rem + 2.6vw, 3.2rem); }
+.catalogo--cuaderno .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 30rem; }
+.catalogo--cuaderno .prod { border-radius: 22px; border: 1px solid var(--line); background: #fff; }
+.catalogo--cuaderno .prod__arte { border-radius: 16px; margin: .5rem; aspect-ratio: 1; }
+.catalogo--cuaderno .prod__cat { color: #e0357a; font-weight: 800; }
+.catalogo--cuaderno .prod__nombre { color: #2f4566; }
+.catalogo--cuaderno .sumar { border-radius: 999px; background: #2f4566; color: #fff; font-weight: 800; }
+.catalogo--cuaderno .sumar:hover { background: #e0357a; }
+.catalogo--cuaderno .op.is-on { background: #e0357a; border-color: #e0357a; color: #fff; }
+@media (max-width: 47.99rem) { .sx-cat { min-height: 7.5rem; } .sx-cat b { font-size: 1.02rem; } }
+
+</style>
+</head>
+<body class="solo-x-ti">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Solo x Ti. Fotos y productos de su Instagram. Colores, personalizaciones y precios se confirman con Mariela al recibir el pedido.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="sx-logo"><img src="./fotos/logo.png" width="36" height="36" alt=""><span>Solo x Ti <small>Design</small></span></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="sx-hero">
+  <div class="wrap sx-hero__in">
+    <div>
+      <p class="sx-hola" data-rise><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#2f4566"/><g class="sx-ojos"><circle cx="11.5" cy="14" r="4.2" fill="#fff"/><circle cx="20.5" cy="14" r="4.2" fill="#fff"/><circle class="sx-pupila" cx="11.5" cy="14" r="1.9" fill="#22232b"/><circle class="sx-pupila" cx="20.5" cy="14" r="1.9" fill="#22232b"/></g><path d="M14.5 19 L16 21.5 L17.5 19 Z" fill="#f2b233"/></svg>Soy Mariela, diseñadora y emprendedora</p>
+      <h1 data-split>Hecho para vos, <em>con tu nombre</em></h1>
+      <p data-rise>Sets materos, bolsos, mochilas y regalos que diseñamos y cosemos en San Rafael. Elegís acá, contás cómo lo querés y el pedido le llega a Mariela por WhatsApp.</p>
+    </div>
+    <div class="sx-pila" aria-hidden="true">
+      <figure class="f1"><img src="./fotos/bolso-verde.webp" alt="" style="object-position: 50% 55%"></figure>
+      <figure class="f2"><img src="./fotos/matero-sol.webp" alt="" style="object-position: 55% 40%"></figure>
+      <figure class="f3"><img src="./fotos/bolso-balde.webp" alt="" style="object-position: 50% 45%"></figure>
+    </div>
+  </div>
+</section>
+<section class="sx-cats" aria-label="Categorías">
+  <div class="wrap">
+    <ul>
+      <li data-reveal><button type="button" class="sx-cat" data-sx-cat="materos"><img src="./fotos/matera-campeones.webp" alt="" loading="lazy"><b>Set materos<small>Bolsos y materas</small></b></button></li>
+      <li data-reveal><button type="button" class="sx-cat" data-sx-cat="bolsos"><img src="./fotos/bolso-marron.webp" alt="" loading="lazy"><b>Marroquinería<small>Bolsos de mano</small></b></button></li>
+      <li data-reveal><button type="button" class="sx-cat" data-sx-cat="mochilas"><img src="./fotos/mochila.webp" alt="" loading="lazy" style="object-position: 50% 40%"><b>Mochilas<small>y riñoneras</small></b></button></li>
+      <li data-reveal><button type="button" class="sx-cat" data-sx-cat="regalos"><img src="./fotos/matero-marron.webp" alt="" loading="lazy"><b>Box de regalos<small>Armados a tu gusto</small></b></button></li>
+    </ul>
+  </div>
+</section>
+<section class="catalogo catalogo--cuaderno catalogo--celu2" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Elegí, nosotros lo hacemos para vos</h2><p class="catalogo__intro" data-reveal>Casi todo se puede personalizar: un nombre, una frase, tus colores. Contalo en el pedido.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se compra</h2>
+    <ol>
+      <li data-reveal><h3>Elegís y personalizás</h3><p>Sumás lo que te gusta y contás si lo querés con nombre, frase o en otros colores.</p></li>
+      <li data-reveal><h3>Mariela te responde</h3><p>Por WhatsApp te confirma diseño, precio y cuándo está listo.</p></li>
+      <li data-reveal><h3>Lo retirás o te lo envía</h3><p>En San Rafael o con envío, lo coordinan por WhatsApp.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Solo x Ti, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís los productos en el catálogo, los sumás a tu pedido y lo mandás por WhatsApp. Mariela te responde por ahí para confirmar stock, precio y forma de pago.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Se puede personalizar?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, diseñan y confeccionan productos personalizados, con sublimación. Contá en el pedido el nombre, la frase o los colores.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Arman box de regalo?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí. Sumá el box y contá para quién es y qué te gustaría incluir.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde están?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En San Rafael, Mendoza. Para estas fiestas también estuvieron con su expo navideña en Eca Espacio Cultural.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>La entrega o el envío se coordina por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Solo x Ti</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/solo.x.ti.design/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@solo.x.ti.design</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5492604203218" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 260 420-3218</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Solo x Ti</strong> · Diseñamos y confeccionamos productos personalizados · San Rafael, Mendoza</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Navidad</p>
+    <h2 id="navidad-tit">Un regalo con su nombre</h2>
+    <p class="navidad__texto" id="navidad-txt">Armá un box o elegí un set matero y contá cómo lo querés personalizar. Mariela te confirma si llega para las fiestas.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Solo x Ti lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"solo-x-ti","marca":"Solo x Ti","mayorista":false,"textos":{"regalo":"Es para regalar","enviar":"Mandar pedido por WhatsApp","demo":"Demo de Mondi Studio: en la versión final el pedido le llega armado al WhatsApp de Solo x Ti. Sin pagos online ni comisiones."},"entrega":{"envio":true,"retiro":["San Rafael, Mendoza"]},"categorias":[{"id":"materos","nombre":"Set materos"},{"id":"bolsos","nombre":"Marroquinería"},{"id":"mochilas","nombre":"Mochilas"},{"id":"regalos","nombre":"Box de regalos"}],"productos":[{"id":"matera-campeones","nombre":"Matera de campeones","cat":"materos","detalle":"Bolso matero con la bandera y las tres estrellas, manijas de cuero.","personalizar":"¿Le agregamos un nombre?","arte":{"src":"matera-campeones","pos":"65% 55%"}},{"id":"matero-sol","nombre":"Bolso matero con sol","cat":"materos","detalle":"Gamuza marrón, lugar para el termo y el mate, con dije de sol.","arte":{"src":"matero-sol","pos":"50% 45%"}},{"id":"matero-gamuza","nombre":"Bolso matero de gamuza","cat":"materos","detalle":"Rectangular, con correa estampada para llevar cruzado.","arte":{"src":"matero-marron","pos":"45% 50%"}},{"id":"bolso-verde","nombre":"Bolso de mano verde","cat":"bolsos","detalle":"Gamuza verde con broche de estrella y correa larga.","arte":{"src":"bolso-verde","pos":"50% 60%"}},{"id":"bolso-panuelo","nombre":"Bolso con pañuelo","cat":"bolsos","detalle":"Gamuza chocolate, espiral plateado y pañuelo de flores.","arte":{"src":"bolso-marron","pos":"55% 55%"}},{"id":"bolso-balde","nombre":"Bolso balde","cat":"bolsos","detalle":"Tela con letras manuscritas y base negra, cierre con cordón.","arte":{"src":"bolso-balde","pos":"50% 45%"}},{"id":"mochila-cruzada","nombre":"Mochila cruzada","cat":"mochilas","detalle":"Una sola tira, bolsillos al frente en dos tonos.","arte":{"src":"mochila","pos":"50% 50%"}},{"id":"mochila-croco","nombre":"Mochila croco negra","cat":"mochilas","detalle":"Con solapa, cierres laterales y dije.","arte":{"src":"mochila-negra","pos":"50% 40%"}},{"id":"box","nombre":"Box de regalo","cat":"regalos","detalle":"Armamos la caja con lo que elijas para regalar.","sinCantidad":true,"personalizar":"¿Para quién es y qué te gustaría incluir?","arte":{"src":"matera-campeones","pos":"20% 60%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('solo-x-ti');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+// Los mosaicos filtran el catálogo con los mismos botones de filtro.
+document.querySelectorAll('[data-sx-cat]').forEach((b) => b.addEventListener('click', () => {
+  const f = document.querySelector('#filtros [data-cat="' + b.dataset.sxCat + '"]');
+  if (f) f.click();
+  document.getElementById('catalogo').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}));
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  animate('.sx-pila figure', { translateY: [40, 0], opacity: [0, 1], duration: 1100, delay: stagger(140, { start: 200 }), ease: 'outQuart' });
+  // La lechuza mira de un lado al otro.
+  animate('.sx-pupila', { translateX: [-1.2, 1.2], duration: 1600, ease: 'inOutSine', alternate: true, loop: true });
+}
+</script>
+</body>
+</html>

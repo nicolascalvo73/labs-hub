@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zingara · Carteras de cuero y joyas artesanales</title>
+<meta name="description" content="Zingara Accesorios, Mendoza: riñoneras, bandoleras y carteras de cuero, correas y collares hechos a mano. Elegí y mandá tu pedido por WhatsApp, con envíos a todo el país.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2d0a0d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%232d0a0d%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2222.5%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2217%22%20text-anchor%3D%22middle%22%20fill%3D%22%23f4ece2%22%3EZ%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.zingara {
+  --bg: #f4ece2; --fg: #221816; --muted: #6e5d55; --surface: #fffaf4; --surface-2: #e7dccd;
+  --line: #e3d5c5; --line-strong: #c9b39c; --accent: #2d0a0d; --accent-fg: #f4ece2; --accent-text: #5a1a1f;
+  --radius: 10px; --radius-op: 999px; --font-display: 'Bodoni Moda', Georgia, serif; --font-body: 'Jost', system-ui, sans-serif;
+  --font-card: 'Bodoni Moda', Georgia, serif; --card-weight: 500; --display-weight: 500; --arte-bg: #e7dccd; --ok: #5a1a1f;
+  --aviso-bg: #2d0a0d; --aviso-fg: #f4ece2;
+}
+.zingara .barra { background: #2d0a0d; border-color: #2d0a0d; }
+.zingara .barra .btn-pedido { border-color: #f4ece2; color: #f4ece2; }
+.zg-logo { font-family: var(--font-display); font-weight: 500; letter-spacing: .32em; color: #f4ece2; font-size: 1.2rem; }
+.zg-logo small { display: block; font-family: var(--font-display); font-style: italic; letter-spacing: .12em; font-size: .7rem; text-align: center; margin-top: -.15rem; opacity: .85; }
+.zg-hero { position: relative; display: grid; grid-template-columns: 1fr 1fr; min-height: clamp(30rem, 82svh, 44rem); background: #2d0a0d; overflow: hidden; }
+.zg-hero__lado { position: relative; overflow: hidden; }
+.zg-hero__lado img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.zg-hero__lado::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, #2d0a0de6); }
+.zg-hero__lado span { position: absolute; left: 1rem; bottom: 1rem; z-index: 1; color: #f4ece2; font-family: var(--font-display); font-style: italic; font-size: clamp(1.3rem, 1rem + 1.5vw, 2rem); }
+.zg-hero__centro { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -58%); z-index: 2; width: min(90%, 34rem); text-align: center; color: #f4ece2; }
+.zg-hero__centro p:first-child { font-size: .78rem; letter-spacing: .3em; text-transform: uppercase; margin: 0 0 1rem; }
+.zg-hero h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(2.6rem, 1.4rem + 5.5vw, 5.6rem); line-height: .92; margin: 0 0 1.2rem; text-shadow: 0 2px 30px #000a; }
+.zg-hero h1 em { display: block; font-size: .55em; letter-spacing: .02em; }
+.zg-cta { display: inline-flex; align-items: center; min-height: 3rem; padding: 0 1.6rem; border-radius: 999px; background: #f4ece2; color: #2d0a0d; font-weight: 600; text-decoration: none; letter-spacing: .04em; }
+.zg-cinta { background: #5a1a1f; color: #f4ece2; overflow: hidden; white-space: nowrap; border-block: 1px solid #ffffff1f; }
+.zg-cinta__in { display: inline-flex; gap: 2.5rem; padding-block: .75rem; font-size: .8rem; letter-spacing: .22em; text-transform: uppercase; will-change: transform; }
+.zg-cinta__in span::before { content: '✦'; margin-right: 2.5rem; opacity: .6; }
+.catalogo--etiqueta .catalogo__head h2 { font-family: var(--font-display); font-weight: 500; font-style: italic; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
+.catalogo--etiqueta .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 30rem; }
+.catalogo--etiqueta .prod { position: relative; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); overflow: hidden; }
+.catalogo--etiqueta .prod__arte { aspect-ratio: 4 / 5; border-radius: 0; }
+.catalogo--etiqueta .prod__info { position: relative; }
+.catalogo--etiqueta .prod__info::before { content: ''; position: absolute; right: 1rem; top: -.5rem; width: .9rem; height: .9rem; border-radius: 50%; background: var(--bg); box-shadow: inset 0 0 0 2px var(--line-strong); }
+.catalogo--etiqueta .prod__cat { color: #a4683f; letter-spacing: .16em; }
+.catalogo--etiqueta .prod__nombre { font-size: 1.3rem; }
+.catalogo--etiqueta .sumar { border-radius: 999px; background: var(--accent); color: var(--accent-fg); }
+.catalogo--etiqueta .op.is-on { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
+@media (max-width: 47.99rem) {
+  .zg-hero { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; min-height: 36rem; }
+  .zg-hero__centro { top: 50%; transform: translate(-50%, -50%); }
+  .zg-hero h1 { font-size: clamp(2.4rem, 11vw, 3.4rem); }
+  .zg-hero__lado span { bottom: auto; top: .9rem; }
+  .catalogo--etiqueta .prod__nombre { font-size: 1.08rem; }
+}
+
+</style>
+</head>
+<body class="zingara">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Zingara. Fotos y productos de su Instagram. Colores, stock y precios se confirman con Zingara al recibir el pedido.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="zg-logo">ZINGARA <small>accesorios</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="zg-hero">
+  <div class="zg-hero__lado zg-hero__lado--a"><img src="./fotos/rinoneras.webp" alt="Riñoneras de cuero en blanco, nude y crudo" style="object-position: 60% 50%"><span>Cuero</span></div>
+  <div class="zg-hero__lado zg-hero__lado--b"><img src="./fotos/collares.webp" alt="Collares de piedras y cristales con dijes" style="object-position: 50% 40%"><span>Joyas</span></div>
+  <div class="zg-hero__centro">
+    <p data-rise>Hecho en Mendoza</p>
+    <h1 data-split>Funcionalidad <em>&amp; estilo</em></h1>
+    <a class="zg-cta" href="#catalogo" data-rise>Elegir la mía</a>
+  </div>
+</section>
+<div class="zg-cinta" aria-hidden="true"><div class="zg-cinta__in"><span>Cuero de verdad</span><span>Diseños únicos</span><span>Stock limitado</span><span>Envíos a todo el país</span><span>Cuero de verdad</span><span>Diseños únicos</span><span>Stock limitado</span><span>Envíos a todo el país</span></div></div>
+
+<section class="catalogo catalogo--etiqueta catalogo--celu2" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Cuero con actitud</h2><p class="catalogo__intro" data-reveal>Cuero genuino, diseños únicos y stock limitado. Elegí el color y Zingara te confirma si queda.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se compra</h2>
+    <ol>
+      <li data-reveal><h3>Elegís del catálogo</h3><p>Todos los productos ordenados, con sus variantes, sin bajar fotos de un chat.</p></li>
+      <li data-reveal><h3>Armás el pedido</h3><p>Sumás cantidades, elegís entrega y dejás tus datos en un solo lugar.</p></li>
+      <li data-reveal><h3>Llega por WhatsApp</h3><p>Zingara recibe el pedido completo y te confirma precio, stock y pago.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Zingara, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís los productos en el catálogo, los sumás a tu pedido y lo mandás por WhatsApp. Zingara te responde por ahí para confirmar stock, precio y forma de pago.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Son de cuero de verdad?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, las carteras y riñoneras son de cuero genuino, hechas a mano en Mendoza.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hay stock de todo?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Son diseños únicos y el stock es limitado. Al recibir tu pedido te confirman si queda el color que elegiste.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, envían a todo el país.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Las correas se venden aparte?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, las correas intercambiables están en el catálogo.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Zingara</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/zingara_accesorios/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@zingara_accesorios</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5492235210619" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 223 521-0619</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Zingara</strong> · Carteras &amp; joyas artesanales · Funcionalidad &amp; estilo · Hecho en Mendoza, Argentina</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Navidad</p>
+    <h2 id="navidad-tit">Un regalo de cuero que dura</h2>
+    <p class="navidad__texto" id="navidad-txt">Riñoneras, bandoleras, correas y collares hechos a mano. Marcá que es para regalar y Zingara te confirma stock y envío.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Zingara lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<style>
+.zingara .navidad h2 { font-family: var(--font-display); font-style: italic; }
+</style>
+<script type="application/json" id="catalogo-data">{"slug":"zingara","marca":"Zingara","mayorista":false,"textos":{"regalo":"Es para regalar","enviar":"Mandar pedido por WhatsApp","demo":"Demo de Mondi Studio: en la versión final el pedido le llega armado al WhatsApp de Zingara. Sin pagos online ni comisiones."},"entrega":{"envio":true,"retiro":[]},"categorias":[{"id":"rinoneras","nombre":"Riñoneras"},{"id":"carteras","nombre":"Carteras y bandoleras"},{"id":"correas","nombre":"Correas"},{"id":"joyas","nombre":"Joyas"}],"productos":[{"id":"rinonera","nombre":"Riñonera de cuero","cat":"rinoneras","detalle":"Doble cierre al frente y correa regulable.","opciones":{"Color":["Blanca","Nude","Crudo"]},"arte":{"src":"rinoneras","pos":"60% 55%"}},{"id":"rinonera-tachas","nombre":"Riñonera croco con tachas","cat":"rinoneras","detalle":"Cuero negro texturado con tachas plateadas.","arte":{"src":"tachas","pos":"50% 45%"}},{"id":"rinonera-negra","nombre":"Riñonera negra","cat":"rinoneras","detalle":"Lisa, con correa ancha rayada.","arte":{"src":"negra","pos":"50% 55%"}},{"id":"tokyo","nombre":"Cartera Tokyo","cat":"carteras","detalle":"Edición limitada en bordó, en dos versiones.","opciones":{"Cuero":["Tipo reptil","Gamuzado"]},"arte":{"src":"tokyo","pos":"50% 50%"}},{"id":"lupe","nombre":"Bandolera Lupe","cat":"carteras","detalle":"Rectangular, en camel, con correa rayada.","arte":{"src":"bandolera","pos":"55% 45%"}},{"id":"correa","nombre":"Correa intercambiable","cat":"correas","detalle":"Rayadas y estampadas, para cambiarle la cara a tu cartera.","personalizar":"¿Qué colores te gustan?","arte":{"src":"correas","pos":"50% 50%"}},{"id":"collar-feli","nombre":"Collar Feli","cat":"joyas","detalle":"Cristales de colores con el gatito de la suerte.","arte":{"src":"collar-feli","pos":"50% 60%"}},{"id":"collar-piedras","nombre":"Collar de piedras","cat":"joyas","detalle":"Piedras naturales y dijes: elegí el que te llame.","arte":{"src":"collares","pos":"50% 45%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('zingara');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const celu = matchMedia('(max-width: 47.99rem)').matches;
+  // Las dos mitades se abren apenas: cuero de un lado, joyas del otro.
+  animate('.zg-hero__lado--a', { ...(celu ? { translateY: ['8%', 0] } : { translateX: ['8%', 0] }), duration: 1600, ease: 'outQuart' });
+  animate('.zg-hero__lado--b', { ...(celu ? { translateY: ['-8%', 0] } : { translateX: ['-8%', 0] }), duration: 1600, ease: 'outQuart' });
+  animate('.zg-hero__lado img', { scale: [1.12, 1], duration: 2400, ease: 'outQuart' });
+  animate('.zg-cinta__in', { translateX: ['0%', '-50%'], duration: 26000, ease: 'linear', loop: true });
+}
+</script>
+</body>
+</html>

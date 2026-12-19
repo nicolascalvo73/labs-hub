@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flores Blancas · Cabañas en el centro de Nono</title>
+<meta name="description" content="Cabañas Flores Blancas, Nono, Traslasierra: Casa Jazmín y Casa Margarita, para hasta 5 personas, en el centro del pueblo. Consultá disponibilidad por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fbfaf3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2216%22%20fill%3D%22%235d7b4f%22%2F%3E%3Cg%20transform%3D%22translate(16%2016)%22%3E%3Cellipse%20rx%3D%223.2%22%20ry%3D%227%22%20cy%3D%22-6%22%20fill%3D%22%23fff%22%20transform%3D%22rotate(0)%22%2F%3E%3Cellipse%20rx%3D%223.2%22%20ry%3D%227%22%20cy%3D%22-6%22%20fill%3D%22%23fff%22%20transform%3D%22rotate(72)%22%2F%3E%3Cellipse%20rx%3D%223.2%22%20ry%3D%227%22%20cy%3D%22-6%22%20fill%3D%22%23fff%22%20transform%3D%22rotate(144)%22%2F%3E%3Cellipse%20rx%3D%223.2%22%20ry%3D%227%22%20cy%3D%22-6%22%20fill%3D%22%23fff%22%20transform%3D%22rotate(216)%22%2F%3E%3Cellipse%20rx%3D%223.2%22%20ry%3D%227%22%20cy%3D%22-6%22%20fill%3D%22%23fff%22%20transform%3D%22rotate(288)%22%2F%3E%3Ccircle%20r%3D%222.6%22%20fill%3D%22%23f3d36b%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Mulish:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.flores-blancas {
+  --bg: #fbfaf3; --fg: #26301f; --muted: #5f6a56; --surface: #fff; --surface-2: #eef1e4;
+  --line: #e2e6d4; --line-strong: #c5cdb0; --accent: #5d7b4f; --accent-fg: #fff; --accent-text: #5d7b4f;
+  --radius: 6px; --radius-op: 999px; --font-display: 'Cormorant Garamond', Georgia, serif; --font-body: 'Mulish', system-ui, sans-serif;
+  --font-card: 'Cormorant Garamond', Georgia, serif; --card-weight: 600; --display-weight: 500; --arte-bg: #eef1e4; --ok: #5d7b4f;
+  --aviso-bg: #5d7b4f; --aviso-fg: #fff;
+}
+.fb-logo { display: inline-flex; align-items: center; gap: .55rem; font-family: var(--font-display); font-weight: 600; font-size: 1.35rem; color: var(--fg); }
+.fb-logo img { border-radius: 50%; }
+.fb-logo small { font-family: var(--font-body); font-size: .68rem; letter-spacing: .24em; text-transform: uppercase; color: var(--muted); margin-left: .2rem; }
+.fb-hero { position: relative; min-height: clamp(30rem, 80svh, 42rem); display: grid; align-items: end; color: #fff; overflow: hidden; }
+.fb-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.fb-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #0000 30%, #1b2414d0); }
+.fb-hero__in { position: relative; z-index: 1; padding-block: 3rem clamp(2.5rem, 6vw, 4rem); }
+.fb-hero p:first-child { font-size: .8rem; letter-spacing: .28em; text-transform: uppercase; margin: 0 0 .8rem; }
+.fb-hero h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(2.8rem, 1.4rem + 6vw, 6rem); line-height: .92; margin: 0 0 1rem; max-width: 12ch; }
+.fb-hero h1 em { font-style: italic; }
+.fb-hero__sub { font-size: 1.08rem; max-width: 30rem; margin: 0; opacity: .95; }
+.fb-laminas { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.fb-laminas__in { display: grid; gap: clamp(1.2rem, 3vw, 2rem); }
+@media (min-width: 50rem) { .fb-laminas__in { grid-template-columns: 1fr 1fr; } }
+.fb-lamina { position: relative; background: #fff; border: 1px solid var(--line); padding: clamp(.8rem, 2vw, 1.1rem); box-shadow: 0 18px 40px -30px #26301f; }
+.fb-lamina__foto { aspect-ratio: 4 / 3; overflow: hidden; }
+.fb-lamina__foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.fb-lamina__pie { display: grid; grid-template-columns: 4.5rem 1fr; gap: 1rem; align-items: center; padding: 1rem .3rem .3rem; }
+.fb-flor { width: 4.5rem; height: 4.5rem; }
+.fb-petalo { transform-box: fill-box; transform-origin: 50% 100%; }
+.fb-lamina h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.7rem, 1.2rem + 1.6vw, 2.3rem); margin: 0; line-height: 1; }
+.fb-lamina h2 i { display: block; font-weight: 500; font-size: .95rem; color: var(--muted); margin-top: .3rem; letter-spacing: .02em; }
+.fb-notas { padding-block: 0 clamp(2.5rem, 6vw, 4rem); }
+.fb-notas__in { display: grid; gap: 1rem; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 52rem) { .fb-notas__in { grid-template-columns: 1.3fr 1fr 1fr; } }
+.fb-nota { margin: 0; position: relative; overflow: hidden; border-radius: 4px; aspect-ratio: 4 / 5; }
+.fb-nota--grande { grid-column: span 2; aspect-ratio: 16 / 10; }
+@media (min-width: 52rem) { .fb-nota--grande { grid-column: auto; grid-row: span 2; aspect-ratio: auto; } }
+.fb-nota img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.fb-nota figcaption { position: absolute; left: .7rem; bottom: .6rem; right: .7rem; color: #fff; font-family: var(--font-display); font-style: italic; font-size: 1.25rem; text-shadow: 0 1px 10px #0009; }
+.catalogo--herbario { background: var(--surface-2); }
+.catalogo--herbario .catalogo__head h2 { font-family: var(--font-display); font-weight: 500; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
+.catalogo--herbario .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--herbario .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.catalogo--herbario .prod { background: #fff; border-radius: 4px; }
+.catalogo--herbario .prod__arte { aspect-ratio: 4 / 3; border-radius: 0; }
+.catalogo--herbario .prod__cat { color: #a7782e; }
+.catalogo--herbario .prod__nombre { font-size: 1.6rem; }
+.catalogo--herbario .sumar { border-radius: 999px; background: #5d7b4f; color: #fff; }
+
+</style>
+</head>
+<body class="flores-blancas sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Flores Blancas. Fotos y textos de su Instagram. Precios y disponibilidad se confirman con Flores Blancas.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="fb-logo"><img src="./fotos/logo.png" width="36" height="36" alt=""><span>Flores Blancas <small>Nono</small></span></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="fb-hero">
+  <img src="./fotos/margarita.webp" alt="Casa Margarita: cabaña de ladrillo con galería y un parque verde">
+  <div class="wrap fb-hero__in">
+    <p data-rise>Nono · Traslasierra · Córdoba</p>
+    <h1 data-split>Tu refugio en <em>Nono</em></h1>
+    <p class="fb-hero__sub" data-rise>Dos casas con parque en el centro del pueblo, para hasta 5 personas. Elegís la tuya, ponés las fechas y la consulta les llega por WhatsApp.</p>
+  </div>
+</section>
+<section class="fb-laminas" aria-label="Las dos casas">
+  <div class="wrap fb-laminas__in">
+    <article class="fb-lamina" data-reveal>
+      <div class="fb-lamina__foto"><img src="./fotos/jazmin.webp" alt="Casa Jazmín con su galería y el parque" loading="lazy"></div>
+      <div class="fb-lamina__pie"><svg class="fb-flor" viewBox="0 0 100 100" aria-hidden="true"><g transform="translate(50 50)"><g transform="rotate(0)"><path class="fb-petalo" d="M0 0 C -9 -14 -7 -34 0 -40 C 7 -34 9 -14 0 0 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.4"/></g><g transform="rotate(72)"><path class="fb-petalo" d="M0 0 C -9 -14 -7 -34 0 -40 C 7 -34 9 -14 0 0 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.4"/></g><g transform="rotate(144)"><path class="fb-petalo" d="M0 0 C -9 -14 -7 -34 0 -40 C 7 -34 9 -14 0 0 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.4"/></g><g transform="rotate(216)"><path class="fb-petalo" d="M0 0 C -9 -14 -7 -34 0 -40 C 7 -34 9 -14 0 0 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.4"/></g><g transform="rotate(288)"><path class="fb-petalo" d="M0 0 C -9 -14 -7 -34 0 -40 C 7 -34 9 -14 0 0 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.4"/></g><circle r="5" fill="#f3d36b" stroke="#a7782e" stroke-width="1"/></g></svg><h2>Casa Jazmín <i>Galería con mesa, parque y sombra de árboles</i></h2></div>
+    </article>
+    <article class="fb-lamina" data-reveal>
+      <div class="fb-lamina__foto"><img src="./fotos/fachada.webp" alt="Casa Margarita entre plantas y flores" loading="lazy"></div>
+      <div class="fb-lamina__pie"><svg class="fb-flor" viewBox="0 0 100 100" aria-hidden="true"><g transform="translate(50 50)"><g transform="rotate(0)"><path class="fb-petalo" d="M0 -9 C -4 -20 -4 -36 0 -42 C 4 -36 4 -20 0 -9 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.2"/></g><g transform="rotate(25.714285714285715)"><path class="fb-petalo" d="M0 -9 C -4 -20 -4 -36 0 -42 C 4 -36 4 -20 0 -9 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.2"/></g><g transform="rotate(51.42857142857143)"><path class="fb-petalo" d="M0 -9 C -4 -20 -4 -36 0 -42 C 4 -36 4 -20 0 -9 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.2"/></g><g transform="rotate(77.14285714285714)"><path class="fb-petalo" d="M0 -9 C -4 -20 -4 -36 0 -42 C 4 -36 4 -20 0 -9 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.2"/></g><g transform="rotate(102.85714285714286)"><path class="fb-petalo" d="M0 -9 C -4 -20 -4 -36 0 -42 C 4 -36 4 -20 0 -9 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.2"/></g><g transform="rotate(128.57142857142858)"><path class="fb-petalo" d="M0 -9 C -4 -20 -4 -36 0 -42 C 4 -36 4 -20 0 -9 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.2"/></g><g transform="rotate(154.28571428571428)"><path class="fb-petalo" d="M0 -9 C -4 -20 -4 -36 0 -42 C 4 -36 4 -20 0 -9 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.2"/></g><g transform="rotate(180)"><path class="fb-petalo" d="M0 -9 C -4 -20 -4 -36 0 -42 C 4 -36 4 -20 0 -9 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.2"/></g><g transform="rotate(205.71428571428572)"><path class="fb-petalo" d="M0 -9 C -4 -20 -4 -36 0 -42 C 4 -36 4 -20 0 -9 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.2"/></g><g transform="rotate(231.42857142857144)"><path class="fb-petalo" d="M0 -9 C -4 -20 -4 -36 0 -42 C 4 -36 4 -20 0 -9 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.2"/></g><g transform="rotate(257.14285714285717)"><path class="fb-petalo" d="M0 -9 C -4 -20 -4 -36 0 -42 C 4 -36 4 -20 0 -9 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.2"/></g><g transform="rotate(282.8571428571429)"><path class="fb-petalo" d="M0 -9 C -4 -20 -4 -36 0 -42 C 4 -36 4 -20 0 -9 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.2"/></g><g transform="rotate(308.57142857142856)"><path class="fb-petalo" d="M0 -9 C -4 -20 -4 -36 0 -42 C 4 -36 4 -20 0 -9 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.2"/></g><g transform="rotate(334.2857142857143)"><path class="fb-petalo" d="M0 -9 C -4 -20 -4 -36 0 -42 C 4 -36 4 -20 0 -9 Z" fill="#fff" stroke="#5d7b4f" stroke-width="1.2"/></g><circle r="10" fill="#e9b93a" stroke="#a7782e" stroke-width="1.2"/></g></svg><h2>Casa Margarita <i>Ladrillo, galería y el parque al frente</i></h2></div>
+    </article>
+  </div>
+</section>
+<section class="fb-notas" aria-label="Nono">
+  <div class="wrap fb-notas__in">
+    <figure class="fb-nota fb-nota--grande" data-reveal><img src="./fotos/rio.webp" alt="El río con las sierras de fondo" loading="lazy"><figcaption>Una tarde en el río</figcaption></figure>
+    <figure class="fb-nota" data-reveal><img src="./fotos/jardin.webp" alt="Sillas blancas en el parque con la iglesia de Nono de fondo" loading="lazy" style="object-position: 40% 50%"><figcaption>El parque</figcaption></figure>
+    <figure class="fb-nota" data-reveal><img src="./fotos/comedor.webp" alt="Comedor con mesa, estantes y paredes de ladrillo" loading="lazy" style="object-position: 60% 50%"><figcaption>Adentro</figcaption></figure>
+  </div>
+</section>
+<section class="catalogo catalogo--herbario" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Elegí tu casa</h2><p class="catalogo__intro" data-reveal>Las dos son para hasta 5 personas. Elegí una, poné las fechas y cuántos son, y la consulta les llega por WhatsApp.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la casa</h3><p>Casa Jazmín o Casa Margarita.</p></li>
+      <li data-reveal><h3>Ponés fechas y personas</h3><p>Cuándo llegan, cuándo se van y cuántos son.</p></li>
+      <li data-reveal><h3>Te responden</h3><p>Flores Blancas te confirma disponibilidad, precio y cómo se reserva.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Flores Blancas, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para cuántas personas son?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Las casas son para hasta 5 personas.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde quedan?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En el centro de Nono, Traslasierra, cerca de la iglesia y a pocos minutos del río.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En su Instagram publicaron un precio promocional desde $75.000 hasta diciembre inclusive. El precio para tus fechas te lo confirman en la consulta.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se reserva?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Mandás la consulta con fechas y personas, y te confirman disponibilidad y la forma de reservar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Flores Blancas</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/floresblancas.nono/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@floresblancas.nono</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Flores Blancas</strong> · Tu refugio en Nono · Alojamiento para hasta 5 personas · Nono, Traslasierra, Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Diciembre en Nono</p>
+    <h2 id="navidad-tit">Unos días en Traslasierra</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y Flores Blancas te responde con fechas y precio.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Flores Blancas lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"flores-blancas","marca":"Flores Blancas","mayorista":false,"reserva":{"maxPersonas":5},"textos":{"sumar":"Quiero esta casa","sumado":"Listo","titulo":"Tu consulta","vacio":"Elegí la casa y volvé acá a poner las fechas.","enviar":"Consultar por WhatsApp","regalo":"Es una estadía para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada al WhatsApp de Flores Blancas. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"jazmin","nombre":"Casa Jazmín","cat":"Hasta 5 personas","detalle":"Galería con mesa, parque con sombra y el centro de Nono a pasos.","sinCantidad":true,"arte":{"src":"jazmin","pos":"45% 55%"}},{"id":"margarita","nombre":"Casa Margarita","cat":"Hasta 5 personas","detalle":"De ladrillo, con galería y el parque verde al frente.","sinCantidad":true,"arte":{"src":"margarita","pos":"50% 55%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('flores-blancas');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  animate('.fb-hero > img', { scale: [1.1, 1], duration: 2600, ease: 'outQuart' });
+  // Cada flor se abre pétalo por pétalo cuando la lámina entra en pantalla.
+  if (typeof IntersectionObserver !== 'undefined') {
+    const io = new IntersectionObserver((es) => es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      io.unobserve(e.target);
+      animate(e.target.querySelectorAll('.fb-petalo'), { scale: [0, 1], opacity: [0, 1], duration: 900, delay: stagger(60), ease: 'outQuart' });
+    }), { threshold: .4 });
+    document.querySelectorAll('.fb-lamina').forEach((l) => io.observe(l));
+  }
+}
+</script>
+</body>
+</html>

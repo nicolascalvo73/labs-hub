@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Berkana · Galletas glaseadas y tortas personalizadas</title>
+<meta name="description" content="Berkana Vainilla &amp; Glasé, Belgrano: galletas glaseadas y tortas 100% personalizadas, hechas a mano por Caro. Encargá por WhatsApp con 10 días de anticipación.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#141212">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2216%22%20fill%3D%22%23f3ead9%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2213%22%20fill%3D%22none%22%20stroke%3D%22%23141212%22%20stroke-width%3D%221.5%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2222%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20fill%3D%22%23141212%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@500;700&family=Cormorant:ital,wght@1,500&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.berkana {
+  --bg: #141212; --fg: #f3ead9; --muted: #a89f94; --surface: #1d1a19; --surface-2: #26221f;
+  --line: #2e2926; --line-strong: #4a423b; --accent: #f3ead9; --accent-fg: #141212; --accent-text: #c8a46a;
+  --radius: 2px; --radius-op: 999px; --font-display: 'Cormorant SC', Georgia, serif; --font-body: 'Figtree', system-ui, sans-serif;
+  --font-card: 'Cormorant SC', Georgia, serif; --card-weight: 700; --display-weight: 500; --arte-bg: #221e1b; --ok: #c8a46a; --ok-fg: #141212;
+  --aviso-bg: #c8a46a; --aviso-fg: #141212;
+}
+.bk-logo { display: inline-flex; align-items: center; gap: .6rem; font-family: var(--font-display); font-weight: 700; font-size: 1.3rem; color: var(--fg); letter-spacing: .04em; }
+.bk-logo img { border-radius: 50%; }
+.bk-logo i { font-family: 'Cormorant', Georgia, serif; font-weight: 500; font-size: 1rem; color: var(--accent-text); letter-spacing: 0; margin-left: .15rem; }
+@media (max-width: 47.99rem) { .bk-logo i { display: none; } }
+.bk-hero { padding-block: clamp(2rem, 6vw, 4.5rem) clamp(3rem, 7vw, 5rem); position: relative; overflow: hidden; }
+.bk-hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(60% 50% at 70% 40%, oklch(0.32 0.03 60 / .55), transparent 70%); pointer-events: none; }
+.bk-hero__in { position: relative; display: grid; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+@media (min-width: 54rem) { .bk-hero__in { grid-template-columns: 1.05fr .95fr; } }
+.bk-firma { font-family: 'Cormorant', Georgia, serif; font-style: italic; font-size: 1.25rem; color: var(--accent-text); margin: 0 0 .6rem; }
+.bk-hero h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(2.6rem, 1.3rem + 5vw, 5.4rem); line-height: .95; margin: 0 0 1.3rem; letter-spacing: .01em; }
+.bk-hero p { color: var(--muted); font-size: 1.06rem; max-width: 31rem; margin: 0 0 1.6rem; }
+.bk-cta { display: inline-flex; align-items: center; min-height: 3rem; padding: 0 1.5rem; border-radius: 999px; background: var(--fg); color: var(--bg); text-decoration: none; font-weight: 600; }
+.bk-obra { margin: 0; justify-self: center; width: min(100%, 25rem); }
+.bk-marco { padding: clamp(.9rem, 2.5vw, 1.3rem); background: linear-gradient(135deg, #8a6a3c, #c8a46a 30%, #6e5230 60%, #c8a46a); box-shadow: 0 30px 60px -25px #000, inset 0 0 0 1px #00000055; }
+.bk-marco img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 40%; border: 1px solid #00000066; }
+.bk-placa { display: block; width: max-content; max-width: 100%; margin: 1rem auto 0; padding: .45rem 1rem; background: #c8a46a; color: #141212; font-family: var(--font-display); font-weight: 700; font-size: .95rem; letter-spacing: .08em; text-align: center; }
+.bk-placa small { display: block; font-family: var(--font-body); font-weight: 500; font-size: .72rem; letter-spacing: .02em; text-transform: none; }
+.bk-plazo { border-block: 1px solid var(--line); background: var(--surface); }
+.bk-plazo__in { display: grid; gap: 1.2rem; padding-block: clamp(1.8rem, 4vw, 2.6rem); align-items: center; }
+@media (min-width: 52rem) { .bk-plazo__in { grid-template-columns: 1fr auto; } }
+.bk-plazo h2 { font-family: var(--font-display); font-weight: 500; font-size: clamp(1.6rem, 1rem + 2vw, 2.3rem); margin: 0 0 .3rem; }
+.bk-plazo p { margin: 0; color: var(--muted); }
+.bk-fecha { display: flex; align-items: baseline; gap: .7rem; font-family: var(--font-display); }
+.bk-fecha b { font-size: clamp(3rem, 2rem + 4vw, 4.6rem); line-height: .9; color: var(--accent-text); font-weight: 700; font-variant-numeric: tabular-nums; }
+.bk-fecha span { font-size: 1.3rem; text-transform: capitalize; }
+.catalogo--salon .catalogo__head h2 { font-family: var(--font-display); font-weight: 500; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
+.catalogo--salon .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--salon .grilla { gap: clamp(1rem, 3vw, 2rem); }
+.catalogo--salon .prod { background: transparent; border: 0; }
+.catalogo--salon .prod__arte { aspect-ratio: 4 / 5; padding: .55rem; background: linear-gradient(135deg, #3b302a, #5c4a3c 40%, #2c2420); box-shadow: 0 18px 30px -18px #000; border-radius: 0; }
+.catalogo--salon .prod__arte .foto, .catalogo--salon .prod__arte img { border-radius: 0; }
+.catalogo--salon .prod__info { text-align: center; }
+.catalogo--salon .prod__cat { color: var(--accent-text); letter-spacing: .14em; }
+.catalogo--salon .prod__nombre { font-size: 1.35rem; letter-spacing: .03em; }
+.catalogo--salon .sumar { border-radius: 999px; background: transparent; border: 1px solid var(--line-strong); color: var(--fg); }
+.catalogo--salon .sumar:hover { background: var(--fg); color: var(--bg); }
+.catalogo--salon .op.is-on { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+@media (max-width: 47.99rem) { .catalogo--salon .prod__arte { padding: .35rem; } .catalogo--salon .prod__nombre { font-size: 1.1rem; } }
+
+</style>
+</head>
+<body class="berkana sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Berkana. Fotos y datos de su Instagram. Diseños, cantidades y precios se confirman con Caro al hacer el encargo.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="bk-logo"><img src="./fotos/logo.png" width="34" height="34" alt=""><span>Berkana <i>vainilla &amp; glasé</i></span></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu encargo <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="bk-hero">
+  <div class="wrap bk-hero__in">
+    <div>
+      <p class="bk-firma" data-rise>Soy Caro y hago galletas y tortas 100% personalizadas</p>
+      <h1 data-split>Galletas que se cuelgan en la pared</h1>
+      <p data-rise>Glasé a mano, pieza por pieza: personajes, calaveras, Papá Noel o el viaje de tus sueños hecho torta. Las encargás acá y le llegan a Berkana por WhatsApp.</p>
+      <a class="bk-cta" href="#catalogo" data-rise>Ver el salón</a>
+    </div>
+    <figure class="bk-obra" data-rise>
+      <div class="bk-marco"><img src="./fotos/calavera.webp" alt="Galleta glaseada con un cuervo, una calavera y flores en blanco y negro"></div>
+      <figcaption class="bk-placa">El cuervo y la luna <small>Galleta glaseada, pintada a mano</small></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="bk-plazo" aria-labelledby="bk-plazo-tit">
+  <div class="wrap bk-plazo__in">
+    <div>
+      <h2 id="bk-plazo-tit" data-reveal>Los pedidos se hacen con 10 días de anticipación</h2>
+      <p data-reveal>Si encargás hoy, lo más pronto que Caro lo puede tener es para el</p>
+    </div>
+    <p class="bk-fecha" data-reveal aria-live="polite"><b data-bk-dia>—</b><span data-bk-mes></span></p>
+  </div>
+</section>
+<section class="catalogo catalogo--salon catalogo--celu2" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>El salón</h2><p class="catalogo__intro" data-reveal>Cada galleta y cada torta se hacen para vos. Elegí qué querés y contale a Caro la idea: personaje, colores, nombre o frase.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se encarga</h2>
+    <ol>
+      <li data-reveal><h3>Contás la idea</h3><p>Qué querés, para cuándo y para cuántos. Si tenés una imagen de referencia, la mandás por WhatsApp.</p></li>
+      <li data-reveal><h3>Caro te responde</h3><p>Te confirma diseño, precio y fecha. Los pedidos se hacen con 10 días de anticipación.</p></li>
+      <li data-reveal><h3>Lo retirás o te lo envían</h3><p>La entrega se coordina por WhatsApp.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Berkana, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Con cuánta anticipación tengo que pedir?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los pedidos se hacen con 10 días de anticipación. La página te muestra la fecha más cercana posible.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué se puede personalizar?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Todo: las galletas y las tortas son 100% personalizadas. Contá el personaje, los colores, el nombre o la frase que querés.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen galletas para eventos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, galletas temáticas para cumpleaños y eventos. Poné para cuántos son y la fecha.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde se retira?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Belgrano, CABA. Si necesitás envío, se coordina por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Berkana</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/berkana.vainillayglase/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@berkana.vainillayglase</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5491134451790" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 11 3445-1790</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Berkana</strong> · Galletas glaseadas y tortas personalizadas · Hecho a mano por Caro · Belgrano, CABA</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Navidad en Berkana</p>
+    <h2 id="navidad-tit">Galletas para la mesa y para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Papá Noel, el Grinch o tu propio diseño. Recordá que los pedidos se hacen con 10 días de anticipación.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar encargo de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el encargo queda marcado que es para regalar, y Caro lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"berkana","marca":"Berkana","mayorista":false,"textos":{"sumar":"Sumar al encargo","sumado":"Sumado","titulo":"Tu encargo","vacio":"Todavía no sumaste nada. Elegí qué querés y contale a Caro la idea.","enviar":"Mandar encargo por WhatsApp","regalo":"Es para regalar","demo":"Demo de Mondi Studio: en la versión final el encargo le llega armado al WhatsApp de Berkana. Sin pagos online ni comisiones."},"entrega":{"envio":true,"retiro":["Belgrano, CABA"]},"categorias":[{"id":"galletas","nombre":"Galletas"},{"id":"tortas","nombre":"Tortas"},{"id":"navidad","nombre":"Navidad"}],"productos":[{"id":"galleta-cuadro","nombre":"Galleta cuadro","cat":"galletas","detalle":"Una pieza grande pintada a mano, como la del cuervo, para regalar o colgar.","sinCantidad":true,"personalizar":"¿Qué te gustaría que tenga?","arte":{"src":"calavera","pos":"50% 40%"}},{"id":"galletas-tematicas","nombre":"Galletas temáticas","cat":"galletas","detalle":"Para cumpleaños y eventos, con el personaje o el tema que quieras.","personalizar":"¿Qué tema y para qué fecha?","arte":{"src":"pokebolas","pos":"45% 45%"}},{"id":"torta","nombre":"Torta personalizada","cat":"tortas","detalle":"Diseño a medida, como la de la valija y el mapa del mundo.","sinCantidad":true,"personalizar":"¿Para cuántas personas y qué diseño?","arte":{"src":"valija","pos":"50% 35%"}},{"id":"torta-autor","nombre":"Torta de autor","cat":"tortas","detalle":"Las tortas con personajes y escenas pintadas a mano, como la de la bruja.","sinCantidad":true,"personalizar":"¿Qué escena te imaginás?","arte":{"src":"bruja","pos":"50% 50%"}},{"id":"papa-noel","nombre":"Papá Noel guiñando","cat":"navidad","detalle":"Galleta grande glaseada, ideal para la mesa navideña o para regalar.","arte":{"src":"santa","pos":"55% 45%"}},{"id":"grinch","nombre":"Grinch Mode","cat":"navidad","detalle":"La galleta del Grinch con el interruptor de la Navidad.","arte":{"src":"grinch","pos":"50% 40%"}},{"id":"casita","nombre":"Casita navideña","cat":"navidad","detalle":"Casita de galleta con techo de glasé y nieve.","arte":{"src":"casita","pos":"60% 60%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('berkana');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+// Fecha más cercana posible: hoy + 10 días.
+const d = new Date(); d.setDate(d.getDate() + 10);
+const dia = document.querySelector('[data-bk-dia]'), mes = document.querySelector('[data-bk-mes]');
+if (mes) mes.textContent = d.toLocaleDateString('es-AR', { weekday: 'long' }) + ' ' + d.toLocaleDateString('es-AR', { month: 'long' });
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (dia) {
+  if (quieto || typeof IntersectionObserver === 'undefined') dia.textContent = d.getDate();
+  else {
+    const io = new IntersectionObserver((es) => es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      io.unobserve(e.target);
+      const o = { v: 1 };
+      animate(o, { v: d.getDate(), duration: 1400, ease: 'outQuart', onUpdate: () => { dia.textContent = Math.round(o.v); } });
+    }), { threshold: .5 });
+    io.observe(dia);
+  }
+}
+if (!quieto) {
+  animate('.bk-marco', { rotate: [-2.5, 0], duration: 1800, ease: 'outQuart' });
+  animate('.bk-placa', { opacity: [0, 1], translateY: [8, 0], duration: 900, delay: 700, ease: 'outQuart' });
+}
+</script>
+</body>
+</html>

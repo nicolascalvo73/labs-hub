@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takumi Cerámica · Talleres de alfarería y piezas a pedido</title>
+<meta name="description" content="Takumi Cerámica Artesanal, Córdoba Capital: talleres de alfarería sin experiencia previa, con materiales y horneadas incluidas, y piezas de cerámica a pedido. Consultá por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f6efe6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23b5785a%22%2F%3E%3Cpath%20d%3D%22M11%209h10M13%209v4c-3%201-5%203.5-5%207%200%204%203.5%206%208%206s8-2%208-6c0-3.5-2-6-5-7V9%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.takumi-ceramica {
+  --bg: #f6efe6; --fg: #2b211c; --muted: #6f5f55; --surface: #fffaf4; --surface-2: #ece0d0;
+  --line: #e6d8c6; --line-strong: #cdb69c; --accent: #8c5238; --accent-fg: #fff; --accent-text: #8c5238;
+  --radius: 24px; --radius-op: 999px; --font-display: 'Gloock', Georgia, serif; --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-card: 'Gloock', Georgia, serif; --card-weight: 400; --display-weight: 400; --arte-bg: #ece0d0; --ok: #7d7a4a;
+  --aviso-bg: #b5785a; --aviso-fg: #fff;
+}
+.tk-logo { display: inline-flex; align-items: center; gap: .55rem; font-family: var(--font-display); font-size: 1.25rem; letter-spacing: .14em; color: #8c5238; }
+.tk-logo img { border-radius: 50%; }
+.tk-logo small { font-family: var(--font-body); letter-spacing: .1em; font-size: .72rem; color: var(--muted); }
+.tk-hero { position: relative; overflow: hidden; padding-block: clamp(2rem, 5vw, 4rem) clamp(2.5rem, 6vw, 4.5rem); }
+.tk-hero__in { display: grid; gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+@media (min-width: 54rem) { .tk-hero__in { grid-template-columns: 1.1fr .9fr; } }
+.tk-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.6rem, 1.4rem + 5vw, 5.4rem); line-height: .95; margin: 0 0 1.2rem; }
+.tk-hero h1 span { color: #b5785a; }
+.tk-hero p { color: var(--muted); font-size: 1.08rem; max-width: 30rem; margin: 0 0 1.4rem; }
+.tk-datos { list-style: none; padding: 0; margin: 0; display: grid; gap: .5rem; }
+.tk-datos li { display: flex; gap: .6rem; align-items: baseline; }
+.tk-datos li::before { content: ''; flex: none; width: .55rem; height: .55rem; border-radius: 50%; background: #b5785a; transform: translateY(-.1rem); }
+.tk-torno { position: relative; width: min(100%, 26rem); aspect-ratio: 1; justify-self: center; }
+.tk-torno__disco { position: absolute; inset: 0; border-radius: 50%; background: repeating-radial-gradient(circle at 50% 50%, #ece0d0 0 6px, #e2d2bd 6px 7px); box-shadow: inset 0 0 0 10px #d9c6ae, 0 24px 50px -28px #5a3a2a; }
+.tk-torno__marca { position: absolute; inset: 0; }
+.tk-torno__foto { position: absolute; inset: 14%; border-radius: 50%; overflow: hidden; border: 6px solid #fffaf4; }
+.tk-torno__foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+.tk-caminos { padding-block: clamp(1rem, 3vw, 2rem) clamp(2rem, 5vw, 3rem); }
+.tk-caminos__in { display: grid; gap: 1rem; }
+@media (min-width: 48rem) { .tk-caminos__in { grid-template-columns: 1fr 1fr; } }
+.tk-camino { border-radius: 24px; padding: clamp(1.3rem, 3vw, 2rem); background: var(--surface); border: 1px solid var(--line); }
+.tk-camino--b { background: #b5785a; color: #fff; border-color: #b5785a; }
+.tk-camino small { display: block; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; margin-bottom: .5rem; opacity: .8; }
+.tk-camino h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.6rem, 1.1rem + 1.8vw, 2.3rem); margin: 0 0 .5rem; line-height: 1.05; }
+.tk-camino p { margin: 0; }
+.tk-horno { padding-block: 0 clamp(2rem, 5vw, 3.5rem); }
+.tk-horno h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.4rem, 1rem + 1.5vw, 2rem); margin: 0 0 1rem; }
+.tk-horno ul { list-style: none; margin: 0; padding: 0 0 .4rem; display: flex; gap: .8rem; overflow-x: auto; scroll-snap-type: x mandatory; }
+.tk-horno li { flex: 0 0 min(62%, 15rem); scroll-snap-align: start; }
+.tk-horno figure { margin: 0; border-radius: 22px; overflow: hidden; aspect-ratio: 3 / 4; background: var(--surface-2); }
+.tk-horno img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.catalogo--torno .catalogo__head h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2rem, 1.3rem + 2.6vw, 3.2rem); }
+.catalogo--torno .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 30rem; }
+.catalogo--torno .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+.catalogo--torno .prod { border-radius: 26px; background: var(--surface); border: 1px solid var(--line); }
+.catalogo--torno .prod__arte { aspect-ratio: 1; border-radius: 50% 50% 22px 22px / 40% 40% 22px 22px; margin: .6rem; }
+.catalogo--torno .prod__cat { color: #b5785a; }
+.catalogo--torno .sumar { border-radius: 999px; background: #8c5238; color: #fff; }
+
+</style>
+</head>
+<body class="takumi-ceramica sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Takumi Cerámica. Fotos y datos de su Instagram. Horarios, cupos y precios se confirman con Lu por WhatsApp.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="tk-logo"><img src="./fotos/logo.png" width="34" height="34" alt=""><span>TAKUMI <small>cerámica</small></span></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu consulta <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="tk-hero">
+  <div class="wrap tk-hero__in">
+    <div>
+      <h1 data-split>Las manos en el <span>barro</span></h1>
+      <p data-rise>Soy Lu, estudié alfarería en la UPC y doy talleres en Córdoba Capital. También hago piezas a pedido. Elegís acá y la consulta me llega por WhatsApp.</p>
+      <ul class="tk-datos" data-rise>
+        <li>No hace falta experiencia previa</li>
+        <li>La cuota incluye materiales y horneadas</li>
+        <li>Cupos reducidos, acompañamiento personalizado</li>
+      </ul>
+    </div>
+    <div class="tk-torno" aria-hidden="true">
+      <div class="tk-torno__disco"></div>
+      <svg class="tk-torno__marca" viewBox="0 0 100 100"><circle cx="50" cy="50" r="47" fill="none" stroke="#b5785a" stroke-width=".8" stroke-dasharray="2 4"/><circle cx="50" cy="3.5" r="1.6" fill="#8c5238"/></svg>
+      <div class="tk-torno__foto"><img src="./fotos/jarra.webp" alt=""></div>
+    </div>
+  </div>
+</section>
+<section class="tk-caminos">
+  <div class="wrap tk-caminos__in">
+    <article class="tk-camino" data-reveal><small>Aprender</small><h2>Talleres anuales</h2><p>Arrancan en febrero. Reservá tu lugar desde ahora: los cupos son pocos.</p></article>
+    <article class="tk-camino tk-camino--b" data-reveal><small>Encargar</small><h2>Piezas a pedido</h2><p>Jarras, cuencos y platos hechos en el taller. Contá qué buscás y Lu te dice si se puede.</p></article>
+  </div>
+</section>
+<section class="tk-horno" aria-labelledby="tk-horno-tit">
+  <div class="wrap">
+    <h2 id="tk-horno-tit" data-reveal>Salido del horno</h2>
+    <ul>
+      <li data-reveal><figure><img src="./fotos/cuenco.webp" alt="Cuenco blanco con borde ondulado" loading="lazy"></figure></li>
+      <li data-reveal><figure><img src="./fotos/plato-conejo.webp" alt="Platito celeste con un conejito" loading="lazy"></figure></li>
+      <li data-reveal><figure><img src="./fotos/jarra.webp" alt="Jarra negra con forma de pájaro sobre el torno" loading="lazy"></figure></li>
+      <li data-reveal><figure><img src="./fotos/horno.webp" alt="El horno del taller por dentro" loading="lazy"></figure></li>
+    </ul>
+  </div>
+</section>
+<section class="catalogo catalogo--torno" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Taller y piezas</h2><p class="catalogo__intro" data-reveal>Sumá lo que te interesa y mandá una sola consulta. Lu te responde con días, horarios y precios.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se compra</h2>
+    <ol>
+      <li data-reveal><h3>Elegís</h3><p>Un lugar en el taller, una pieza o un encargo especial.</p></li>
+      <li data-reveal><h3>Consultás por WhatsApp</h3><p>La consulta le llega a Lu con todo lo que elegiste.</p></li>
+      <li data-reveal><h3>Manos en el barro</h3><p>Te pasa días, horarios y la forma de reservar tu lugar.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Takumi Cerámica, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Necesito experiencia?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>No, no hace falta experiencia previa.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué incluye la cuota del taller?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los materiales y las horneadas de tus creaciones.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuándo empiezan los talleres anuales?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En febrero. Los cupos son reducidos, así que conviene reservar el lugar antes.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde es el taller?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Córdoba Capital. La dirección y los horarios te los pasa Lu por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen piezas a pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Consultá qué pieza buscás y Lu te dice si se puede y en cuánto tiempo.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Takumi Cerámica</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/takumiceramica/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@takumiceramica</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Takumi Cerámica</strong> · Taller de alfarería · Lu estudió en la Escuela Fernando Arranz (UPC) · Córdoba Capital</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Para regalar</p>
+    <h2 id="navidad-tit">Un lugar en el taller de 2027</h2>
+    <p class="navidad__texto" id="navidad-txt">Si querés regalar el taller anual, marcalo en la consulta y Lu te cuenta cómo hacerlo.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Lu lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"takumi-ceramica","marca":"Takumi Cerámica","mayorista":false,"textos":{"sumar":"Me interesa","sumado":"Sumado","titulo":"Tu consulta","vacio":"Todavía no elegiste nada. Sumá el taller o la pieza que te interesa.","enviar":"Consultar por WhatsApp","regalo":"Es para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada al WhatsApp de Takumi. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":["Córdoba Capital"]},"categorias":[{"id":"talleres","nombre":"Talleres"},{"id":"piezas","nombre":"Piezas"}],"productos":[{"id":"taller-anual","nombre":"Taller anual de alfarería","cat":"talleres","detalle":"Arranca en febrero. Incluye materiales y horneadas de tus creaciones.","sinCantidad":true,"personalizar":"¿Qué días te quedan mejor?","arte":{"src":"cuenco","pos":"50% 55%"}},{"id":"taller-libre","nombre":"Taller libre","cat":"talleres","detalle":"Otra modalidad del taller. Lu te cuenta cómo funciona y si hay lugar.","sinCantidad":true,"personalizar":"¿Ya tomaste clases antes?","arte":{"src":"horno","pos":"50% 60%"}},{"id":"jarra","nombre":"Jarra","cat":"piezas","detalle":"Hecha en el torno y esmaltada. Cada una sale distinta.","personalizar":"¿Para qué la usarías?","arte":{"src":"jarra","pos":"50% 45%"}},{"id":"cuenco","nombre":"Cuenco","cat":"piezas","detalle":"Borde ondulado, ideal para la mesa o para plantas.","arte":{"src":"cuenco","pos":"50% 60%"}},{"id":"platito","nombre":"Platito con figura","cat":"piezas","detalle":"Para anillos o para la mesa de luz, con un personaje modelado.","personalizar":"¿Qué figurita te gustaría?","arte":{"src":"plato-conejo","pos":"45% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('takumi-ceramica');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // El torno arranca rápido y va frenando, como cuando se suelta el pedal.
+  animate('.tk-torno__marca', { rotate: [0, 1080], duration: 4200, ease: 'outCubic' });
+  animate('.tk-torno__foto', { scale: [.85, 1], opacity: [0, 1], duration: 1400, delay: 300, ease: 'outQuart' });
+}
+</script>
+</body>
+</html>
