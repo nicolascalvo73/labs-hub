@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Refugio Santa Isabel · Tiny houses para dos cerca del mar en Chapadmalal</title>
+<meta name="description" content="Refugio Santa Isabel: tres tiny houses para una o dos personas, a unos 100 metros del mar en Chapadmalal. Consultá disponibilidad para el verano.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f6f3ee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23f6f3ee%22%2F%3E%3Cpath%20d%3D%22M8%2026V14l8-6%208%206v12z%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2226%22%20stroke-width%3D%221.6%22%2F%3E%3Crect%20x%3D%2213%22%20y%3D%2218%22%20width%3D%226%22%20height%3D%228%22%20fill%3D%22%23c8432c%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.refugio-santa-isabel {
+  --bg: #f6f3ee; --fg: #1d2226; --muted: #5b6166; --surface: #fff; --surface-2: #e9e0cf;
+  --line: #e4ddd1; --line-strong: #c9bfae; --accent: #c8432c; --accent-fg: #fff; --accent-text: #c8432c;
+  --radius: 2px; --radius-op: 2px; --font-display: 'Bricolage Grotesque', system-ui, sans-serif; --font-body: 'Instrument Sans', system-ui, sans-serif;
+  --font-card: 'Bricolage Grotesque', system-ui, sans-serif; --card-weight: 800; --display-weight: 800; --arte-bg: #e9e0cf; --ok: #245a73;
+  --aviso-bg: #245a73; --aviso-fg: #fff;
+}
+.si-logo { display: inline-flex; align-items: center; gap: .45rem; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 1.02rem; color: #1d2226; letter-spacing: -.01em; }
+.si-logo svg { width: 1.3rem; height: 1.3rem; }
+/* Fondo de tablas horizontales, como el revestimiento de las casitas */
+.si-hero { position: relative; padding-block: clamp(1.8rem, 5vw, 3.4rem) clamp(2rem, 5vw, 3rem);
+  background: repeating-linear-gradient(180deg, transparent 0 27px, #e7e1d6 27px 28px); }
+.si-hero__in { display: grid; gap: 1.4rem; }
+@media (min-width: 54rem) { .si-hero__in { grid-template-columns: 1.05fr .95fr; align-items: end; } }
+.si-medida { display: flex; align-items: baseline; gap: .5rem; margin: 0 0 .6rem; font-family: 'Bricolage Grotesque', sans-serif; color: #c8432c; }
+.si-medida b { font-size: clamp(3.4rem, 2rem + 7vw, 6.4rem); line-height: .8; font-weight: 800; letter-spacing: -.04em; }
+.si-medida span { font-weight: 500; font-size: 1.4rem; }
+.si-hero h1 { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(2.1rem, 1.2rem + 4vw, 4rem); line-height: 1; letter-spacing: -.03em; margin: 0 0 1rem; max-width: 14ch; }
+.si-hero__sub { margin: 0 0 1.4rem; max-width: 31rem; color: var(--muted); font-size: 1.05rem; }
+/* La regla: de la puerta al mar */
+.si-regla { position: relative; margin: 0 0 .4rem; max-width: 30rem; }
+.si-regla svg { display: block; width: 100%; height: 46px; overflow: visible; }
+.si-regla .r-linea { stroke: #1d2226; stroke-width: 1.5; fill: none; }
+.si-regla .r-marca { stroke: #1d2226; stroke-width: 1.2; }
+.si-regla .r-ola { stroke: #245a73; stroke-width: 2.2; fill: none; stroke-linecap: round; }
+.si-regla p { display: flex; justify-content: space-between; margin: .2rem 0 0; font-size: .85rem; font-weight: 600; }
+.si-regla p span:last-child { color: #245a73; }
+.si-hero figure { position: relative; margin: 0; aspect-ratio: 4 / 5; max-height: 72svh; width: 100%; overflow: hidden; border: 6px solid #fff; box-shadow: 0 1px 0 var(--line-strong); }
+.si-hero figure img { width: 100%; height: 100%; object-fit: cover; object-position: 45% 50%; display: block; }
+.si-hero figcaption { position: absolute; right: .6rem; bottom: .6rem; background: #fff; color: #1d2226; font-size: .8rem; font-weight: 600; padding: .3rem .55rem; }
+/* Las tres, como planos */
+.si-tres { padding-block: clamp(2.4rem, 6vw, 4rem); }
+.si-tres h2, .si-recorrido h2, .si-jardin h2 { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3rem); letter-spacing: -.02em; margin: 0 0 .5rem; }
+.si-tres > .wrap > p { margin: 0 0 1.6rem; color: var(--muted); max-width: 34rem; }
+.si-planos { display: grid; gap: 1.2rem; }
+@media (min-width: 50rem) { .si-planos { grid-template-columns: repeat(2, 1fr); } }
+.si-plano { background: #fff; border: 1px solid var(--line); display: grid; grid-template-columns: 6.5rem 1fr; gap: 1rem; padding: 1rem; align-items: center; }
+.si-plano svg { width: 100%; height: auto; }
+.si-plano .p-casa { fill: none; stroke: #1d2226; stroke-width: 2; }
+.si-plano .p-piso { stroke: #c8432c; stroke-width: 2.4; }
+.si-plano .p-esc { stroke: #1d2226; stroke-width: 1.4; fill: none; }
+.si-plano h3 { margin: 0 0 .2rem; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 1.3rem; }
+.si-plano p { margin: 0; color: var(--muted); font-size: .95rem; }
+.si-plano b { color: #c8432c; font-weight: 600; font-size: .85rem; display: block; margin-bottom: .2rem; }
+/* Recorrido horizontal */
+.si-recorrido { background: #1d2226; color: #f2efe9; padding-block: clamp(2.4rem, 6vw, 4rem); }
+.si-recorrido .wrap > p { margin: 0 0 1.4rem; color: #c6c2ba; max-width: 32rem; }
+.si-tira { display: grid; grid-auto-flow: column; grid-auto-columns: min(78%, 19rem); gap: .9rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 0 1rem; scrollbar-width: thin; }
+.si-tira figure { margin: 0; scroll-snap-align: start; }
+.si-tira img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+.si-tira figcaption { padding-top: .6rem; }
+.si-tira b { display: block; font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.15rem; }
+.si-tira small { color: #c6c2ba; font-size: .92rem; }
+.si-tira__n { font-size: .8rem; color: #7d72ad; filter: brightness(1.5); font-weight: 600; }
+/* Jardín compartido */
+.si-jardin { padding-block: clamp(2.4rem, 6vw, 4rem); }
+.si-jardin .wrap > p { margin: 0 0 1.4rem; color: var(--muted); max-width: 34rem; }
+.si-mosaico { display: grid; grid-template-columns: repeat(2, 1fr); gap: .6rem; }
+@media (min-width: 50rem) { .si-mosaico { grid-template-columns: repeat(4, 1fr); } }
+.si-mosaico img { width: 100%; height: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; }
+.si-mosaico .ancha { grid-column: span 2; }
+.si-mosaico .ancha img { aspect-ratio: 4 / 3; }
+.si-manos { margin-top: 1.6rem; display: grid; gap: 1rem; align-items: center; background: #e9e0cf; padding: 1.2rem; }
+@media (min-width: 50rem) { .si-manos { grid-template-columns: 1fr 1.3fr; } }
+.si-manos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.si-manos blockquote { margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 500; font-size: clamp(1.2rem, 1rem + 1vw, 1.6rem); line-height: 1.25; }
+.si-manos cite { display: block; margin-top: .6rem; font-family: 'Instrument Sans', sans-serif; font-style: normal; font-size: .9rem; color: var(--muted); }
+.catalogo--tiny .catalogo__head h2 { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(2.1rem, 1.3rem + 3vw, 3.4rem); letter-spacing: -.02em; }
+.catalogo--tiny .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--tiny .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); }
+.catalogo--tiny .prod { background: #fff; border: 1px solid var(--line); }
+.catalogo--tiny .prod__arte { aspect-ratio: 4 / 3; }
+.catalogo--tiny .sumar { background: #c8432c; color: #fff; }
+
+</style>
+</head>
+<body class="refugio-santa-isabel sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Refugio Santa Isabel. Fotos y textos de su Instagram. Precios y disponibilidad se confirman con Refugio Santa Isabel.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="si-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V10l7-6 7 6v11z" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="10" y="14" width="4" height="7" fill="#c8432c"/></svg>Refugio Santa Isabel</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="si-hero">
+  <div class="wrap si-hero__in">
+    <div>
+      <p class="si-medida" data-rise><b data-m2>11</b><span>m²</span></p>
+      <h1 data-split>Una casa entera, en chiquito, cerca del mar</h1>
+      <p class="si-hero__sub" data-rise>Tres tiny houses en Chapadmalal para una o dos personas. Cocina, baño, dormitorio y jardín, con lo esencial y todo lo necesario.</p>
+      <div class="si-regla" data-rise>
+        <svg viewBox="0 0 300 46" preserveAspectRatio="none" aria-hidden="true">
+          <path class="r-linea" d="M2 30 H232"/>
+          <path class="r-marca" d="M2 18 V30"/>
+          <path class="r-marca" d="M22 24 V30"/>
+          <path class="r-marca" d="M42 24 V30"/>
+          <path class="r-marca" d="M62 24 V30"/>
+          <path class="r-marca" d="M82 24 V30"/>
+          <path class="r-marca" d="M102 18 V30"/>
+          <path class="r-marca" d="M122 24 V30"/>
+          <path class="r-marca" d="M142 24 V30"/>
+          <path class="r-marca" d="M162 24 V30"/>
+          <path class="r-marca" d="M182 24 V30"/>
+          <path class="r-marca" d="M202 18 V30"/>
+          <path class="r-marca" d="M222 24 V30"/>
+          <path class="r-ola" d="M238 30 q8 -10 16 0 t16 0 t16 0 t14 0"/>
+        </svg>
+        <p><span>Tu puerta</span><span>≈ 100 m · el mar</span></p>
+      </div>
+    </div>
+    <figure data-reveal><img src="./fotos/tiny-lavanda.webp" alt="Una de las tiny houses, blanca con puerta roja, rodeada de lavandas"><figcaption>Chapadmalal</figcaption></figure>
+  </div>
+</section>
+<section class="si-tres" aria-labelledby="si-tres-tit">
+  <div class="wrap">
+    <h2 id="si-tres-tit" data-reveal>Tres tiny, cada una con lo suyo</h2>
+    <p data-reveal>Las tres son para una o dos personas. Lo que cambia es dónde dormís.</p>
+    <div class="si-planos">
+      <article class="si-plano" data-reveal>
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path class="p-casa" d="M12 94V40L50 10l38 30v54z"/><path class="p-piso" d="M12 58H66"/><path class="p-esc" d="M70 94l10-12M74 88h8M78 82h6M66 58l14 24"/></svg>
+        <div><b>Hay dos así</b><h3>Con entrepiso</h3><p>El dormitorio arriba, por una escalera de madera, y abajo la cocina y el living.</p></div>
+      </article>
+      <article class="si-plano" data-reveal>
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path class="p-casa" d="M12 94V40L50 10l38 30v54z"/><path class="p-piso" d="M12 94H88"/><rect x="20" y="70" width="34" height="18" class="p-esc"/></svg>
+        <div><b>Hay una así</b><h3>En planta baja</h3><p>Todo en un mismo nivel, sin escaleras y con cada espacio integrado.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="si-recorrido" aria-labelledby="si-rec-tit">
+  <div class="wrap">
+    <h2 id="si-rec-tit" data-reveal>Un recorrido por 11 m²</h2>
+    <p data-reveal>Deslizá para pasar de un rincón al otro.</p>
+    <div class="si-tira" data-reveal>
+      <figure><img src="./fotos/desayuno.webp" alt="" loading="lazy" style="object-position: 50% 55%"><figcaption><span class="si-tira__n">01</span><b>La galería</b><small>El desayuno afuera, con el jardín enfrente.</small></figcaption></figure>
+      <figure><img src="./fotos/cocina.webp" alt="" loading="lazy" style="object-position: 50% 50%"><figcaption><span class="si-tira__n">02</span><b>La cocina</b><small>Anafe, horno eléctrico, heladera y la escalera al entrepiso.</small></figcaption></figure>
+      <figure><img src="./fotos/interior.webp" alt="" loading="lazy" style="object-position: 60% 60%"><figcaption><span class="si-tira__n">03</span><b>El living</b><small>Puerta antigua, sillón rojo y el baño al fondo.</small></figcaption></figure>
+      <figure><img src="./fotos/dormitorio.webp" alt="" loading="lazy" style="object-position: 55% 50%"><figcaption><span class="si-tira__n">04</span><b>El dormitorio</b><small>Arriba, en el entrepiso, con cortina y almohadones.</small></figcaption></figure>
+      <figure><img src="./fotos/flor-roja.webp" alt="" loading="lazy" style="object-position: 40% 60%"><figcaption><span class="si-tira__n">05</span><b>La mesa</b><small>Para el mate o la cena, al lado de la ventana.</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="si-jardin" aria-labelledby="si-jar-tit">
+  <div class="wrap">
+    <h2 id="si-jar-tit" data-reveal>Afuera también es tuyo</h2>
+    <p data-reveal>El jardín, la parrilla y los rincones se comparten. Lavandas, un banco al sol y algún pájaro que pasa a saludar.</p>
+    <div class="si-mosaico" data-reveal>
+      <img class="ancha" src="./fotos/desayuno-jardin.webp" alt="Desayuno en el jardín con frutas y tostadas" loading="lazy" style="object-position: 50% 60%">
+      <img src="./fotos/banco.webp" alt="Un banco de madera entre lavandas" loading="lazy">
+      <img src="./fotos/chimango.webp" alt="Un pájaro posado en un tronco del jardín" loading="lazy" style="object-position: 70% 50%">
+      <img src="./fotos/tiny-galeria.webp" alt="La galería de una tiny con sillones afuera" loading="lazy">
+      <img src="./fotos/tiny-noche.webp" alt="Una tiny de chapa iluminada de noche" loading="lazy">
+      <img class="ancha" src="./fotos/juegos.webp" alt="Una mesa con un juego de palabras en la tiny de planta baja" loading="lazy" style="object-position: 50% 70%">
+    </div>
+    <div class="si-manos" data-reveal>
+      <img src="./fotos/planta-baja.webp" alt="El interior de la tiny en planta baja" loading="lazy" style="object-position: 55% 55%">
+      <blockquote>Pensadas, diseñadas y creadas con nuestras propias manos.<cite>Detrás de cada reserva están ellos dos, preparando cada llegada.</cite></blockquote>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--tiny" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Elegí tu tiny</h2><p class="catalogo__intro" data-reveal>Poné cuándo llegan y si vienen de a uno o de a dos. La consulta les llega armada, lista para responder.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la tiny</h3><p>Con entrepiso o en planta baja. Si no sabés cuál, dejalo en la nota.</p></li>
+      <li data-reveal><h3>Ponés las fechas</h3><p>Llegada, salida y cuántos son, uno o dos.</p></li>
+      <li data-reveal><h3>Te responden ellos</h3><p>Con disponibilidad, valores y cómo llegar, también en micro o en tren.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Refugio Santa Isabel, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde quedan?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Chapadmalal, provincia de Buenos Aires, a unos 100 metros del mar y cerca de las playas.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para cuántas personas son?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Las tres tiny son para una o dos personas.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué tienen adentro?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Están equipadas: cocina, baño y dormitorio. Dos tienen el dormitorio en un entrepiso y una es toda en planta baja.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Se puede llegar sin auto?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, te cuentan cómo llegar en micro o en tren cuando consultás.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los valores te los pasan al consultar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Refugio Santa Isabel</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/refugiosantaisabel/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@refugiosantaisabel</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Refugio Santa Isabel</strong> · Tres tiny houses para una o dos personas · A unos 100 metros del mar · Chapadmalal, provincia de Buenos Aires</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Verano en Chapadmalal</p>
+    <h2 id="navidad-tit">Unos días en una tiny, cerca del mar</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te responden con fechas y valores.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Refugio Santa Isabel lo ve al recibirla.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"refugio-santa-isabel","marca":"Refugio Santa Isabel","mayorista":false,"reserva":{"maxPersonas":2},"textos":{"sumar":"Quiero esta","sumado":"Listo","titulo":"Tu consulta","vacio":"Elegí una tiny y volvé acá a poner las fechas.","enviar":"Mandar consulta","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada a Refugio Santa Isabel por WhatsApp. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"entrepiso","nombre":"Tiny con entrepiso","cat":"Hay dos","detalle":"Dormitorio arriba por escalera de madera. Para una o dos personas.","sinCantidad":true,"arte":{"src":"cocina","pos":"50% 45%"}},{"id":"planta-baja","nombre":"Tiny en planta baja","cat":"Hay una","detalle":"Todo en un nivel, sin escaleras. Para una o dos personas.","sinCantidad":true,"arte":{"src":"planta-baja","pos":"55% 55%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('refugio-santa-isabel');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, svg, stagger } from '/mondi-kit/anime.esm.min.js';
+const m2 = document.querySelector('[data-m2]');
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // La regla se mide de la puerta hasta el mar, y el número cuenta los metros.
+  try { animate(svg.createDrawable('.si-regla .r-linea'), { draw: ['0 0', '0 1'], duration: 1400, delay: 400, ease: 'inOutQuad' }); } catch (e) {}
+  animate('.si-regla .r-marca', { opacity: [0, 1], delay: stagger(70, { start: 500 }), duration: 300 });
+  try { animate(svg.createDrawable('.si-regla .r-ola'), { draw: ['0 0', '0 1'], delay: 1700, duration: 900, ease: 'outQuad' }); } catch (e) {}
+  const o = { v: 0 };
+  animate(o, { v: 11, duration: 1200, delay: 200, ease: 'outQuart', onUpdate: () => { if (m2) m2.textContent = String(Math.round(o.v)); } });
+}
+</script>
+</body>
+</html>
