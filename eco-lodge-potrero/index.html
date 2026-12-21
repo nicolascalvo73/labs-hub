@@ -36,7 +36,7 @@
 .el-hero__sub { margin: 0 auto 1.6rem; max-width: 31rem; color: var(--muted); font-size: 1.05rem; }
 .el-hero figure { margin: 0 auto; max-width: 64rem; aspect-ratio: 4 / 5; max-height: 72svh; overflow: hidden; border-radius: 10px; }
 @media (min-width: 50rem) { .el-hero figure { aspect-ratio: 16 / 9; } }
-.el-hero figure img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; display: block; }
+.el-hero figure img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 85%; display: block; }
 .el-tiene { padding-block: clamp(2rem, 5vw, 3rem); }
 .el-tiene h2, .el-dia h2, .el-cerca h2 { font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3rem); margin: 0 0 1.1rem; }
 .el-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
@@ -56,8 +56,8 @@
 .el-cerca__g { display: grid; grid-template-columns: repeat(2, 1fr); gap: .6rem; }
 @media (min-width: 50rem) { .el-cerca__g { grid-template-columns: 1.3fr 1fr 1fr; } }
 .el-cerca__g img { width: 100%; height: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; display: block; }
-.el-cerca__g .ancha { grid-column: span 2; }
-@media (min-width: 50rem) { .el-cerca__g .ancha { grid-column: auto; } }
+.el-cerca__g .ancha { grid-column: span 2; aspect-ratio: 16 / 10; }
+@media (min-width: 50rem) { .el-cerca__g .ancha { grid-column: auto; aspect-ratio: 3 / 4; } }
 .catalogo--solar .catalogo__head h2 { font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(2.1rem, 1.3rem + 3vw, 3.4rem); }
 .catalogo--solar .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
 .catalogo--solar .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
@@ -110,7 +110,7 @@
       <li>Estufa a gas</li>
       <li>Pet friendly</li>
     </ul>
-    <p data-reveal>Es un alquiler completo, no por persona. Y en invierno, estufa a gas y gym bajo la pérgola de acero corten.</p>
+    <p data-reveal>Es un alquiler completo, no por persona. Para el frío hay estufa a gas, y el gym está afuera, bajo una pérgola de acero corten.</p>
   </div>
 </section>
 <section class="el-dia" aria-labelledby="el-dia-tit">
