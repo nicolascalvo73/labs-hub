@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eco Lodge Potrero · La Casita de la Montaña, cabaña con energía solar en Potrero de Garay</title>
+<meta name="description" content="Eco Lodge Potrero: La Casita de la Montaña, en Pampa Alta, Potrero de Garay. Cabaña para 2 a 4 personas con energía solar, pileta privada y fogonero. Pet friendly. Consultá por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f1e7d6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%2316212c%22%2F%3E%3Cpath%20d%3D%22M5%2022a11%2011%200%200%201%2022%200%22%20fill%3D%22none%22%20stroke%3D%22%23f1e7d6%22%20stroke-width%3D%221.6%22%20stroke-dasharray%3D%222%203%22%2F%3E%3Ccircle%20cx%3D%2223%22%20cy%3D%2213%22%20r%3D%223.5%22%20fill%3D%22%23f0b23a%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Familjen+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.eco-lodge-potrero {
+  --bg: #f1e7d6; --fg: #1d1d1b; --muted: #66604f; --surface: #fbf6ec; --surface-2: #e6d8bf;
+  --line: #e2d4ba; --line-strong: #c4ae88; --accent: #a4532a; --accent-fg: #fff; --accent-text: #a4532a;
+  --radius: 10px; --radius-op: 10px; --font-display: 'Gloock', Georgia, serif; --font-body: 'Familjen Grotesk', system-ui, sans-serif;
+  --font-card: 'Gloock', Georgia, serif; --card-weight: 400; --display-weight: 400; --arte-bg: #e6d8bf; --ok: #a4532a;
+  --aviso-bg: #16212c; --aviso-fg: #fff;
+}
+.el-logo { font-family: 'Familjen Grotesk', sans-serif; font-weight: 500; font-size: 1.05rem; letter-spacing: .01em; color: #1d1d1b; }
+.el-logo b { font-weight: 700; color: #a4532a; }
+.el-hero { position: relative; overflow: hidden; padding-block: clamp(1.6rem, 5vw, 3rem) clamp(2rem, 5vw, 3rem); }
+.el-arco { position: relative; max-width: 34rem; margin: 0 auto 1rem; }
+.el-arco svg { display: block; width: 100%; height: auto; overflow: visible; }
+.el-arco .a-linea { fill: none; stroke: #a4532a; stroke-width: 1.4; stroke-dasharray: 3 6; }
+.el-arco .a-sol { fill: #f0b23a; }
+.el-arco .a-halo { fill: #f0b23a; opacity: .22; }
+.el-arco .a-suelo { stroke: #1d1d1b; stroke-width: 1.4; }
+.el-arco text { font: 600 11px 'Familjen Grotesk', sans-serif; fill: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+.el-hero__txt { text-align: center; }
+.el-hero__k { margin: 0 0 .6rem; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: #a4532a; }
+.el-hero h1 { font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(2.4rem, 1.3rem + 5vw, 4.6rem); line-height: 1; margin: 0 auto .9rem; max-width: 13ch; }
+.el-hero__sub { margin: 0 auto 1.6rem; max-width: 31rem; color: var(--muted); font-size: 1.05rem; }
+.el-hero figure { margin: 0 auto; max-width: 64rem; aspect-ratio: 4 / 5; max-height: 72svh; overflow: hidden; border-radius: 10px; }
+@media (min-width: 50rem) { .el-hero figure { aspect-ratio: 16 / 9; } }
+.el-hero figure img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; display: block; }
+.el-tiene { padding-block: clamp(2rem, 5vw, 3rem); }
+.el-tiene h2, .el-dia h2, .el-cerca h2 { font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3rem); margin: 0 0 1.1rem; }
+.el-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.el-chips li { border: 1px solid var(--line-strong); border-radius: 999px; padding: .5rem .9rem; font-weight: 500; background: var(--surface); }
+.el-chips li:first-child { background: #f0b23a; border-color: #f0b23a; font-weight: 700; }
+.el-tiene p { margin: 1rem 0 0; color: var(--muted); max-width: 34rem; }
+/* El día en la casita */
+.el-dia { padding-block: clamp(2.2rem, 6vw, 3.6rem); }
+.el-tira { display: grid; grid-auto-flow: column; grid-auto-columns: min(80%, 19rem); gap: .9rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 1rem; }
+.el-momento { scroll-snap-align: start; border-radius: 12px; padding: .8rem; display: grid; gap: .7rem; align-content: start; }
+.el-momento img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; display: block; }
+.el-momento b { font-family: 'Gloock', serif; font-weight: 400; font-size: 1.35rem; display: block; }
+.el-momento span { font-size: .95rem; color: var(--muted); }
+.el-momento--noche b, .el-momento--noche span { color: #eef1f4; }
+.el-cerca { background: #16212c; color: #e9eef2; padding-block: clamp(2.4rem, 6vw, 4rem); }
+.el-cerca .wrap > p { margin: -.4rem 0 1.4rem; color: #b8c3cd; max-width: 32rem; }
+.el-cerca__g { display: grid; grid-template-columns: repeat(2, 1fr); gap: .6rem; }
+@media (min-width: 50rem) { .el-cerca__g { grid-template-columns: 1.3fr 1fr 1fr; } }
+.el-cerca__g img { width: 100%; height: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; display: block; }
+.el-cerca__g .ancha { grid-column: span 2; }
+@media (min-width: 50rem) { .el-cerca__g .ancha { grid-column: auto; } }
+.catalogo--solar .catalogo__head h2 { font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(2.1rem, 1.3rem + 3vw, 3.4rem); }
+.catalogo--solar .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--solar .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.catalogo--solar .prod { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.catalogo--solar .prod__arte { aspect-ratio: 4 / 3; }
+.catalogo--solar .sumar { background: #a4532a; color: #fff; }
+
+</style>
+</head>
+<body class="eco-lodge-potrero sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Eco Lodge Potrero. Fotos y textos de su Instagram. Precios y disponibilidad se confirman con Eco Lodge Potrero.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="el-logo">Eco Lodge <b>Potrero</b></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="el-hero">
+  <div class="wrap">
+    <div class="el-arco" aria-hidden="true">
+      <svg viewBox="0 0 340 150">
+        <path class="a-linea" d="M20 130 A200 200 0 0 1 320 130"/>
+        <path class="a-mov" d="M20 130 A200 200 0 0 1 170 62" fill="none" stroke="none"/>
+        <line class="a-suelo" x1="0" y1="130" x2="340" y2="130"/>
+        <circle class="a-halo" cx="0" cy="0" r="16" data-halo style="transform: translate(170px, 62px)"/>
+        <circle class="a-sol" cx="0" cy="0" r="8" data-sol style="transform: translate(170px, 62px)"/>
+        <text x="10" y="146">Amanecer</text>
+        <text x="262" y="146">Atardecer</text>
+      </svg>
+    </div>
+    <div class="el-hero__txt">
+      <p class="el-hero__k" data-rise>Pampa Alta · Potrero de Garay</p>
+      <h1 data-split>La Casita de la Montaña</h1>
+      <p class="el-hero__sub" data-rise>Una cabaña sustentable que funciona con energía solar, con pileta privada, fogonero y atardeceres sobre el campo. Para dos a cuatro, y tu perro también.</p>
+    </div>
+    <figure data-reveal><img src="./fotos/pileta-vista.webp" alt="La pileta privada de la casita, con el campo y las sierras de fondo"></figure>
+  </div>
+</section>
+<section class="el-tiene" aria-labelledby="el-tie-tit">
+  <div class="wrap">
+    <h2 id="el-tie-tit" data-reveal>Lo que tiene</h2>
+    <ul class="el-chips" data-reveal>
+      <li>Energía solar</li>
+      <li>Pileta privada</li>
+      <li>Fogonero con asador</li>
+      <li>Gym al aire libre</li>
+      <li>WiFi</li>
+      <li>Cochera</li>
+      <li>Estufa a gas</li>
+      <li>Pet friendly</li>
+    </ul>
+    <p data-reveal>Es un alquiler completo, no por persona. Y en invierno, estufa a gas y gym bajo la pérgola de acero corten.</p>
+  </div>
+</section>
+<section class="el-dia" aria-labelledby="el-dia-tit">
+  <div class="wrap">
+    <h2 id="el-dia-tit" data-reveal>Del amanecer a la noche</h2>
+    <div class="el-tira" data-reveal>
+      <article class="el-momento" style="background: linear-gradient(#cfe4f2,#f6efe2)"><img src="./fotos/pileta-vista.webp" alt="" loading="lazy" style="object-position: 50% 55%"><div><b>Mañana</b><span>Pileta privada con el campo enfrente.</span></div></article>
+      <article class="el-momento" style="background: linear-gradient(#9cc7e6,#f6efe2)"><img src="./fotos/cocina.webp" alt="" loading="lazy" style="object-position: 50% 50%"><div><b>Mediodía</b><span>Cocina equipada para quedarse sin salir.</span></div></article>
+      <article class="el-momento" style="background: linear-gradient(#f3d9a7,#f6efe2)"><img src="./fotos/dormitorio.webp" alt="" loading="lazy" style="object-position: 40% 55%"><div><b>Siesta</b><span>Habitación calefaccionada, con vista al campo.</span></div></article>
+      <article class="el-momento" style="background: linear-gradient(#f1a35b,#f6d9b8)"><img src="./fotos/cabana-atardecer.webp" alt="" loading="lazy" style="object-position: 50% 50%"><div><b>Atardecer</b><span>El sol se va detrás de la casita.</span></div></article>
+      <article class="el-momento el-momento--noche" style="background: linear-gradient(#22324a,#16212c)"><img src="./fotos/noche.webp" alt="" loading="lazy" style="object-position: 45% 45%"><div><b>Noche</b><span>Luces en el camino y fogonero con asador.</span></div></article>
+    </div>
+  </div>
+</section>
+<section class="el-cerca" aria-labelledby="el-cer-tit">
+  <div class="wrap">
+    <h2 id="el-cer-tit" data-reveal>Alrededor, ríos y senderos</h2>
+    <p data-reveal>La casita está rodeada de senderos, ríos y vistas. El río San José y el arroyo Tazanas quedan cerca.</p>
+    <div class="el-cerca__g" data-reveal>
+      <img class="ancha" src="./fotos/rio-sierra.webp" alt="Un río entre pinos con las sierras de fondo" loading="lazy">
+      <img src="./fotos/arroyo.webp" alt="Un arroyo entre piedras y árboles" loading="lazy">
+      <img src="./fotos/solar.webp" alt="Los paneles solares sobre el techo de la casita" loading="lazy" style="object-position: 50% 70%">
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--solar" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Consultá tus fechas</h2><p class="catalogo__intro" data-reveal>Es un alquiler completo, para dos a cuatro personas. Poné cuándo llegan y la consulta les llega armada por WhatsApp.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la casita</h3><p>Si viajás con tu perro, contalo en la nota.</p></li>
+      <li data-reveal><h3>Ponés fechas y personas</h3><p>Llegada, salida y cuántos son, de dos a cuatro.</p></li>
+      <li data-reveal><h3>Te responden por WhatsApp</h3><p>Con disponibilidad, precio y cómo se reserva.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Eco Lodge Potrero, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde queda?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Pampa Alta, Potrero de Garay, Córdoba.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para cuántas personas es?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Para 2 a 4 personas. Es un alquiler completo, no por persona.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Puedo ir con mi perro?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, es pet friendly.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué tiene?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Pileta privada, cocina equipada, fogonero con asador, WiFi, cochera, estufa a gas y energía solar.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Las tarifas te las pasan al consultar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Eco Lodge Potrero</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/eco_lodge_potrero/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@eco_lodge_potrero</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493541210482" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">3541 21-0482</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Eco Lodge Potrero</strong> · La Casita de la Montaña · Energía solar · Pampa Alta, Potrero de Garay, Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Verano en Potrero de Garay</p>
+    <h2 id="navidad-tit">Unos días con el sol de las sierras</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te responden por WhatsApp con fechas y tarifas.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Eco Lodge Potrero lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"eco-lodge-potrero","marca":"Eco Lodge Potrero","mayorista":false,"reserva":{"maxPersonas":4},"textos":{"sumar":"Quiero esta","sumado":"Listo","titulo":"Tu consulta","vacio":"Elegí la casita y volvé acá a poner las fechas.","enviar":"Consultar por WhatsApp","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada al WhatsApp de Eco Lodge Potrero. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"casita","nombre":"La Casita de la Montaña","cat":"Alquiler completo","detalle":"Para 2 a 4 personas, con energía solar, pileta privada y fogonero.","sinCantidad":true,"arte":{"src":"cabana-arbol","pos":"60% 40%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('eco-lodge-potrero');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, svg } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // El sol recorre su arco una vez, del amanecer hasta arriba, y queda ahí.
+  try {
+    const { translateX, translateY } = svg.createMotionPath('.el-arco .a-mov');
+    // Solo hasta la mitad del arco: el sol sube y queda arriba de la casita.
+    animate(['[data-sol]', '[data-halo]'], { translateX, translateY, duration: 2600, delay: 300, ease: 'inOutSine' });
+  } catch (e) {}
+  try { animate(svg.createDrawable('.el-arco .a-linea'), { draw: ['0 0', '0 1'], duration: 1800, ease: 'inOutQuad' }); } catch (e) {}
+}
+</script>
+</body>
+</html>
