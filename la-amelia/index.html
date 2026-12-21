@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cabañas La Amelia · Cabañas frente al río en Mina Clavero</title>
+<meta name="description" content="Cabañas La Amelia, Mina Clavero: cabañas para familias, amigos y parejas frente al Balneario Las Calaveras, con pileta, restaurante y Club House. Consultá por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f6f1e6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%2322303a%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2218%22%20r%3D%227%22%20fill%3D%22%23e4973a%22%2F%3E%3Cpath%20d%3D%22M4%2021h24%22%20stroke%3D%22%23f6f1e6%22%20stroke-width%3D%222%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.la-amelia {
+  --bg: #f6f1e6; --fg: #1f2421; --muted: #5f6259; --surface: #fffcf6; --surface-2: #ece3d2;
+  --line: #e3d9c6; --line-strong: #c8b99d; --accent: #3f6b3a; --accent-fg: #fff; --accent-text: #7a5a43;
+  --radius: 14px; --radius-op: 14px; --font-display: 'Young Serif', Georgia, serif; --font-body: 'Hanken Grotesk', system-ui, sans-serif;
+  --font-card: 'Young Serif', Georgia, serif; --card-weight: 400; --display-weight: 400; --arte-bg: #ece3d2; --ok: #3f6b3a;
+  --aviso-bg: #22303a; --aviso-fg: #fff;
+}
+.am-logo { font-family: 'Young Serif', serif; font-size: 1.25rem; color: #1f2421; line-height: 1; display: inline-flex; flex-direction: column; }
+.am-logo small { font-family: 'Hanken Grotesk', sans-serif; font-size: .66rem; letter-spacing: .16em; text-transform: uppercase; color: #7a5a43; margin-top: .2rem; }
+.am-hero { position: relative; color: #fff; min-height: min(88svh, 46rem); display: grid; align-items: end; overflow: hidden; }
+.am-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% 60%; }
+.am-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,24,28,.15) 0%, rgba(20,24,28,.05) 40%, rgba(20,24,28,.72) 100%); }
+.am-hero .wrap { position: relative; z-index: 1; padding-block: 2rem 2.4rem; }
+.am-hero__k { margin: 0 0 .6rem; font-size: .82rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: #ffd9a6; }
+.am-hero h1 { font-family: 'Young Serif', serif; font-weight: 400; font-size: clamp(2.4rem, 1.3rem + 5vw, 4.8rem); line-height: 1; margin: 0 0 .9rem; max-width: 12ch; }
+.am-hero__sub { margin: 0; max-width: 30rem; font-size: 1.05rem; color: #f1ece2; }
+.am-tipos { padding-block: clamp(2.2rem, 6vw, 3.6rem); }
+.am-tipos h2, .am-dia h2 { font-family: 'Young Serif', serif; font-weight: 400; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3rem); margin: 0 0 1.2rem; }
+.am-chips { display: grid; gap: .8rem; }
+@media (min-width: 50rem) { .am-chips { grid-template-columns: repeat(3, 1fr); } }
+.am-chip { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.1rem; }
+.am-chip b { display: block; font-family: 'Young Serif', serif; font-weight: 400; font-size: 1.25rem; margin-bottom: .2rem; }
+.am-chip span { color: var(--muted); font-size: .95rem; }
+.am-chip i { font-style: normal; font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #7a5a43; }
+/* El día, como un horario */
+.am-dia { background: #22303a; color: #eef0ea; padding-block: clamp(2.4rem, 6vw, 4rem); position: relative; }
+.am-dia > .wrap > p { margin: 0 0 1.6rem; color: #b9c0bd; max-width: 32rem; }
+.am-linea { position: relative; display: grid; gap: 1.6rem; padding-left: 4.6rem; }
+.am-linea::before { content: ''; position: absolute; left: 3.4rem; top: .4rem; bottom: .4rem; width: 2px; background: #ffffff22; }
+.am-linea__luz { position: absolute; left: 3.4rem; top: .4rem; width: 2px; height: 0; background: linear-gradient(#e4973a, #ffd9a6); }
+.am-hora { position: relative; display: grid; gap: .7rem; }
+@media (min-width: 50rem) { .am-hora { grid-template-columns: 1fr 1.1fr; align-items: center; } }
+.am-hora time { position: absolute; left: -4.6rem; top: .1rem; width: 3.3rem; text-align: right; font-weight: 700; font-size: .9rem; color: #ffd9a6; font-variant-numeric: tabular-nums; }
+.am-hora::before { content: ''; position: absolute; left: -1.55rem; top: .35rem; width: 12px; height: 12px; border-radius: 50%; background: #22303a; border: 2px solid #e4973a; }
+.am-hora h3 { margin: 0 0 .25rem; font-family: 'Young Serif', serif; font-weight: 400; font-size: 1.3rem; }
+.am-hora p { margin: 0; color: #c6ccc8; }
+.am-hora img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; display: block; }
+/* Cruzar la calle */
+.am-cruce { margin: 0; background: #2c3c47; border-radius: 12px; padding: 1rem; }
+.am-cruce svg { display: block; width: 100%; height: auto; }
+.am-cruce .c-calle { fill: #3a4650; }
+.am-cruce .c-senda { stroke: #f4efe4; stroke-width: 5; stroke-dasharray: 14 10; }
+.am-cruce .c-paso { stroke: #e4973a; stroke-width: 3; fill: none; stroke-linecap: round; stroke-dasharray: 2 9; }
+.am-cruce .c-rio { fill: none; stroke: #8fc4d6; stroke-width: 3; stroke-linecap: round; }
+.am-cruce text { fill: #eef0ea; font: 600 13px 'Hanken Grotesk', sans-serif; }
+.am-perro { padding-block: clamp(2rem, 5vw, 3rem); }
+.am-perro__in { display: grid; gap: 1rem; align-items: center; }
+@media (min-width: 50rem) { .am-perro__in { grid-template-columns: 1fr 1fr; } }
+.am-perro img { width: 100%; aspect-ratio: 4 / 5; max-height: 70svh; object-fit: cover; border-radius: 14px; display: block; }
+.am-perro h2 { font-family: 'Young Serif', serif; font-weight: 400; font-size: clamp(1.7rem, 1.1rem + 2.2vw, 2.6rem); margin: 0 0 .6rem; }
+.am-perro p { margin: 0 0 .8rem; color: var(--muted); }
+.catalogo--jornada .catalogo__head h2 { font-family: 'Young Serif', serif; font-weight: 400; font-size: clamp(2.1rem, 1.3rem + 3vw, 3.4rem); }
+.catalogo--jornada .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--jornada .grilla { grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+.catalogo--jornada .prod { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.catalogo--jornada .prod__arte { aspect-ratio: 4 / 3; }
+.catalogo--jornada .sumar { background: #3f6b3a; color: #fff; }
+
+</style>
+</head>
+<body class="la-amelia sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Cabañas La Amelia. Fotos y textos de su Instagram. Capacidad, precios y disponibilidad se confirman con La Amelia.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="am-logo">La Amelia<small>Mina Clavero</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="am-hero">
+  <img src="./fotos/cabana-pileta.webp" alt="Una cabaña de La Amelia con pileta privada al atardecer">
+  <div class="wrap">
+    <p class="am-hero__k" data-rise>Mina Clavero · Traslasierra</p>
+    <h1 data-split>Cruzás la calle y estás en el río</h1>
+    <p class="am-hero__sub" data-rise>Cabañas con pileta, restaurante y Club House, frente al Balneario Las Calaveras. Para familias, amigos y parejas, y tu perro también.</p>
+  </div>
+</section>
+<section class="am-tipos" aria-labelledby="am-tip-tit">
+  <div class="wrap">
+    <h2 id="am-tip-tit" data-reveal>Un lugar para cada plan</h2>
+    <div class="am-chips">
+      <div class="am-chip" data-reveal><i>Familias</i><b>Cabañas</b><span>Totalmente equipadas, con parque y juegos para los chicos.</span></div>
+      <div class="am-chip" data-reveal><i>Amigos</i><b>Apart cabaña</b><span>Para ir en grupo y compartir el asado y la pileta.</span></div>
+      <div class="am-chip" data-reveal><i>Parejas</i><b>Pileta privada</b><span>Una cabaña con su propia pileta e hidromasaje.</span></div>
+    </div>
+  </div>
+</section>
+<section class="am-dia" aria-labelledby="am-dia-tit">
+  <div class="wrap">
+    <h2 id="am-dia-tit" data-reveal>Así se vive un día</h2>
+    <p data-reveal>De la mañana a la noche, sin salir del complejo, salvo para cruzar al río.</p>
+    <div class="am-linea">
+      <span class="am-linea__luz" aria-hidden="true"></span>
+      <article class="am-hora" data-reveal>
+        <time>08:30</time>
+        <div><h3>Despertar con el parque</h3><p>Una cama que abraza y el verde por la ventana.</p></div>
+        <img src="./fotos/dormitorio.webp" alt="" loading="lazy" style="object-position: 50% 50%">
+      </article>
+      <article class="am-hora" data-reveal>
+        <time>10:00</time>
+        <div><h3>Caminata entre árboles</h3><p>El parque es grande y da para recorrerlo con el mate.</p></div>
+        <img src="./fotos/parque.webp" alt="" loading="lazy" style="object-position: 50% 60%">
+      </article>
+      <article class="am-hora" data-reveal>
+        <time>12:00</time>
+        <div><h3>Chapuzón</h3><p>Pileta central con solárium, o la tuya si elegís la cabaña para parejas.</p></div>
+        <img src="./fotos/pileta-privada.webp" alt="" loading="lazy" style="object-position: 50% 50%">
+      </article>
+      <article class="am-hora" data-reveal>
+        <time>13:30</time>
+        <div><h3>Almuerzo sin salir</h3><p>Restaurante exclusivo para huéspedes, adentro del complejo.</p></div>
+        <img src="./fotos/restaurante.webp" alt="" loading="lazy" style="object-position: 50% 50%">
+      </article>
+      <article class="am-hora" data-reveal>
+        <time>17:00</time>
+        <div><h3>Cruzar al río</h3><p>Del otro lado de la calle está el Balneario Las Calaveras.</p></div>
+        <figure class="am-cruce" aria-label="La cabaña, la calle y el río">
+          <svg viewBox="0 0 320 150" aria-hidden="true">
+            <rect class="c-calle" x="0" y="52" width="320" height="46" rx="4"/>
+            <path class="c-senda" d="M150 58v34M170 58v34"/>
+            <path class="c-paso" d="M160 20 C 160 50, 160 100, 160 128"/>
+            <path class="c-rio" d="M10 132 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"/>
+            <text x="10" y="24">La Amelia</text>
+            <text x="230" y="146">Las Calaveras</text>
+          </svg>
+        </figure>
+      </article>
+      <article class="am-hora" data-reveal>
+        <time>20:00</time>
+        <div><h3>Club House</h3><p>Brindis y charla en la barra cuando cae el sol.</p></div>
+        <img src="./fotos/fuego.webp" alt="" loading="lazy" style="object-position: 40% 55%">
+      </article>
+      <article class="am-hora" data-reveal>
+        <time>22:00</time>
+        <div><h3>Volver a la cabaña</h3><p>Aire acondicionado, ropa blanca y silencio de sierra.</p></div>
+        <img src="./fotos/galeria.webp" alt="" loading="lazy" style="object-position: 50% 60%">
+      </article>
+    </div>
+  </div>
+</section>
+<section class="am-perro" aria-labelledby="am-per-tit">
+  <div class="wrap am-perro__in">
+    <img src="./fotos/cabana-sol.webp" alt="Una de las cabañas en el parque de La Amelia, a pleno sol" loading="lazy" data-reveal>
+    <div data-reveal>
+      <h2 id="am-per-tit">Atendido como en casa</h2>
+      <p>Los anfitriones están ahí, en el complejo. El parque es amplio, hay hamacas a la sombra y quincho para el asado.</p>
+      <p>Y si viajás con tu perro, es bienvenido.</p>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--jornada" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Elegí tu cabaña</h2><p class="catalogo__intro" data-reveal>Poné cuándo llegan y cuántos son. La consulta les llega armada por WhatsApp, lista para responder.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la cabaña</h3><p>Para la familia, para ir con amigos o la de pileta privada para dos.</p></li>
+      <li data-reveal><h3>Ponés fechas y personas</h3><p>Llegada, salida y cuántos son. Si traés a tu perro, contalo en la nota.</p></li>
+      <li data-reveal><h3>Te responden por WhatsApp</h3><p>Con disponibilidad, precio y cómo se reserva.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Cabañas La Amelia, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde quedan?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Mina Clavero, frente al Balneario Las Calaveras y a 1100 metros del centro.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué tiene el complejo?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Pileta central con solárium, pileta con hidromasaje, Club House, restaurante para huéspedes, parque, quincho y juegos para chicos.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Puedo ir con mi perro?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, las mascotas son bienvenidas.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para cuántas personas son?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Hay cabañas para familias, apart para amigos y una para parejas. La capacidad de cada una te la confirman por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se reserva?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Las reservas son solo por WhatsApp: mandás la consulta con fechas y personas, y te responden con precio y forma de pago.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Cabañas La Amelia</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/cabanas.la.amelia/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@cabanas.la.amelia</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493544418292" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">3544 41-8292</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Cabañas La Amelia</strong> · Frente al Balneario Las Calaveras · A 1100 metros del centro · Mina Clavero, Traslasierra, Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Verano en Mina Clavero</p>
+    <h2 id="navidad-tit">Unos días frente al río</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te responden por WhatsApp con fechas y precio.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y La Amelia lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"la-amelia","marca":"Cabañas La Amelia","mayorista":false,"reserva":{"maxPersonas":8},"textos":{"sumar":"Quiero esta","sumado":"Listo","titulo":"Tu consulta","vacio":"Elegí una cabaña y volvé acá a poner las fechas.","enviar":"Consultar por WhatsApp","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada al WhatsApp de La Amelia. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"familia","nombre":"Cabaña para familias","cat":"Familias","detalle":"Totalmente equipada, con aire acondicionado y ropa blanca.","sinCantidad":true,"arte":{"src":"cocina","pos":"50% 50%"}},{"id":"apart","nombre":"Apart cabaña","cat":"Amigos","detalle":"Para estadías con amigos.","sinCantidad":true,"arte":{"src":"galeria","pos":"50% 60%"}},{"id":"pileta-privada","nombre":"Cabaña con pileta privada","cat":"Parejas","detalle":"Con su propia pileta e hidromasaje.","sinCantidad":true,"arte":{"src":"pileta-privada","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('la-amelia');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, svg } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // La línea del día se ilumina a medida que bajás.
+  const luz = document.querySelector('.am-linea__luz');
+  const linea = document.querySelector('.am-linea');
+  if (luz && linea) {
+    const pintar = () => {
+      const r = linea.getBoundingClientRect();
+      const avance = Math.min(1, Math.max(0, (window.innerHeight * 0.7 - r.top) / r.height));
+      luz.style.height = (avance * (r.height - 12)) + 'px';
+    };
+    window.addEventListener('scroll', pintar, { passive: true }); pintar();
+  }
+  // El paso que cruza la calle hasta el río.
+  const cruce = document.querySelector('.am-cruce');
+  if (cruce && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver((es) => es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      io.unobserve(e.target);
+      try { animate(svg.createDrawable('.am-cruce .c-paso'), { draw: ['0 0', '0 1'], duration: 1600, ease: 'inOutQuad' }); } catch (err) {}
+      try { animate(svg.createDrawable('.am-cruce .c-rio'), { draw: ['0 0', '0 1'], delay: 900, duration: 1400, ease: 'outQuad' }); } catch (err) {}
+    }), { threshold: .5 });
+    io.observe(cruce);
+  }
+}
+</script>
+</body>
+</html>
