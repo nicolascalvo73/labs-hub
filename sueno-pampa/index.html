@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sueño Pampa · Cuchillos con una escena de campo en miniatura dentro del mango</title>
+<meta name="description" content="Sueño Pampa Creaciones: cuchillos personalizados con mango de resina y una miniatura de campo adentro (tu caballo, tu raza, tu perro o tu nombre). Armá tu pedido y mandalo por WhatsApp. Envíos a todo el país.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3a2a1f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%23f4ecdd%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%233a2a1f%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M6%2019%20h13%20l7-4%20-2%206%20H6z%22%20fill%3D%22%238a4b25%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.sueno-pampa {
+  --bg: #f4ecdd; --fg: #3a2a1f; --muted: #6e5d4f; --surface: #fffaf1; --surface-2: #ece1cd;
+  --line: #e0d3bd; --line-strong: #b9a68a; --accent: #3a2a1f; --accent-fg: #f4ecdd; --accent-text: #8a4b25;
+  --radius: 14px; --radius-op: 999px; --radius-btn: 999px; --font-display: 'Zilla Slab', Georgia, serif; --font-body: 'Source Sans 3', system-ui, sans-serif;
+  --font-card: 'Zilla Slab', Georgia, serif; --card-weight: 700; --display-weight: 700; --arte-bg: #e9e4dc; --ok: #4f97c3; --ok-fg: #fff;
+  --aviso-bg: #3a2a1f; --aviso-fg: #f4ecdd;
+}
+.sp-logo { display: inline-flex; align-items: center; gap: .55rem; font-family: 'Zilla Slab', Georgia, serif; font-weight: 700; font-size: 1.2rem; letter-spacing: .02em; color: #3a2a1f; }
+.sp-logo img { border-radius: 50%; }
+.sp-hero { padding-block: clamp(1.4rem, 4vw, 2.8rem) clamp(2rem, 5vw, 3.2rem); }
+.sp-hero__grid { display: grid; gap: 1.4rem; }
+@media (min-width: 56rem) { .sp-hero__grid { grid-template-columns: 1fr 1.15fr; align-items: center; gap: 3rem; } }
+.sp-hero__kicker { display: inline-block; font-weight: 600; font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; color: #4f97c3; margin: 0 0 .7rem; }
+.sp-hero h1 { font-family: 'Zilla Slab', Georgia, serif; font-weight: 700; font-size: clamp(2.3rem, 1.3rem + 4.4vw, 4.4rem); line-height: 1.02; margin: 0 0 1rem; max-width: 13ch; }
+.sp-hero__sub { margin: 0; max-width: 32rem; color: var(--muted); font-size: 1.08rem; }
+/* La vitrina con la lupa */
+.sp-vitrina { position: relative; margin: 0; aspect-ratio: 6 / 5; border-radius: 18px; overflow: hidden; background: #ddd; touch-action: pan-y; cursor: crosshair; box-shadow: 0 18px 40px -24px rgba(58,42,31,.55); }
+.sp-vitrina img { width: 100%; height: 100%; object-fit: cover; display: block; user-select: none; -webkit-user-drag: none; }
+.sp-lupa { position: absolute; left: 62%; top: 42%; width: 42%; aspect-ratio: 1; border-radius: 50%; transform: translate(-50%, -50%); pointer-events: none;
+  background-image: url(./fotos/caballo.webp); background-repeat: no-repeat; background-size: 230% 230%; background-position: 70% 40%;
+  border: 3px solid #fff; box-shadow: 0 0 0 1px rgba(58,42,31,.35), 0 14px 30px -10px rgba(0,0,0,.45); }
+.sp-lupa::after { content: ''; position: absolute; right: -15%; bottom: -15%; width: 26%; height: 9%; background: #8a4b25; border-radius: 6px; transform: rotate(45deg); transform-origin: left center; }
+.sp-tip { margin: .75rem 0 0; font-size: .92rem; color: var(--muted); }
+/* Lo que se puede poner */
+.sp-ideas { padding-block: clamp(2.4rem, 6vw, 4rem); background: #3a2a1f; color: #f4ecdd; }
+.sp-ideas h2 { font-family: 'Zilla Slab', Georgia, serif; font-weight: 700; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3rem); margin: 0 0 .5rem; }
+.sp-ideas > .wrap > p { margin: 0 0 1.6rem; color: #d8cbb5; max-width: 34rem; }
+.sp-ideas__lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 56rem) { .sp-ideas__lista { grid-template-columns: repeat(4, 1fr); } }
+.sp-idea { margin: 0; }
+.sp-idea img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; display: block; border: 3px solid rgba(244,236,221,.85); }
+.sp-idea figcaption { margin-top: .6rem; text-align: center; font-family: 'Zilla Slab', Georgia, serif; font-weight: 600; font-size: 1.12rem; }
+.sp-idea small { display: block; font-family: 'Source Sans 3', system-ui, sans-serif; font-weight: 400; font-size: .88rem; color: #d8cbb5; }
+.catalogo--vitrina .catalogo__head h2 { font-family: 'Zilla Slab', Georgia, serif; font-weight: 700; font-size: clamp(2rem, 1.3rem + 2.8vw, 3.2rem); }
+.catalogo--vitrina .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 36rem; }
+.catalogo--vitrina .prod { background: var(--surface); border: 1px solid var(--line); }
+.catalogo--vitrina .prod__arte { aspect-ratio: 6 / 5; }
+
+</style>
+</head>
+<body class="sueno-pampa sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Sueño Pampa. Fotos y textos de su Instagram. Precios y demoras se confirman con Sueño Pampa.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="sp-logo"><img src="./fotos/logo.png" width="36" height="36" alt=""><span>Sueño Pampa</span></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="sp-hero">
+  <div class="wrap sp-hero__grid">
+    <div>
+      <p class="sp-hero__kicker" data-rise>Campo, diseño e identidad</p>
+      <h1 data-split>Un pedacito de campo dentro del mango</h1>
+      <p class="sp-hero__sub" data-rise>Cuchillos personalizados con una escena en miniatura atrapada en resina: tu caballo, tu raza, tu perro o tu nombre. Hechos a pedido, con envío a todo el país.</p>
+    </div>
+    <div data-reveal>
+      <figure class="sp-vitrina" data-vitrina>
+        <img src="./fotos/caballo.webp" alt="Un mango de resina con un caballo pintado y un hombre en miniatura junto a un cartel" draggable="false">
+        <span class="sp-lupa" data-lupa aria-hidden="true"></span>
+      </figure>
+      <p class="sp-tip">Pasá el dedo por el mango para ver la miniatura de cerca.</p>
+    </div>
+  </div>
+</section>
+<section class="sp-ideas" aria-labelledby="sp-ideas-tit">
+  <div class="wrap">
+    <h2 id="sp-ideas-tit" data-reveal>Lo que llevás con vos</h2>
+    <p data-reveal>Cada mango se arma para quien lo va a usar. Estas son las ideas que más les piden.</p>
+    <ul class="sp-ideas__lista">
+      <li data-reveal><figure class="sp-idea"><img src="./fotos/hereford.webp" alt="Un toro Hereford en miniatura sobre pasto" loading="lazy" style="object-position: 58% 40%"><figcaption>Tu raza<small>Hereford, Holando y más</small></figcaption></figure></li>
+      <li data-reveal><figure class="sp-idea"><img src="./fotos/jinete.webp" alt="Un jinete en miniatura galopando dentro del mango" loading="lazy" style="object-position: 60% 32%"><figcaption>Tu caballo<small>Con su pelaje y su jinete</small></figcaption></figure></li>
+      <li data-reveal><figure class="sp-idea"><img src="./fotos/perro.webp" alt="Un perro blanco y negro en miniatura jugando con una pelota" loading="lazy" style="object-position: 55% 35%"><figcaption>Tu perro<small>El compañero del campo</small></figcaption></figure></li>
+      <li data-reveal><figure class="sp-idea"><img src="./fotos/nombre.webp" alt="Un mango con el nombre Magalí en letras doradas" loading="lazy" style="object-position: 68% 25%"><figcaption>Tu nombre<small>O la marca del campo</small></figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+<section class="catalogo catalogo--vitrina" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Escenas para elegir</h2><p class="catalogo__intro" data-reveal>Estas son algunas que ya hicieron. Elegí una o contá la tuya: tu caballo, tu raza, tu perro o tu nombre. El pedido les llega por WhatsApp.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se encarga</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la escena</h3><p>Una de las que ya hicieron, o la que imaginás.</p></li>
+      <li data-reveal><h3>Contás los detalles</h3><p>El pelaje, la raza, el nombre o la marca.</p></li>
+      <li data-reveal><h3>Te responden por WhatsApp</h3><p>Con precio, demora y envío a todo el país.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Sueño Pampa, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué lleva adentro el mango?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Una escena de campo en miniatura dentro de resina transparente: un animal, un gaucho, un nombre o un símbolo.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Lo hacen con mi caballo o mi raza?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, son a pedido. Contá el pelaje, la raza o lo que quieras y te lo cotizan.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, a todo el país.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hay alguno listo para entregar?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>A veces publican cuchillos con entrega inmediata. Preguntá en el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto salen?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los precios te los pasan al recibir el pedido, según la escena.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Sueño Pampa</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/sueno.pampa/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@sueno.pampa</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5492302524160" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">2302 52-4160</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Sueño Pampa</strong> · Cuchillos personalizados con escenas de campo en miniatura · Envíos a todo el país</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Para las fiestas</p>
+    <h2 id="navidad-tit">Un regalo con su campo adentro</h2>
+    <p class="navidad__texto" id="navidad-txt">Son a pedido y llevan su tiempo. Si es para regalar, marcalo en el pedido y te dicen si llega.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Sueño Pampa lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"sueno-pampa","marca":"Sueño Pampa","mayorista":false,"textos":{"regalo":"Es para regalar"},"entrega":{"envio":true},"categorias":[{"id":"animales","nombre":"Animales"},{"id":"gauchos","nombre":"Escenas de campo"},{"id":"nombre","nombre":"Nombres y símbolos"}],"productos":[{"id":"caballo-pintado","nombre":"Caballo pintado con su dueño","cat":"gauchos","detalle":"Caballo ensillado, figura y cartel con nombre.","personalizar":"¿Qué dice el cartel?","arte":{"src":"caballo","pos":"50% 40%"}},{"id":"jinete","nombre":"Jinete a la carrera","cat":"gauchos","detalle":"Un jinete al galope sobre mango oscuro.","personalizar":"¿Qué pelaje y qué jinete?","arte":{"src":"jinete","pos":"60% 35%"}},{"id":"gaucho-perro","nombre":"Gaucho con su perro","cat":"gauchos","detalle":"Un hombre sentado en el pasto con su perro.","personalizar":"¿Cómo es el perro?","arte":{"src":"gaucho","pos":"55% 30%"}},{"id":"bayo","nombre":"Caballo bayo pastando","cat":"animales","detalle":"Con un hombre agachado al lado, sobre pasto.","personalizar":"¿Qué pelaje?","arte":{"src":"bayo","pos":"50% 35%"}},{"id":"hereford","nombre":"Toro Hereford","cat":"animales","detalle":"Sobre pasto, con mango de madera clara.","arte":{"src":"hereford","pos":"50% 40%"}},{"id":"holando","nombre":"Vaca Holando","cat":"animales","detalle":"Con su caravana, sobre pasto.","personalizar":"¿Número de caravana?","arte":{"src":"vaca","pos":"50% 45%"}},{"id":"perro","nombre":"Perro con su pelota","cat":"animales","detalle":"Un perro blanco y negro jugando en el pasto.","personalizar":"¿Cómo es tu perro?","arte":{"src":"perro","pos":"50% 40%"}},{"id":"nombre","nombre":"Tu nombre en dorado","cat":"nombre","detalle":"Letras doradas con un adorno arriba, dentro de la resina.","personalizar":"¿Qué nombre?","arte":{"src":"nombre","pos":"60% 35%"}},{"id":"sol","nombre":"Guarda pampa y Sol de Mayo","cat":"nombre","detalle":"Guarda celeste y blanca con un sol dorado.","arte":{"src":"sol","pos":"45% 55%"}},{"id":"a-pedido","nombre":"Escena a pedido","cat":"gauchos","detalle":"Contá la escena que imaginás y te la cotizan.","personalizar":"¿Qué escena querés?","arte":{"src":"vaca","pos":"50% 45%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('sueno-pampa');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const fig = document.querySelector('[data-vitrina]');
+const lupa = document.querySelector('[data-lupa]');
+const Z = 2.3;
+function poner(x, y) {
+  const w = fig.clientWidth, h = fig.clientHeight;
+  if (!w || !h) return;
+  x = Math.max(0, Math.min(w, x)); y = Math.max(0, Math.min(h, y));
+  const d = lupa.offsetWidth;
+  lupa.style.left = x + 'px'; lupa.style.top = y + 'px';
+  lupa.style.backgroundSize = (w * Z) + 'px ' + (h * Z) + 'px';
+  lupa.style.backgroundPosition = (d / 2 - x * Z) + 'px ' + (d / 2 - y * Z) + 'px';
+}
+if (fig && lupa) {
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let tocado = false, paseo = null;
+  const o = { x: 0.3, y: 0.42 };
+  const ubicar = () => poner(o.x * fig.clientWidth, o.y * fig.clientHeight);
+  ubicar();
+  window.addEventListener('resize', ubicar);
+  const mover = (e) => {
+    tocado = true; if (paseo) { paseo.pause(); paseo = null; }
+    const r = fig.getBoundingClientRect();
+    o.x = (e.clientX - r.left) / r.width; o.y = (e.clientY - r.top) / r.height;
+    ubicar();
+  };
+  fig.addEventListener('pointermove', mover);
+  fig.addEventListener('pointerdown', mover);
+  if (!quieto) {
+    const io = new IntersectionObserver((es) => {
+      if (!es.some((x) => x.isIntersecting)) return;
+      io.unobserve(fig);
+      if (tocado) return;
+      paseo = animate(o, { x: [0.3, 0.82, 0.62], y: [0.44, 0.4, 0.42], duration: 4200, delay: 500, ease: 'inOutSine', onUpdate: ubicar });
+    }, { threshold: 0.5 });
+    io.observe(fig);
+  }
+}
+</script>
+</body>
+</html>
