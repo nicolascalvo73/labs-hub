@@ -206,7 +206,7 @@ const nota = document.querySelector('[data-cabos-nota]');
 const cual = document.querySelector('[data-cabos-cual]');
 const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const chip = (id) => document.querySelector('.catalogo .chip[data-cat="' + id + '"]');
-const nombres = { asta: 'asta', madera: 'madera', combinado: 'cabo combinado' };
+const nombres = { asta: 'asta', madera: 'madera', combinado: 'combinado' };
 function elegir(id) {
   botones.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cabo === id)));
   const c = chip(id || 'todo') || document.querySelector('.catalogo .chip');

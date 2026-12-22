@@ -54,7 +54,8 @@ export function iniciar({ arte }) {
   flota.type = 'button';
   flota.className = 'flota';
   flota.setAttribute('data-open-cart', '');
-  flota.innerHTML = `<span>Ver ${esc(rotulo.charAt(0).toLowerCase() + rotulo.slice(1))}</span><span class="flota__n" data-cart-count hidden>0</span>`;
+  const verbo = { consultar: 'tu consulta', cotizar: 'tu cotización', reservar: 'tu reserva', pedir: 'tu pedido' }[rotulo.toLowerCase()];
+  flota.innerHTML = `<span>Ver ${esc(verbo || (rotulo.charAt(0).toLowerCase() + rotulo.slice(1)))}</span><span class="flota__n" data-cart-count hidden>0</span>`;
   document.body.appendChild(flota);
   const contadores = document.querySelectorAll('[data-cart-count]');
   const botonesCarrito = document.querySelectorAll('[data-open-cart]');
