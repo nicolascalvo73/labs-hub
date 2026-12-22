@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tradición Pampa · Parrillas y fogoneros artesanales de hierro, a medida</title>
+<meta name="description" content="Tradición Pampa: parrillas y fogoneros artesanales de fabricación propia en hierro fino y grueso, con cruz, ruedas o carro. Cotizá tu modelo y consultalo por mensaje. Envíos a todo el país.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2a2624">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%232a2624%22%2F%3E%3Cpath%20d%3D%22M5%2015h22a11%207%200%200%201-22%200z%22%20fill%3D%22%23a0522d%22%2F%3E%3Cpath%20d%3D%22M16%204v11M11%207h10M11%2011h10%22%20stroke%3D%22%23ebe6df%22%20stroke-width%3D%221.6%22%2F%3E%3Cpath%20d%3D%22M9%2022l-2%206M23%2022l2%206%22%20stroke%3D%22%23a0522d%22%20stroke-width%3D%222.2%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.tradicion-pampa {
+  --bg: #2a2624; --fg: #ebe6df; --muted: #b7aea3; --surface: #34302d; --surface-2: #403a36;
+  --line: #48413c; --line-strong: #6e655d; --accent: #d9622b; --accent-fg: #fff; --accent-text: #f08a55;
+  --radius: 4px; --radius-op: 4px; --radius-btn: 4px; --font-display: 'Bebas Neue', Impact, sans-serif; --font-body: 'Lora', Georgia, serif;
+  --font-card: 'Bebas Neue', Impact, sans-serif; --card-weight: 400; --display-weight: 400; --arte-bg: #403a36; --ok: #d9622b; --ok-fg: #fff;
+  --aviso-bg: #a0522d; --aviso-fg: #fff;
+}
+.tp-logo { font-family: 'Bebas Neue', Impact, sans-serif; font-size: 1.6rem; letter-spacing: .04em; line-height: 1; color: #ebe6df; }
+.tp-logo b { font-weight: 400; color: #d9622b; }
+.tp-hero { position: relative; min-height: min(88svh, 52rem); display: grid; align-items: end; overflow: hidden; }
+.tp-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+.tp-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent 35%, rgba(26,23,21,.92)); }
+.tp-hero .wrap { position: relative; z-index: 1; padding-block: 2rem 2.4rem; }
+.tp-hero h1 { font-family: 'Bebas Neue', Impact, sans-serif; font-weight: 400; font-size: clamp(3.2rem, 1.6rem + 7.5vw, 7rem); line-height: .9; margin: 0 0 .8rem; letter-spacing: .01em; }
+.tp-hero p { margin: 0; max-width: 30rem; font-size: 1.08rem; color: #e2dbd2; }
+/* Elegí la base */
+.tp-bases { padding-block: clamp(2.4rem, 6vw, 4rem); }
+.tp-bases h2 { font-family: 'Bebas Neue', Impact, sans-serif; font-weight: 400; font-size: clamp(2.4rem, 1.4rem + 4vw, 4rem); line-height: .95; margin: 0 0 .5rem; }
+.tp-bases .wrap > p { margin: 0 0 1.2rem; color: var(--muted); max-width: 32rem; }
+.tp-sel { display: flex; gap: .5rem; overflow-x: auto; padding-bottom: .4rem; margin-bottom: 1rem; }
+.tp-sel button { flex: none; min-height: 44px; padding: .5rem 1rem; border: 1px solid var(--line-strong); background: transparent; color: #ebe6df;
+  font: 400 1.25rem 'Bebas Neue', Impact, sans-serif; letter-spacing: .04em; border-radius: 4px; cursor: pointer; }
+.tp-sel button[aria-pressed="true"] { background: #d9622b; border-color: #d9622b; color: #fff; }
+.tp-sel button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.tp-vista { margin: 0; display: grid; gap: .8rem; }
+@media (min-width: 54rem) { .tp-vista { grid-template-columns: 1.4fr 1fr; align-items: end; } }
+.tp-vista__img { position: relative; aspect-ratio: 4 / 5; overflow: hidden; border-radius: 4px; background: #403a36; }
+@media (min-width: 54rem) { .tp-vista__img { aspect-ratio: 4 / 3; } }
+.tp-vista__img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tp-vista figcaption b { display: block; font: 400 2rem/1 'Bebas Neue', Impact, sans-serif; letter-spacing: .02em; margin-bottom: .3rem; }
+.tp-vista figcaption span { color: var(--muted); }
+/* Donde están */
+.tp-casas { background: #ebe6df; color: #2a2624; padding-block: clamp(2.4rem, 6vw, 4rem); }
+.tp-casas h2 { font-family: 'Bebas Neue', Impact, sans-serif; font-weight: 400; font-size: clamp(2.2rem, 1.3rem + 3.6vw, 3.6rem); line-height: .95; margin: 0 0 .5rem; }
+.tp-casas .wrap > p { margin: 0 0 1.4rem; color: #5b524a; max-width: 32rem; }
+.tp-mosaico { display: grid; grid-template-columns: repeat(2, 1fr); gap: .6rem; }
+@media (min-width: 54rem) { .tp-mosaico { grid-template-columns: 2fr 1fr 1fr; } }
+.tp-mosaico img { width: 100%; height: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 4px; display: block; }
+.tp-mosaico .ancha { grid-column: span 2; aspect-ratio: 4 / 3; }
+@media (min-width: 54rem) { .tp-mosaico .ancha { grid-column: auto; grid-row: span 2; aspect-ratio: auto; } }
+.catalogo--bases .catalogo__head h2 { font-family: 'Bebas Neue', Impact, sans-serif; font-weight: 400; font-size: clamp(2.4rem, 1.4rem + 4vw, 4rem); }
+.catalogo--bases .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--bases .prod { background: var(--surface); border: 1px solid var(--line); }
+.catalogo--bases .prod__nombre { font-size: 1.5rem; letter-spacing: .02em; }
+.catalogo--bases .sumar { background: #d9622b; color: #fff; }
+
+</style>
+</head>
+<body class="tradicion-pampa sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Tradición Pampa. Fotos y textos de su Instagram. Medidas, precios y demoras se confirman con Tradición Pampa.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="tp-logo">Tradición <b>Pampa</b></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Cotizar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="tp-hero">
+  <img src="./fotos/fogonero-pileta.webp" alt="Un fogonero de hierro con la cruz cargada de costillar, junto a una pileta">
+  <div class="wrap">
+    <h1 data-split>Fuego de hierro, hecho a mano</h1>
+    <p data-rise>Parrillas y fogoneros artesanales de fabricación propia, en hierro fino o grueso. Cotizá tu modelo a medida, con envío a todo el país.</p>
+  </div>
+</section>
+<section class="tp-bases" aria-labelledby="tp-bas-tit">
+  <div class="wrap">
+    <h2 id="tp-bas-tit" data-reveal>Primero, la base</h2>
+    <p data-reveal>Todos arrancan igual: un aro de hierro para el fuego. Lo que cambia es sobre qué se apoya.</p>
+    <div class="tp-sel" role="group" aria-label="Base">
+      <button type="button" aria-pressed="true" data-base="patas" data-t="Con patas" data-d="Firme en el piso, con cruz para el asado." data-f="fogonero-patas" data-pos="50% 50%">Con patas</button>
+      <button type="button" aria-pressed="false" data-base="ruedas" data-t="Con ruedas de hierro" data-d="Para moverlo por el jardín." data-f="ruedas-asado" data-pos="50% 55%">Con ruedas de hierro</button>
+      <button type="button" aria-pressed="false" data-base="carro" data-t="Tipo carro" data-d="Sobre ruedas, con cruz y parrilla." data-f="fogonero-carro" data-pos="50% 55%">Tipo carro</button>
+    </div>
+    <figure class="tp-vista" data-reveal>
+      <div class="tp-vista__img"><img src="./fotos/fogonero-patas.webp" alt="" data-base-img style="object-position: 50% 50%"></div>
+      <figcaption><b data-base-t>Con patas</b><span data-base-d>Firme en el piso, con cruz para el asado.</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="tp-casas" aria-labelledby="tp-cas-tit">
+  <div class="wrap">
+    <h2 id="tp-cas-tit" data-reveal>Ya están en muchos patios</h2>
+    <p data-reveal>Frente a la laguna, en el jardín o en la galería. Cada uno se arma para el lugar donde va.</p>
+    <div class="tp-mosaico" data-reveal>
+      <img class="ancha" src="./fotos/nordelta.webp" alt="Un fogonero con parrilla y banco de madera frente a una laguna" loading="lazy" style="object-position: 40% 60%">
+      <img src="./fotos/parrilla-banco.webp" alt="Una parrilla con ruedas, cruz y tabla de apoyo en un parque" loading="lazy" style="object-position: 50% 55%">
+      <img src="./fotos/fogonero-parrilla.webp" alt="Un fogonero redondo con media parrilla y cruz rebatible" loading="lazy">
+      <img src="./fotos/carro-rojo.webp" alt="Un fogonero sobre un carro de ruedas de hierro" loading="lazy">
+      <img src="./fotos/fogonero-cruz.webp" alt="Un fogonero con patas y cruz sobre un deck de madera" loading="lazy" style="object-position: 50% 60%">
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--bases" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Los modelos</h2><p class="catalogo__intro" data-reveal>Elegí el modelo y el hierro, contá cómo lo querés y te pasan la cotización.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se cotiza</h2>
+    <ol>
+      <li data-reveal><h3>Elegís el modelo</h3><p>Con patas, ruedas o carro, en hierro fino o grueso.</p></li>
+      <li data-reveal><h3>Contás cómo lo querés</h3><p>Medida, cruz, parrilla o banco de apoyo.</p></li>
+      <li data-reveal><h3>Te pasan la cotización</h3><p>Con precio, demora y envío a todo el país.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Tradición Pampa, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Los hacen ellos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, son de fabricación propia, en hierro fino o grueso.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen modelos a medida?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, podés cotizar tu modelo personalizado.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, a todo el país.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Las formas de pago te las pasan con la cotización.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto salen?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Depende del modelo, la medida y el hierro. Te pasan el precio al cotizar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Tradición Pampa</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/tradicionpampa/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@tradicionpampa</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Tradición Pampa</strong> · Parrillas y fogoneros artesanales · Fabricación propia en hierro · Envíos a todo el país</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Para las fiestas</p>
+    <h2 id="navidad-tit">El asado de fin de año, al fuego</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la cotización y te dicen si llega a tiempo.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar cotización de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la cotización queda marcado que es para regalar, y Tradición Pampa lo ve al recibirla.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"tradicion-pampa","marca":"Tradición Pampa","mayorista":false,"textos":{"sumar":"Cotizar este","sumado":"Anotado","titulo":"Tu cotización","vacio":"Elegí uno o más modelos para cotizar.","enviar":"Pedir cotización","regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":[]},"categorias":[{"id":"fogoneros","nombre":"Fogoneros"},{"id":"parrillas","nombre":"Parrillas"}],"productos":[{"id":"patas","nombre":"Fogonero con patas y cruz","cat":"fogoneros","detalle":"Aro de hierro sobre tres patas, con cruz para el asado.","opciones":{"Hierro":["Grueso","Fino"]},"personalizar":"¿Qué medida?","sinCantidad":true,"arte":{"src":"fogonero-patas","pos":"50% 50%"}},{"id":"media-parrilla","nombre":"Fogonero con media parrilla","cat":"fogoneros","detalle":"Media parrilla, manijas y cruz rebatible.","opciones":{"Hierro":["Grueso","Fino"]},"personalizar":"¿Qué medida?","sinCantidad":true,"arte":{"src":"fogonero-parrilla","pos":"50% 50%"}},{"id":"carro","nombre":"Fogonero tipo carro","cat":"fogoneros","detalle":"Sobre ruedas de hierro, con cruz.","opciones":{"Hierro":["Grueso","Fino"]},"personalizar":"¿Qué medida?","sinCantidad":true,"arte":{"src":"fogonero-carro","pos":"50% 55%"}},{"id":"ruedas","nombre":"Parrilla con ruedas de hierro","cat":"parrillas","detalle":"Ruedas grandes, parrilla, cruz y bandeja lateral.","opciones":{"Hierro":["Grueso","Fino"]},"personalizar":"¿Qué medida?","sinCantidad":true,"arte":{"src":"ruedas-asado","pos":"50% 55%"}},{"id":"banco","nombre":"Parrilla con tabla de apoyo","cat":"parrillas","detalle":"Con ruedas, cruz y una tabla de madera para trabajar.","opciones":{"Hierro":["Grueso","Fino"]},"personalizar":"¿Qué medida?","sinCantidad":true,"arte":{"src":"parrilla-banco","pos":"50% 55%"}},{"id":"medida","nombre":"Modelo a medida","cat":"parrillas","detalle":"Contá cómo lo imaginás y te lo cotizan.","personalizar":"¿Cómo lo querés?","sinCantidad":true,"arte":{"src":"carro-rojo","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('tradicion-pampa');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const img = document.querySelector('[data-base-img]');
+const t = document.querySelector('[data-base-t]');
+const d = document.querySelector('[data-base-d]');
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('[data-base]').forEach((b) => b.addEventListener('click', () => {
+  document.querySelectorAll('[data-base]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  const cambiar = () => { img.src = './fotos/' + b.dataset.f + '.webp'; img.style.objectPosition = b.dataset.pos; t.textContent = b.dataset.t; d.textContent = b.dataset.d; };
+  if (quieto) return cambiar();
+  animate(img, { opacity: [1, 0], x: [0, -24], duration: 180, ease: 'inQuad', onComplete: () => { cambiar(); animate(img, { opacity: [0, 1], x: [24, 0], duration: 420, ease: 'outCubic' }); } });
+}));
+</script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oveja Muebles · Muebles de madera maciza hechos en Traslasierra</title>
+<meta name="description" content="Oveja Muebles, Traslasierra, Córdoba: mesas de guayubira, kiri y petiribí, racks de álamo y muebles a medida en madera maciza. Armá tu consulta y mandala por WhatsApp. Envíos a todo el país.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f3eee6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%235a3b24%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2215%22%20r%3D%224%22%20fill%3D%22%23f3eee6%22%2F%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2212%22%20r%3D%224.5%22%20fill%3D%22%23f3eee6%22%2F%3E%3Ccircle%20cx%3D%2221%22%20cy%3D%2216%22%20r%3D%224%22%20fill%3D%22%23f3eee6%22%2F%3E%3Ccircle%20cx%3D%2215%22%20cy%3D%2218%22%20r%3D%224%22%20fill%3D%22%23f3eee6%22%2F%3E%3Cpath%20d%3D%22M13%2021v4M19%2021v4%22%20stroke%3D%22%23f3eee6%22%20stroke-width%3D%221.8%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.oveja-muebles {
+  --bg: #f3eee6; --fg: #2b241d; --muted: #6d6256; --surface: #faf7f1; --surface-2: #e8dfd1;
+  --line: #e3d9c9; --line-strong: #c4b49b; --accent: #5a3b24; --accent-fg: #fff; --accent-text: #5a3b24;
+  --radius: 6px; --radius-op: 999px; --radius-btn: 999px; --font-display: 'Fraunces', Georgia, serif; --font-body: 'Karla', system-ui, sans-serif;
+  --font-card: 'Fraunces', Georgia, serif; --card-weight: 600; --display-weight: 400; --arte-bg: #e8dfd1; --ok: #7c8a6a; --ok-fg: #fff;
+  --aviso-bg: #7c8a6a; --aviso-fg: #fff;
+}
+.ov-logo { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.25rem; color: #5a3b24; }
+.ov-logo i { font-weight: 400; color: var(--muted); }
+.ov-hero { padding-block: clamp(1.4rem, 4vw, 2.6rem) clamp(2rem, 5vw, 3rem); }
+.ov-hero__in { display: grid; gap: 1.4rem; }
+@media (min-width: 54rem) { .ov-hero__in { grid-template-columns: 1fr 1.1fr; align-items: center; } }
+.ov-hero__k { margin: 0 0 .6rem; color: #7c8a6a; font-weight: 700; letter-spacing: .04em; }
+.ov-hero h1 { font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: clamp(2.5rem, 1.4rem + 5vw, 4.8rem); line-height: 1; margin: 0 0 1rem; letter-spacing: -.01em; }
+.ov-hero__sub { margin: 0; max-width: 30rem; color: var(--muted); font-size: 1.08rem; }
+.ov-hero figure { margin: 0; aspect-ratio: 4 / 5; border-radius: 6px; overflow: hidden; }
+.ov-hero figure img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* La ficha con cotas */
+.ov-ficha { padding-block: clamp(2.4rem, 6vw, 4rem); border-top: 1px solid var(--line); }
+.ov-ficha h2, .ov-maderas h2 { font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3rem); margin: 0 0 .5rem; }
+.ov-ficha .wrap > p { margin: 0 0 1.4rem; color: var(--muted); max-width: 32rem; }
+.ov-plano { display: grid; gap: 1rem; }
+@media (min-width: 54rem) { .ov-plano { grid-template-columns: 1fr 1fr; align-items: center; } }
+.ov-plano svg { width: 100%; height: auto; display: block; }
+.ov-plano .tapa { fill: #e5d3b7; stroke: #5a3b24; stroke-width: 2; }
+.ov-plano .veta { fill: none; stroke: #b48a5a; stroke-width: 1.2; opacity: .7; }
+.ov-plano .cota { fill: none; stroke: #2b241d; stroke-width: 1.2; }
+.ov-plano text { font: 600 15px 'Karla', sans-serif; fill: #2b241d; }
+.ov-plano figure { margin: 0; }
+.ov-plano img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; display: block; }
+.ov-datos { list-style: none; margin: .8rem 0 0; padding: 0; display: grid; gap: .3rem; }
+.ov-datos li { padding-left: 1rem; position: relative; }
+.ov-datos li::before { content: ''; position: absolute; left: 0; top: .6em; width: .45rem; height: 1px; background: #5a3b24; }
+/* Muestrario */
+.ov-maderas { background: #5a3b24; color: #f6efe4; padding-block: clamp(2.4rem, 6vw, 4rem); }
+.ov-maderas .wrap > p { margin: 0 0 1.4rem; color: #e0d2bd; max-width: 32rem; }
+.ov-muestras { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+@media (min-width: 54rem) { .ov-muestras { grid-template-columns: repeat(3, 1fr); } }
+.ov-muestra { display: grid; grid-template-columns: 5.5rem 1fr; gap: .9rem; align-items: center; }
+.ov-muestra img { width: 5.5rem; height: 5.5rem; object-fit: cover; border-radius: 50%; display: block; border: 3px solid #f6efe4; transform: scale(1.0); }
+.ov-muestra b { display: block; font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.3rem; }
+.ov-muestra span { color: #e0d2bd; }
+.catalogo--ficha .catalogo__head h2 { font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: clamp(2.1rem, 1.3rem + 3vw, 3.4rem); }
+.catalogo--ficha .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--ficha .prod { background: var(--surface); border: 1px solid var(--line); }
+.catalogo--ficha .prod__arte { aspect-ratio: 4 / 3; }
+.catalogo--ficha .sumar { background: #5a3b24; color: #fff; }
+
+</style>
+</head>
+<body class="oveja-muebles sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Oveja Muebles. Fotos y medidas de su Instagram. Precios, stock y demoras se confirman con Oveja Muebles.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="ov-logo">Oveja <i>Muebles</i></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="ov-hero">
+  <div class="wrap ov-hero__in">
+    <div>
+      <p class="ov-hero__k" data-rise>Yami y Esteban · Traslasierra</p>
+      <h1 data-split>Muebles que hacen de tu casa un hogar</h1>
+      <p class="ov-hero__sub" data-rise>Mesas, racks y camastros en madera maciza: guayubira, petiribí, kiri y álamo. Algunos en stock, otros a medida, con envíos a todo el país.</p>
+    </div>
+    <figure data-reveal><img src="./fotos/comedor.webp" alt="Una mesa de comedor de guayubira con sillas de madera, en el campo" style="object-position: 45% 50%"></figure>
+  </div>
+</section>
+<section class="ov-ficha" aria-labelledby="ov-fic-tit">
+  <div class="wrap">
+    <h2 id="ov-fic-tit" data-reveal>Medidas de verdad</h2>
+    <p data-reveal>La mesa de comedor de guayubira, como la publicaron: tapa súper maciza y patas en H.</p>
+    <div class="ov-plano">
+      <svg viewBox="0 0 420 300" role="img" aria-label="Plano de la mesa: 1,80 metros de largo por 0,90 de ancho, tapa de dos pulgadas">
+        <rect class="tapa" x="40" y="60" width="340" height="170" rx="4"/>
+        <path class="veta" d="M48 110 C140 96 220 130 372 104"/><path class="veta" d="M48 160 C150 176 250 140 372 168"/><path class="veta" d="M48 200 C160 190 260 214 372 196"/>
+        <path class="cota" data-cota d="M40 36 H380 M40 28 V44 M380 28 V44"/>
+        <path class="cota" data-cota d="M404 60 V230 M396 60 H412 M396 230 H412"/>
+        <text x="210" y="24" text-anchor="middle" data-cota-t>1,80 m</text>
+        <text x="410" y="150" text-anchor="middle" transform="rotate(90 410 150)" data-cota-t>0,90 m</text>
+        <text x="210" y="266" text-anchor="middle" data-cota-t>Tapa de 2 pulgadas</text>
+      </svg>
+      <div>
+        <figure data-reveal><img src="./fotos/set-guayubira.webp" alt="La tapa de guayubira con sus vetas y las sillas" loading="lazy"></figure>
+        <ul class="ov-datos" data-reveal>
+          <li>Guayubira maciza</li>
+          <li>Patas estilo H</li>
+          <li>Con 4 o 6 sillas Bali, a elección</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="ov-maderas" aria-labelledby="ov-mad-tit">
+  <div class="wrap">
+    <h2 id="ov-mad-tit" data-reveal>El muestrario</h2>
+    <p data-reveal>Cada madera tiene su carácter. Si no sabés cuál elegir, te lo cuentan por WhatsApp.</p>
+    <ul class="ov-muestras">
+      <li class="ov-muestra" data-reveal><img src="./fotos/detalle.webp" alt="" loading="lazy" style="object-position: 50% 40%" data-muestra><div><b>Guayubira</b><span>Vetas oscuras sobre fondo claro. No hay dos iguales.</span></div></li>
+      <li class="ov-muestra" data-reveal><img src="./fotos/kiri.webp" alt="" loading="lazy" style="object-position: 40% 40%" data-muestra><div><b>Kiri</b><span>Clara y liviana, de veta suave.</span></div></li>
+      <li class="ov-muestra" data-reveal><img src="./fotos/rack.webp" alt="" loading="lazy" style="object-position: 50% 50%" data-muestra><div><b>Álamo</b><span>Clara, para laquear y lucir la veta.</span></div></li>
+    </ul>
+  </div>
+</section>
+<section class="catalogo catalogo--ficha" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Para elegir</h2><p class="catalogo__intro" data-reveal>Algunas piezas están en stock y otras se hacen a medida. Elegí, contá la medida y te responden por WhatsApp.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís el mueble</h3><p>Del catálogo, o contás el que imaginás.</p></li>
+      <li data-reveal><h3>Contás medida y madera</h3><p>Guayubira, kiri, petiribí o álamo.</p></li>
+      <li data-reveal><h3>Te responden Yami y Esteban</h3><p>Con precio, demora y envío a todo el país.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Oveja Muebles, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde están?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Traslasierra, Córdoba.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, a todo el país.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen muebles a medida?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, también mesas a medida.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué maderas usan?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Guayubira, petiribí, kiri y álamo, entre otras.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto salen?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los precios y la demora te los pasan por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Oveja Muebles</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/ovejamuebles/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@ovejamuebles</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493542412228" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">3542 41-2228</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Oveja Muebles</strong> · Muebles de madera maciza · Traslasierra, Córdoba · Envíos a todo el país</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Para las fiestas</p>
+    <h2 id="navidad-tit">La mesa donde se juntan todos</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te dicen qué hay en stock para entregar ya.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Oveja Muebles lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"oveja-muebles","marca":"Oveja Muebles","mayorista":false,"textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":["Traslasierra"]},"categorias":[{"id":"mesas","nombre":"Mesas"},{"id":"living","nombre":"Living"},{"id":"afuera","nombre":"Afuera"}],"productos":[{"id":"comedor","nombre":"Mesa de comedor de guayubira","cat":"mesas","detalle":"1,80 x 0,90 m, tapa de 2 pulgadas y patas en H.","opciones":{"Sillas":["Sin sillas","4 sillas Bali","6 sillas Bali"]},"sinCantidad":true,"arte":{"src":"comedor","pos":"45% 50%"}},{"id":"kiri","nombre":"Mesa redonda de kiri","cat":"mesas","detalle":"120 cm, kiri macizo de 2 pulgadas y patas Gervasoni.","sinCantidad":true,"arte":{"src":"kiri","pos":"40% 40%"}},{"id":"stock","nombre":"Mesa de comedor en stock","cat":"mesas","detalle":"De las que tienen con entrega inmediata.","personalizar":"¿Qué medida buscás?","sinCantidad":true,"arte":{"src":"petiribi","pos":"50% 40%","badge":"En stock"}},{"id":"medida","nombre":"Mesa a medida","cat":"mesas","detalle":"Elegís medida, madera y patas.","personalizar":"¿Qué medida y madera?","sinCantidad":true,"arte":{"src":"set-guayubira","pos":"50% 50%"}},{"id":"rack","nombre":"Rack TV de álamo macizo","cat":"living","detalle":"1,60 m de largo, 40 cm de profundidad y 60 cm de alto, laqueado.","opciones":{"Frente":["3 puertas","3 cajones"]},"sinCantidad":true,"arte":{"src":"rack","pos":"50% 50%"}},{"id":"ratona","nombre":"Mesa ratona","cat":"living","detalle":"Madera maciza con patas cruzadas.","sinCantidad":true,"arte":{"src":"ratona","pos":"50% 45%"}},{"id":"camastros","nombre":"Camastros","cat":"afuera","detalle":"Reposeras de madera para la pileta.","sinCantidad":true,"arte":{"src":"camastros","pos":"50% 60%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('oveja-muebles');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, svg, stagger } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+  // Las cotas del plano se trazan cuando la mesa aparece.
+  const plano = document.querySelector('.ov-plano svg');
+  document.querySelectorAll('[data-cota-t]').forEach((t) => { t.style.opacity = '0'; });
+  const io = new IntersectionObserver((es) => {
+    if (!es[0].isIntersecting) return;
+    io.unobserve(plano);
+    try { animate(svg.createDrawable('[data-cota]'), { draw: ['0 0', '0 1'], duration: 900, delay: stagger(300), ease: 'inOutQuad' }); } catch (e) {}
+    animate('[data-cota-t]', { opacity: [0, 1], duration: 500, delay: stagger(300, { start: 600 }), ease: 'outQuad' });
+  }, { threshold: .5 });
+  io.observe(plano);
+}
+</script>
+</body>
+</html>
