@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JONA Espejos · Espejos LED a medida, de luz cálida o fría, hechos en Mendoza</title>
+<meta name="description" content="JONA Espejos, Mendoza: fábrica de espejos LED retroiluminados a medida. Rectangulares, redondos y orgánicos, con luz cálida o fría. Armá tu consulta y mandala por WhatsApp. Envíos a todo el país.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#121417">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%23121417%22%2F%3E%3Crect%20x%3D%229%22%20y%3D%226%22%20width%3D%2214%22%20height%3D%2220%22%20rx%3D%223%22%20fill%3D%22none%22%20stroke%3D%22%23f4c56a%22%20stroke-width%3D%222.4%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.jona-espejos {
+  --bg: #121417; --fg: #eef0f2; --muted: #a2a8ae; --surface: #1d2126; --surface-2: #262b31;
+  --line: #2c3238; --line-strong: #4b535c; --accent: #f4c56a; --accent-fg: #1a1406; --accent-text: #f4c56a;
+  --radius: 14px; --radius-op: 999px; --radius-btn: 999px; --font-display: 'Sora', system-ui, sans-serif; --font-body: 'Sora', system-ui, sans-serif;
+  --font-card: 'Sora', system-ui, sans-serif; --card-weight: 600; --display-weight: 700; --arte-bg: #262b31; --ok: #f4c56a; --ok-fg: #1a1406;
+  --aviso-bg: #262b31; --aviso-fg: #eef0f2;
+}
+.jo-logo { font-family: 'Sora', sans-serif; font-weight: 700; letter-spacing: .22em; font-size: 1.15rem; color: #fff; }
+.jo-logo small { font-weight: 400; letter-spacing: .06em; font-size: .78rem; color: var(--muted); margin-left: .3rem; }
+.jo-hero { padding-block: clamp(1.4rem, 4vw, 2.8rem) clamp(2.2rem, 5vw, 3.4rem); }
+.jo-hero__grid { display: grid; gap: 1.4rem; }
+@media (min-width: 56rem) { .jo-hero__grid { grid-template-columns: 1fr 1fr; align-items: center; gap: 3rem; } }
+.jo-hero h1 { font-family: 'Sora', sans-serif; font-weight: 700; font-size: clamp(2.2rem, 1.2rem + 4.2vw, 4.2rem); line-height: 1.04; letter-spacing: -.02em; margin: 0 0 1rem; max-width: 13ch; }
+.jo-hero__sub { margin: 0 0 1.4rem; color: var(--muted); max-width: 30rem; font-size: 1.04rem; }
+/* La llave de luz */
+.jo-llave { display: inline-flex; padding: .3rem; border-radius: 999px; background: #20252b; border: 1px solid var(--line); gap: .2rem; }
+.jo-llave button { min-height: 44px; padding: 0 1.2rem; border-radius: 999px; border: 0; background: transparent; color: var(--muted); font: 600 .95rem 'Sora', sans-serif; cursor: pointer; display: inline-flex; align-items: center; gap: .5rem; }
+.jo-llave button::before { content: ''; width: .7rem; height: .7rem; border-radius: 50%; background: currentColor; }
+.jo-llave button[data-luz="calida"]::before { background: #f4c56a; }
+.jo-llave button[data-luz="fria"]::before { background: #dfeefc; }
+.jo-llave button[aria-pressed="true"] { background: #f2f3f5; color: #121417; }
+.jo-llave button:focus-visible { outline: 2px solid #f4c56a; outline-offset: 2px; }
+.jo-cuadro { position: relative; margin: 0; aspect-ratio: 4 / 5; border-radius: 16px; overflow: hidden; background: #000; box-shadow: 0 30px 60px -30px rgba(244,197,106,.35); transition: box-shadow .6s; }
+.jo-cuadro[data-luz="fria"] { box-shadow: 0 30px 60px -30px rgba(223,238,252,.4); }
+.jo-cuadro img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.jo-cuadro img[data-foto="fria"] { opacity: 0; }
+.jo-cuadro figcaption { position: absolute; left: .8rem; bottom: .8rem; font-size: .8rem; padding: .3rem .7rem; border-radius: 999px; background: rgba(0,0,0,.55); color: #fff; }
+/* El probador de medida */
+.jo-medida { padding-block: clamp(2.4rem, 6vw, 4rem); border-top: 1px solid var(--line); }
+.jo-medida h2 { font-family: 'Sora', sans-serif; font-weight: 700; font-size: clamp(1.8rem, 1.1rem + 2.6vw, 2.8rem); letter-spacing: -.01em; margin: 0 0 .4rem; }
+.jo-medida > .wrap > p { margin: 0 0 1.4rem; color: var(--muted); max-width: 34rem; }
+.jo-medida__grid { display: grid; gap: 1.4rem; }
+@media (min-width: 56rem) { .jo-medida__grid { grid-template-columns: 1fr 1.1fr; align-items: center; gap: 3rem; } }
+.jo-campos { display: grid; gap: 1rem; }
+.jo-campos fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .45rem; }
+.jo-campos legend { font-size: .9rem; color: var(--muted); margin-bottom: .45rem; padding: 0; }
+.jo-op { min-height: 44px; padding: 0 1rem; border-radius: 999px; border: 1px solid var(--line-strong); background: transparent; color: var(--fg); font: 600 .9rem 'Sora', sans-serif; cursor: pointer; }
+.jo-op[aria-pressed="true"] { background: #f2f3f5; color: #121417; border-color: #f2f3f5; }
+.jo-op:focus-visible { outline: 2px solid #f4c56a; outline-offset: 2px; }
+.jo-dims { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.jo-dims label { display: grid; gap: .35rem; font-size: .9rem; color: var(--muted); }
+.jo-dims input { min-height: 44px; font: 600 16px 'Sora', sans-serif; background: #20252b; color: #fff; border: 1px solid var(--line-strong); border-radius: 10px; padding: .4rem .8rem; width: 100%; }
+.jo-dims input:focus-visible { outline: 2px solid #f4c56a; outline-offset: 2px; }
+.jo-sumar { justify-self: start; min-height: 48px; padding: 0 1.4rem; border-radius: 999px; border: 0; background: #f4c56a; color: #1a1406; font: 700 1rem 'Sora', sans-serif; cursor: pointer; }
+.jo-sumar:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.jo-hecho { margin: 0; font-size: .9rem; color: var(--muted); min-height: 1.4em; }
+.jo-lienzo { position: relative; aspect-ratio: 1; max-width: 26rem; width: 100%; justify-self: center; border-radius: 16px; background: repeating-linear-gradient(90deg, #1a1e23 0 39px, #20252b 39px 40px), #1a1e23; display: grid; place-items: center; overflow: hidden; }
+.jo-espejo { position: absolute; left: 50%; top: 46%; transform: translate(-50%, -50%); background: linear-gradient(160deg, #3a4148, #23282e 60%); border: 2px solid rgba(255,255,255,.12);
+  box-shadow: 0 0 22px 6px rgba(244,197,106,.55), 0 0 60px 18px rgba(244,197,106,.22); border-radius: 6px; }
+.jo-lienzo[data-luz="fria"] .jo-espejo { box-shadow: 0 0 22px 6px rgba(223,238,252,.6), 0 0 60px 18px rgba(223,238,252,.25); }
+.jo-lienzo[data-forma="redondo"] .jo-espejo { border-radius: 50%; }
+.jo-lienzo[data-forma="organico"] .jo-espejo { border-radius: 38% 34% 30% 40% / 22% 26% 24% 20%; }
+.jo-cota { position: absolute; font-size: .82rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.jo-cota--ancho { left: 50%; bottom: .7rem; transform: translateX(-50%); }
+.jo-cota--alto { right: .7rem; top: 46%; transform: translateY(-50%) rotate(90deg); transform-origin: center; }
+.catalogo--luz .catalogo__head h2 { font-family: 'Sora', sans-serif; font-weight: 700; letter-spacing: -.01em; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3rem); }
+.catalogo--luz .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 36rem; }
+.catalogo--luz .prod { background: var(--surface); border: 1px solid var(--line); }
+.catalogo--luz .prod__arte { aspect-ratio: 4 / 5; }
+
+</style>
+</head>
+<body class="jona-espejos sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para JONA Espejos. Fotos y textos de su Instagram. Medidas, precios y colocación se confirman con JONA Espejos.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="jo-logo">JONA <small>Espejos</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="jo-hero">
+  <div class="wrap jo-hero__grid">
+    <div>
+      <h1 data-split>¿Cálida o fría? Tu espejo, a medida</h1>
+      <p class="jo-hero__sub" data-rise>Espejos LED retroiluminados hechos en su fábrica de Mendoza: rectangulares, redondos u orgánicos, con la luz que elijas. Envíos a todo el país y colocación en Mendoza.</p>
+      <div class="jo-llave" role="group" aria-label="Elegí la luz" data-rise>
+        <button type="button" data-luz="calida" aria-pressed="true">Luz cálida</button>
+        <button type="button" data-luz="fria" aria-pressed="false">Luz fría</button>
+      </div>
+    </div>
+    <figure class="jo-cuadro" data-cuadro data-luz="calida" data-reveal>
+      <img data-foto="calida" src="./fotos/rectangular.webp" alt="Un espejo rectangular con luz cálida sobre una bacha blanca">
+      <img data-foto="fria" src="./fotos/frio.webp" alt="Un espejo cuadrado con luz fría sobre una pared texturada" loading="lazy">
+      <figcaption data-cuadro-txt>Luz cálida · trabajo de JONA</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="jo-medida" aria-labelledby="jo-med-tit">
+  <div class="wrap">
+    <h2 id="jo-med-tit" data-reveal>Probá tu medida</h2>
+    <p data-reveal>Poné el ancho y el alto del lugar donde va. Es para que te des una idea; la medida final la confirman con vos.</p>
+    <div class="jo-medida__grid">
+      <div class="jo-campos" data-reveal>
+        <fieldset><legend>Forma</legend>
+          <button type="button" class="jo-op" data-forma="rectangular" aria-pressed="true">Rectangular</button>
+          <button type="button" class="jo-op" data-forma="redondo" aria-pressed="false">Redondo</button>
+          <button type="button" class="jo-op" data-forma="organico" aria-pressed="false">Orgánico</button>
+        </fieldset>
+        <fieldset><legend>Luz</legend>
+          <button type="button" class="jo-op" data-luz-m="calida" aria-pressed="true">Cálida</button>
+          <button type="button" class="jo-op" data-luz-m="fria" aria-pressed="false">Fría</button>
+        </fieldset>
+        <div class="jo-dims">
+          <label>Ancho (cm)<input type="number" inputmode="numeric" min="30" max="300" value="80" data-dim="ancho"></label>
+          <label>Alto (cm)<input type="number" inputmode="numeric" min="30" max="300" value="100" data-dim="alto"></label>
+        </div>
+        <button type="button" class="jo-sumar" data-sumar-medida>Sumar a la consulta</button>
+        <p class="jo-hecho" data-hecho aria-live="polite"></p>
+      </div>
+      <div class="jo-lienzo" data-lienzo data-forma="rectangular" data-luz="calida" aria-hidden="true">
+        <span class="jo-espejo" data-espejo></span>
+        <span class="jo-cota jo-cota--ancho" data-cota-ancho>80 cm</span>
+        <span class="jo-cota jo-cota--alto" data-cota-alto>100 cm</span>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--luz" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Modelos que ya hicieron</h2><p class="catalogo__intro" data-reveal>Todos se hacen a medida. Elegí el modelo, la luz y contá la medida: te responden por WhatsApp con precio, demora y envío.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se encarga</h2>
+    <ol>
+      <li data-reveal><h3>Elegís forma y luz</h3><p>Rectangular, redondo u orgánico; cálida o fría.</p></li>
+      <li data-reveal><h3>Pasás la medida</h3><p>Ancho y alto del lugar donde va.</p></li>
+      <li data-reveal><h3>Te responden por WhatsApp</h3><p>Con precio, demora, envío o colocación en Mendoza.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a JONA Espejos, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Los hacen a medida?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, fabrican cada espejo a medida, en forma rectangular, redonda u orgánica.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué luz tienen?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Cálida o fría, a elección. También hacen modelos con sensor.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos o colocación?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Envían a todo el país y colocan en Mendoza.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Venden por mayor?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, también venden por mayor.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto salen?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>El precio depende de la medida y el modelo: te lo pasan al recibir la consulta.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a JONA Espejos</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/jonaespejos/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@jonaespejos</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5492612584684" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">261 258-4684</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>JONA Espejos</strong> · Fábrica de espejos LED a medida · Mendoza · Envíos a todo el país · Venta por mayor</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Antes de las fiestas</p>
+    <h2 id="navidad-tit">El baño listo para recibir</h2>
+    <p class="navidad__texto" id="navidad-txt">Tienen stock disponible y hacen envíos. Si lo necesitás antes de una fecha, ponelo en la consulta y te dicen si llega.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado, y JONA Espejos lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"jona-espejos","marca":"JONA Espejos","mayorista":true,"textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":["Mendoza"]},"categorias":[{"id":"rectangulares","nombre":"Rectangulares"},{"id":"redondos","nombre":"Redondos"},{"id":"organicos","nombre":"Orgánicos"}],"productos":[{"id":"rectangular","nombre":"Espejo rectangular retroiluminado","cat":"rectangulares","detalle":"Luz por detrás que dibuja el contorno en la pared.","opciones":{"Luz":["Cálida","Fría"]},"personalizar":"¿Qué medida?","arte":{"src":"rectangular","pos":"50% 35%"}},{"id":"vanitory","nombre":"Espejo ancho para vanitory","cat":"rectangulares","detalle":"De pared a pared, con luz arriba y a los costados.","opciones":{"Luz":["Cálida","Fría"]},"personalizar":"¿Qué medida?","arte":{"src":"vanitory","pos":"50% 30%"}},{"id":"doble","nombre":"Dos espejos para doble bacha","cat":"rectangulares","detalle":"Un espejo para cada bacha, con la misma luz.","opciones":{"Luz":["Cálida","Fría"]},"personalizar":"¿Qué medida?","arte":{"src":"doble","pos":"50% 40%"}},{"id":"frio","nombre":"Espejo cuadrado de luz fría","cat":"rectangulares","detalle":"Luz blanca que resalta las paredes texturadas.","personalizar":"¿Qué medida?","arte":{"src":"frio","pos":"55% 40%"}},{"id":"medialuna","nombre":"Espejo redondo con luz","cat":"redondos","detalle":"Circular, con el halo de luz alrededor.","opciones":{"Luz":["Cálida","Fría"]},"personalizar":"¿Qué diámetro?","arte":{"src":"medialuna","pos":"65% 40%"}},{"id":"redondo","nombre":"Espejo redondo con marco negro","cat":"redondos","detalle":"Marco fino negro, para baños de cemento o piedra.","personalizar":"¿Qué diámetro?","arte":{"src":"redondo","pos":"50% 35%"}},{"id":"organico","nombre":"Espejo de bordes redondeados","cat":"organicos","detalle":"Esquinas suaves y luz cálida, como en baños de madera.","opciones":{"Luz":["Cálida","Fría"]},"personalizar":"¿Qué medida?","arte":{"src":"organico","pos":"50% 40%"}},{"id":"a-medida","nombre":"Espejo a medida","cat":"organicos","detalle":"Contá forma, medida y luz, o usá el probador de arriba.","personalizar":"¿Forma, medida y luz?","arte":{"src":"organico","pos":"40% 60%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('jona-espejos');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+// La llave de luz del inicio
+const cuadro = document.querySelector('[data-cuadro]');
+const txt = document.querySelector('[data-cuadro-txt]');
+const llave = [...document.querySelectorAll('.jo-llave [data-luz]')];
+function luz(cual) {
+  llave.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.luz === cual)));
+  if (!cuadro) return;
+  cuadro.dataset.luz = cual;
+  const fria = cuadro.querySelector('[data-foto="fria"]');
+  animate(fria, { opacity: cual === 'fria' ? 1 : 0, duration: dur(650), ease: 'inOutQuad' });
+  if (txt) txt.textContent = (cual === 'fria' ? 'Luz fría' : 'Luz cálida') + ' · trabajo de JONA';
+}
+llave.forEach((b) => b.addEventListener('click', () => luz(b.dataset.luz)));
+// El probador de medida
+const lienzo = document.querySelector('[data-lienzo]');
+const espejo = document.querySelector('[data-espejo]');
+const inAncho = document.querySelector('[data-dim="ancho"]');
+const inAlto = document.querySelector('[data-dim="alto"]');
+const cotaA = document.querySelector('[data-cota-ancho]');
+const cotaH = document.querySelector('[data-cota-alto]');
+const hecho = document.querySelector('[data-hecho]');
+const est = { forma: 'rectangular', luz: 'calida' };
+const num = (el, d) => { const v = parseInt(el && el.value, 10); return Number.isFinite(v) ? Math.max(30, Math.min(300, v)) : d; };
+function dibujar() {
+  if (!lienzo || !espejo) return;
+  let a = num(inAncho, 80), h = num(inAlto, 100);
+  if (est.forma === 'redondo') h = a;
+  const lado = lienzo.clientWidth || 300;
+  const k = (lado * 0.66) / Math.max(a, h);
+  animate(espejo, { width: a * k, height: h * k, duration: dur(520), ease: 'outQuart' });
+  if (cotaA) cotaA.textContent = (est.forma === 'redondo' ? 'Ø ' : '') + a + ' cm';
+  if (cotaH) { cotaH.textContent = h + ' cm'; cotaH.hidden = est.forma === 'redondo'; }
+  if (hecho) hecho.textContent = '';
+}
+document.querySelectorAll('[data-forma]').forEach((b) => b.addEventListener('click', () => {
+  est.forma = b.dataset.forma;
+  document.querySelectorAll('[data-forma]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  if (lienzo) lienzo.dataset.forma = est.forma;
+  if (inAlto) inAlto.disabled = est.forma === 'redondo';
+  dibujar();
+}));
+document.querySelectorAll('[data-luz-m]').forEach((b) => b.addEventListener('click', () => {
+  est.luz = b.dataset.luzM;
+  document.querySelectorAll('[data-luz-m]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  if (lienzo) lienzo.dataset.luz = est.luz;
+}));
+[inAncho, inAlto].forEach((i) => i && i.addEventListener('input', dibujar));
+window.addEventListener('resize', dibujar);
+dibujar();
+document.querySelector('[data-sumar-medida]')?.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="a-medida"]');
+  if (!card) return;
+  const a = num(inAncho, 80), h = est.forma === 'redondo' ? a : num(inAlto, 100);
+  const formas = { rectangular: 'Rectangular', redondo: 'Redondo', organico: 'Orgánico' };
+  const medida = est.forma === 'redondo' ? a + ' cm de diámetro' : a + ' x ' + h + ' cm';
+  const campo = card.querySelector('input[type="text"], input:not([type]), textarea');
+  if (campo) { campo.value = formas[est.forma] + ', ' + medida + ', luz ' + (est.luz === 'fria' ? 'fría' : 'cálida'); campo.dispatchEvent(new Event('input', { bubbles: true })); }
+  const btn = [...card.querySelectorAll('button')].find((x) => /sumar/i.test(x.textContent));
+  if (btn) btn.click();
+  if (hecho) hecho.textContent = 'Listo: lo sumamos a tu consulta (' + medida + ').';
+});
+</script>
+</body>
+</html>
