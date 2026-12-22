@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cuchillos Cata · Cuchillos forjados a mano en Tandil, con tu nombre grabado</title>
+<meta name="description" content="Cuchillos Cata, Tandil: cuchillos artesanales forjados a mano, multilaminados, con mango de ciervo y nombre grabado. Armá tu pedido y mandalo por WhatsApp. Envíos a todo el país.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#141414">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%23141414%22%2F%3E%3Cpath%20d%3D%22M6%2024%20L24%206%20l2%202%20L10%2026%20Z%22%20fill%3D%22%23c9ccce%22%2F%3E%3Cpath%20d%3D%22M4%2028%20l5-5%202%202-5%205z%22%20fill%3D%22%23e5531a%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.cuchillos-cata {
+  --bg: #141414; --fg: #efe9de; --muted: #a9a49b; --surface: #1e1e1d; --surface-2: #2a2928;
+  --line: #333230; --line-strong: #5d5a55; --accent: #e5531a; --accent-fg: #fff; --accent-text: #ff8a55;
+  --radius: 2px; --radius-op: 2px; --radius-btn: 2px; --font-display: 'Oswald', system-ui, sans-serif; --font-body: 'IBM Plex Serif', Georgia, serif;
+  --font-card: 'Oswald', system-ui, sans-serif; --card-weight: 500; --display-weight: 700; --arte-bg: #2a2928; --ok: #e5531a; --ok-fg: #fff;
+  --aviso-bg: #e5531a; --aviso-fg: #fff;
+}
+.cc-logo { font-family: 'Oswald', sans-serif; font-weight: 700; letter-spacing: .14em; font-size: 1.25rem; color: #efe9de; }
+.cc-logo small { font-weight: 500; letter-spacing: .04em; font-size: .72rem; color: var(--muted); margin-left: .35rem; }
+.cc-hero { padding-block: clamp(1.4rem, 4vw, 2.6rem) clamp(2rem, 5vw, 3rem); }
+.cc-hero h1 { font-family: 'Oswald', sans-serif; font-weight: 700; text-transform: uppercase; font-size: clamp(2.4rem, 1.2rem + 5.4vw, 5rem); line-height: .98; margin: 0 0 1rem; max-width: 14ch; }
+.cc-hero h1 em { font-style: normal; color: #e5531a; }
+.cc-hero__sub { margin: 0 0 1.6rem; max-width: 32rem; color: var(--muted); font-size: 1.05rem; }
+/* La hoja con el grabado */
+.cc-hoja { position: relative; margin: 0; aspect-ratio: 4 / 5; max-height: 74svh; overflow: hidden; background: #222; }
+@media (min-width: 54rem) { .cc-hoja { aspect-ratio: 16 / 10; } }
+.cc-hoja img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block; }
+.cc-hoja__txt { position: absolute; left: 50%; top: 46%; transform: translate(-50%, -50%) rotate(-58deg); font-family: 'IBM Plex Serif', Georgia, serif; font-weight: 600; font-size: clamp(1.4rem, 1rem + 2vw, 2.4rem);
+  letter-spacing: .08em; color: rgba(40,40,40,.78); mix-blend-mode: multiply; white-space: nowrap; text-transform: uppercase; pointer-events: none; }
+.cc-grabar { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; margin-top: 1rem; }
+.cc-grabar label { font-family: 'Oswald', sans-serif; text-transform: uppercase; letter-spacing: .06em; font-size: .9rem; color: var(--muted); }
+.cc-grabar input { flex: 1 1 12rem; min-height: 44px; font: 600 16px 'IBM Plex Serif', Georgia, serif; text-transform: uppercase; letter-spacing: .06em;
+  background: #1e1e1d; color: #efe9de; border: 1px solid var(--line-strong); padding: .5rem .8rem; border-radius: 2px; }
+.cc-grabar input:focus-visible { outline: 2px solid #e5531a; outline-offset: 2px; }
+/* La forja */
+.cc-forja { padding-block: clamp(2.4rem, 6vw, 4rem); border-top: 1px solid var(--line); }
+.cc-forja h2 { font-family: 'Oswald', sans-serif; font-weight: 700; text-transform: uppercase; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3rem); margin: 0 0 1.4rem; }
+.cc-pasos { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; counter-reset: p; }
+@media (min-width: 54rem) { .cc-pasos { grid-template-columns: repeat(3, 1fr); } }
+.cc-paso { counter-increment: p; }
+.cc-paso img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+.cc-paso h3 { font-family: 'Oswald', sans-serif; font-weight: 500; text-transform: uppercase; letter-spacing: .04em; margin: .7rem 0 .2rem; font-size: 1.2rem; }
+.cc-paso h3::before { content: '0' counter(p) ' '; color: #e5531a; }
+.cc-paso p { margin: 0; color: var(--muted); }
+.catalogo--grabado .catalogo__head h2 { font-family: 'Oswald', sans-serif; font-weight: 700; text-transform: uppercase; font-size: clamp(2.1rem, 1.3rem + 3vw, 3.4rem); }
+.catalogo--grabado .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--grabado .prod { background: var(--surface); border: 1px solid var(--line); }
+.catalogo--grabado .prod__arte { aspect-ratio: 3 / 4; }
+.catalogo--grabado .sumar { background: #e5531a; color: #fff; }
+
+</style>
+</head>
+<body class="cuchillos-cata sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Cuchillos Cata. Fotos y textos de su Instagram. Medidas, precios y demoras se confirman con Cuchillos Cata.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="cc-logo">CATA <small>Cuchillos · Tandil</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="cc-hero">
+  <div class="wrap">
+    <h1 data-split>Forjados a mano <em>en Tandil</em></h1>
+    <p class="cc-hero__sub" data-rise>Cuchillos artesanales con mango de ciervo, hojas multilaminadas y tu nombre grabado en el acero. Envíos a todo el país.</p>
+    <figure class="cc-hoja" data-reveal>
+      <img src="./fotos/carnicero.webp" alt="Un cuchillo de hoja ancha con mango de madera sobre una mesada de granito">
+      <span class="cc-hoja__txt" data-grabado aria-hidden="true">Tu nombre</span>
+    </figure>
+    <div class="cc-grabar">
+      <label for="cc-nombre">Probá tu grabado</label>
+      <input id="cc-nombre" maxlength="16" placeholder="Escribí un nombre" autocomplete="off">
+    </div>
+  </div>
+</section>
+<section class="cc-forja" aria-labelledby="cc-for-tit">
+  <div class="wrap">
+    <h2 id="cc-for-tit" data-reveal>De la fragua a tu mano</h2>
+    <ol class="cc-pasos">
+      <li class="cc-paso" data-reveal><img src="./fotos/forja.webp" alt="La hoja al rojo saliendo de la fragua" loading="lazy" style="object-position: 50% 45%"><h3>Fuego</h3><p>El acero se calienta en la fragua del taller.</p></li>
+      <li class="cc-paso" data-reveal><img src="./fotos/multilaminado.webp" alt="Una hoja multilaminada con el nombre Martín grabado" loading="lazy" style="object-position: 50% 40%"><h3>Martillo</h3><p>Se forja a mano, también en multilaminado.</p></li>
+      <li class="cc-paso" data-reveal><img src="./fotos/grabados.webp" alt="Cuatro cuchillos con mango de ciervo y nombres grabados" loading="lazy" style="object-position: 50% 40%"><h3>Grabado</h3><p>Cada uno sale con su nombre o sus iniciales.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="catalogo catalogo--grabado" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Los modelos</h2><p class="catalogo__intro" data-reveal>Elegí el cuchillo y escribí el nombre o las iniciales para grabar. El pedido les llega por WhatsApp.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se encarga</h2>
+    <ol>
+      <li data-reveal><h3>Elegís el modelo</h3><p>Criollo, verijero, multilaminado o carnicero.</p></li>
+      <li data-reveal><h3>Escribís el grabado</h3><p>Un nombre, iniciales o una marca.</p></li>
+      <li data-reveal><h3>Te responden por WhatsApp</h3><p>Con precio, demora y envío a todo el país.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Cuchillos Cata, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde los hacen?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Tandil, forjados a mano en su taller.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Graban nombres?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, el nombre, las iniciales o una marca en la hoja.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, a todo el país.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto tardan?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>La demora de cada encargo te la confirman por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto salen?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>El precio de cada modelo te lo pasan al recibir el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Cuchillos Cata</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/cuchillos.cata/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@cuchillos.cata</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5492494603868" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">2494 60-3868</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Cuchillos Cata</strong> · Cuchillos artesanales forjados a mano · Tandil, Buenos Aires · Envíos a todo el país</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Regalos para el asado</p>
+    <h2 id="navidad-tit">Un cuchillo con su nombre</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en el pedido y te dicen si llega antes de las fiestas.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Cuchillos Cata lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"cuchillos-cata","marca":"Cuchillos Cata","mayorista":false,"textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":["Tandil"]},"categorias":[{"id":"criollos","nombre":"Criollos"},{"id":"asado","nombre":"Para el asado"}],"productos":[{"id":"ciervo","nombre":"Cuchillo con mango de ciervo","cat":"criollos","detalle":"Hoja pulida con nombre o marca grabada.","personalizar":"¿Qué le grabamos?","arte":{"src":"ciervo","pos":"50% 40%"}},{"id":"multilaminado","nombre":"Cuchillo multilaminado","cat":"criollos","detalle":"Hoja multilaminada con el dibujo del acero a la vista.","personalizar":"¿Qué le grabamos?","arte":{"src":"multilaminado","pos":"50% 40%"}},{"id":"verijero","nombre":"Verijero con vaina","cat":"criollos","detalle":"Mango de ciervo y vaina de cuero negro.","personalizar":"¿Iniciales para grabar?","arte":{"src":"verijero","pos":"50% 50%"}},{"id":"bowie","nombre":"Cuchillo de hoja forjada","cat":"criollos","detalle":"Hoja con la marca del martillo y mango de ciervo.","personalizar":"¿Qué le grabamos?","arte":{"src":"bowie","pos":"50% 45%"}},{"id":"carnicero","nombre":"Cuchillo carnicero","cat":"asado","detalle":"Hoja ancha y mango de madera con remaches.","personalizar":"¿Qué le grabamos?","arte":{"src":"carnicero","pos":"50% 50%"}},{"id":"dupla","nombre":"Dupla para el asado","cat":"asado","detalle":"Un cuchillo con mango de ciervo y otro con mango de madera tallada.","personalizar":"¿Qué les grabamos?","arte":{"src":"dupla","pos":"50% 45%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('cuchillos-cata');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const input = document.getElementById('cc-nombre');
+const txt = document.querySelector('[data-grabado]');
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let t;
+input.addEventListener('input', () => {
+  txt.textContent = input.value.trim() || 'Tu nombre';
+  if (quieto) return;
+  clearTimeout(t);
+  t = setTimeout(() => animate(txt, { opacity: [0.35, 1], duration: 500, ease: 'outQuad' }), 60);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Tapera Estilo Campo · Antigüedades de campo restauradas y asadores con historia</title>
+<meta name="description" content="La Tapera Estilo Campo, Tortuguitas: cocinas a leña restauradas, braseros de fundición y asadores hechos con maquinaria agrícola. Consultá cada pieza por WhatsApp. Encomiendas a todo el país.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#efe6d2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%232b2118%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%229%22%20fill%3D%22none%22%20stroke%3D%22%23d9c7a3%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M16%207v18M7%2016h18M9.6%209.6l12.8%2012.8M22.4%209.6%209.6%2022.4%22%20stroke%3D%22%23d9c7a3%22%20stroke-width%3D%221.4%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rye&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.la-tapera {
+  --bg: #efe6d2; --fg: #2b2118; --muted: #6b5c4b; --surface: #f7f0e1; --surface-2: #d9c7a3;
+  --line: #dccfb4; --line-strong: #b9a681; --accent: #8a3f1d; --accent-fg: #fff; --accent-text: #8a3f1d;
+  --radius: 3px; --radius-op: 3px; --radius-btn: 3px; --font-display: 'Rye', Georgia, serif; --font-body: 'Libre Caslon Text', Georgia, serif;
+  --font-card: 'Libre Caslon Text', Georgia, serif; --card-weight: 700; --display-weight: 400; --arte-bg: #d9c7a3; --ok: #4d5b2c; --ok-fg: #fff;
+  --aviso-bg: #2b2118; --aviso-fg: #efe6d2;
+}
+.lt-logo { font-family: 'Rye', Georgia, serif; font-size: 1.25rem; color: #2b2118; line-height: 1; }
+.lt-logo small { display: block; font-family: 'Libre Caslon Text', serif; font-style: italic; font-size: .72rem; color: var(--muted); margin-top: .15rem; }
+.lt-hero { padding-block: clamp(1.4rem, 4vw, 2.6rem) clamp(2rem, 5vw, 3rem); text-align: center; }
+.lt-hero__k { margin: 0 0 .7rem; font-style: italic; color: var(--muted); }
+.lt-hero h1 { font-family: 'Rye', Georgia, serif; font-weight: 400; font-size: clamp(2.2rem, 1.2rem + 5vw, 4.6rem); line-height: 1.05; margin: 0 auto 1rem; max-width: 15ch; }
+.lt-hero__sub { margin: 0 auto 1.6rem; max-width: 32rem; color: var(--muted); font-size: 1.05rem; }
+.lt-marco { margin: 0 auto; max-width: 56rem; padding: .6rem; background: #fff; box-shadow: 0 1px 0 var(--line-strong), 0 14px 30px -18px rgba(43,33,24,.5); }
+.lt-marco img { width: 100%; aspect-ratio: 1; max-height: 70svh; object-fit: cover; display: block; }
+@media (min-width: 50rem) { .lt-marco img { aspect-ratio: 16 / 10; } }
+/* Lotes */
+.lt-lotes { padding-block: clamp(2.4rem, 6vw, 4rem); border-top: 1px dashed var(--line-strong); }
+.lt-lotes h2, .lt-campo h2 { font-family: 'Rye', Georgia, serif; font-weight: 400; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3rem); margin: 0 0 .5rem; }
+.lt-lotes .wrap > p { margin: 0 0 1.6rem; color: var(--muted); max-width: 34rem; }
+.lt-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.6rem; }
+@media (min-width: 50rem) { .lt-lista { grid-template-columns: repeat(3, 1fr); } }
+.lt-lote { position: relative; }
+.lt-lote img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+.lt-etiq { position: absolute; top: .8rem; right: .8rem; background: #d9c7a3; padding: .45rem .7rem .45rem 1.3rem; font-size: .85rem; box-shadow: 0 2px 6px rgba(0,0,0,.25);
+  clip-path: polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%); transform-origin: 100% 0; }
+.lt-etiq::before { content: ''; position: absolute; left: 7px; top: 50%; width: 5px; height: 5px; margin-top: -2.5px; border-radius: 50%; background: #efe6d2; }
+.lt-etiq b { font-family: 'Rye', Georgia, serif; font-weight: 400; }
+.lt-lote h3 { margin: .7rem 0 .2rem; font-size: 1.15rem; }
+.lt-lote p { margin: 0; color: var(--muted); font-size: .95rem; }
+.lt-campo { background: #2b2118; color: #efe6d2; padding-block: clamp(2.4rem, 6vw, 4rem); }
+.lt-campo__in { display: grid; gap: 1.4rem; }
+@media (min-width: 50rem) { .lt-campo__in { grid-template-columns: 1fr 1fr; align-items: center; } }
+.lt-campo p { margin: 0 0 .8rem; color: #d8ccb4; max-width: 32rem; }
+.lt-campo img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; }
+.catalogo--lotes .catalogo__head h2 { font-family: 'Rye', Georgia, serif; font-weight: 400; font-size: clamp(2.1rem, 1.3rem + 3vw, 3.4rem); }
+.catalogo--lotes .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--lotes .prod { background: var(--surface); border: 1px solid var(--line); }
+.catalogo--lotes .sumar { background: #8a3f1d; color: #fff; }
+
+</style>
+</head>
+<body class="la-tapera sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para La Tapera Estilo Campo. Fotos y textos de su Instagram. Cada pieza es única: disponibilidad y precio se confirman con La Tapera.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="lt-logo">La Tapera <small>Estilo Campo</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="lt-hero">
+  <div class="wrap">
+    <p class="lt-hero__k" data-rise>Restauración y venta de artículos de campo</p>
+    <h1 data-split>Piezas de campo con historia</h1>
+    <p class="lt-hero__sub" data-rise>Cocinas a leña, braseros de fundición y asadores armados con maquinaria agrícola recuperada. Desde Tortuguitas, con encomiendas a todo el país.</p>
+    <figure class="lt-marco" data-reveal><img src="./fotos/asador-ruedas.webp" alt="Un asador redondo montado sobre dos ruedas de hierro antiguas, en el parque de La Tapera" style="object-position: 50% 60%"></figure>
+  </div>
+</section>
+<section class="lt-lotes" aria-labelledby="lt-lot-tit">
+  <div class="wrap">
+    <h2 id="lt-lot-tit" data-reveal>Recién restauradas</h2>
+    <p data-reveal>Cada pieza sale una sola vez. Cuando se vende, se vende.</p>
+    <ol class="lt-lista">
+      <li class="lt-lote" data-reveal><img src="./fotos/asador-capataz.webp" alt="El asador Modelo Capataz, con parrilla, cruz y ruedas de hierro" loading="lazy" style="object-position: 50% 45%"><span class="lt-etiq" data-etiq><b>Lote 01</b> · 1,20 m</span><h3>Asador Modelo Capataz</h3><p>Hecho con piezas recuperadas de maquinaria agrícola.</p></li>
+      <li class="lt-lote" data-reveal><img src="./fotos/cocina.webp" alt="Una cocina a leña de hierro negro con detalles dorados" loading="lazy" style="object-position: 50% 50%"><span class="lt-etiq" data-etiq><b>Lote 02</b> · a leña</span><h3>Cocina a leña antigua</h3><p>Hierro negro, perillas y placa de bronce.</p></li>
+      <li class="lt-lote" data-reveal><img src="./fotos/brasero.webp" alt="Un brasero de fundición con asas, tres patas y rejilla" loading="lazy" style="object-position: 50% 55%"><span class="lt-etiq" data-etiq><b>Lote 03</b> · fundición</span><h3>Brasero de fundición</h3><p>Con asas laterales, tres patas y rejilla interior.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="lt-campo" aria-labelledby="lt-cam-tit">
+  <div class="wrap lt-campo__in">
+    <div>
+      <h2 id="lt-cam-tit" data-reveal>Lo que estaba tirado en el campo</h2>
+      <p data-reveal>Ruedas de arado, llantas de maquinaria, cocinas que pasaron por tres generaciones. En La Tapera se recuperan y vuelven a usarse, para el asado o para la casa.</p>
+      <p data-reveal>Si te interesa una pieza, consultá cómo reservarla. Las encomiendas salen a todo el país.</p>
+    </div>
+    <img src="./fotos/silla.webp" alt="Una silla plegable de hierro pintada de turquesa, en el parque con ruedas antiguas detrás" loading="lazy" data-reveal style="object-position: 50% 50%">
+  </div>
+</section>
+<section class="catalogo catalogo--lotes" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Las piezas</h2><p class="catalogo__intro" data-reveal>Cada una es única. Marcá las que te interesan y la consulta les llega por WhatsApp; si alguna ya se vendió, te avisan.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís las piezas</h3><p>Las que te gustan, de a una o varias.</p></li>
+      <li data-reveal><h3>Retirás o te la mandan</h3><p>En Tortuguitas, o por encomienda a todo el país.</p></li>
+      <li data-reveal><h3>Te responden por WhatsApp</h3><p>Con precio, disponibilidad y cómo reservarla.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a La Tapera Estilo Campo, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde están?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Tortuguitas, zona El Chelito, provincia de Buenos Aires.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, mandan encomiendas a todo el país.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Las piezas son únicas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, la mayoría son antigüedades restauradas o armadas con piezas recuperadas.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Se puede reservar una pieza?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Consultá por WhatsApp cómo reservarla.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto salen?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>El precio de cada pieza te lo pasan al consultar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a La Tapera Estilo Campo</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/lataperaestilocampo/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@lataperaestilocampo</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5491160932531" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">11 6093-2531</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>La Tapera Estilo Campo</strong> · Antigüedades y artículos de campo · Tortuguitas, zona El Chelito · Encomiendas a todo el país</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Navidad de campo</p>
+    <h2 id="navidad-tit">Un regalo con historia</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te dicen qué piezas llegan antes de las fiestas.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y La Tapera lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"la-tapera","marca":"La Tapera Estilo Campo","mayorista":false,"textos":{"sumar":"Me interesa","sumado":"Anotada","titulo":"Tu consulta","vacio":"Elegí las piezas que te interesan.","enviar":"Consultar por WhatsApp","regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":["Tortuguitas, zona El Chelito"]},"categorias":[{"id":"fuego","nombre":"Asadores y fuego"},{"id":"casa","nombre":"Cocina y casa"}],"productos":[{"id":"capataz","nombre":"Asador Modelo Capataz","cat":"fuego","detalle":"1,20 m, hecho con piezas de maquinaria agrícola.","sinCantidad":true,"arte":{"src":"asador-capataz","pos":"50% 45%"}},{"id":"ruedas","nombre":"Asador de campo con ruedas","cat":"fuego","detalle":"Montado sobre ruedas de hierro antiguas.","sinCantidad":true,"arte":{"src":"asador-ruedas","pos":"50% 60%"}},{"id":"brasero","nombre":"Brasero antiguo de fundición","cat":"fuego","detalle":"Asas, tres patas y rejilla interior.","sinCantidad":true,"arte":{"src":"brasero","pos":"50% 55%"}},{"id":"cocina","nombre":"Cocina a leña antigua","cat":"casa","detalle":"Hierro negro con perillas y placa de bronce.","sinCantidad":true,"arte":{"src":"cocina","pos":"50% 50%"}},{"id":"mesa","nombre":"Mesa baja de hierro","cat":"casa","detalle":"Patas curvas, para el living o la galería.","sinCantidad":true,"arte":{"src":"mesa","pos":"50% 50%"}},{"id":"silla","nombre":"Silla plegable turquesa","cat":"casa","detalle":"De hierro, pintada de turquesa.","sinCantidad":true,"arte":{"src":"silla","pos":"50% 50%"}},{"id":"espejo","nombre":"Espejo con marco de madera","cat":"casa","detalle":"Marco de madera maciza.","sinCantidad":true,"arte":{"src":"espejo","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('la-tapera');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+  // Las etiquetas de papel caen sobre cada lote, como si las colgaran.
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    io.unobserve(e.target);
+    animate(e.target, { rotate: [-14, 0], y: [-18, 0], opacity: [0, 1], duration: 800, ease: 'outCubic' });
+  }), { threshold: .5 });
+  document.querySelectorAll('[data-etiq]').forEach((el) => { el.style.opacity = '0'; io.observe(el); });
+}
+</script>
+</body>
+</html>
