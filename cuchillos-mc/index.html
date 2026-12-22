@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cuchillos Artesanales MC · Cuchillos artesanales con cabo de asta, madera o combinado, por mayor y menor</title>
+<meta name="description" content="Cuchillos Artesanales MC: fabricantes de cuchillos, facones y juegos parrilleros con cabo de asta, madera o combinado. Regalos empresariales con grabado. Armá tu pedido. Envíos a todo el país.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f3b2c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2216%22%20fill%3D%22%231f3b2c%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2221%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%2Cserif%22%20font-weight%3D%22700%22%20font-size%3D%2213%22%20fill%3D%22%23f2eee4%22%3EMC%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.cuchillos-mc {
+  --bg: #f2eee4; --fg: #15211a; --muted: #5d6660; --surface: #fbf9f4; --surface-2: #e7e2d6;
+  --line: #ddd6c7; --line-strong: #a8a08f; --accent: #1f3b2c; --accent-fg: #f2eee4; --accent-text: #1f3b2c;
+  --radius: 6px; --radius-op: 4px; --radius-btn: 4px; --font-display: 'Barlow Condensed', system-ui, sans-serif; --font-body: 'Lora', Georgia, serif;
+  --font-card: 'Barlow Condensed', system-ui, sans-serif; --card-weight: 700; --display-weight: 700; --arte-bg: #e7e2d6; --ok: #1f3b2c; --ok-fg: #f2eee4;
+  --aviso-bg: #1f3b2c; --aviso-fg: #f2eee4;
+}
+.mc-logo { display: inline-flex; align-items: center; gap: .55rem; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 1.3rem; letter-spacing: .03em; text-transform: uppercase; color: #15211a; }
+.mc-logo img { border-radius: 50%; }
+.mc-logo b { color: #1f3b2c; }
+.mc-hero { position: relative; color: #f2eee4; background: #1f3b2c; overflow: hidden; }
+.mc-hero__grid { display: grid; gap: 0; }
+@media (min-width: 56rem) { .mc-hero__grid { grid-template-columns: 1.1fr 1fr; align-items: stretch; } }
+.mc-hero__txt { padding: clamp(1.6rem, 5vw, 3.6rem) 0 clamp(1.8rem, 5vw, 3.6rem); }
+.mc-hero__kicker { margin: 0 0 .8rem; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; font-size: .95rem; color: #b9cdb9; }
+.mc-hero h1 { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; text-transform: uppercase; font-size: clamp(2.6rem, 1.4rem + 5.4vw, 5.2rem); line-height: .95; margin: 0 0 1rem; max-width: 12ch; }
+.mc-hero__sub { margin: 0; max-width: 30rem; color: #d9dfd6; font-size: 1.06rem; }
+.mc-hero__foto { margin: 0 calc(50% - 50vw); min-height: 22rem; }
+@media (min-width: 56rem) { .mc-hero__foto { margin: 0 calc(50% - 50vw) 0 0; } }
+.mc-hero__foto img { width: 100%; height: 100%; min-height: 22rem; max-height: 34rem; object-fit: cover; object-position: 50% 45%; display: block; }
+/* El muestrario de cabos */
+.mc-cabos { padding-block: clamp(2.4rem, 6vw, 4rem); }
+.mc-cabos h2 { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; text-transform: uppercase; font-size: clamp(2rem, 1.3rem + 2.8vw, 3.2rem); margin: 0 0 .4rem; }
+.mc-cabos > .wrap > p { margin: 0 0 1.4rem; color: var(--muted); max-width: 34rem; }
+.mc-cabos__lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; }
+.mc-cabo { width: 100%; display: grid; justify-items: center; gap: .55rem; padding: .7rem .3rem .9rem; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; font: inherit; color: inherit; min-height: 44px; transition: border-color .2s, background .2s; }
+.mc-cabo:hover { border-color: var(--line-strong); }
+.mc-cabo[aria-pressed="true"] { border-color: #1f3b2c; background: #e4ebe2; box-shadow: inset 0 0 0 1px #1f3b2c; }
+.mc-cabo:focus-visible { outline: 2px solid #1f3b2c; outline-offset: 2px; }
+.mc-cabo__img { width: min(100%, 8.5rem); aspect-ratio: 1; border-radius: 50%; overflow: hidden; border: 3px solid #fff; box-shadow: 0 6px 16px -8px rgba(0,0,0,.5); }
+.mc-cabo__img img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.9); }
+.mc-cabo__nom { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; text-transform: uppercase; font-size: 1.15rem; letter-spacing: .04em; }
+.mc-cabo__det { font-size: .84rem; color: var(--muted); text-align: center; line-height: 1.3; }
+.mc-cabos__nota { margin: 1rem 0 0; font-size: .92rem; color: var(--muted); }
+.mc-cabos__nota button { background: none; border: 0; padding: 0; font: inherit; color: #1f3b2c; text-decoration: underline; cursor: pointer; min-height: 44px; }
+/* Por mayor */
+.mc-mayor { padding-block: clamp(2.2rem, 5vw, 3.4rem); background: #15211a; color: #f2eee4; }
+.mc-mayor__grid { display: grid; gap: 1.4rem; }
+@media (min-width: 56rem) { .mc-mayor__grid { grid-template-columns: 1fr 1fr; align-items: center; gap: 3rem; } }
+.mc-mayor h2 { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; text-transform: uppercase; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3rem); margin: 0 0 .6rem; }
+.mc-mayor p { margin: 0 0 1rem; color: #cfd6cd; }
+.mc-mayor ul { margin: 0; padding: 0; list-style: none; display: grid; gap: .45rem; }
+.mc-mayor li::before { content: '— '; color: #8fb08f; }
+.mc-mayor img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; display: block; }
+.catalogo--cabos .catalogo__head h2 { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; text-transform: uppercase; font-size: clamp(2.1rem, 1.3rem + 3vw, 3.4rem); }
+.catalogo--cabos .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--cabos .prod { background: var(--surface); border: 1px solid var(--line); }
+.catalogo--cabos .prod__arte { aspect-ratio: 4 / 5; }
+
+</style>
+</head>
+<body class="cuchillos-mc sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Cuchillos Artesanales MC. Fotos y textos de su Instagram. Medidas, precios y demoras se confirman con Cuchillos Artesanales MC.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="mc-logo"><img src="./fotos/logo.png" width="38" height="38" alt=""><span>Cuchillos <b>MC</b></span></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="mc-hero">
+  <div class="wrap mc-hero__grid">
+    <div class="mc-hero__txt">
+      <p class="mc-hero__kicker" data-rise>Fabricantes · Por mayor y menor</p>
+      <h1 data-split>Cuchillos hechos de punta a cabo</h1>
+      <p class="mc-hero__sub" data-rise>Cuchillos, facones y juegos parrilleros con cabo de asta, de madera o combinado. Trabajos personalizados, regalos empresariales con grabado y envíos.</p>
+    </div>
+    <figure class="mc-hero__foto" data-reveal>
+      <img src="./fotos/asta.webp" alt="Un cuchillo de hoja ancha con cabo de asta, en una mano, en el campo">
+    </figure>
+  </div>
+</section>
+<section class="mc-cabos" aria-labelledby="mc-cabos-tit">
+  <div class="wrap">
+    <h2 id="mc-cabos-tit" data-reveal>Primero, el cabo</h2>
+    <p data-reveal>Es lo que vas a tener en la mano en cada asado. Tocá uno y te mostramos los cuchillos que lo llevan.</p>
+    <ul class="mc-cabos__lista">
+      <li data-reveal><button type="button" class="mc-cabo" data-cabo="asta" aria-pressed="false"><span class="mc-cabo__img"><img src="./fotos/juego-asta.webp" alt="" loading="lazy" style="object-position: 48% 72%"></span><span class="mc-cabo__nom">Asta</span><span class="mc-cabo__det">De ciervo, con virola de bronce</span></button></li>
+      <li data-reveal><button type="button" class="mc-cabo" data-cabo="madera" aria-pressed="false"><span class="mc-cabo__img"><img src="./fotos/madera.webp" alt="" loading="lazy" style="object-position: 70% 55%"></span><span class="mc-cabo__nom">Madera</span><span class="mc-cabo__det">Facetada, con remaches</span></button></li>
+      <li data-reveal><button type="button" class="mc-cabo" data-cabo="combinado" aria-pressed="false"><span class="mc-cabo__img"><img src="./fotos/combinado.webp" alt="" loading="lazy" style="object-position: 35% 72%"></span><span class="mc-cabo__nom">Combinado</span><span class="mc-cabo__det">Asta, madera y anillos de acero</span></button></li>
+    </ul>
+    <p class="mc-cabos__nota" data-cabos-nota hidden>Mostrando cabo de <span data-cabos-cual></span>. <button type="button" data-cabos-todos>Ver todos</button></p>
+  </div>
+</section>
+<section class="mc-mayor" aria-labelledby="mc-mayor-tit">
+  <div class="wrap mc-mayor__grid">
+    <div>
+      <h2 id="mc-mayor-tit" data-reveal>Regalos por mayor</h2>
+      <p data-reveal>Para empresas, eventos o fin de año: la misma pieza para todos, con un grabado.</p>
+      <ul data-reveal>
+        <li>Venta por mayor y por menor</li>
+        <li>Grabados y trabajos personalizados</li>
+        <li>Envíos a todo el país</li>
+      </ul>
+    </div>
+    <img src="./fotos/cubiertos.webp" alt="Dos juegos de cuchillo y tenedor con cabo de madera sobre una vaina de cuero" loading="lazy" data-reveal>
+  </div>
+</section>
+<section class="catalogo catalogo--cabos" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Los cuchillos</h2><p class="catalogo__intro" data-reveal>Filtrá por cabo, elegí el modelo y contá si lo querés grabado. Por mayor o por unidad.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se encarga</h2>
+    <ol>
+      <li data-reveal><h3>Elegís el cabo y el modelo</h3><p>Asta, madera o combinado.</p></li>
+      <li data-reveal><h3>Contás cuántos y el grabado</h3><p>Uno para vos o una tanda para regalar.</p></li>
+      <li data-reveal><h3>Te responden por mensaje</h3><p>Con precio, demora y envío.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Cuchillos Artesanales MC, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Venden por mayor?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, venden por mayor y por menor, también para regalos empresariales.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Graban los cuchillos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, hacen grabados y trabajos personalizados. Contá qué querés grabar en el pedido.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué cabos hacen?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>De asta, de madera y combinados, con anillos de madera, asta y acero.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, a todo el país y también al exterior.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto salen?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los precios te los pasan al recibir el pedido, según el modelo y la cantidad.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Cuchillos Artesanales MC</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/cuchillosartesanales__mc/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@cuchillosartesanales__mc</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Cuchillos Artesanales MC</strong> · Fabricantes de cuchillos artesanales · Venta por mayor y menor · Envíos a todo el país</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Fin de año</p>
+    <h2 id="navidad-tit">Regalos para todo el equipo</h2>
+    <p class="navidad__texto" id="navidad-txt">Arman tandas por mayor con grabado para empresas. Si es para regalar, marcalo en el pedido y te dicen si llega.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Cuchillos Artesanales MC lo ve al recibirlo.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"cuchillos-mc","marca":"Cuchillos Artesanales MC","mayorista":true,"textos":{"regalo":"Es para regalar"},"entrega":{"envio":true},"categorias":[{"id":"asta","nombre":"Cabo de asta"},{"id":"madera","nombre":"Cabo de madera"},{"id":"combinado","nombre":"Cabo combinado"}],"productos":[{"id":"asta","nombre":"Cuchillo con cabo de asta","cat":"asta","detalle":"Hoja ancha y cabo de asta de ciervo con anillos.","personalizar":"¿Grabado?","arte":{"src":"asta","pos":"50% 40%"}},{"id":"juego-asta","nombre":"Cuchillos de asta con virola","cat":"asta","detalle":"Cabo de asta de ciervo y virola de bronce.","personalizar":"¿Grabado?","arte":{"src":"juego-asta","pos":"45% 50%"}},{"id":"madera","nombre":"Cuchillos de asado de madera","cat":"madera","detalle":"Cabo de madera facetado.","personalizar":"¿Grabado?","arte":{"src":"madera","pos":"50% 50%"}},{"id":"cubiertos","nombre":"Cubiertos de asado","cat":"madera","detalle":"Cuchillo y tenedor con cabo de madera y remaches.","personalizar":"¿Cuántos juegos?","arte":{"src":"cubiertos","pos":"45% 50%"}},{"id":"parrillero","nombre":"Juego parrillero","cat":"madera","detalle":"Cuchilla de 20 cm con hoja de disco de arado, tenedor de dos dientes y vaina.","personalizar":"¿Grabado?","arte":{"src":"parrillero","pos":"50% 50%"}},{"id":"facon","nombre":"Facón de cabo combinado","cat":"combinado","detalle":"Hoja con filo y cabo combinado.","opciones":{"Hoja":["20 cm","24 cm"]},"personalizar":"¿Grabado?","arte":{"src":"facon","pos":"50% 35%"}},{"id":"combinado","nombre":"Cuchillo de cabo combinado","cat":"combinado","detalle":"Asta, madera y anillos de acero.","personalizar":"¿Grabado?","arte":{"src":"combinado","pos":"40% 55%"}},{"id":"dupla","nombre":"Juego de cuchillo y tenedor","cat":"combinado","detalle":"Cuchillo y tenedor parrillero con cabo de madera y hueso.","personalizar":"¿Grabado?","arte":{"src":"dupla","pos":"40% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('cuchillos-mc');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+const botones = [...document.querySelectorAll('[data-cabo]')];
+const nota = document.querySelector('[data-cabos-nota]');
+const cual = document.querySelector('[data-cabos-cual]');
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const chip = (id) => document.querySelector('.catalogo .chip[data-cat="' + id + '"]');
+const nombres = { asta: 'asta', madera: 'madera', combinado: 'cabo combinado' };
+function elegir(id) {
+  botones.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cabo === id)));
+  const c = chip(id || 'todo') || document.querySelector('.catalogo .chip');
+  if (c) c.click();
+  if (nota) { nota.hidden = !id; if (cual) cual.textContent = nombres[id] || ''; }
+  if (!id) return;
+  const cat = document.querySelector('.catalogo');
+  if (cat && cat.scrollIntoView) cat.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth', block: 'start' });
+  if (!quieto) {
+    const cards = [...document.querySelectorAll('.catalogo .prod')].filter((p) => !p.hidden && p.offsetParent !== null);
+    if (cards.length) animate(cards, { opacity: [0, 1], y: [14, 0], duration: 520, delay: stagger(70, { start: 250 }), ease: 'outQuad' });
+  }
+}
+botones.forEach((b) => b.addEventListener('click', () => elegir(b.getAttribute('aria-pressed') === 'true' ? '' : b.dataset.cabo)));
+document.querySelector('[data-cabos-todos]')?.addEventListener('click', () => elegir(''));
+if (!quieto) {
+  const imgs = botones.map((b) => b.querySelector('img'));
+  const io = new IntersectionObserver((es) => {
+    if (!es.some((x) => x.isIntersecting)) return;
+    imgs.forEach((i) => io.unobserve(i));
+    animate(imgs, { scale: [2.4, 1.9], duration: 1100, delay: stagger(120), ease: 'outQuart' });
+  }, { threshold: 0.4 });
+  imgs.forEach((i) => io.observe(i));
+}
+</script>
+</body>
+</html>
