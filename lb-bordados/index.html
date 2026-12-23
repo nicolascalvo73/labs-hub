@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L.B. Bordados Artesanales · Gorras bordadas a mano en Concepción, Corrientes</title>
+<meta name="description" content="Gorras bordadas a mano, una por una: con tu nombre, tu signo, el logo de tu emprendimiento o flores del Iberá. Diseñá la tuya y mandá el pedido. Envíos a todo el país.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2f4a5c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2216%22%20fill%3D%22%23f3ead9%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2221%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2213%22%20fill%3D%22%232f4a5c%22%3ELB%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.lb {
+  --bg: #f3ead9; --fg: #26333d; --muted: #66707a; --surface: #fbf6ec; --surface-2: #e8dcc6;
+  --line: #e0d3bb; --line-strong: #a99a80; --accent: #2f4a5c; --accent-fg: #fbf6ec; --accent-text: #b2503a;
+  --radius: 14px; --radius-op: 999px; --radius-btn: 999px; --font-display: 'Caveat', cursive; --font-body: 'Nunito Sans', system-ui, sans-serif;
+  --font-card: 'Nunito Sans', system-ui, sans-serif; --card-weight: 800; --display-weight: 700; --arte-bg: #e8dcc6; --ok: #2f6b4f; --ok-fg: #fff;
+  --aviso-bg: #2f4a5c; --aviso-fg: #f3ead9;
+}
+.lb-logo { font: 600 1rem 'Nunito Sans', sans-serif; color: #26333d; letter-spacing: .02em; }
+.lb-logo b { font: 700 1.6rem 'Caveat', cursive; color: #b2503a; margin-right: .2rem; }
+.lb-hero { padding-block: clamp(1.8rem, 5vw, 3.6rem); }
+.lb-hero__grid { display: grid; gap: 1.6rem; align-items: center; }
+@media (min-width: 56rem) { .lb-hero__grid { grid-template-columns: 1.05fr 1fr; gap: 3rem; } }
+.lb-hero__kicker { margin: 0 0 .6rem; font-weight: 800; font-size: .8rem; letter-spacing: .18em; text-transform: uppercase; color: #b2503a; }
+.lb-hero h1 { font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(3rem, 1.8rem + 6vw, 5.6rem); line-height: .9; margin: 0 0 1rem; }
+.lb-hero__sub { margin: 0 0 1.4rem; color: var(--muted); font-size: 1.08rem; max-width: 30rem; }
+.lb-hero__cta { display: inline-flex; align-items: center; min-height: 2.9rem; padding: 0 1.4rem; border-radius: 999px; background: #2f4a5c; color: #fbf6ec; font-weight: 800; text-decoration: none; }
+.lb-hero__cta:focus-visible { outline: 3px solid #b2503a; outline-offset: 3px; }
+/* Bastidor: la foto dentro de un aro de bordar */
+.lb-aro { position: relative; width: min(84vw, 26rem); aspect-ratio: 1; margin-inline: auto; }
+.lb-aro::before { content: ""; position: absolute; inset: -14px; border-radius: 50%; background: radial-gradient(circle, transparent 62%, #c99a63 62.5%, #d9ae78 66%, #b88652 70%, transparent 70.5%); }
+.lb-aro::after { content: ""; position: absolute; right: -2px; top: 50%; width: 30px; height: 46px; translate: 0 -50%; border-radius: 6px; background: linear-gradient(#a8a29a, #d6d1c9 50%, #a8a29a); box-shadow: 0 1px 0 rgba(0,0,0,.15); }
+.lb-aro img { position: relative; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; }
+.lb-hilos { display: flex; gap: .45rem; justify-content: center; margin-top: 1.4rem; }
+.lb-hilos span { width: 1.4rem; height: 1.4rem; border-radius: 50%; background: var(--c); box-shadow: inset 0 0 0 3px rgba(255,255,255,.35); }
+/* Diseñá tu gorra */
+.lb-dis { padding-block: clamp(2.4rem, 6vw, 4.2rem); background: #2f4a5c; color: #fbf6ec; }
+.lb-dis h2 { font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(2.4rem, 1.5rem + 4vw, 3.8rem); line-height: 1; margin: 0 0 .4rem; }
+.lb-dis__lead { margin: 0 0 1.4rem; color: #cfd8de; max-width: 32rem; }
+.lb-dis__grid { display: grid; gap: 1.6rem; }
+@media (min-width: 56rem) { .lb-dis__grid { grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: center; } }
+.lb-dis__prev { background: #f3ead9; border-radius: 18px; padding: 1rem; }
+.lb-dis__prev svg { width: 100%; height: auto; display: block; }
+.lb-campo { margin-bottom: 1.1rem; }
+.lb-campo > span, .lb-campo legend { display: block; font-weight: 800; font-size: .82rem; letter-spacing: .12em; text-transform: uppercase; color: #e9c9a0; margin-bottom: .5rem; padding: 0; }
+.lb-campo fieldset { border: 0; margin: 0; padding: 0; }
+.lb-campo input[type="text"] { width: 100%; min-height: 2.9rem; padding: 0 .9rem; border-radius: 10px; border: 1px solid #5c7486; background: #23394a; color: #fbf6ec; font: 400 16px 'Nunito Sans', sans-serif; }
+.lb-campo input[type="text"]:focus-visible { outline: 2px solid #e9c9a0; outline-offset: 2px; }
+.lb-fila { display: flex; gap: .5rem; overflow-x: auto; padding-bottom: .3rem; scrollbar-width: none; }
+.lb-fila::-webkit-scrollbar { display: none; }
+.lb-fila button { flex: none; min-height: 2.75rem; min-width: 2.75rem; padding: 0 .95rem; border-radius: 999px; border: 1px solid #5c7486; background: transparent; color: #fbf6ec; font: 600 .95rem 'Nunito Sans', sans-serif; cursor: pointer; display: inline-flex; align-items: center; gap: .45rem; }
+.lb-fila button i { width: 1.1rem; height: 1.1rem; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 2px rgba(255,255,255,.4); }
+.lb-fila button[aria-pressed="true"] { background: #fbf6ec; color: #2f4a5c; border-color: #fbf6ec; }
+.lb-fila button:focus-visible { outline: 2px solid #e9c9a0; outline-offset: 2px; }
+.lb-dis__sumar { min-height: 3rem; padding: 0 1.4rem; border: 0; border-radius: 999px; background: #e9c9a0; color: #26333d; font: 800 1rem 'Nunito Sans', sans-serif; cursor: pointer; }
+.lb-dis__sumar:focus-visible { outline: 2px solid #fbf6ec; outline-offset: 3px; }
+.lb-dis__ok { margin: .7rem 0 0; color: #e9c9a0; min-height: 1.4em; }
+.lb-punt { fill: none; stroke-linecap: round; stroke-dasharray: 5 3; }
+.catalogo--lb .catalogo__head h2 { font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(2.4rem, 1.5rem + 4vw, 3.8rem); line-height: 1; }
+.catalogo--lb .catalogo__intro { margin: .4rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--lb .prod { background: var(--surface); }
+.catalogo--lb .prod__arte { aspect-ratio: 1; }
+
+</style>
+</head>
+<body class="lb-bordados sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para L.B. Bordados Artesanales. Fotos y textos de su Instagram. Diseños, colores de gorra, precios y envíos se confirman con L.B.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="lb-logo"><b>L.B.</b> bordados artesanales</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Mi pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="lb-hero">
+  <div class="wrap lb-hero__grid">
+    <div>
+      <p class="lb-hero__kicker" data-rise>Concepción, Corrientes · Envíos a todo el país</p>
+      <h1 data-split>Gorras bordadas a mano, puntada por puntada</h1>
+      <p class="lb-hero__sub" data-rise>Con tu nombre, tu signo, el logo de tu emprendimiento o las flores del Iberá. Cada gorra lleva horas de trabajo y sale única.</p>
+      <a class="lb-hero__cta" href="#disena" data-rise>Diseñá la tuya</a>
+    </div>
+    <div data-reveal>
+      <div class="lb-aro"><img src="./fotos/ibera.webp" alt="Gorra turquesa con la palabra Iberá bordada en blanco entre juncos y flores de colores"></div>
+      <div class="lb-hilos" aria-hidden="true"><span style="--c:#c4563f"></span><span style="--c:#e8b24a"></span><span style="--c:#6f8f3e"></span><span style="--c:#7a4fa0"></span><span style="--c:#e98ca6"></span><span style="--c:#f6f1e6"></span></div>
+    </div>
+  </div>
+</section>
+<section class="lb-dis" id="disena" aria-labelledby="lb-dis-tit">
+  <div class="wrap">
+    <h2 id="lb-dis-tit" data-reveal>Diseñá tu gorra</h2>
+    <p class="lb-dis__lead" data-reveal>Elegí el color, escribí lo que querés que te borden y sumale un dibujo. L.B. te confirma el diseño antes de empezar.</p>
+    <div class="lb-dis__grid">
+      <div class="lb-dis__prev" data-reveal>
+        <svg viewBox="0 0 320 230" role="img" aria-label="Vista previa de la gorra con tu bordado">
+          <path d="M40 160 C 40 70, 110 30, 160 30 C 210 30, 280 70, 280 160 Z" fill="#3f5d7a" data-copa/>
+          <path d="M40 160 C 40 70, 110 30, 160 30 C 210 30, 280 70, 280 160 Z" fill="url(#lb-tela)" opacity=".18"/>
+          <path d="M160 30 V160" stroke="rgba(0,0,0,.18)" stroke-width="2" stroke-dasharray="3 3"/>
+          <circle cx="160" cy="30" r="7" fill="#3f5d7a" data-boton/>
+          <circle cx="110" cy="62" r="3" fill="rgba(0,0,0,.25)"/><circle cx="210" cy="62" r="3" fill="rgba(0,0,0,.25)"/>
+          <path d="M28 160 C 70 150, 250 150, 292 160 C 300 176, 290 196, 260 202 C 200 214, 120 214, 60 202 C 30 196, 20 176, 28 160 Z" fill="#33506b" data-visera/>
+          <path d="M60 185 C 120 196, 200 196, 260 185" class="lb-punt" stroke="rgba(255,255,255,.35)" stroke-width="1.5"/>
+          <defs><pattern id="lb-tela" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="6" fill="#fff"/></pattern></defs>
+          <g data-dibujo></g>
+          <text x="160" y="140" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="34" fill="none" stroke="#f6f1e6" stroke-width="1.6" stroke-dasharray="4 2" data-txt-sombra>Tu nombre</text>
+          <text x="160" y="140" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="34" fill="#f6f1e6" data-txt>Tu nombre</text>
+        </svg>
+      </div>
+      <div>
+        <label class="lb-campo" data-reveal><span>Qué te bordamos</span><input type="text" maxlength="16" value="Tu nombre" data-texto aria-label="Texto para bordar, hasta 16 letras"></label>
+        <div class="lb-campo" data-reveal><fieldset><legend>Color de la gorra</legend><div class="lb-fila" data-grupo="color">
+          <button type="button" aria-pressed="true" data-v="Azul lavado" data-c="#3f5d7a" data-v2="#33506b"><i style="--c:#3f5d7a"></i>Azul lavado</button>
+          <button type="button" aria-pressed="false" data-v="Turquesa" data-c="#2aa7a8" data-v2="#23918f"><i style="--c:#2aa7a8"></i>Turquesa</button>
+          <button type="button" aria-pressed="false" data-v="Bordó" data-c="#a8495a" data-v2="#93404f"><i style="--c:#a8495a"></i>Bordó</button>
+          <button type="button" aria-pressed="false" data-v="Verde" data-c="#3d6157" data-v2="#33544a"><i style="--c:#3d6157"></i>Verde</button>
+          <button type="button" aria-pressed="false" data-v="Gris" data-c="#55595e" data-v2="#484c51"><i style="--c:#55595e"></i>Gris</button>
+        </div></fieldset></div>
+        <div class="lb-campo" data-reveal><fieldset><legend>Dibujo</legend><div class="lb-fila" data-grupo="dibujo">
+          <button type="button" aria-pressed="true" data-v="Flores">Flores</button>
+          <button type="button" aria-pressed="false" data-v="Cactus">Cactus</button>
+          <button type="button" aria-pressed="false" data-v="Corazón">Corazón</button>
+          <button type="button" aria-pressed="false" data-v="Estrellas">Estrellas</button>
+          <button type="button" aria-pressed="false" data-v="Solo letras">Solo letras</button>
+        </div></fieldset></div>
+        <button type="button" class="lb-dis__sumar" data-dis-sumar>Sumar esta gorra al pedido</button>
+        <p class="lb-dis__ok" aria-live="polite" data-dis-ok></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--lb catalogo--celu2" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Bordados de L.B.</h2><p class="catalogo__intro" data-reveal>Gorras bordadas a mano y bordados a pedido. Mirá lo que ya hicieron y pedí el tuyo.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se pide</h2>
+    <ol>
+      <li data-reveal><h3>Elegís tu gorra</h3><p>Y contás qué querés bordado.</p></li>
+      <li data-reveal><h3>Mandás el pedido</h3><p>L.B. te confirma el diseño y el precio.</p></li>
+      <li data-reveal><h3>Se borda a mano</h3><p>Y te llega a tu casa, a todo el país.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a L.B. Bordados Artesanales, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Armás tu gorra o elegís un modelo y mandás el pedido. L.B. te responde por mensaje con el diseño y el precio.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, a todo el país. El costo se confirma al pedir.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Puedo pedir mi propio diseño?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí. Contá qué querés y, si tenés un logo o un dibujo, lo mandás por mensaje.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto tarda?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Cada bordado es a mano, así que el tiempo depende del diseño. Se confirma al pedir.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Bordan otras cosas además de gorras?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí: alpargatas, zapatillas, prendas, almohadones y caminos de mesa.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a L.B. Bordados Artesanales</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/l.b.bordadosartesanales/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@l.b.bordadosartesanales</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>L.B. Bordados Artesanales</strong> · Bordados a mano · Concepción, Corrientes</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    <p class="navidad__kicker">Para regalar</p>
+    <h2 id="navidad-tit">Una gorra que nadie más tiene</h2>
+    <p class="navidad__texto" id="navidad-txt">Con su nombre, su signo o lo que más le gusta, bordado a mano. Contá para quién es y L.B. te ayuda con el diseño.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Diseñar una gorra</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y L.B. Bordados Artesanales lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<script type="application/json" id="catalogo-data">{"slug":"lb-bordados","marca":"L.B. Bordados Artesanales","mayorista":false,"textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":[]},"categorias":[{"id":"gorras","nombre":"Gorras"},{"id":"emprende","nombre":"Para emprendimientos"},{"id":"otras","nombre":"Otras piezas"}],"productos":[{"id":"diseno","nombre":"Gorra con tu diseño","cat":"gorras","detalle":"Tu nombre, una frase o un dibujo, bordado a mano.","opciones":{"Color":["Azul lavado","Turquesa","Bordó","Verde","Gris"]},"personalizar":"¿Qué querés que te borden?","arte":{"src":"pesca","pos":"50% 45%"}},{"id":"ibera","nombre":"Gorra Iberá","cat":"gorras","detalle":"Con juncos y flores de los esteros. Para llevar de recuerdo.","arte":{"src":"ibera","pos":"50% 40%"}},{"id":"signo","nombre":"Gorra con tu signo","cat":"gorras","detalle":"Tu signo con una guarda de flores y estrellas, y tu nombre abajo.","opciones":{"Signo":["Aries","Tauro","Géminis","Cáncer","Leo","Virgo","Libra","Escorpio","Sagitario","Capricornio","Acuario","Piscis"]},"personalizar":"¿Qué nombre va abajo?","arte":{"src":"signo","pos":"50% 40%"}},{"id":"flores","nombre":"Gorra con plantas y flores","cat":"gorras","detalle":"Cactus, flores de cerezo o lo que te guste, con tus colores.","personalizar":"¿Qué plantas o flores querés?","arte":{"src":"cactus","pos":"50% 45%"}},{"id":"logo","nombre":"Gorra con el logo de tu emprendimiento","cat":"emprende","detalle":"Para vos o tu equipo. Mandás el logo por mensaje y se borda a mano.","personalizar":"¿Cómo se llama tu emprendimiento?","arte":{"src":"emprendimiento","pos":"50% 45%"}},{"id":"sakura","nombre":"Gorra con logo e ilustración","cat":"emprende","detalle":"Tu marca con un dibujo alrededor, como esta de flores de cerezo.","personalizar":"¿Qué dibujo acompaña tu logo?","arte":{"src":"sakura","pos":"50% 35%"}},{"id":"otras","nombre":"Alpargatas, zapatillas, prendas y deco","cat":"otras","detalle":"También borda alpargatas, zapatillas, prendas, almohadones y caminos de mesa.","sinCantidad":true,"personalizar":"¿Qué pieza y qué bordado?","arte":{"src":"corazon","pos":"50% 40%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('lb-bordados');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const svgNS = 'http://www.w3.org/2000/svg';
+const copa = document.querySelector('[data-copa]');
+const boton = document.querySelector('[data-boton]');
+const visera = document.querySelector('[data-visera]');
+const txt = document.querySelector('[data-txt]');
+const sombra = document.querySelector('[data-txt-sombra]');
+const dibujo = document.querySelector('[data-dibujo]');
+const input = document.querySelector('[data-texto]');
+const ok = document.querySelector('[data-dis-ok]');
+const sel = { color: 'Azul lavado', dibujo: 'Flores' };
+const D = {
+  'Flores': '<g transform="translate(160 86)"><path d="M-70 20 C -60 0,-55 -10,-52 -22" class="lb-punt" stroke="#6f8f3e" stroke-width="3"/><circle cx="-52" cy="-26" r="7" fill="#e8b24a"/><path d="M70 20 C 60 0,55 -10,52 -22" class="lb-punt" stroke="#6f8f3e" stroke-width="3"/><circle cx="52" cy="-26" r="7" fill="#7a4fa0"/><circle cx="-20" cy="-30" r="5" fill="#e98ca6"/><circle cx="0" cy="-36" r="6" fill="#e8b24a"/><circle cx="20" cy="-30" r="5" fill="#e98ca6"/><path d="M-20 -25 V -5 M0 -30 V -5 M20 -25 V -5" class="lb-punt" stroke="#6f8f3e" stroke-width="2.5"/></g>',
+  'Cactus': '<g transform="translate(160 84)"><path d="M0 18 V -34 M0 -6 H -16 V -22 M0 -14 H 16 V -28" class="lb-punt" stroke="#9cbf4a" stroke-width="9"/><circle cx="0" cy="-40" r="5" fill="#e98ca6"/><circle cx="-36" cy="6" r="13" fill="#4a5a3a"/><circle cx="-36" cy="-10" r="4" fill="#e98ca6"/><ellipse cx="36" cy="2" rx="12" ry="16" fill="#d9d24a"/><circle cx="40" cy="-16" r="4" fill="#e98ca6"/></g>',
+  'Corazón': '<g transform="translate(160 78)"><path d="M0 22 C -40 -4,-34 -36,-12 -36 C -4 -36,0 -30,0 -26 C 0 -30,4 -36,12 -36 C 34 -36,40 -4,0 22 Z" fill="#c4563f" stroke="#e8b24a" stroke-width="3" stroke-dasharray="4 2"/><path d="M-50 10 C -44 -6,-48 -18,-42 -30 M50 10 C 44 -6,48 -18,42 -30" class="lb-punt" stroke="#7a4fa0" stroke-width="4"/></g>',
+  'Estrellas': '<g transform="translate(160 78)" fill="#f6f1e6"><path d="M0 -34 L6 -18 L22 -16 L10 -6 L14 10 L0 2 L-14 10 L-10 -6 L-22 -16 L-6 -18 Z" fill="#e8b24a"/><circle cx="-46" cy="-6" r="3"/><circle cx="46" cy="-14" r="3"/><circle cx="-30" cy="-30" r="2"/><circle cx="34" cy="8" r="2"/><path d="M-62 14 C -40 26, 40 26, 62 14" class="lb-punt" stroke="#f6f1e6" stroke-width="1.6"/></g>',
+  'Solo letras': ''
+};
+function pintar() {
+  const t = input.value.trim() || ' ';
+  txt.textContent = t; sombra.textContent = t;
+  const fs = t.length > 11 ? 26 : 34;
+  txt.setAttribute('font-size', fs); sombra.setAttribute('font-size', fs);
+  const y = sel.dibujo === 'Solo letras' ? 110 : 140;
+  txt.setAttribute('y', y); sombra.setAttribute('y', y);
+  dibujo.innerHTML = D[sel.dibujo];
+}
+document.querySelectorAll('[data-grupo]').forEach((g) => g.addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  g.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  sel[g.dataset.grupo] = b.dataset.v; ok.textContent = '';
+  if (g.dataset.grupo === 'color') { copa.setAttribute('fill', b.dataset.c); boton.setAttribute('fill', b.dataset.c); visera.setAttribute('fill', b.dataset.v2); }
+  pintar();
+  if (!quieto && g.dataset.grupo === 'dibujo') animate(dibujo, { opacity: [0, 1], duration: 450, ease: 'outQuart' });
+}));
+input.addEventListener('input', () => { ok.textContent = ''; pintar(); });
+pintar();
+document.querySelector('[data-dis-sumar]').addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="diseno"]');
+  if (!card) return;
+  card.querySelectorAll('.op').forEach((o) => { if (o.dataset.val === sel.color) o.click(); });
+  const campo = card.querySelector('[data-pers]');
+  const texto = (input.value.trim() || 'Sin texto') + ' · Dibujo: ' + sel.dibujo;
+  if (campo) { campo.value = texto.slice(0, 40); campo.dispatchEvent(new Event('input', { bubbles: true })); }
+  card.querySelector('[data-sumar]')?.click();
+  ok.textContent = 'Listo: tu gorra ' + sel.color.toLowerCase() + ' quedó en el pedido.';
+});
+</script>
+</body>
+</html>
