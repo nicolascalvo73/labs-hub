@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tambo Don José · Quesos de su propio tambo, por menor, por mayor y para regalar</title>
+<meta name="description" content="Quesos Tambo Don José: queso de campo, gouda, pategrás, pepato, reggianito, cheddar y muzzarella hechos con leche de su tambo en América. Cajas de regalo. Armá tu pedido por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1b1712">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2216%22%20fill%3D%22%231b1712%22%2F%3E%3Cpath%20d%3D%22M8%2021%20L16%209%20L24%2021%20Z%22%20fill%3D%22%23c99a3b%22%2F%3E%3Ccircle%20cx%3D%2215%22%20cy%3D%2217%22%20r%3D%221.6%22%20fill%3D%22%231b1712%22%2F%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2219%22%20r%3D%221.1%22%20fill%3D%22%231b1712%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Work+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.tambo-don-jose {
+  --bg: #f7f1e4; --fg: #1b1712; --muted: #6b5f50; --surface: #fffcf5; --surface-2: #efe5d0;
+  --line: #e3d6bb; --line-strong: #b9a27a; --accent: #1b1712; --accent-fg: #f7f1e4; --accent-text: #5a3f22;
+  --radius: 2px; --radius-op: 2px; --radius-btn: 2px; --font-display: 'Cormorant Garamond', Georgia, serif; --font-body: 'Work Sans', system-ui, sans-serif;
+  --font-card: 'Cormorant Garamond', Georgia, serif; --card-weight: 700; --display-weight: 700; --arte-bg: #efe5d0; --ok: #5a3f22; --ok-fg: #f7f1e4;
+  --aviso-bg: #1b1712; --aviso-fg: #e9dcc0;
+}
+.dj-logo { display: inline-flex; flex-direction: column; line-height: 1; }
+.dj-logo__a { font-family: 'Work Sans', sans-serif; font-weight: 600; font-size: .66rem; letter-spacing: .32em; text-transform: uppercase; color: #5a3f22; }
+.dj-logo__b { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 1.5rem; color: #1b1712; }
+.dj-hero { position: relative; background: #1b1712; color: #f7f1e4; overflow: hidden; }
+.dj-hero__bg { position: absolute; inset: 0; }
+.dj-hero__bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; opacity: .55; display: block; }
+.dj-hero__bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(27,23,18,.2) 0%, rgba(27,23,18,.85) 78%); }
+.dj-hero__in { position: relative; min-height: min(86svh, 40rem); display: flex; flex-direction: column; justify-content: flex-end; padding-block: 3rem clamp(2rem, 6vw, 4rem); }
+.dj-hero__kicker { margin: 0 0 .8rem; font-size: .8rem; letter-spacing: .26em; text-transform: uppercase; color: #c99a3b; font-weight: 600; }
+.dj-hero h1 { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: clamp(2.7rem, 1.4rem + 6vw, 5.6rem); line-height: .95; margin: 0 0 1rem; max-width: 12ch; }
+.dj-hero__sub { margin: 0; max-width: 32rem; color: #e8dcc6; font-size: 1.04rem; }
+.dj-hero__premio { margin: 1.4rem 0 0; display: inline-flex; gap: .6rem; align-items: center; font-size: .92rem; color: #f1e2bf; }
+.dj-hero__premio::before { content: ''; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #f3d68a, #c99a3b 60%, #8a6420); flex: none; }
+/* La caja de regalo */
+.dj-caja { padding-block: clamp(2.6rem, 6vw, 4.4rem); }
+.dj-caja__grid { display: grid; gap: 1.8rem; }
+@media (min-width: 56rem) { .dj-caja__grid { grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; } }
+.dj-caja h2 { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: clamp(2.1rem, 1.3rem + 3vw, 3.3rem); line-height: 1; margin: 0 0 .6rem; }
+.dj-caja__lead { margin: 0 0 1.3rem; color: var(--muted); max-width: 30rem; }
+.dj-quesos { display: flex; flex-wrap: wrap; gap: .5rem; }
+.dj-q { min-height: 2.75rem; padding: 0 .95rem; border: 1px solid var(--line-strong); background: var(--surface); border-radius: 999px; font: 500 .95rem 'Work Sans', sans-serif; color: #1b1712; cursor: pointer; }
+.dj-q:hover { border-color: #5a3f22; }
+.dj-q:focus-visible { outline: 2px solid #5a3f22; outline-offset: 2px; }
+.dj-q[disabled] { opacity: .45; cursor: default; }
+.dj-box { position: relative; background: #5a3f22; border-radius: 4px; padding: 1rem; box-shadow: 0 24px 50px -30px rgba(40, 25, 5, .8); }
+.dj-box::before { content: 'Tambo Don José'; display: block; margin: 0 0 .8rem; font: 700 1.1rem 'Cormorant Garamond', serif; color: #f1e2bf; text-align: center; letter-spacing: .04em; }
+.dj-box__slots { display: grid; grid-template-columns: repeat(2, 1fr); gap: .6rem; }
+.dj-slot { position: relative; aspect-ratio: 1; border-radius: 3px; background: #4a331b; border: 1px dashed #8a6a42; display: grid; place-items: center; overflow: hidden; }
+.dj-slot__vacio { font-size: .8rem; color: #c8ad84; }
+.dj-slot__q { position: absolute; inset: 0; display: grid; place-items: end start; padding: .55rem; background-size: cover; background-position: center; color: #fff; font: 700 1.05rem 'Cormorant Garamond', serif; text-shadow: 0 1px 6px rgba(0,0,0,.7); }
+.dj-slot__x { position: absolute; top: .3rem; right: .3rem; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: rgba(27,23,18,.65); color: #fff; font-size: 1.1rem; cursor: pointer; }
+.dj-caja__acc { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
+.dj-caja__btn { min-height: 2.9rem; padding: 0 1.2rem; border: 0; border-radius: 2px; background: #1b1712; color: #f7f1e4; font: 600 .98rem 'Work Sans', sans-serif; cursor: pointer; }
+.dj-caja__btn[disabled] { opacity: .45; cursor: default; }
+.dj-caja__ok { margin: 0; font-size: .92rem; color: #5a3f22; }
+/* La quesería */
+.dj-queseria { background: #efe5d0; padding-block: clamp(2.4rem, 5vw, 3.8rem); }
+.dj-queseria__grid { display: grid; gap: 1.2rem; }
+@media (min-width: 56rem) { .dj-queseria__grid { grid-template-columns: 1fr 1fr 1.1fr; gap: 1.6rem; align-items: center; } }
+.dj-queseria figure { margin: 0; }
+.dj-queseria img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 2px; }
+.dj-queseria h2 { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: clamp(1.9rem, 1.3rem + 2.3vw, 2.8rem); margin: 0 0 .6rem; }
+.dj-queseria p { margin: 0 0 .6rem; color: var(--muted); }
+.catalogo--quesera .catalogo__head h2 { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.4rem); }
+.catalogo--quesera .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--quesera .prod { background: var(--surface); border: 1px solid var(--line); }
+.catalogo--quesera .prod__arte { aspect-ratio: 1; }
+.catalogo--quesera .prod__nombre { font-size: 1.35rem; }
+
+</style>
+</head>
+<body class="tambo-don-jose sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Tambo Don José. Fotos y textos de su Instagram. Precios, pesos y stock se confirman con Tambo Don José.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="dj-logo"><span class="dj-logo__a">Tambo</span><span class="dj-logo__b">Don José</span></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="dj-hero">
+  <div class="dj-hero__bg" aria-hidden="true"><img src="./fotos/gouda.webp" alt=""></div>
+  <div class="wrap dj-hero__in">
+    <p class="dj-hero__kicker" data-rise>Quesería · América, Buenos Aires</p>
+    <h1 data-split>Quesos de nuestro propio tambo</h1>
+    <p class="dj-hero__sub" data-rise>Queso de campo, gouda, pategrás, pepato y reggianito, además de cheddar, muzzarella y provoletas, hechos con la leche de sus vacas. Por menor, por mayor y en cajas para regalar.</p>
+    <p class="dj-hero__premio" data-rise>Su pepato estuvo en el Concurso de Quesos 2026</p>
+  </div>
+</section>
+<section class="dj-caja" aria-labelledby="dj-caja-tit">
+  <div class="wrap dj-caja__grid">
+    <div>
+      <h2 id="dj-caja-tit" data-reveal>Armá una caja para regalar</h2>
+      <p class="dj-caja__lead" data-reveal>Elegí cuatro quesos y la sumamos al pedido. Sirve para agradecer a un cliente, a tu equipo o para la mesa de las fiestas.</p>
+      <div class="dj-quesos" role="group" aria-label="Quesos para la caja" data-reveal>
+        <button type="button" class="dj-q" data-q="Queso de campo" data-f="estante">Queso de campo</button>
+        <button type="button" class="dj-q" data-q="Gouda" data-f="gouda">Gouda</button>
+        <button type="button" class="dj-q" data-q="Pategrás" data-f="pategras">Pategrás</button>
+        <button type="button" class="dj-q" data-q="Pepato" data-f="variedades">Pepato</button>
+        <button type="button" class="dj-q" data-q="Reggianito" data-f="variedades">Reggianito</button>
+        <button type="button" class="dj-q" data-q="Con pimienta" data-f="pimienta">Con pimienta</button>
+        <button type="button" class="dj-q" data-q="Pesto" data-f="variedades">Pesto</button>
+      </div>
+    </div>
+    <div data-reveal>
+      <div class="dj-box" aria-live="polite">
+        <div class="dj-box__slots" data-slots></div>
+      </div>
+      <div class="dj-caja__acc">
+        <button type="button" class="dj-caja__btn" data-sumar-caja disabled>Sumar la caja al pedido</button>
+        <p class="dj-caja__ok" data-caja-ok></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--quesera" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Los quesos de la casa</h2><p class="catalogo__intro" data-reveal>Por horma o por trozo. Si comprás para tu negocio, pasá el pedido a &quot;por mayor&quot;.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="dj-queseria" aria-labelledby="dj-queseria-tit">
+  <div class="wrap dj-queseria__grid">
+    <figure data-reveal><img src="./fotos/estante.webp" alt="Hormas de queso envueltas, estacionando en estantes de madera" loading="lazy"></figure>
+    <figure data-reveal><img src="./fotos/manos.webp" alt="Manos con guantes negros desmoldando un queso en la quesería" loading="lazy"></figure>
+    <div>
+      <h2 id="dj-queseria-tit" data-reveal>De la leche a la horma</h2>
+      <p data-reveal>Hacen sus quesos con la leche de su propio tambo y los estacionan en su quesería de América.</p>
+      <p data-reveal>Venden al público y por mayor a negocios, y arman regalos para empresas.</p>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se pide</h2>
+    <ol>
+      <li data-reveal><h3>Elegís los quesos</h3><p>O armás una caja para regalar.</p></li>
+      <li data-reveal><h3>Decís si es envío o retiro</h3><p>Retiran en la quesería de América.</p></li>
+      <li data-reveal><h3>Te confirman por WhatsApp</h3><p>Con peso, precio y entrega.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Tambo Don José, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís los productos en el catálogo, los sumás a tu pedido y lo mandás por WhatsApp. Tambo Don José te responde por ahí para confirmar stock, precio y forma de pago.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Venden por mayor?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, venden por menor y por mayor. Para tu negocio, pasá el pedido a &quot;por mayor&quot;.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen regalos para empresas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, arman regalos con sus quesos. Podés armar una caja con cuatro quesos y contar cuántas necesitás.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde está la quesería?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En América, provincia de Buenos Aires. Podés retirar ahí o pedir envío.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Tambo Don José</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/quesostambodonjose/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@quesostambodonjose</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5492392670994" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">2392 67-0994</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Tambo Don José</strong> · Quesos de producción propia · América, prov. de Buenos Aires · Minorista y mayorista</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Regalos de fin de año</p>
+    <h2 id="navidad-tit">Una caja de quesos para agradecer</h2>
+    <p class="navidad__texto" id="navidad-txt">Para clientes, tu equipo o la familia. Armá la caja con cuatro quesos y contá cuántas necesitás.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar una caja</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Tambo Don José lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"tambo-don-jose","marca":"Tambo Don José","mayorista":true,"textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":["la quesería de América"]},"categorias":[{"id":"semiduros","nombre":"Semiduros"},{"id":"duros","nombre":"Duros y para rallar"},{"id":"regalos","nombre":"Regalos"}],"productos":[{"id":"campo","nombre":"Queso de campo","cat":"semiduros","detalle":"El clásico de la casa, muy propio del tambo.","opciones":{"Formato":["Horma","Trozo"]},"arte":{"src":"estante","pos":"50% 50%"}},{"id":"gouda","nombre":"Gouda","cat":"semiduros","detalle":"De la picada al postre.","opciones":{"Formato":["Horma","Trozo"]},"arte":{"src":"gouda","pos":"30% 70%"}},{"id":"pategras","nombre":"Pategrás","cat":"semiduros","detalle":"Con su cáscara roja.","opciones":{"Formato":["Horma","Trozo"]},"arte":{"src":"pategras","pos":"50% 60%"}},{"id":"pimienta","nombre":"Queso con pimienta","cat":"semiduros","detalle":"Con granos de pimienta negra en la pasta.","opciones":{"Formato":["Horma","Trozo"]},"arte":{"src":"corte","pos":"50% 50%"}},{"id":"pepato","nombre":"Pepato","cat":"duros","detalle":"Estuvo en el Concurso de Quesos 2026.","opciones":{"Formato":["Horma","Trozo"]},"arte":{"src":"variedades","pos":"30% 62%","zoom":1.4}},{"id":"reggianito","nombre":"Reggianito","cat":"duros","detalle":"Para rallar o comer en lascas.","opciones":{"Formato":["Horma","Trozo"]},"arte":{"src":"variedades","pos":"55% 20%","zoom":1.3}},{"id":"pesto","nombre":"Queso al pesto","cat":"semiduros","detalle":"Saborizado, de la línea de la casa.","arte":{"src":"variedades","pos":"25% 88%","zoom":1.5}},{"id":"caja","nombre":"Caja de regalo","cat":"regalos","detalle":"Cuatro quesos a elección. Para clientes, equipos o las fiestas.","personalizar":"¿Qué quesos van?","arte":{"src":"gouda","pos":"60% 30%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('tambo-don-jose');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const slots = document.querySelector('[data-slots]');
+const btns = [...document.querySelectorAll('[data-q]')];
+const sumar = document.querySelector('[data-sumar-caja]');
+const ok = document.querySelector('[data-caja-ok]');
+const elegidos = [];
+const MAX = 4;
+function pintar(nuevo) {
+  if (!slots) return;
+  slots.innerHTML = '';
+  for (let i = 0; i < MAX; i++) {
+    const s = document.createElement('div');
+    s.className = 'dj-slot';
+    const q = elegidos[i];
+    if (q) {
+      const d = document.createElement('div');
+      d.className = 'dj-slot__q';
+      d.style.backgroundImage = 'url(./fotos/' + q.f + '.webp)';
+      d.textContent = q.n;
+      const x = document.createElement('button');
+      x.type = 'button'; x.className = 'dj-slot__x'; x.textContent = '×'; x.setAttribute('aria-label', 'Sacar ' + q.n + ' de la caja');
+      x.addEventListener('click', () => { elegidos.splice(i, 1); pintar(); });
+      s.append(d, x);
+      if (i === nuevo) animate(d, { opacity: [0, 1], scale: [0.86, 1], duration: dur(460), ease: 'outQuart' });
+    } else {
+      const v = document.createElement('span'); v.className = 'dj-slot__vacio'; v.textContent = 'Lugar ' + (i + 1); s.append(v);
+    }
+    slots.append(s);
+  }
+  btns.forEach((b) => { b.disabled = elegidos.length >= MAX; });
+  if (sumar) sumar.disabled = !elegidos.length;
+  if (ok) ok.textContent = elegidos.length ? elegidos.length + ' de ' + MAX + ' quesos' : '';
+}
+btns.forEach((b) => b.addEventListener('click', () => {
+  if (elegidos.length >= MAX) return;
+  elegidos.push({ n: b.dataset.q, f: b.dataset.f });
+  pintar(elegidos.length - 1);
+}));
+pintar();
+sumar?.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="caja"]');
+  if (!card || !elegidos.length) return;
+  const campo = card.querySelector('[data-pers]');
+  if (campo) { campo.value = elegidos.map((q) => q.n).join(', ').slice(0, 40); campo.dispatchEvent(new Event('input', { bubbles: true })); }
+  card.querySelector('[data-sumar]')?.click();
+  if (ok) ok.textContent = 'Listo: la caja quedó en tu pedido.';
+});
+</script>
+</body>
+</html>

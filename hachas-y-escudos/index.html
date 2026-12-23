@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hachas y Escudos · Hachas y escudos vikingos hechos a mano en Rosario</title>
+<meta name="description" content="Hachas y Escudos: hachas de guerra con cabeza de acero y mango de olmo, escudos vikingos pintados a mano y piezas a pedido, desde Rosario. Armá tu escudo y mandá la consulta por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#121110">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2216%22%20fill%3D%22%23121110%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%23c8a25a%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%223.4%22%20fill%3D%22%23c8a25a%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.hachas-y-escudos {
+  --bg: #121110; --fg: #ece4d4; --muted: #b3a994; --surface: #1d1b19; --surface-2: #2a2826;
+  --line: #34302b; --line-strong: #5e564b; --accent: #c8a25a; --accent-fg: #121110; --accent-text: #c8a25a;
+  --radius: 2px; --radius-op: 2px; --radius-btn: 2px; --font-display: 'Cinzel', Georgia, serif; --font-body: 'Spectral', Georgia, serif;
+  --font-card: 'Cinzel', Georgia, serif; --card-weight: 600; --display-weight: 800; --arte-bg: #2a2826; --ok: #c8a25a; --ok-fg: #121110;
+  --aviso-bg: #000; --aviso-fg: #cbbf9f;
+}
+.hachas-y-escudos .barra { background: rgba(18,17,16,.92); border-bottom-color: #2c2925; }
+.hx-logo { font-family: 'Cinzel', serif; font-weight: 800; font-size: 1.12rem; letter-spacing: .06em; color: #ece4d4; text-transform: uppercase; }
+.hx-logo i { font-style: normal; color: #c8a25a; font-weight: 600; }
+.hx-hero { position: relative; overflow: hidden; }
+.hx-hero__grid { display: grid; gap: 0; }
+@media (min-width: 56rem) { .hx-hero__grid { grid-template-columns: 1fr 1fr; align-items: center; min-height: 36rem; } }
+.hx-hero__txt { padding: clamp(1.8rem, 5vw, 3.6rem) 0 clamp(1.6rem, 4vw, 3rem); position: relative; z-index: 1; }
+.hx-hero__kicker { margin: 0 0 .9rem; font-family: 'Cinzel', serif; font-weight: 600; font-size: .82rem; letter-spacing: .28em; color: #c8a25a; text-transform: uppercase; }
+.hx-hero h1 { font-family: 'Cinzel', serif; font-weight: 800; font-size: clamp(2.3rem, 1.3rem + 4.6vw, 4.6rem); line-height: 1.02; margin: 0 0 1rem; text-transform: uppercase; letter-spacing: .02em; max-width: 12ch; }
+.hx-hero__sub { margin: 0; max-width: 30rem; color: #d3c8b2; font-size: 1.08rem; }
+.hx-hero__foto { margin: 0 calc(50% - 50vw); position: relative; }
+@media (min-width: 56rem) { .hx-hero__foto { margin: 0 calc(50% - 50vw) 0 0; } }
+.hx-hero__foto img { width: 100%; max-height: 38rem; aspect-ratio: 1; object-fit: cover; display: block; }
+.hx-hero__foto::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #121110 0%, transparent 26%); pointer-events: none; }
+@media (max-width: 55.99rem) { .hx-hero__foto::before { background: linear-gradient(180deg, #121110 0%, transparent 22%); } }
+/* El taller del escudo */
+.hx-taller { padding-block: clamp(2.6rem, 6vw, 4.4rem); background: radial-gradient(120% 80% at 70% 0%, #26221e 0%, #121110 70%); border-block: 1px solid #2c2925; }
+.hx-taller__grid { display: grid; gap: 1.8rem; }
+@media (min-width: 56rem) { .hx-taller__grid { grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; } }
+.hx-taller h2 { font-family: 'Cinzel', serif; font-weight: 800; text-transform: uppercase; font-size: clamp(1.8rem, 1.2rem + 2.4vw, 2.8rem); margin: 0 0 .5rem; }
+.hx-taller__lead { margin: 0 0 1.3rem; color: var(--muted); max-width: 30rem; }
+.hx-grupo { margin: 0 0 1rem; padding: 0; border: 0; }
+.hx-grupo legend { margin: 0 0 .5rem; font-family: 'Cinzel', serif; font-weight: 600; font-size: .85rem; letter-spacing: .16em; text-transform: uppercase; color: #c8a25a; }
+.hx-ops { display: flex; flex-wrap: wrap; gap: .45rem; }
+.hx-op { min-height: 2.75rem; padding: 0 .9rem; border: 1px solid var(--line-strong); background: var(--surface); color: var(--fg); border-radius: 2px; font: 600 .95rem 'Spectral', serif; cursor: pointer; display: inline-flex; align-items: center; gap: .45rem; }
+.hx-op i { width: 1rem; height: 1rem; border-radius: 50%; background: var(--c); border: 1px solid rgba(255,255,255,.25); }
+.hx-op[aria-pressed="true"] { border-color: #c8a25a; background: #2c261c; box-shadow: inset 0 0 0 1px #c8a25a; }
+.hx-op:focus-visible { outline: 2px solid #c8a25a; outline-offset: 2px; }
+.hx-escudo { display: grid; place-items: center; }
+.hx-escudo svg { width: min(100%, 24rem); height: auto; filter: drop-shadow(0 26px 34px rgba(0,0,0,.6)); }
+.hx-taller__acc { margin-top: 1.2rem; display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; justify-content: center; }
+.hx-taller__btn { min-height: 2.9rem; padding: 0 1.3rem; border: 0; border-radius: 2px; background: #c8a25a; color: #121110; font: 800 .9rem 'Cinzel', serif; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
+.hx-taller__btn:focus-visible { outline: 2px solid #ece4d4; outline-offset: 2px; }
+.hx-taller__ok { margin: 0; width: 100%; text-align: center; font-size: .92rem; color: #c8a25a; min-height: 1.4em; }
+/* Ferias */
+.hx-ferias { padding-block: clamp(2.2rem, 5vw, 3.4rem); }
+.hx-ferias__grid { display: grid; gap: 1.2rem; }
+@media (min-width: 56rem) { .hx-ferias__grid { grid-template-columns: 1.2fr 1fr; gap: 2.6rem; align-items: center; } }
+.hx-ferias img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 2px; }
+.hx-ferias h2 { font-family: 'Cinzel', serif; font-weight: 800; text-transform: uppercase; font-size: clamp(1.7rem, 1.1rem + 2.2vw, 2.5rem); margin: 0 0 .6rem; }
+.hx-ferias p { margin: 0 0 .7rem; color: var(--muted); }
+.catalogo--forja .catalogo__head h2 { font-family: 'Cinzel', serif; font-weight: 800; text-transform: uppercase; font-size: clamp(2rem, 1.3rem + 2.8vw, 3.2rem); }
+.catalogo--forja .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--forja .prod { background: var(--surface); border: 1px solid var(--line); }
+.catalogo--forja .prod__arte { aspect-ratio: 1; }
+.catalogo--forja .prod__nombre { text-transform: uppercase; letter-spacing: .03em; font-size: 1.05rem; }
+
+</style>
+</head>
+<body class="hachas-y-escudos sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Hachas y Escudos. Fotos y textos de su Instagram. Medidas, precios y demoras se confirman con Hachas y Escudos.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="hx-logo">Hachas <i>y</i> Escudos</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu consulta <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="hx-hero">
+  <div class="wrap hx-hero__grid">
+    <div class="hx-hero__txt">
+      <p class="hx-hero__kicker" data-rise>Hecho a mano en Rosario</p>
+      <h1 data-split>Hachas y escudos para tu salón</h1>
+      <p class="hx-hero__sub" data-rise>Hachas de guerra con cabeza de acero y mango de olmo, escudos vikingos pintados a mano y piezas a pedido para colgar o regalar.</p>
+    </div>
+    <figure class="hx-hero__foto" data-reveal>
+      <img src="./fotos/escudo.webp" alt="Escudo vikingo redondo pintado en negro y blanco con un lobo y runas, apoyado contra una pared de ladrillos">
+    </figure>
+  </div>
+</section>
+<section class="hx-taller" aria-labelledby="hx-taller-tit">
+  <div class="wrap hx-taller__grid">
+    <div>
+      <h2 id="hx-taller-tit" data-reveal>Pintá tu escudo</h2>
+      <p class="hx-taller__lead" data-reveal>Cada escudo se pinta a mano. Elegí cómo lo imaginás y lo mandamos como punto de partida.</p>
+      <fieldset class="hx-grupo" data-reveal>
+        <legend>Fondo</legend>
+        <div class="hx-ops">
+          <button type="button" class="hx-op" data-k="fondo" data-v="Negro" aria-pressed="true" style="--c:#1b1a19"><i></i>Negro</button>
+          <button type="button" class="hx-op" data-k="fondo" data-v="Verde" aria-pressed="false" style="--c:#3c5a4e"><i></i>Verde</button>
+          <button type="button" class="hx-op" data-k="fondo" data-v="Rojo" aria-pressed="false" style="--c:#7c231b"><i></i>Rojo</button>
+          <button type="button" class="hx-op" data-k="fondo" data-v="Madera" aria-pressed="false" style="--c:#7a5532"><i></i>Madera</button>
+        </div>
+      </fieldset>
+      <fieldset class="hx-grupo" data-reveal>
+        <legend>Diseño</legend>
+        <div class="hx-ops">
+          <button type="button" class="hx-op" data-k="diseno" data-v="Lobo" aria-pressed="true">Lobo</button>
+          <button type="button" class="hx-op" data-k="diseno" data-v="Árbol de la vida" aria-pressed="false">Árbol de la vida</button>
+          <button type="button" class="hx-op" data-k="diseno" data-v="Runas" aria-pressed="false">Runas</button>
+          <button type="button" class="hx-op" data-k="diseno" data-v="Franjas" aria-pressed="false">Franjas</button>
+        </div>
+      </fieldset>
+      <fieldset class="hx-grupo" data-reveal>
+        <legend>Borde</legend>
+        <div class="hx-ops">
+          <button type="button" class="hx-op" data-k="borde" data-v="Cuero" aria-pressed="true">Cuero</button>
+          <button type="button" class="hx-op" data-k="borde" data-v="Metal" aria-pressed="false">Metal</button>
+        </div>
+      </fieldset>
+    </div>
+    <div data-reveal>
+      <div class="hx-escudo" aria-live="polite">
+        <svg viewBox="0 0 240 240" role="img" aria-label="Vista previa del escudo" data-svg>
+          <defs>
+            <pattern id="hx-tablas" width="30" height="240" patternUnits="userSpaceOnUse"><rect width="30" height="240" fill="transparent"/><path d="M30 0 V240" stroke="rgba(0,0,0,.35)" stroke-width="1.5"/></pattern>
+            <radialGradient id="hx-umbo" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#f1f1ee"/><stop offset=".45" stop-color="#9a9a96"/><stop offset="1" stop-color="#3a3a38"/></radialGradient>
+          </defs>
+          <g data-giro>
+            <circle cx="120" cy="120" r="112" data-fondo fill="#1b1a19"/>
+            <circle cx="120" cy="120" r="112" fill="url(#hx-tablas)"/>
+            <g data-diseno fill="none" stroke="#ece4d4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></g>
+            <circle cx="120" cy="120" r="112" fill="none" data-borde stroke="#5a3b22" stroke-width="10"/>
+            <circle cx="120" cy="120" r="26" fill="url(#hx-umbo)" stroke="#2a2826" stroke-width="2"/>
+          </g>
+        </svg>
+      </div>
+      <div class="hx-taller__acc">
+        <button type="button" class="hx-taller__btn" data-sumar-escudo>Sumar este escudo</button>
+        <p class="hx-taller__ok" data-escudo-ok></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--forja" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>La armería</h2><p class="catalogo__intro" data-reveal>Piezas hechas a mano para colgar, para regalar o para la próxima feria.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="hx-ferias" aria-labelledby="hx-ferias-tit">
+  <div class="wrap hx-ferias__grid">
+    <img src="./fotos/hachas.webp" alt="Cuatro hachas de mano con mango de madera atado con tiras de cuero, sobre un tronco" loading="lazy" data-reveal>
+    <div>
+      <h2 id="hx-ferias-tit" data-reveal>Del taller a las ferias</h2>
+      <p data-reveal>Arman sus piezas a mano en Rosario y las llevan a encuentros medievales y ferias geek de todo el país.</p>
+      <p data-reveal>También hacen escudos y hachas a pedido para regalar, con el diseño que le pidas.</p>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se encarga</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la pieza</h3><p>O pintás tu escudo arriba.</p></li>
+      <li data-reveal><h3>La mandás por WhatsApp</h3><p>Con tu ciudad para el envío.</p></li>
+      <li data-reveal><h3>Te confirman desde el taller</h3><p>Precio, demora y forma de pago.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Hachas y Escudos, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago una consulta?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís las piezas o pintás tu escudo, lo sumás a la consulta y la mandás por WhatsApp. Te responden con precio y demora.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen piezas a pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, pintan escudos y hacen hachas a pedido, también para regalar.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde están?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Rosario, Santa Fe. También venden en ferias medievales y geek.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Las hachas tienen filo?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Si la querés decorativa o con filo, se aclara al consultar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>El envío y su costo se confirman por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Hachas y Escudos</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/hachasyescudos/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@hachasyescudos</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493415426348" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">341 542-6348</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Hachas y Escudos</strong> · Armas medievales y escudos hechos a mano · Rosario, Santa Fe</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Para regalar</p>
+    <h2 id="navidad-tit">Un escudo con su nombre en la pared</h2>
+    <p class="navidad__texto" id="navidad-txt">Escudos pintados y hachas a pedido. Contá para quién es y para cuándo, y te dicen si llegan.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Hachas y Escudos lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"hachas-y-escudos","marca":"Hachas y Escudos","textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":["Rosario"]},"categorias":[{"id":"escudos","nombre":"Escudos"},{"id":"hachas","nombre":"Hachas"},{"id":"pedido","nombre":"A pedido"}],"productos":[{"id":"escudo-lobo","nombre":"Escudo vikingo del lobo","cat":"escudos","detalle":"Pintado a mano en negro y blanco, con runas y umbo de metal.","arte":{"src":"escudo","pos":"50% 50%"}},{"id":"escudo","nombre":"Escudo pintado a pedido","cat":"escudos","detalle":"Con el fondo, el diseño y el borde que elijas.","sinCantidad":true,"personalizar":"¿Cómo lo querés?","arte":{"src":"escudo","pos":"50% 50%","zoom":1.6}},{"id":"hacha-nordica","nombre":"Hacha de guerra nórdica","cat":"hachas","detalle":"Cabeza de acero, mango de olmo y cuero.","arte":{"src":"vikinga","pos":"50% 40%"}},{"id":"hacha-grabada","nombre":"Hacha barbada grabada","cat":"hachas","detalle":"Hoja con grabado y mango tallado con empuñadura de cuero.","arte":{"src":"grabada","pos":"60% 40%"}},{"id":"juego","nombre":"Hachas de mano","cat":"hachas","detalle":"Mango de madera atado con tiras de cuero. Por unidad o en juego.","arte":{"src":"hachas","pos":"50% 45%"}},{"id":"regalo","nombre":"Pieza para regalar","cat":"pedido","detalle":"Un escudo o un hacha pensado para alguien, con su detalle.","sinCantidad":true,"personalizar":"¿Para quién y qué idea?","arte":{"src":"grabada","pos":"75% 30%","zoom":1.5}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('hachas-y-escudos');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const est = { fondo: 'Negro', diseno: 'Lobo', borde: 'Cuero' };
+const fondos = { Negro: '#1b1a19', Verde: '#3c5a4e', Rojo: '#7c231b', Madera: '#7a5532' };
+const bordes = { Cuero: '#5a3b22', Metal: '#9ea1a3' };
+// Trazos simples, de autoría propia: no copian ningún escudo de la marca
+const disenos = {
+  'Lobo': '<path d="M70 150 L96 92 L112 120 L128 86 L146 118 L172 98 L160 150 Q120 184 70 150 Z"/><path d="M104 136 l10 6 M138 134 l-10 6"/>',
+  'Árbol de la vida': '<path d="M120 196 V96"/><path d="M120 120 Q90 104 74 78 M120 120 Q150 104 166 78 M120 104 Q104 86 104 62 M120 104 Q136 86 136 62"/><path d="M120 196 Q100 186 86 196 M120 196 Q140 186 154 196"/>',
+  'Runas': '<path d="M120 22 V58 M108 30 L132 46 M54 70 L80 92 M60 96 L74 70 M186 70 L160 92 M172 66 V98 M54 170 L80 148 M66 140 V176 M186 170 L160 148 M176 140 L162 172 M120 182 V218 M108 194 L132 206"/>',
+  'Franjas': '<path d="M120 8 V232 M8 120 H232" stroke-width="16"/>',
+};
+const svg = document.querySelector('[data-svg]');
+const giro = svg?.querySelector('[data-giro]');
+const fondo = svg?.querySelector('[data-fondo]');
+const diseno = svg?.querySelector('[data-diseno]');
+const borde = svg?.querySelector('[data-borde]');
+function pintar(animar) {
+  if (!svg) return;
+  fondo.setAttribute('fill', fondos[est.fondo]);
+  borde.setAttribute('stroke', bordes[est.borde]);
+  borde.setAttribute('stroke-dasharray', est.borde === 'Metal' ? '2 10' : '');
+  borde.setAttribute('stroke-width', est.borde === 'Metal' ? '12' : '10');
+  diseno.innerHTML = disenos[est.diseno];
+  if (!animar) return;
+  animate(giro, { rotate: [-8, 0], scale: [0.96, 1], duration: dur(520), ease: 'outQuart' });
+  const trazos = [...diseno.querySelectorAll('path')];
+  trazos.forEach((p) => { const l = p.getTotalLength ? p.getTotalLength() : 0; if (!l || quieto) return; p.style.strokeDasharray = l; p.style.strokeDashoffset = l; });
+  if (!quieto) animate(trazos, { strokeDashoffset: 0, duration: 900, ease: 'inOutQuad' });
+}
+if (giro) giro.style.transformOrigin = '120px 120px';
+document.querySelectorAll('.hx-op').forEach((b) => b.addEventListener('click', () => {
+  const k = b.dataset.k;
+  est[k] = b.dataset.v;
+  document.querySelectorAll('.hx-op[data-k="' + k + '"]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  const ok = document.querySelector('[data-escudo-ok]');
+  if (ok) ok.textContent = '';
+  pintar(true);
+}));
+pintar(false);
+document.querySelector('[data-sumar-escudo]')?.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="escudo"]');
+  if (!card) return;
+  const campo = card.querySelector('[data-pers]');
+  if (campo) { campo.value = (est.diseno + ', fondo ' + est.fondo.toLowerCase() + ', borde ' + est.borde.toLowerCase()).slice(0, 40); campo.dispatchEvent(new Event('input', { bubbles: true })); }
+  card.querySelector('[data-sumar]')?.click();
+  const ok = document.querySelector('[data-escudo-ok]');
+  if (ok) ok.textContent = 'Listo: tu escudo quedó en la consulta.';
+});
+</script>
+</body>
+</html>

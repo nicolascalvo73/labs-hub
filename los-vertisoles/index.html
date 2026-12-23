@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Los Vertisoles · Quesos y lácteos de tambo propio, de Gualeguaychú</title>
+<meta name="description" content="Los Vertisoles: quesos artesanales de tambo propio en Gualeguaychú, del cremoso al quebracho de 24 meses, yogur griego, manteca y crema. Armá tu pedido y mandalo por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2f4a33">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2216%22%20fill%3D%22%232f4a33%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2221%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2213%22%20fill%3D%22%23f5efe1%22%3ELV%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Karla:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.los-vertisoles {
+  --bg: #f5efe1; --fg: #1d261e; --muted: #5e655b; --surface: #fffcf4; --surface-2: #ece4d0;
+  --line: #e0d6bf; --line-strong: #b0a383; --accent: #2f4a33; --accent-fg: #f5efe1; --accent-text: #2f4a33;
+  --radius: 10px; --radius-op: 999px; --radius-btn: 999px; --font-display: 'Fraunces', Georgia, serif; --font-body: 'Karla', system-ui, sans-serif;
+  --font-card: 'Fraunces', Georgia, serif; --card-weight: 500; --display-weight: 500; --arte-bg: #ece4d0; --ok: #2f4a33; --ok-fg: #f5efe1;
+  --aviso-bg: #2f4a33; --aviso-fg: #f5efe1;
+}
+.lv-logo { display: inline-flex; align-items: center; gap: .55rem; font-family: 'Fraunces', serif; font-weight: 500; font-size: 1.2rem; color: #2f4a33; }
+.lv-logo img { border-radius: 50%; }
+.lv-hero { padding-block: clamp(1.6rem, 4vw, 3rem) clamp(2rem, 5vw, 3.4rem); }
+.lv-hero__grid { display: grid; gap: 1.4rem; }
+@media (min-width: 56rem) { .lv-hero__grid { grid-template-columns: 1.05fr 1fr; gap: 3rem; align-items: center; } }
+.lv-hero__kicker { margin: 0 0 .8rem; font-size: .82rem; letter-spacing: .2em; text-transform: uppercase; color: #6b4a2b; font-weight: 700; }
+.lv-hero h1 { font-family: 'Fraunces', serif; font-weight: 500; font-size: clamp(2.4rem, 1.3rem + 4.8vw, 4.8rem); line-height: 1; letter-spacing: -.015em; margin: 0 0 1rem; color: #2f4a33; max-width: 13ch; }
+.lv-hero__sub { margin: 0 0 1.2rem; max-width: 31rem; color: var(--muted); font-size: 1.06rem; }
+.lv-hero__est { display: inline-flex; gap: .5rem; align-items: center; margin: 0; font-size: .92rem; color: #6b4a2b; }
+.lv-hero__est b { font-family: 'Fraunces', serif; font-size: 1.3rem; color: #2f4a33; }
+.lv-hero__fotos { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+.lv-hero__fotos img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 10px; }
+.lv-hero__fotos img:last-child { margin-top: 2.4rem; }
+/* La línea de maduración */
+.lv-mad { background: #2f4a33; color: #f5efe1; padding-block: clamp(2.6rem, 6vw, 4.4rem); }
+.lv-mad__grid { display: grid; gap: 1.8rem; }
+@media (min-width: 56rem) { .lv-mad__grid { grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; } }
+.lv-mad h2 { font-family: 'Fraunces', serif; font-weight: 500; font-size: clamp(2rem, 1.3rem + 2.8vw, 3.2rem); line-height: 1.02; margin: 0 0 .6rem; }
+.lv-mad__lead { margin: 0 0 1.4rem; color: #d6dfd2; max-width: 30rem; }
+.lv-meses { display: flex; align-items: baseline; gap: .5rem; margin: 0 0 .4rem; }
+.lv-meses b { font-family: 'Fraunces', serif; font-weight: 700; font-size: clamp(3rem, 2rem + 4vw, 4.6rem); line-height: 1; color: #d9b46a; font-variant-numeric: tabular-nums; }
+.lv-meses span { color: #d6dfd2; }
+.lv-range { width: 100%; height: 2.75rem; accent-color: #d9b46a; }
+.lv-marcas { display: flex; justify-content: space-between; margin: 0; padding: 0; list-style: none; font-size: .78rem; color: #b9c7b4; }
+.lv-horma { display: grid; justify-items: center; gap: 1rem; }
+.lv-horma__dib { position: relative; width: min(78vw, 19rem); aspect-ratio: 1; }
+.lv-horma__rueda { position: absolute; inset: 0; border-radius: 50%; background: var(--corteza, #e9d18f); box-shadow: inset 0 -14px 30px rgba(0,0,0,.22), 0 24px 40px -26px rgba(0,0,0,.7); }
+.lv-horma__pasta { position: absolute; inset: 9%; border-radius: 50%; background: var(--pasta, #f7ecc6); }
+.lv-horma__cuna { position: absolute; inset: 9%; border-radius: 50%; background: conic-gradient(from 120deg, transparent 0 82%, rgba(0,0,0,.08) 82% 100%); }
+.lv-horma__ojos { position: absolute; inset: 9%; border-radius: 50%; background: radial-gradient(circle at 30% 38%, var(--ojo) 0 2.4%, transparent 2.6%), radial-gradient(circle at 62% 30%, var(--ojo) 0 1.8%, transparent 2%), radial-gradient(circle at 56% 66%, var(--ojo) 0 2.2%, transparent 2.4%), radial-gradient(circle at 34% 70%, var(--ojo) 0 1.4%, transparent 1.6%); opacity: var(--ojos, 1); }
+.lv-horma__etq { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: 48%; aspect-ratio: 1; border-radius: 50%; background: #fbf7ee; display: grid; place-content: center; text-align: center; padding: .4rem; box-shadow: 0 2px 6px rgba(0,0,0,.15); }
+.lv-horma__etq small { font-size: .6rem; letter-spacing: .16em; text-transform: uppercase; color: #6b4a2b; }
+.lv-horma__etq strong { font-family: 'Fraunces', serif; font-weight: 700; font-size: clamp(1rem, .8rem + 1vw, 1.35rem); line-height: 1.1; color: #1d261e; }
+.lv-horma__txt { margin: 0; max-width: 24rem; text-align: center; color: #e6ecdf; min-height: 3em; }
+.lv-horma__btn { min-height: 2.9rem; padding: 0 1.2rem; border: 0; border-radius: 999px; background: #d9b46a; color: #1d261e; font: 700 .98rem 'Karla', sans-serif; cursor: pointer; }
+.lv-horma__btn:focus-visible { outline: 2px solid #f5efe1; outline-offset: 2px; }
+/* El campo */
+.lv-campo { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.lv-campo__grid { display: grid; gap: 1.2rem; }
+@media (min-width: 56rem) { .lv-campo__grid { grid-template-columns: 1fr 1.2fr; gap: 2.6rem; align-items: center; } }
+.lv-campo img { width: 100%; aspect-ratio: 4 / 5; max-height: 30rem; object-fit: cover; display: block; border-radius: 10px; }
+.lv-campo h2 { font-family: 'Fraunces', serif; font-weight: 500; font-size: clamp(1.8rem, 1.2rem + 2.4vw, 2.7rem); margin: 0 0 .6rem; color: #2f4a33; }
+.lv-campo p { margin: 0 0 .7rem; color: var(--muted); max-width: 32rem; }
+.catalogo--maduracion .catalogo__head h2 { font-family: 'Fraunces', serif; font-weight: 500; color: #2f4a33; font-size: clamp(2rem, 1.3rem + 2.8vw, 3.2rem); }
+.catalogo--maduracion .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--maduracion .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--maduracion .prod__arte { aspect-ratio: 4 / 5; }
+.catalogo--maduracion .prod__nombre { font-size: 1.3rem; }
+
+</style>
+</head>
+<body class="los-vertisoles sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Los Vertisoles. Fotos y textos de su Instagram. Precios, pesos y stock se confirman con Los Vertisoles.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="lv-logo"><img src="./fotos/logo.png" width="38" height="38" alt=""><span>Los Vertisoles</span></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="lv-hero">
+  <div class="wrap lv-hero__grid">
+    <div>
+      <p class="lv-hero__kicker" data-rise>Tambo y quesería · Gualeguaychú</p>
+      <h1 data-split>Quesos que esperan su tiempo</h1>
+      <p class="lv-hero__sub" data-rise>Del cremoso de pocos días al quebracho de dos años, hechos con la leche de su propio tambo. También yogur griego, manteca y crema.</p>
+      <p class="lv-hero__est" data-rise><b>Desde 1973</b> lácteos artesanales</p>
+    </div>
+    <div class="lv-hero__fotos" data-reveal>
+      <img src="./fotos/hormas.webp" alt="Dos hormas de queso estacionado, una sobre otra, con una cuña arriba">
+      <img src="./fotos/sardo.webp" alt="Una horma de queso sardo con la etiqueta de Los Vertisoles, fetas, manteca y una jarra de leche">
+    </div>
+  </div>
+</section>
+<section class="lv-mad" aria-labelledby="lv-mad-tit">
+  <div class="wrap lv-mad__grid">
+    <div>
+      <h2 id="lv-mad-tit" data-reveal>¿Cuánto tiempo de cava te gusta?</h2>
+      <p class="lv-mad__lead" data-reveal>Mové los meses y te mostramos qué queso de la casa está en ese punto.</p>
+      <p class="lv-meses" data-reveal><b data-meses>1</b><span data-meses-txt>mes de maduración</span></p>
+      <input class="lv-range" type="range" min="0" max="24" step="1" value="1" aria-label="Meses de maduración" data-range data-reveal>
+      <ul class="lv-marcas" aria-hidden="true"><li>Fresco</li><li>6 m</li><li>12 m</li><li>18 m</li><li>24 m</li></ul>
+    </div>
+    <div class="lv-horma" data-reveal>
+      <div class="lv-horma__dib" data-horma>
+        <div class="lv-horma__rueda"></div>
+        <div class="lv-horma__pasta"></div>
+        <div class="lv-horma__ojos"></div>
+        <div class="lv-horma__cuna"></div>
+        <div class="lv-horma__etq"><small>Los Vertisoles</small><strong data-queso>Cremoso</strong></div>
+      </div>
+      <p class="lv-horma__txt" data-queso-txt aria-live="polite"></p>
+      <button type="button" class="lv-horma__btn" data-ver-queso>Ver este queso</button>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--maduracion" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>De la planta a tu mesa</h2><p class="catalogo__intro" data-reveal>Quesos por horma, media horma o cuña, y los lácteos de todos los días.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="lv-campo" aria-labelledby="lv-campo-tit">
+  <div class="wrap lv-campo__grid">
+    <img src="./fotos/terneros.webp" alt="Dos terneras holando en el campo al atardecer" loading="lazy" data-reveal>
+    <div>
+      <h2 id="lv-campo-tit" data-reveal>Todo sale del mismo campo</h2>
+      <p data-reveal>Hacen sus lácteos en su establecimiento de Gualeguaychú, desde la materia prima hasta el producto final.</p>
+      <p data-reveal>Cada temporada arman combos con sus quesos, chorizo seco propio y chipá, y los envían al país.</p>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se compra</h2>
+    <ol>
+      <li data-reveal><h3>Elegís los quesos</h3><p>Y si querés, el combo de la temporada.</p></li>
+      <li data-reveal><h3>Contás a dónde va</h3><p>Envían al país o retirás en Gualeguaychú.</p></li>
+      <li data-reveal><h3>Te responden por WhatsApp</h3><p>Con precio, peso y envío.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Los Vertisoles, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís los productos en el catálogo, los sumás a tu pedido y lo mandás por WhatsApp. Los Vertisoles te responde por ahí para confirmar stock, precio y forma de pago.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, envían al país. También podés retirar en Gualeguaychú.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo venden los quesos estacionados?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>El quebracho seleccionado se vende de a media horma.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Tienen combos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Arman combos de temporada con sus quesos, chorizo seco y chipá. Preguntá cuál hay ahora.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Los Vertisoles</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/losvertisoles/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@losvertisoles</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493446202126" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">3446 20-2126</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Los Vertisoles</strong> · Tambo y fábrica de lácteos artesanales · Gualeguaychú, Entre Ríos</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Para las fiestas</p>
+    <h2 id="navidad-tit">Quesos de la casa para la mesa</h2>
+    <p class="navidad__texto" id="navidad-txt">Hormas, medias hormas y combos para compartir. Armá el pedido y contá si es para regalar.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Los Vertisoles lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"los-vertisoles","marca":"Los Vertisoles","textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":["Gualeguaychú"]},"categorias":[{"id":"quesos","nombre":"Quesos"},{"id":"estacionados","nombre":"Estacionados"},{"id":"lacteos","nombre":"Lácteos"},{"id":"combos","nombre":"Combos"}],"productos":[{"id":"cremoso","nombre":"Cremoso","cat":"quesos","detalle":"Fresco y suave, para todos los días.","opciones":{"Formato":["Horma","Cuña"]},"arte":{"src":"cremoso","pos":"65% 50%"}},{"id":"sardo","nombre":"Sardo","cat":"quesos","detalle":"Para picar o rallar.","opciones":{"Formato":["Horma","Cuña"]},"arte":{"src":"etiqueta","pos":"50% 50%"}},{"id":"pategras","nombre":"Pategrás","cat":"quesos","detalle":"Con su etiqueta de la casa.","opciones":{"Formato":["Horma","Cuña"]},"arte":{"src":"pategras","pos":"50% 60%"}},{"id":"chana","nombre":"Chaña","cat":"estacionados","detalle":"Horma de 8 kg con 10 meses de maduración.","opciones":{"Formato":["Horma","Cuña"]},"arte":{"src":"hormas","pos":"50% 70%"}},{"id":"quebracho","nombre":"Quebracho seleccionado","cat":"estacionados","detalle":"De 12 a 24 meses de maduración. Se vende de a media horma.","opciones":{"Maduración":["12 meses","18 meses","24 meses"]},"arte":{"src":"hormas","pos":"50% 20%"}},{"id":"rallado","nombre":"Rallado de pategrás","cat":"estacionados","detalle":"En bolsa, listo para la mesa.","arte":{"src":"rallado","pos":"50% 40%"}},{"id":"manteca","nombre":"Manteca","cat":"lacteos","detalle":"De su propia crema. También hacen yogur griego y crema: pedilos en la nota.","arte":{"src":"cremoso","pos":"25% 80%","zoom":1.5}},{"id":"combo","nombre":"Combo quesero","cat":"combos","detalle":"Quesos de la casa con chorizo seco propio y chipá. Cambia con la temporada.","arte":{"src":"pategras","pos":"50% 40%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('los-vertisoles');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+// Puntos aproximados de cada queso según lo que la marca publica; los meses exactos se confirman con ellos
+const quesos = [
+  { hasta: 1, id: 'cremoso', n: 'Cremoso', t: 'Fresco, de pocos días: suave y húmedo.', c: '#efdca0', p: '#fbf3d8', o: '#e9d9a8', oj: 1 },
+  { hasta: 4, id: 'pategras', n: 'Pategrás', t: 'Semiduro, con ojos chicos y sabor suave.', c: '#d9a441', p: '#f6e7b8', o: '#dcc58a', oj: 1 },
+  { hasta: 8, id: 'sardo', n: 'Sardo', t: 'Más meses de cava: firme y sabroso, para picar o rallar.', c: '#c99a4e', p: '#f3dd9e', o: '#cfb370', oj: .6 },
+  { hasta: 11, id: 'chana', n: 'Chaña', t: 'Diez meses de maduración: duro y de sabor muy particular.', c: '#b0813f', p: '#ecd290', o: '#c6a361', oj: .4 },
+  { hasta: 24, id: 'quebracho', n: 'Quebracho', t: 'De 12 a 24 meses: el más estacionado de la casa.', c: '#6b4a2b', p: '#e7c97e', o: '#b8955a', oj: .15 },
+];
+const range = document.querySelector('[data-range]');
+const meses = document.querySelector('[data-meses]');
+const mtxt = document.querySelector('[data-meses-txt]');
+const horma = document.querySelector('[data-horma]');
+const nom = document.querySelector('[data-queso]');
+const txt = document.querySelector('[data-queso-txt]');
+let previo = '';
+function actual(m) { return quesos.find((q) => m <= q.hasta) || quesos[quesos.length - 1]; }
+function pintar() {
+  const m = Number(range?.value || 0);
+  if (meses) meses.textContent = m === 0 ? 'Fresco' : m;
+  if (mtxt) mtxt.textContent = m === 0 ? '' : m === 1 ? 'mes de maduración' : 'meses de maduración';
+  const q = actual(m);
+  if (!horma) return;
+  horma.style.setProperty('--corteza', q.c);
+  horma.style.setProperty('--pasta', q.p);
+  horma.style.setProperty('--ojo', q.o);
+  horma.style.setProperty('--ojos', q.oj);
+  if (q.id !== previo) {
+    if (nom) nom.textContent = q.n;
+    if (txt) txt.textContent = q.t;
+    if (previo) animate(horma, { rotate: [-12, 0], duration: dur(560), ease: 'outQuart' });
+    previo = q.id;
+  }
+}
+range?.addEventListener('input', pintar);
+pintar();
+document.querySelector('[data-ver-queso]')?.addEventListener('click', () => {
+  const q = actual(Number(range?.value || 0));
+  const card = document.querySelector('.catalogo .prod[data-id="' + q.id + '"]');
+  if (!card) return;
+  const chip = document.querySelector('.catalogo .chip[data-cat="' + (card.dataset.cat || '') + '"]');
+  if (chip) chip.click();
+  if (card.scrollIntoView) card.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth', block: 'center' });
+  animate(card, { boxShadow: ['0 0 0 0 rgba(217,180,106,0)', '0 0 0 4px rgba(217,180,106,.9)', '0 0 0 0 rgba(217,180,106,0)'], duration: dur(1400), delay: dur(350), ease: 'inOutSine' });
+});
+</script>
+</body>
+</html>
