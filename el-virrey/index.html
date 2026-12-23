@@ -119,7 +119,7 @@
     </div>
   </div>
 </section>
-<section class="catalogo catalogo--ev" id="catalogo">
+<section class="catalogo catalogo--ev catalogo--celu2" id="catalogo">
   <div class="wrap">
     <div class="catalogo__head">
       <div class="catalogo__tit"><h2 data-reveal>Los alfajores y la Navidad</h2><p class="catalogo__intro" data-reveal>Elegí por unidad, en caja o para las fiestas. Por mayor, cambiá el pedido a "Por mayor".</p></div>
@@ -251,7 +251,7 @@ huecos.addEventListener('click', (e) => { const h = e.target.closest('[data-i]')
 pintar();
 btn.addEventListener('click', () => {
   const cuenta = {}; caja.forEach((s) => { cuenta[cortos[s]] = (cuenta[cortos[s]] || 0) + 1; });
-  const txt = 'De ' + tam + ': ' + Object.entries(cuenta).map(([k, v]) => v + ' ' + k).join(', ');
+  const txt = Object.entries(cuenta).map(([k, v]) => v + ' ' + k).join(', ');
   const card = document.querySelector('.catalogo .prod[data-id="caja-surtida"]');
   const campo = card?.querySelector('[data-pers]');
   if (campo) { campo.value = txt.slice(0, 40); campo.dispatchEvent(new Event('input', { bubbles: true })); }
