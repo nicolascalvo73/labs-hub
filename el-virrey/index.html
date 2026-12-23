@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alfajores El Virrey · Alfajores artesanales de Salta</title>
+<meta name="description" content="Alfajores El Virrey: alfajores artesanales de Salta, de cayote, de maní y de chocolate negro, en 70 g y mini de 50 g, box navideñas y venta por mayor. Armá tu caja y mandá el pedido por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#5a1717">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2216%22%20fill%3D%22%235a1717%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2221%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2213%22%20fill%3D%22%23e3c37a%22%3EEV%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@700;900&family=Karla:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.el-virrey {
+  --bg: #f6efe4; --fg: #2b1410; --muted: #6b5249; --surface: #fffaf2; --surface-2: #efe2cc;
+  --line: #e6d6bd; --line-strong: #b29372; --accent: #5a1717; --accent-fg: #f6efe4; --accent-text: #7a2020;
+  --radius: 14px; --radius-op: 999px; --radius-btn: 999px; --font-display: 'Playfair Display SC', Georgia, serif; --font-body: 'Karla', system-ui, sans-serif;
+  --font-card: 'Playfair Display SC', Georgia, serif; --card-weight: 700; --display-weight: 900; --arte-bg: #efe2cc; --ok: #5a1717; --ok-fg: #f6efe4;
+  --aviso-bg: #5a1717; --aviso-fg: #f1dcb0;
+}
+.ev-logo { display: inline-flex; flex-direction: column; line-height: 1; font-family: 'Playfair Display SC', serif; font-weight: 900; font-size: 1.2rem; color: #5a1717; }
+.ev-logo small { font-family: 'Karla', sans-serif; font-weight: 700; font-size: .6rem; letter-spacing: .32em; color: #9b7a3a; margin-top: .2rem; text-align: center; }
+.ev-hero { background: #5a1717; color: #f6efe4; overflow: hidden; }
+.ev-hero__grid { display: grid; gap: 0; }
+@media (min-width: 56rem) { .ev-hero__grid { grid-template-columns: 1.1fr 1fr; align-items: center; min-height: 34rem; } }
+.ev-hero__txt { padding: clamp(2rem, 6vw, 3.6rem) 0; }
+.ev-hero__kicker { margin: 0 0 .9rem; font-size: .82rem; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: #e3c37a; }
+.ev-hero h1 { font-family: 'Playfair Display SC', serif; font-weight: 900; font-size: clamp(2.4rem, 1.3rem + 4.6vw, 4.6rem); line-height: 1; margin: 0 0 1rem; max-width: 12ch; }
+.ev-hero__sub { margin: 0 0 1.3rem; max-width: 30rem; color: #ecd9c4; font-size: 1.06rem; }
+.ev-hero__sabores { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.ev-hero__sabores li { padding: .35rem .85rem; border-radius: 999px; background: rgba(227,195,122,.16); color: #f1dcb0; font-weight: 700; font-size: .9rem; }
+.ev-hero__foto { margin: 0 calc(50% - 50vw); }
+@media (min-width: 56rem) { .ev-hero__foto { margin: 0 calc(50% - 50vw) 0 0; height: 100%; } }
+.ev-hero__foto img { width: 100%; height: 100%; max-height: 36rem; object-fit: cover; display: block; }
+/* Caja */
+.ev-caja { padding-block: clamp(2.6rem, 6vw, 4.4rem); }
+.ev-caja__grid { display: grid; gap: 1.8rem; }
+@media (min-width: 56rem) { .ev-caja__grid { grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; } }
+.ev-caja h2 { font-family: 'Playfair Display SC', serif; font-weight: 900; font-size: clamp(2rem, 1.3rem + 2.8vw, 3.2rem); line-height: 1.02; margin: 0 0 .6rem; color: #5a1717; }
+.ev-caja__lead { margin: 0 0 1.2rem; color: var(--muted); max-width: 30rem; }
+.ev-tam { display: inline-flex; gap: .3rem; padding: .3rem; border-radius: 999px; background: #efe2cc; margin: 0 0 1rem; }
+.ev-tam button { min-height: 2.6rem; padding: 0 1.1rem; border: 0; border-radius: 999px; background: transparent; font: 700 .95rem 'Karla', sans-serif; color: #5a1717; cursor: pointer; }
+.ev-tam button[aria-pressed="true"] { background: #5a1717; color: #f6efe4; }
+.ev-sab { display: grid; grid-template-columns: repeat(2, 1fr); gap: .5rem; }
+.ev-sab button { min-height: 3rem; display: flex; align-items: center; gap: .6rem; padding: .4rem .8rem; border: 1px solid var(--line-strong); border-radius: 12px; background: var(--surface); font: 700 .98rem 'Karla', sans-serif; color: var(--fg); cursor: pointer; text-align: left; }
+.ev-sab button i { width: 1.4rem; height: 1.4rem; border-radius: 50%; background: var(--c); box-shadow: inset 0 -3px 0 rgba(0,0,0,.18); flex: none; }
+.ev-sab button:focus-visible, .ev-tam button:focus-visible { outline: 2px solid #5a1717; outline-offset: 2px; }
+.ev-box { background: #3a0f0f; border-radius: 18px; padding: 1.1rem; box-shadow: 0 30px 50px -28px rgba(58,15,15,.8); }
+.ev-box__top { display: flex; justify-content: space-between; align-items: baseline; color: #f1dcb0; margin: 0 0 .8rem; font-family: 'Playfair Display SC', serif; font-weight: 700; }
+.ev-box__top span { font-family: 'Karla', sans-serif; font-size: .9rem; font-weight: 500; color: #d9c2a0; }
+.ev-huecos { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; }
+.ev-huecos.is-12 { grid-template-columns: repeat(4, 1fr); }
+.ev-hueco { aspect-ratio: 1; border-radius: 50%; border: 2px dashed rgba(241,220,176,.3); display: grid; place-items: center; background: none; padding: 0; cursor: default; color: #2b1410; font: 700 .72rem 'Karla', sans-serif; text-align: center; }
+.ev-hueco.is-lleno { border: 0; background: radial-gradient(circle at 35% 30%, rgba(255,255,255,.35), transparent 45%), var(--c); cursor: pointer; box-shadow: inset 0 -6px 0 rgba(0,0,0,.2); }
+.ev-hueco.is-lleno span { background: #f6efe4; border-radius: 999px; padding: .1rem .45rem; max-width: 90%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ev-box__acc { display: flex; flex-wrap: wrap; gap: .7rem; align-items: center; margin-top: 1rem; }
+.ev-box__btn { min-height: 2.9rem; padding: 0 1.2rem; border: 0; border-radius: 999px; background: #e3c37a; color: #3a0f0f; font: 700 .98rem 'Karla', sans-serif; cursor: pointer; }
+.ev-box__btn:disabled { opacity: .45; cursor: not-allowed; }
+.ev-box__ok { margin: 0; color: #f1dcb0; font-size: .92rem; min-height: 1.4em; }
+/* Ferias */
+.ev-feria { padding-block: clamp(2.2rem, 5vw, 3.4rem); background: #efe2cc; }
+.ev-feria__grid { display: grid; gap: 1.2rem; }
+@media (min-width: 56rem) { .ev-feria__grid { grid-template-columns: 1fr 1fr 1.1fr; gap: 1.4rem; align-items: center; } }
+.ev-feria img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px; display: block; }
+.ev-feria h2 { font-family: 'Playfair Display SC', serif; font-weight: 900; font-size: clamp(1.7rem, 1.1rem + 2.2vw, 2.5rem); margin: 0 0 .6rem; color: #5a1717; }
+.ev-feria p { margin: 0 0 .6rem; color: var(--muted); }
+.catalogo--ev .catalogo__head h2 { font-family: 'Playfair Display SC', serif; font-weight: 900; color: #5a1717; font-size: clamp(2rem, 1.3rem + 2.8vw, 3.2rem); }
+.catalogo--ev .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--ev .prod { background: var(--surface); border-radius: 14px; overflow: hidden; }
+.catalogo--ev .prod__arte { aspect-ratio: 1; }
+
+</style>
+</head>
+<body class="el-virrey sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Alfajores El Virrey. Fotos y textos de su Instagram. Sabores, precios, envíos y mínimos por mayor se confirman con El Virrey.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="ev-logo">·El Virrey· <small>Alfajores</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="ev-hero">
+  <div class="wrap ev-hero__grid">
+    <div class="ev-hero__txt">
+      <p class="ev-hero__kicker" data-rise>100% artesanales · Salta</p>
+      <h1 data-split>Un pedacito de Salta en cada alfajor</h1>
+      <p class="ev-hero__sub" data-rise>Alfajores hechos a mano con los sabores de nuestra tierra, en 70 g y en mini de 50 g. Para darte un gusto, para regalar o para sumar a tu negocio.</p>
+      <ul class="ev-hero__sabores" data-rise><li>Cayote</li><li>Maní</li><li>Chocolate negro</li></ul>
+    </div>
+    <figure class="ev-hero__foto" data-reveal><img src="./fotos/chocolate.webp" alt="Alfajor de chocolate negro cortado al medio, con capas de dulce de leche, junto a uno envuelto con la etiqueta dorada de El Virrey"></figure>
+  </div>
+</section>
+<section class="ev-caja" aria-labelledby="ev-caja-tit">
+  <div class="wrap ev-caja__grid">
+    <div>
+      <h2 id="ev-caja-tit" data-reveal>Armá tu caja</h2>
+      <p class="ev-caja__lead" data-reveal>Elegí el tamaño y llenala con los sabores que quieras. Tocá un alfajor de la caja para sacarlo.</p>
+      <div class="ev-tam" role="group" aria-label="Tamaño de la caja" data-reveal>
+        <button type="button" data-tam="6" aria-pressed="true">Caja de 6</button>
+        <button type="button" data-tam="12" aria-pressed="false">Caja de 12</button>
+      </div>
+      <div class="ev-sab" data-reveal>
+        <button type="button" data-sab="Cayote" style="--c:#e9d9a8"><i></i>Cayote</button>
+        <button type="button" data-sab="Maní" style="--c:#c99a5b"><i></i>Maní</button>
+        <button type="button" data-sab="Chocolate negro" style="--c:#2c1a14"><i></i>Chocolate negro</button>
+        <button type="button" data-sab="Clásico" style="--c:#a87a48"><i></i>Clásico</button>
+      </div>
+    </div>
+    <div class="ev-box" data-reveal>
+      <p class="ev-box__top">Tu caja <span data-box-n>0 de 6</span></p>
+      <div class="ev-huecos" data-huecos aria-live="polite"></div>
+      <div class="ev-box__acc">
+        <button type="button" class="ev-box__btn" data-box-sumar disabled>Sumar la caja al pedido</button>
+        <p class="ev-box__ok" data-box-ok></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--ev" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Los alfajores y la Navidad</h2><p class="catalogo__intro" data-reveal>Elegí por unidad, en caja o para las fiestas. Por mayor, cambiá el pedido a "Por mayor".</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="ev-feria" aria-labelledby="ev-feria-tit">
+  <div class="wrap ev-feria__grid">
+    <img src="./fotos/cayote.webp" alt="Alfajor de cayote envuelto en papel con la etiqueta de El Virrey, apoyado en un poste de madera en la Expo Rural de Salta" loading="lazy" data-reveal>
+    <img src="./fotos/caja-negra.webp" alt="Caja negra de El Virrey Alfajores sostenida en la mano frente al cartel de una feria" loading="lazy" data-reveal>
+    <div>
+      <h2 id="ev-feria-tit" data-reveal>De Salta a donde estés</h2>
+      <p data-reveal>Los encontrás en sus dos locales de Salta y en ferias como la Expo Rural.</p>
+      <p data-reveal>También venden por mayor, para que tu negocio tenga alfajores salteños de verdad.</p>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se pide</h2>
+    <ol>
+      <li data-reveal><h3>Elegís los alfajores</h3><p>O armás tu caja arriba.</p></li>
+      <li data-reveal><h3>Mandás el pedido por WhatsApp</h3><p>Con retiro en el local o envío.</p></li>
+      <li data-reveal><h3>Te confirman</h3><p>Precio, demora y forma de pago.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Alfajores El Virrey, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sumás lo que querés y mandás el pedido por WhatsApp. Te confirman precio y cuándo está listo.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde los retiro?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Av. Chile 1486 o en Pueyrredón 700, Salta.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Venden por mayor?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, venden por mayor y por menor. En el pedido elegís "Por mayor".</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos a otras provincias?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>El envío y su costo se confirman por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué tamaños hay?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>De 70 g y mini de 50 g.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Alfajores El Virrey</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/elvirreyalfajores/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@elvirreyalfajores</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/543872234003" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">387 223-4003</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Alfajores El Virrey</strong> · Alfajores artesanales · Salta</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    <p class="navidad__kicker">Esta Navidad</p>
+    <h2 id="navidad-tit">Regalá un pedacito de Salta</h2>
+    <p class="navidad__texto" id="navidad-txt">La box navideña trae alfajores, pan de Navidad, garrapiñadas, maní con chocolate y turrón. Pedila con tiempo.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Ver la box</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Alfajores El Virrey lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<script type="application/json" id="catalogo-data">{"slug":"el-virrey","marca":"Alfajores El Virrey","mayorista":true,"textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":["Av. Chile 1486, Salta","Pueyrredón 700, Salta"]},"categorias":[{"id":"alfajores","nombre":"Alfajores"},{"id":"cajas","nombre":"Cajas"},{"id":"navidad","nombre":"Navidad"}],"productos":[{"id":"cayote","nombre":"Alfajor de cayote","cat":"alfajores","detalle":"El más vendido de noviembre. Tradicional, con el sabor de Salta.","opciones":{"Tamaño":["70 g","50 g"]},"arte":{"src":"cayote","pos":"60% 45%"}},{"id":"mani","nombre":"Alfajor de maní","cat":"alfajores","detalle":"Uno de los favoritos del mes.","opciones":{"Tamaño":["70 g","50 g"]},"arte":{"src":"relleno","pos":"50% 45%"}},{"id":"chocolate","nombre":"Alfajor de chocolate negro","cat":"alfajores","detalle":"Doble capa de dulce de leche, bañado en chocolate.","opciones":{"Tamaño":["70 g","50 g"]},"arte":{"src":"chocolate","pos":"40% 50%"}},{"id":"caja-surtida","nombre":"Caja surtida","cat":"cajas","detalle":"De 6 o de 12, con los sabores que elijas arriba.","personalizar":"¿Qué sabores?","arte":{"src":"caja","pos":"50% 60%"}},{"id":"mini","nombre":"Alfajores mini de 50 g","cat":"cajas","detalle":"La medida justa para el café o para llevar.","personalizar":"¿Qué sabores?","arte":{"src":"tanda","pos":"50% 50%"}},{"id":"box-navidad","nombre":"Box navideña","cat":"navidad","detalle":"Alfajores, pan de Navidad, garrapiñadas, maní con chocolate y turrón, en una sola caja. También hay panes y budines sueltos.","arte":{"src":"box-navidad","pos":"50% 40%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('el-virrey');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const colores = { 'Cayote': '#e9d9a8', 'Maní': '#c99a5b', 'Chocolate negro': '#2c1a14', 'Clásico': '#a87a48' };
+const cortos = { 'Cayote': 'Cayote', 'Maní': 'Maní', 'Chocolate negro': 'Choco', 'Clásico': 'Clásico' };
+let tam = 6; let caja = [];
+const huecos = document.querySelector('[data-huecos]');
+const n = document.querySelector('[data-box-n]');
+const btn = document.querySelector('[data-box-sumar]');
+const ok = document.querySelector('[data-box-ok]');
+function pintar(nuevo) {
+  huecos.classList.toggle('is-12', tam === 12);
+  huecos.innerHTML = Array.from({ length: tam }, (_, i) => {
+    const s = caja[i];
+    return s ? '<button type="button" class="ev-hueco is-lleno" data-i="' + i + '" style="--c:' + colores[s] + '" aria-label="Sacar ' + s + '"><span>' + cortos[s] + '</span></button>' : '<span class="ev-hueco" aria-hidden="true"></span>';
+  }).join('');
+  n.textContent = caja.length + ' de ' + tam;
+  btn.disabled = caja.length !== tam;
+  if (nuevo !== undefined && !quieto) { const el = huecos.querySelector('[data-i="' + nuevo + '"]'); if (el) animate(el, { scale: [0.2, 1], rotate: [-30, 0], duration: 520, ease: 'outQuart' }); }
+}
+document.querySelectorAll('.ev-tam button').forEach((b) => b.addEventListener('click', () => {
+  tam = Number(b.dataset.tam); caja = caja.slice(0, tam);
+  document.querySelectorAll('.ev-tam button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  ok.textContent = ''; pintar();
+}));
+document.querySelectorAll('.ev-sab button').forEach((b) => b.addEventListener('click', () => {
+  ok.textContent = '';
+  if (caja.length >= tam) { if (!quieto) animate(huecos, { x: [-6, 6, -4, 0], duration: 320, ease: 'inOutQuad' }); return; }
+  caja.push(b.dataset.sab); pintar(caja.length - 1);
+}));
+huecos.addEventListener('click', (e) => { const h = e.target.closest('[data-i]'); if (!h) return; caja.splice(Number(h.dataset.i), 1); ok.textContent = ''; pintar(); });
+pintar();
+btn.addEventListener('click', () => {
+  const cuenta = {}; caja.forEach((s) => { cuenta[cortos[s]] = (cuenta[cortos[s]] || 0) + 1; });
+  const txt = 'De ' + tam + ': ' + Object.entries(cuenta).map(([k, v]) => v + ' ' + k).join(', ');
+  const card = document.querySelector('.catalogo .prod[data-id="caja-surtida"]');
+  const campo = card?.querySelector('[data-pers]');
+  if (campo) { campo.value = txt.slice(0, 40); campo.dispatchEvent(new Event('input', { bubbles: true })); }
+  card?.querySelector('[data-sumar]')?.click();
+  ok.textContent = 'Listo: tu caja quedó en el pedido.';
+});
+</script>
+</body>
+</html>

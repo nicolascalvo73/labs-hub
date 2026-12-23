@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tablas Deco SG · Tablas y bandejas de madera grabadas con tu marca</title>
+<meta name="description" content="Tablas Deco SG: tablas, bandejas y platos de algarrobo, guayubira y cedro, grabados con tu logo o tu nombre, desde Pergamino. Por mayor y por menor. Armá tu pedido y mandalo por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2a1d14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2216%22%20fill%3D%22%232a1d14%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2221%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2213%22%20fill%3D%22%23e9d6b4%22%3ESG%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Work+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.tablas-deco-sg {
+  --bg: #f3ebdf; --fg: #2a1d14; --muted: #6a5a4b; --surface: #fbf6ee; --surface-2: #e8dcc9;
+  --line: #e0d2bd; --line-strong: #a88d6c; --accent: #2a1d14; --accent-fg: #f3ebdf; --accent-text: #7a4a26;
+  --radius: 6px; --radius-op: 6px; --radius-btn: 6px; --font-display: 'Playfair Display', Georgia, serif; --font-body: 'Work Sans', system-ui, sans-serif;
+  --font-card: 'Playfair Display', Georgia, serif; --card-weight: 600; --display-weight: 800; --arte-bg: #e8dcc9; --ok: #7a4a26; --ok-fg: #fff;
+  --aviso-bg: #2a1d14; --aviso-fg: #e9d6b4;
+}
+.sg-logo { font-family: 'Playfair Display', serif; font-weight: 600; font-size: 1.15rem; color: #2a1d14; }
+.sg-logo b { font-weight: 800; color: #7a4a26; letter-spacing: .04em; }
+.sg-hero { position: relative; color: #f3ebdf; background: #2a1d14; overflow: hidden; }
+.sg-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .55; }
+.sg-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(30,20,13,.92) 0%, rgba(30,20,13,.55) 55%, rgba(30,20,13,.2) 100%); }
+@media (max-width: 55.99rem) { .sg-hero::after { background: linear-gradient(0deg, rgba(30,20,13,.95) 0%, rgba(30,20,13,.6) 60%, rgba(30,20,13,.3) 100%); } }
+.sg-hero__in { position: relative; z-index: 1; padding-block: clamp(5rem, 16vw, 9rem) clamp(2.4rem, 6vw, 4.5rem); }
+.sg-hero__kicker { margin: 0 0 .8rem; font-size: .8rem; letter-spacing: .24em; text-transform: uppercase; color: #e0b98a; font-weight: 600; }
+.sg-hero h1 { font-family: 'Playfair Display', serif; font-weight: 800; font-size: clamp(2.4rem, 1.3rem + 4.8vw, 4.8rem); line-height: 1.02; margin: 0 0 1rem; max-width: 13ch; }
+.sg-hero__sub { margin: 0 0 1.3rem; max-width: 31rem; color: #e8dcc9; font-size: 1.06rem; }
+.sg-hero__maderas { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.sg-hero__maderas li { padding: .35rem .8rem; border: 1px solid rgba(233,214,180,.45); border-radius: 999px; font-size: .88rem; color: #f3ebdf; }
+/* Grabado */
+.sg-grab { padding-block: clamp(2.6rem, 6vw, 4.4rem); }
+.sg-grab__grid { display: grid; gap: 1.8rem; }
+@media (min-width: 56rem) { .sg-grab__grid { grid-template-columns: 1fr 1.1fr; gap: 3rem; align-items: center; } }
+.sg-grab h2 { font-family: 'Playfair Display', serif; font-weight: 800; font-size: clamp(2rem, 1.3rem + 2.8vw, 3.2rem); line-height: 1.02; margin: 0 0 .6rem; }
+.sg-grab__lead { margin: 0 0 1.3rem; color: var(--muted); max-width: 30rem; }
+.sg-campo { display: grid; gap: .35rem; margin: 0 0 1rem; font-weight: 600; font-size: .92rem; }
+.sg-campo input { min-height: 2.9rem; padding: 0 .9rem; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--surface); font: 400 16px 'Work Sans', sans-serif; color: var(--fg); }
+.sg-grupo { margin: 0 0 1rem; padding: 0; border: 0; }
+.sg-grupo legend { margin: 0 0 .45rem; font-weight: 600; font-size: .92rem; }
+.sg-ops { display: flex; flex-wrap: wrap; gap: .45rem; }
+.sg-op { min-height: 2.75rem; padding: 0 .95rem; border: 1px solid var(--line-strong); background: var(--surface); color: var(--fg); border-radius: 6px; font: 500 .95rem 'Work Sans', sans-serif; cursor: pointer; display: inline-flex; align-items: center; gap: .45rem; }
+.sg-op i { width: .95rem; height: .95rem; border-radius: 50%; background: var(--c); }
+.sg-op[aria-pressed="true"] { border-color: #2a1d14; background: #2a1d14; color: #f3ebdf; }
+.sg-op:focus-visible { outline: 2px solid #7a4a26; outline-offset: 2px; }
+.sg-tabla { display: grid; place-items: center; }
+.sg-tabla svg { width: min(100%, 34rem); height: auto; filter: drop-shadow(0 26px 30px rgba(42,29,20,.35)); }
+.sg-grab__acc { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; margin-top: .4rem; }
+.sg-grab__btn { min-height: 2.9rem; padding: 0 1.3rem; border: 0; border-radius: 6px; background: #7a4a26; color: #fff; font: 600 .98rem 'Work Sans', sans-serif; cursor: pointer; }
+.sg-grab__btn:focus-visible { outline: 2px solid #2a1d14; outline-offset: 2px; }
+.sg-grab__ok { margin: 0; color: #7a4a26; font-size: .92rem; min-height: 1.4em; }
+/* Trabajos */
+.sg-trab { padding-block: clamp(2.2rem, 5vw, 3.6rem); background: #2a1d14; color: #f3ebdf; }
+.sg-trab h2 { font-family: 'Playfair Display', serif; font-weight: 800; font-size: clamp(1.8rem, 1.2rem + 2.2vw, 2.6rem); margin: 0 0 .4rem; }
+.sg-trab p { margin: 0 0 1.2rem; color: #d9c8ad; max-width: 34rem; }
+.sg-tira { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(14rem, 1fr); gap: .7rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .4rem; }
+.sg-tira img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 6px; display: block; scroll-snap-align: start; }
+.catalogo--sg .catalogo__head h2 { font-family: 'Playfair Display', serif; font-weight: 800; font-size: clamp(2rem, 1.3rem + 2.8vw, 3.2rem); }
+.catalogo--sg .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--sg .prod { background: var(--surface); border: 1px solid var(--line); }
+.catalogo--sg .prod__arte { aspect-ratio: 1; }
+
+</style>
+</head>
+<body class="tablas-deco-sg sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Tablas Deco SG. Fotos y textos de su Instagram. Maderas, medidas, precios y mínimos por mayor se confirman con Tablas Deco SG.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="sg-logo">Tablas Deco <b>SG</b></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="sg-hero">
+  <img src="./fotos/manijas.webp" alt="Bandejas de madera de distintos tamaños con manijas de hierro y un logo grabado, apoyadas sobre una mesa de campo">
+  <div class="wrap sg-hero__in">
+    <p class="sg-hero__kicker" data-rise>Pergamino · por mayor y por menor</p>
+    <h1 data-split>Madera noble con tu marca grabada</h1>
+    <p class="sg-hero__sub" data-rise>Tablas, bandejas y platos para restaurantes, parrillas, queserías, eventos y regalos empresariales, grabados a láser con tu logo o tu nombre.</p>
+    <ul class="sg-hero__maderas" data-rise><li>Algarrobo</li><li>Guayubira</li><li>Cedro</li></ul>
+  </div>
+</section>
+<section class="sg-grab" aria-labelledby="sg-grab-tit">
+  <div class="wrap sg-grab__grid">
+    <div>
+      <h2 id="sg-grab-tit" data-reveal>Probá tu grabado</h2>
+      <p class="sg-grab__lead" data-reveal>Escribí el nombre de tu marca o una frase, elegí la letra y la madera, y mirá cómo quedaría. Después lo sumás al pedido y el diseño final se arma con vos.</p>
+      <label class="sg-campo" data-reveal><span>Texto a grabar</span><input type="text" maxlength="28" value="Desde el campo a tu mesa" data-g-txt></label>
+      <fieldset class="sg-grupo" data-reveal>
+        <legend>Letra</legend>
+        <div class="sg-ops">
+          <button type="button" class="sg-op" data-k="letra" data-v="Clásica" aria-pressed="true">Clásica</button>
+          <button type="button" class="sg-op" data-k="letra" data-v="Manuscrita" aria-pressed="false">Manuscrita</button>
+          <button type="button" class="sg-op" data-k="letra" data-v="Moderna" aria-pressed="false">Moderna</button>
+        </div>
+      </fieldset>
+      <fieldset class="sg-grupo" data-reveal>
+        <legend>Madera</legend>
+        <div class="sg-ops">
+          <button type="button" class="sg-op" data-k="madera" data-v="Algarrobo" aria-pressed="true" style="--c:#8a5530"><i></i>Algarrobo</button>
+          <button type="button" class="sg-op" data-k="madera" data-v="Guayubira" aria-pressed="false" style="--c:#5b3a24"><i></i>Guayubira</button>
+          <button type="button" class="sg-op" data-k="madera" data-v="Cedro" aria-pressed="false" style="--c:#b0703f"><i></i>Cedro</button>
+        </div>
+      </fieldset>
+      <div class="sg-grab__acc" data-reveal>
+        <button type="button" class="sg-grab__btn" data-g-sumar>Sumar con este grabado</button>
+        <p class="sg-grab__ok" data-g-ok></p>
+      </div>
+    </div>
+    <div class="sg-tabla" data-reveal>
+      <svg viewBox="0 0 520 330" role="img" aria-label="Vista previa del grabado sobre una bandeja de madera" data-g-svg>
+        <defs>
+          <linearGradient id="sg-mad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a6337" data-g-c1/><stop offset="1" stop-color="#6e4122" data-g-c2/></linearGradient>
+          <pattern id="sg-veta" width="520" height="22" patternUnits="userSpaceOnUse"><path d="M0 11 C 130 2, 260 20, 390 9 S 520 14, 520 11" fill="none" stroke="rgba(40,22,10,.22)" stroke-width="2"/></pattern>
+        </defs>
+        <rect x="10" y="10" width="500" height="310" rx="34" fill="url(#sg-mad)"/>
+        <rect x="10" y="10" width="500" height="310" rx="34" fill="url(#sg-veta)"/>
+        <rect x="42" y="40" width="436" height="250" rx="22" fill="rgba(0,0,0,.08)" stroke="rgba(30,15,5,.25)" stroke-width="2"/>
+        <g data-g-marca fill="#24140a" opacity=".86">
+          <path d="M248 108 l12 -20 l12 20 l14 -24 l18 30 h-74 z" fill="none" stroke="#24140a" stroke-width="3" stroke-linejoin="round"/>
+          <text x="260" y="182" text-anchor="middle" font-family="Playfair Display, serif" font-weight="800" font-size="34" data-g-texto>Desde el campo a tu mesa</text>
+          <path d="M170 210 h180" stroke="#24140a" stroke-width="2"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--sg" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Tablas, bandejas y platos</h2><p class="catalogo__intro" data-reveal>Cada pieza se puede grabar con tu logo, tu nombre o una frase. Para tu casa, tu negocio o para regalar.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="sg-trab" aria-labelledby="sg-trab-tit">
+  <div class="wrap">
+    <h2 id="sg-trab-tit" data-reveal>Algunos trabajos con marca</h2>
+    <p data-reveal>Cabañas, restaurantes, eventos y emprendimientos que ya sirven en sus tablas.</p>
+    <div class="sg-tira" data-reveal>
+      <img src="./fotos/grabado.webp" alt="Bandejas grabadas con el logo de un encuentro de egresados" loading="lazy">
+      <img src="./fotos/pila.webp" alt="Pila de bandejas rectangulares grabadas con el logo de un restaurante" loading="lazy">
+      <img src="./fotos/par.webp" alt="Dos bandejas oscuras con un faro grabado" loading="lazy">
+      <img src="./fotos/juego.webp" alt="Juego de tres bandejas con manijas, grabadas con una marca" loading="lazy">
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se encarga</h2>
+    <ol>
+      <li data-reveal><h3>Elegís las piezas</h3><p>Y probás el grabado arriba.</p></li>
+      <li data-reveal><h3>Mandás el pedido por WhatsApp</h3><p>Con tu logo o tu texto y la cantidad.</p></li>
+      <li data-reveal><h3>Te confirman el diseño</h3><p>Precio, madera, demora y envío.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Tablas Deco SG, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sumás las piezas, contás qué querés grabar y mandás el pedido por WhatsApp. Te responden con precio y demora.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Venden por mayor?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, venden por mayor y por menor. En el pedido elegís "Por mayor".</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué maderas usan?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Algarrobo, guayubira y cedro.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Puedo grabar mi logo?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, graban a láser tu logo, tu nombre o la idea que tengas.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>El envío y su costo se confirman por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Tablas Deco SG</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/tablasdecosg/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@tablasdecosg</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5492477636747" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">2477 63-6747</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Tablas Deco SG</strong> · Tablas y bandejas de madera grabadas · Pergamino, Buenos Aires</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    <p class="navidad__kicker">Para regalar</p>
+    <h2 id="navidad-tit">Una tabla con su nombre grabado</h2>
+    <p class="navidad__texto" id="navidad-txt">Contá para quién es y qué querés grabar, y te dicen si llega.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Tablas Deco SG lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<script type="application/json" id="catalogo-data">{"slug":"tablas-deco-sg","marca":"Tablas Deco SG","mayorista":true,"textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":["Pergamino"]},"categorias":[{"id":"bandejas","nombre":"Bandejas"},{"id":"tablas","nombre":"Tablas"},{"id":"platos","nombre":"Platos"},{"id":"empresas","nombre":"Para marcas"}],"productos":[{"id":"bandeja","nombre":"Bandeja rectangular","cat":"bandejas","detalle":"Para picadas, desayunos y degustaciones.","opciones":{"Madera":["Algarrobo","Guayubira","Cedro"]},"personalizar":"Texto o logo a grabar","arte":{"src":"bandeja","pos":"50% 55%"}},{"id":"manijas","nombre":"Bandejas con manijas de hierro","cat":"bandejas","detalle":"En varios tamaños, con manijas negras.","personalizar":"Texto o logo a grabar","arte":{"src":"manijas","pos":"50% 50%"}},{"id":"quesos","nombre":"Tablas para picada y quesos","cat":"tablas","detalle":"Con mango, paleta o en juego. Grabadas con tu frase.","personalizar":"Texto o logo a grabar","arte":{"src":"campo","pos":"50% 55%"}},{"id":"redondas","nombre":"Platos redondos con mango","cat":"platos","detalle":"Para pizzas, parrilla o tapeo.","personalizar":"Texto o logo a grabar","arte":{"src":"redondas","pos":"50% 50%"}},{"id":"gastronomia","nombre":"Platos para tu restaurante","cat":"empresas","detalle":"Con el logo de tu local, para parrillas, bares y cafés.","sinCantidad":true,"personalizar":"¿Cuántos y para qué local?","arte":{"src":"pila","pos":"50% 50%"}},{"id":"empresarial","nombre":"Regalos empresariales","cat":"empresas","detalle":"Tablas con tu marca para clientes, equipos o eventos.","sinCantidad":true,"personalizar":"¿Cuántas y para qué evento?","arte":{"src":"grabado","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('tablas-deco-sg');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const est = { letra: 'Clásica', madera: 'Algarrobo' };
+const letras = { 'Clásica': ['Playfair Display, serif', 800, 34], 'Manuscrita': ['"Brush Script MT", "Segoe Script", cursive', 400, 40], 'Moderna': ['Work Sans, sans-serif', 600, 30] };
+const maderas = { Algarrobo: ['#9a6337', '#6e4122'], Guayubira: ['#6a442a', '#3f2615'], Cedro: ['#c07f4b', '#8d5328'] };
+const txt = document.querySelector('[data-g-txt]');
+const texto = document.querySelector('[data-g-texto]');
+const marca = document.querySelector('[data-g-marca]');
+const c1 = document.querySelector('[data-g-c1]');
+const c2 = document.querySelector('[data-g-c2]');
+const ok = document.querySelector('[data-g-ok]');
+function ajustar() {
+  const [fam, peso, tam] = letras[est.letra];
+  texto.setAttribute('font-family', fam); texto.setAttribute('font-weight', peso);
+  texto.textContent = (txt.value || ' ').slice(0, 28);
+  let t = tam; texto.setAttribute('font-size', t);
+  while (texto.getComputedTextLength && texto.getComputedTextLength() > 400 && t > 14) { t -= 1; texto.setAttribute('font-size', t); }
+  const [a, b] = maderas[est.madera]; c1.setAttribute('stop-color', a); c2.setAttribute('stop-color', b);
+}
+function quemar() { if (!quieto) animate(marca, { opacity: [0, .86], duration: 700, ease: 'outQuad' }); }
+txt.addEventListener('input', () => { ok.textContent = ''; ajustar(); });
+txt.addEventListener('change', quemar);
+document.querySelectorAll('.sg-op').forEach((b) => b.addEventListener('click', () => {
+  est[b.dataset.k] = b.dataset.v;
+  document.querySelectorAll('.sg-op[data-k="' + b.dataset.k + '"]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  ok.textContent = ''; ajustar(); quemar();
+}));
+ajustar();
+document.querySelector('[data-g-sumar]')?.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="bandeja"]');
+  if (!card) return;
+  card.querySelectorAll('.op').forEach((o) => { if (o.dataset.val === est.madera) o.click(); });
+  const campo = card.querySelector('[data-pers]');
+  if (campo) { campo.value = ((txt.value || '').trim() + ' (' + est.letra.toLowerCase() + ')').slice(0, 40); campo.dispatchEvent(new Event('input', { bubbles: true })); }
+  card.querySelector('[data-sumar]')?.click();
+  ok.textContent = 'Listo: la bandeja con tu grabado quedó en el pedido.';
+});
+</script>
+</body>
+</html>

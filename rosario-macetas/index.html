@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rosario Macetas · Macetas de diseño que no pasan desapercibidas</title>
+<meta name="description" content="Rosario Macetas: calaveras, manos, personajes y texturas para tus plantas, hechas una por una en Rosario. Elegí la tuya y mandá el pedido por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f2a1f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2216%22%20fill%3D%22%231f2a1f%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2221%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2213%22%20fill%3D%22%23f1e6d6%22%3ERM%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.rosario-macetas {
+  --bg: #f4ede3; --fg: #1f2a1f; --muted: #5d625a; --surface: #fffaf3; --surface-2: #eadfce;
+  --line: #e2d5c2; --line-strong: #a89679; --accent: #b4532a; --accent-fg: #fff8f0; --accent-text: #9c4521;
+  --radius: 18px; --radius-op: 999px; --radius-btn: 999px; --font-display: 'Bricolage Grotesque', system-ui, sans-serif; --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-card: 'Bricolage Grotesque', system-ui, sans-serif; --card-weight: 800; --display-weight: 800; --arte-bg: #eadfce; --ok: #2f5d34; --ok-fg: #fff;
+  --aviso-bg: #1f2a1f; --aviso-fg: #f1e6d6;
+}
+.rm-logo { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 1.15rem; letter-spacing: -.01em; color: #1f2a1f; }
+.rm-logo i { font-style: normal; color: #b4532a; }
+.rm-hero { padding-block: clamp(1.4rem, 4vw, 3rem) clamp(2rem, 5vw, 3.6rem); overflow: hidden; }
+.rm-hero__grid { display: grid; gap: 1.6rem; }
+@media (min-width: 56rem) { .rm-hero__grid { grid-template-columns: 1fr 1.05fr; gap: 3rem; align-items: center; } }
+.rm-hero__kicker { margin: 0 0 .8rem; display: inline-flex; gap: .5rem; align-items: center; font-weight: 700; font-size: .85rem; color: #2f5d34; background: #dfe8d6; padding: .35rem .8rem; border-radius: 999px; }
+.rm-hero h1 { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(2.5rem, 1.3rem + 5vw, 5rem); line-height: .95; letter-spacing: -.03em; margin: 0 0 1rem; max-width: 11ch; }
+.rm-hero h1 em { font-style: normal; color: #b4532a; }
+.rm-hero__sub { margin: 0; max-width: 30rem; color: var(--muted); font-size: 1.08rem; }
+.rm-pila { position: relative; height: clamp(22rem, 60vw, 32rem); }
+.rm-pila figure { position: absolute; margin: 0; width: 58%; border-radius: 18px; overflow: hidden; box-shadow: 0 30px 50px -30px rgba(31,42,31,.55); background: #eadfce; }
+.rm-pila img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+.rm-pila figure:nth-child(1) { left: 0; top: 6%; rotate: -5deg; }
+.rm-pila figure:nth-child(2) { left: 22%; top: 0; z-index: 2; rotate: 2deg; }
+.rm-pila figure:nth-child(3) { right: 0; top: 14%; rotate: 7deg; width: 46%; }
+/* Quiz */
+.rm-quiz { background: #1f2a1f; color: #f1e6d6; padding-block: clamp(2.6rem, 6vw, 4.4rem); }
+.rm-quiz__grid { display: grid; gap: 1.8rem; }
+@media (min-width: 56rem) { .rm-quiz__grid { grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; } }
+.rm-quiz h2 { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(2rem, 1.2rem + 3vw, 3.3rem); line-height: 1; margin: 0 0 .6rem; letter-spacing: -.02em; }
+.rm-quiz__lead { margin: 0 0 1.3rem; color: #c9c1b2; max-width: 30rem; }
+.rm-ops { display: grid; gap: .55rem; }
+.rm-op { display: flex; align-items: center; gap: .8rem; min-height: 3.2rem; padding: .55rem 1rem; text-align: left; border: 1px solid #3c4a3b; background: #263326; color: #f1e6d6; border-radius: 14px; font: 500 1rem 'DM Sans', sans-serif; cursor: pointer; }
+.rm-op b { font-size: 1.4rem; line-height: 1; }
+.rm-op[aria-pressed="true"] { border-color: #e0a26f; background: #34402f; box-shadow: inset 0 0 0 1px #e0a26f; }
+.rm-op:focus-visible { outline: 2px solid #e0a26f; outline-offset: 2px; }
+.rm-res { display: grid; justify-items: center; gap: .9rem; text-align: center; }
+.rm-res__foto { width: min(80vw, 21rem); aspect-ratio: 4 / 5; border-radius: 22px; overflow: hidden; background: #263326; box-shadow: 0 30px 60px -30px #000; }
+.rm-res__foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.rm-res__tit { margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 1.5rem; }
+.rm-res__txt { margin: 0; color: #c9c1b2; max-width: 22rem; min-height: 3em; }
+.rm-res__btn { min-height: 2.9rem; padding: 0 1.3rem; border: 0; border-radius: 999px; background: #e0a26f; color: #1f2a1f; font: 700 1rem 'DM Sans', sans-serif; cursor: pointer; }
+.rm-res__btn:focus-visible { outline: 2px solid #f1e6d6; outline-offset: 2px; }
+.rm-res__ok { margin: 0; min-height: 1.4em; color: #e0a26f; font-size: .92rem; }
+.catalogo--rm .catalogo__head h2 { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; letter-spacing: -.02em; font-size: clamp(2rem, 1.3rem + 2.8vw, 3.2rem); }
+.catalogo--rm .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 32rem; }
+.catalogo--rm .prod { background: var(--surface); border-radius: 18px; overflow: hidden; }
+.catalogo--rm .prod__arte { aspect-ratio: 4 / 5; }
+
+</style>
+</head>
+<body class="rosario-macetas sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Rosario Macetas. Fotos y textos de su Instagram. Colores, medidas y precios se confirman con Rosario Macetas.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="rm-logo">Rosario <i>Macetas</i></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="rm-hero">
+  <div class="wrap rm-hero__grid">
+    <div>
+      <p class="rm-hero__kicker" data-rise>🌿 Hechas una por una en Rosario</p>
+      <h1 data-split>Macetas que no pasan desapercibidas</h1>
+      <p class="rm-hero__sub" data-rise>Calaveras, manos, personajes y texturas para tus plantas. Con suculentas, con flores secas o solas: quedan bien en cualquier rincón.</p>
+    </div>
+    <div class="rm-pila" data-reveal>
+      <figure><img src="./fotos/mano-zen.webp" alt="Maceta con forma de mano en posición de meditación junto a un cuenco de pétalos con una suculenta"></figure>
+      <figure><img src="./fotos/calaveras.webp" alt="Dos macetas calavera, una rosa con mariposas y una negra con arabescos, con plantas sobre un muro de ladrillos"></figure>
+      <figure><img src="./fotos/hamaca.webp" alt="Maceta con cara sonriente sentada en una hamaca de soga, con un helecho"></figure>
+    </div>
+  </div>
+</section>
+<section class="rm-quiz" aria-labelledby="rm-quiz-tit">
+  <div class="wrap rm-quiz__grid">
+    <div>
+      <h2 id="rm-quiz-tit" data-reveal>¿Qué maceta sos?</h2>
+      <p class="rm-quiz__lead" data-reveal>Elegí cómo es tu rincón y te mostramos la maceta que le va. La sumás al pedido con un toque.</p>
+      <div class="rm-ops" role="group" aria-label="¿Cómo es tu rincón?" data-reveal>
+        <button type="button" class="rm-op" data-r="calavera-arabesco" aria-pressed="true"><b>🖤</b>Rockero, con onda oscura</button>
+        <button type="button" class="rm-op" data-r="mano-zen" aria-pressed="false"><b>🧘</b>Tranquilo, para desenchufarse</button>
+        <button type="button" class="rm-op" data-r="hamaca" aria-pressed="false"><b>🙂</b>Divertido, con algo que haga sonreír</button>
+        <button type="button" class="rm-op" data-r="burbujas" aria-pressed="false"><b>✨</b>Sobrio, que sume sin gritar</button>
+      </div>
+    </div>
+    <div class="rm-res" aria-live="polite" data-reveal>
+      <div class="rm-res__foto"><img data-res-img src="./fotos/calavera-arabesco.webp" alt=""></div>
+      <p class="rm-res__tit" data-res-tit>Calavera arabesco</p>
+      <p class="rm-res__txt" data-res-txt>El centro de la mesa. Va perfecta con suculentas, sansevierias o cactus.</p>
+      <button type="button" class="rm-res__btn" data-res-sumar>Sumar esta maceta</button>
+      <p class="rm-res__ok" data-res-ok></p>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--rm" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Toda la colección</h2><p class="catalogo__intro" data-reveal>Cada maceta sale de su taller en Rosario. Elegí la tuya y contá en el pedido el color que te gusta.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se pide</h2>
+    <ol>
+      <li data-reveal><h3>Elegís tu maceta</h3><p>Del catálogo o con el test de arriba.</p></li>
+      <li data-reveal><h3>La mandás por WhatsApp</h3><p>Con el color y tu ciudad.</p></li>
+      <li data-reveal><h3>Te confirman desde el taller</h3><p>Precio, demora y envío o retiro.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Rosario Macetas, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sumás las macetas que te gustan y mandás el pedido por WhatsApp. Te responden con precio y demora.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Vienen con planta?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Se pueden pedir con planta o solas.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué colores hay?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los colores disponibles se consultan por mensaje.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, hacen envíos. El costo se confirma por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde están?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Rosario, Santa Fe.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Rosario Macetas</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/rosario_macetas/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@rosario_macetas</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493417521809" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">341 752-1809</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Rosario Macetas</strong> · Macetas de diseño · Rosario, Santa Fe</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    <p class="navidad__kicker">Para regalar</p>
+    <h2 id="navidad-tit">Una maceta con su planta, lista para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Contá para quién es y para cuándo, y te dicen si llega.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Rosario Macetas lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<script type="application/json" id="catalogo-data">{"slug":"rosario-macetas","marca":"Rosario Macetas","mayorista":false,"textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":["Rosario"]},"categorias":[{"id":"calaveras","nombre":"Calaveras"},{"id":"manos","nombre":"Manos"},{"id":"personajes","nombre":"Personajes"},{"id":"texturas","nombre":"Texturas"}],"productos":[{"id":"calavera-arabesco","nombre":"Calavera arabesco","cat":"calaveras","detalle":"Negra, con arabescos en relieve. Va con suculentas, sansevierias o cactus.","arte":{"src":"calavera-arabesco","pos":"50% 70%"}},{"id":"calavera-mariposas","nombre":"Calavera con mariposas","cat":"calaveras","detalle":"Rosa, cubierta de mariposas.","personalizar":"¿Qué color?","arte":{"src":"calaveras","pos":"18% 50%","zoom":1.35}},{"id":"mano-zen","nombre":"Mano zen con loto","cat":"manos","detalle":"Una mano en calma que sostiene tu suculenta favorita.","arte":{"src":"mano-zen","pos":"50% 50%"}},{"id":"mano-colgante","nombre":"Mano con maceta colgante","cat":"manos","detalle":"La maceta cuelga de la mano, sobre una base con plato.","arte":{"src":"mano-colgante","pos":"50% 55%"}},{"id":"amigos","nombre":"Los amigos abrazados","cat":"personajes","detalle":"Dos macetas que se abrazan. Para regalar de a dos.","arte":{"src":"amigos","pos":"50% 50%"}},{"id":"hamaca","nombre":"Maceta en hamaca","cat":"personajes","detalle":"Con cara sonriente y hamaca de soga para colgar.","arte":{"src":"hamaca","pos":"50% 55%"}},{"id":"burbujas","nombre":"Textura burbujas","cat":"texturas","detalle":"Relieve de burbujas para cualquier planta. Colores a elección.","personalizar":"¿Qué color?","arte":{"src":"burbujas","pos":"50% 65%"}},{"id":"good-vibes","nombre":"Good vibes only","cat":"texturas","detalle":"Con letras en relieve.","opciones":{"Color":["Lila","Verde agua"]},"arte":{"src":"good-vibes","pos":"50% 55%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('rosario-macetas');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const fichas = {
+  'calavera-arabesco': ['calavera-arabesco', 'Calavera arabesco', 'El centro de la mesa. Va perfecta con suculentas, sansevierias o cactus.'],
+  'mano-zen': ['mano-zen', 'Mano zen con loto', 'Simple, distinta, imposible de no mirar. Ideal para el escritorio o la mesa de luz.'],
+  'hamaca': ['hamaca', 'Maceta en hamaca', 'Se cuelga, sonríe y le da otra cara al balcón.'],
+  'burbujas': ['burbujas', 'Textura burbujas', 'Texturas que suman sin gritar. Combinan con cualquier deco y cualquier planta.'],
+};
+let elegida = 'calavera-arabesco';
+const img = document.querySelector('[data-res-img]');
+const tit = document.querySelector('[data-res-tit]');
+const txt = document.querySelector('[data-res-txt]');
+const ok = document.querySelector('[data-res-ok]');
+document.querySelectorAll('.rm-op').forEach((b) => b.addEventListener('click', () => {
+  elegida = b.dataset.r;
+  document.querySelectorAll('.rm-op').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  const [src, t, d] = fichas[elegida];
+  ok.textContent = '';
+  const cambiar = () => { img.src = './fotos/' + src + '.webp'; tit.textContent = t; txt.textContent = d; };
+  if (quieto) return cambiar();
+  animate(img, { opacity: [1, 0], scale: [1, 0.96], duration: 160, ease: 'inQuad', onComplete: () => { cambiar(); animate(img, { opacity: [0, 1], scale: [1.04, 1], rotate: [-2, 0], duration: 520, ease: 'outQuart' }); } });
+}));
+document.querySelector('[data-res-sumar]')?.addEventListener('click', () => {
+  document.querySelector('.catalogo .prod[data-id="' + elegida + '"] [data-sumar]')?.click();
+  ok.textContent = 'Listo: ' + fichas[elegida][1] + ' quedó en tu pedido.';
+});
+</script>
+</body>
+</html>

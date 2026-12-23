@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polight · Velas, home spray y difusores con aroma propio</title>
+<meta name="description" content="Polight: velas de cera de soja, home spray, difusores con flor de mecha, pills y souvenirs, con pocas fragancias pensadas una por una. Elegí tu aroma y mandá el pedido.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3b332b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2216%22%20fill%3D%22%23efe7dc%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2221%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2213%22%20fill%3D%22%233b332b%22%3EP%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.polight {
+  --bg: #f4efe7; --fg: #3b332b; --muted: #7a6f62; --surface: #fbf8f3; --surface-2: #e9e1d4;
+  --line: #e3d9ca; --line-strong: #b9aa95; --accent: #3b332b; --accent-fg: #f4efe7; --accent-text: #8a6a43;
+  --radius: 2px; --radius-op: 999px; --radius-btn: 999px; --font-display: 'Cormorant Garamond', Georgia, serif; --font-body: 'Jost', system-ui, sans-serif;
+  --font-card: 'Cormorant Garamond', Georgia, serif; --card-weight: 600; --display-weight: 500; --arte-bg: #e9e1d4; --ok: #8a6a43; --ok-fg: #fff;
+  --aviso-bg: #3b332b; --aviso-fg: #efe7dc;
+}
+.pl-logo { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 1.25rem; letter-spacing: .34em; color: #3b332b; }
+.pl-hero { padding-block: clamp(2rem, 6vw, 4rem); text-align: center; }
+.pl-hero__kicker { margin: 0 0 1rem; font-size: .8rem; letter-spacing: .3em; text-transform: uppercase; color: var(--muted); }
+.pl-hero h1 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-style: italic; font-size: clamp(2.6rem, 1.4rem + 5vw, 5.2rem); line-height: 1; margin: 0 auto 1rem; max-width: 14ch; }
+.pl-hero__sub { margin: 0 auto 1.8rem; max-width: 32rem; color: var(--muted); font-weight: 300; font-size: 1.08rem; }
+.pl-hero__fotos { display: grid; grid-template-columns: 1fr 1.25fr 1fr; gap: .7rem; align-items: end; max-width: 60rem; margin-inline: auto; }
+.pl-hero__fotos img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; }
+.pl-hero__fotos img:nth-child(2) { aspect-ratio: 4 / 5; }
+/* Aromas */
+.pl-aroma { background: var(--tono, #ece3d3); padding-block: clamp(2.6rem, 6vw, 4.4rem); transition: background-color .6s ease; }
+.pl-aroma__grid { display: grid; gap: 1.8rem; }
+@media (min-width: 56rem) { .pl-aroma__grid { grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; } }
+.pl-aroma h2 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(2.1rem, 1.3rem + 3vw, 3.4rem); line-height: 1.02; margin: 0 0 .6rem; }
+.pl-aroma__lead { margin: 0 0 1.3rem; color: #5f5448; font-weight: 300; max-width: 30rem; }
+.pl-tabs { display: flex; flex-wrap: wrap; gap: .45rem; }
+.pl-tabs button { min-height: 2.75rem; padding: 0 1.1rem; border: 1px solid #3b332b; border-radius: 999px; background: transparent; color: #3b332b; font: 400 .95rem 'Jost', sans-serif; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
+.pl-tabs button[aria-pressed="true"] { background: #3b332b; color: #f4efe7; }
+.pl-tabs button:focus-visible { outline: 2px solid #8a6a43; outline-offset: 2px; }
+.pl-vela { display: grid; justify-items: center; gap: .8rem; text-align: center; }
+.pl-vela svg { width: min(62vw, 15rem); height: auto; }
+.pl-vela__nom { margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; }
+.pl-vela__notas { margin: 0; color: #5f5448; font-weight: 300; min-height: 1.5em; }
+.pl-vela__btn { min-height: 2.9rem; padding: 0 1.3rem; border: 0; border-radius: 999px; background: #3b332b; color: #f4efe7; font: 400 .95rem 'Jost', sans-serif; letter-spacing: .06em; cursor: pointer; }
+.pl-vela__btn:focus-visible { outline: 2px solid #8a6a43; outline-offset: 2px; }
+.pl-vela__ok { margin: 0; color: #8a6a43; font-size: .92rem; min-height: 1.4em; }
+.pl-llama { transform-origin: 120px 92px; }
+.catalogo--pl .catalogo__head h2 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(2.1rem, 1.3rem + 3vw, 3.4rem); }
+.catalogo--pl .catalogo__intro { margin: .5rem 0 0; color: var(--muted); font-weight: 300; max-width: 32rem; }
+.catalogo--pl .prod { background: var(--surface); }
+.catalogo--pl .prod__arte { aspect-ratio: 4 / 5; }
+.catalogo--pl .prod__nombre { font-size: 1.3rem; }
+
+</style>
+</head>
+<body class="polight sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Polight. Fotos y textos de su Instagram. Aromas, tamaños, precios y envíos se confirman con Polight.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="pl-logo">POLIGHT</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="pl-hero">
+  <div class="wrap">
+    <p class="pl-hero__kicker" data-rise>A la luz de los pequeños momentos</p>
+    <h1 data-split>Un aroma puede cambiarlo todo</h1>
+    <p class="pl-hero__sub" data-rise>Velas de cera de soja, home spray y difusores con pocas fragancias, pensadas una por una para que tus espacios tengan su propia identidad.</p>
+    <div class="pl-hero__fotos" data-reveal>
+      <img src="./fotos/duo.webp" alt="Vela en vaso naranja y difusor con flor de mecha sobre una bandeja de madera">
+      <img src="./fotos/noche.webp" alt="Home spray Noche de Polight junto a pills de cera de soja y un colgante con forma de luna que dice Sueña">
+      <img src="./fotos/vasitos.webp" alt="Cuatro velas en vasos negro, verde, blanco y naranja sobre un individual de fibra">
+    </div>
+  </div>
+</section>
+<section class="pl-aroma" aria-labelledby="pl-aroma-tit" data-tono>
+  <div class="wrap pl-aroma__grid">
+    <div>
+      <h2 id="pl-aroma-tit" data-reveal>Elegí tu aroma</h2>
+      <p class="pl-aroma__lead" data-reveal>Polight decidió no tener mil fragancias sino pocas, significativas. Elegí la tuya y sumá la vela al pedido.</p>
+      <div class="pl-tabs" role="group" aria-label="Aromas" data-reveal>
+        <button type="button" data-a="Hogar" aria-pressed="true">Hogar</button>
+        <button type="button" data-a="Calma" aria-pressed="false">Calma</button>
+        <button type="button" data-a="Origen" aria-pressed="false">Origen</button>
+        <button type="button" data-a="Energía" aria-pressed="false">Energía</button>
+        <button type="button" data-a="Noche" aria-pressed="false">Noche</button>
+      </div>
+    </div>
+    <div class="pl-vela" aria-live="polite" data-reveal>
+      <svg viewBox="0 0 240 300" role="img" aria-label="Vela encendida">
+        <defs><radialGradient id="pl-halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd58a" stop-opacity=".75" data-halo/><stop offset="1" stop-color="#ffd58a" stop-opacity="0" data-halo2/></radialGradient></defs>
+        <circle cx="120" cy="80" r="80" fill="url(#pl-halo)" data-glow/>
+        <path class="pl-llama" d="M120 40 C 134 62, 136 78, 120 96 C 104 78, 106 62, 120 40 Z" fill="#f6b04a" data-llama/>
+        <path d="M120 96 V112" stroke="#3b332b" stroke-width="3"/>
+        <rect x="62" y="112" width="116" height="150" rx="10" fill="rgba(255,255,255,.55)" stroke="#3b332b" stroke-opacity=".35"/>
+        <rect x="70" y="120" width="100" height="134" rx="6" fill="#f7f1e6"/>
+        <rect x="88" y="160" width="64" height="70" fill="#fff" stroke="#3b332b" stroke-opacity=".25"/>
+        <text x="120" y="190" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="13" letter-spacing="2" fill="#3b332b">POLIGHT</text>
+        <text x="120" y="210" text-anchor="middle" font-family="Jost, sans-serif" font-size="9" letter-spacing="1.5" fill="#3b332b" data-etq>HOGAR</text>
+        <rect x="60" y="102" width="120" height="14" rx="4" fill="#c9a77a"/>
+      </svg>
+      <p class="pl-vela__nom" data-nom>Hogar</p>
+      <p class="pl-vela__notas" data-notas>Notas a confirmar con Polight</p>
+      <button type="button" class="pl-vela__btn" data-vela-sumar>Sumar vela Hogar</button>
+      <p class="pl-vela__ok" data-vela-ok></p>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--pl" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Para tu casa y para regalar</h2><p class="catalogo__intro" data-reveal>Velas, sprays, difusores y combos armados. Por encargue, con retiro en Núñez o Caballito.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se pide</h2>
+    <ol>
+      <li data-reveal><h3>Elegís tus aromas</h3><p>Y lo que querés sumar.</p></li>
+      <li data-reveal><h3>Mandás el pedido</h3><p>Con envío o retiro en Núñez o Caballito.</p></li>
+      <li data-reveal><h3>Polight te confirma</h3><p>Precio, stock y día de entrega.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Polight, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sumás lo que querés y mandás el pedido. Polight te confirma precio y entrega.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde retiro?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Núñez o en Caballito, por Cid Campeador.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, hacen envíos. El costo se confirma al pedir.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿De qué son las velas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>De cera de soja.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen souvenirs?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, arman souvenirs para eventos. Contá cuántos y para qué.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Polight</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/polight.home/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@polight.home</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Polight</strong> · Velas y aromas para tu casa · Buenos Aires</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    <p class="navidad__kicker">Para regalar</p>
+    <h2 id="navidad-tit">Un aroma pensado para cada persona</h2>
+    <p class="navidad__texto" id="navidad-txt">Velas, sprays, difusores y combos armados. Contá para quién es y Polight te ayuda a elegir.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Polight lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+<script type="application/json" id="catalogo-data">{"slug":"polight","marca":"Polight","mayorista":false,"textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":["Núñez","Caballito (Cid Campeador)"]},"categorias":[{"id":"velas","nombre":"Velas"},{"id":"ambiente","nombre":"Ambiente"},{"id":"regalos","nombre":"Regalos"}],"productos":[{"id":"vela","nombre":"Vela de soja con tapa","cat":"velas","detalle":"En vaso de vidrio con tapa de madera.","opciones":{"Aroma":["Hogar","Calma","Origen","Energía","Noche"]},"arte":{"src":"linea","pos":"50% 50%"}},{"id":"vasitos","nombre":"Velas en vaso de color","cat":"velas","detalle":"Negro, verde, blanco o naranja.","opciones":{"Color":["Negro","Verde","Blanco","Naranja"]},"arte":{"src":"vasitos","pos":"50% 70%"}},{"id":"spray","nombre":"Home spray","cat":"ambiente","detalle":"Noche: rosas, ámbar gris y sándalo.","opciones":{"Aroma":["Noche","Hogar","Calma","Origen","Energía"]},"arte":{"src":"noche","pos":"80% 50%","zoom":1.4}},{"id":"difusor","nombre":"Difusor con flor de mecha","cat":"ambiente","detalle":"La mecha lleva el aroma hasta la flor, que lo va soltando. En dos tamaños.","personalizar":"¿Qué aroma y tamaño?","arte":{"src":"duo","pos":"75% 50%","zoom":1.35}},{"id":"pills","nombre":"Pills de cera de soja","cat":"ambiente","detalle":"Bombones de cera aromática para el hornito.","arte":{"src":"noche","pos":"25% 70%","zoom":1.5}},{"id":"combo","nombre":"Bandeja con vela y difusor","cat":"regalos","detalle":"El combo armado, listo para regalar.","personalizar":"¿Qué aroma?","arte":{"src":"duo","pos":"50% 55%"}},{"id":"souvenirs","nombre":"Souvenirs personalizados","cat":"regalos","detalle":"Para comuniones, nacimientos, cumpleaños, casamientos o empresas.","sinCantidad":true,"personalizar":"¿Para qué evento y cuántos?","arte":{"src":"linea","pos":"20% 50%","zoom":1.3}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('polight');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const aromas = {
+  'Hogar': ['#ece3d3', '#ffd58a', 'Notas a confirmar con Polight'],
+  'Calma': ['#e3e6dd', '#e8e0b0', 'Notas a confirmar con Polight'],
+  'Origen': ['#eadccb', '#f0b97a', 'Notas a confirmar con Polight'],
+  'Energía': ['#efe4cf', '#ffc65a', 'Notas a confirmar con Polight'],
+  'Noche': ['#ddd6d6', '#f2a6a0', 'Rosas, ámbar gris y sándalo'],
+};
+let aroma = 'Hogar';
+const sec = document.querySelector('[data-tono]');
+const nom = document.querySelector('[data-nom]');
+const notas = document.querySelector('[data-notas]');
+const etq = document.querySelector('[data-etq]');
+const halo = document.querySelector('[data-halo]');
+const halo2 = document.querySelector('[data-halo2]');
+const llama = document.querySelector('[data-llama]');
+const btn = document.querySelector('[data-vela-sumar]');
+const ok = document.querySelector('[data-vela-ok]');
+if (!quieto) animate(llama, { scaleY: [1, 1.08, .96, 1], skewX: [0, 3, -2, 0], duration: 1800, loop: true, ease: 'inOutSine' });
+document.querySelectorAll('.pl-tabs button').forEach((b) => b.addEventListener('click', () => {
+  aroma = b.dataset.a;
+  document.querySelectorAll('.pl-tabs button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  const [tono, luz, n] = aromas[aroma];
+  sec.style.setProperty('--tono', tono);
+  halo.setAttribute('stop-color', luz); halo2.setAttribute('stop-color', luz);
+  nom.textContent = aroma; notas.textContent = n; etq.textContent = aroma.toUpperCase();
+  btn.textContent = 'Sumar vela ' + aroma; ok.textContent = '';
+  if (!quieto) animate(nom, { opacity: [0, 1], y: [8, 0], duration: 500, ease: 'outQuart' });
+}));
+btn.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="vela"]');
+  card?.querySelectorAll('.op').forEach((o) => { if (o.dataset.val === aroma) o.click(); });
+  card?.querySelector('[data-sumar]')?.click();
+  ok.textContent = 'Listo: la vela ' + aroma + ' quedó en tu pedido.';
+});
+</script>
+</body>
+</html>
