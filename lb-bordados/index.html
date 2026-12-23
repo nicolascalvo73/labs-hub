@@ -41,8 +41,9 @@
 .lb-dis { padding-block: clamp(2.4rem, 6vw, 4.2rem); background: #2f4a5c; color: #fbf6ec; }
 .lb-dis h2 { font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(2.4rem, 1.5rem + 4vw, 3.8rem); line-height: 1; margin: 0 0 .4rem; }
 .lb-dis__lead { margin: 0 0 1.4rem; color: #cfd8de; max-width: 32rem; }
-.lb-dis__grid { display: grid; gap: 1.6rem; }
-@media (min-width: 56rem) { .lb-dis__grid { grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: center; } }
+.lb-dis__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.6rem; }
+.lb-dis__grid > * { min-width: 0; }
+@media (min-width: 56rem) { .lb-dis__grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 3rem; align-items: center; } }
 .lb-dis__prev { background: #f3ead9; border-radius: 18px; padding: 1rem; }
 .lb-dis__prev svg { width: 100%; height: auto; display: block; }
 .lb-campo { margin-bottom: 1.1rem; }
