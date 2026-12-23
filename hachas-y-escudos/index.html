@@ -94,7 +94,7 @@
   <div class="wrap hx-taller__grid">
     <div>
       <h2 id="hx-taller-tit" data-reveal>Pintá tu escudo</h2>
-      <p class="hx-taller__lead" data-reveal>Cada escudo se pinta a mano. Elegí cómo lo imaginás y lo mandamos como punto de partida.</p>
+      <p class="hx-taller__lead" data-reveal>Cada escudo se pinta a mano. Elegí fondo, diseño y borde, y lo mandamos como punto de partida. El lobo, el árbol o un nombre se piden en la nota.</p>
       <fieldset class="hx-grupo" data-reveal>
         <legend>Fondo</legend>
         <div class="hx-ops">
@@ -107,10 +107,10 @@
       <fieldset class="hx-grupo" data-reveal>
         <legend>Diseño</legend>
         <div class="hx-ops">
-          <button type="button" class="hx-op" data-k="diseno" data-v="Lobo" aria-pressed="true">Lobo</button>
-          <button type="button" class="hx-op" data-k="diseno" data-v="Árbol de la vida" aria-pressed="false">Árbol de la vida</button>
+          <button type="button" class="hx-op" data-k="diseno" data-v="Gajos" aria-pressed="true">Gajos</button>
+          <button type="button" class="hx-op" data-k="diseno" data-v="Espiral" aria-pressed="false">Espiral</button>
           <button type="button" class="hx-op" data-k="diseno" data-v="Runas" aria-pressed="false">Runas</button>
-          <button type="button" class="hx-op" data-k="diseno" data-v="Franjas" aria-pressed="false">Franjas</button>
+          <button type="button" class="hx-op" data-k="diseno" data-v="Cruz" aria-pressed="false">Cruz</button>
         </div>
       </fieldset>
       <fieldset class="hx-grupo" data-reveal>
@@ -246,15 +246,25 @@ faq();
 import { animate } from '/mondi-kit/anime.esm.min.js';
 const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const dur = (ms) => (quieto ? 0 : ms);
-const est = { fondo: 'Negro', diseno: 'Lobo', borde: 'Cuero' };
+const est = { fondo: 'Negro', diseno: 'Gajos', borde: 'Cuero' };
 const fondos = { Negro: '#1b1a19', Verde: '#3c5a4e', Rojo: '#7c231b', Madera: '#7a5532' };
 const bordes = { Cuero: '#5a3b22', Metal: '#9ea1a3' };
-// Trazos simples, de autoría propia: no copian ningún escudo de la marca
+// Diseños geométricos simples, de autoría propia: no copian ningún escudo de la marca
+const gajos = () => {
+  let d = '';
+  for (let i = 0; i < 8; i += 2) {
+    const a1 = (i * 45 - 90) * Math.PI / 180, a2 = ((i + 1) * 45 - 90) * Math.PI / 180;
+    const x1 = 120 + 108 * Math.cos(a1), y1 = 120 + 108 * Math.sin(a1), x2 = 120 + 108 * Math.cos(a2), y2 = 120 + 108 * Math.sin(a2);
+    d += '<path d="M120 120 L' + x1.toFixed(1) + ' ' + y1.toFixed(1) + ' A108 108 0 0 1 ' + x2.toFixed(1) + ' ' + y2.toFixed(1) + ' Z" fill="#ece4d4" stroke="none" opacity=".9"/>';
+  }
+  return d;
+};
+const brazo = 'M120 94 C 150 74, 188 92, 196 136';
 const disenos = {
-  'Lobo': '<path d="M70 150 L96 92 L112 120 L128 86 L146 118 L172 98 L160 150 Q120 184 70 150 Z"/><path d="M104 136 l10 6 M138 134 l-10 6"/>',
-  'Árbol de la vida': '<path d="M120 196 V96"/><path d="M120 120 Q90 104 74 78 M120 120 Q150 104 166 78 M120 104 Q104 86 104 62 M120 104 Q136 86 136 62"/><path d="M120 196 Q100 186 86 196 M120 196 Q140 186 154 196"/>',
-  'Runas': '<path d="M120 22 V58 M108 30 L132 46 M54 70 L80 92 M60 96 L74 70 M186 70 L160 92 M172 66 V98 M54 170 L80 148 M66 140 V176 M186 170 L160 148 M176 140 L162 172 M120 182 V218 M108 194 L132 206"/>',
-  'Franjas': '<path d="M120 8 V232 M8 120 H232" stroke-width="16"/>',
+  'Gajos': gajos(),
+  'Espiral': [0, 120, 240].map((r) => '<path transform="rotate(' + r + ' 120 120)" d="' + brazo + '"/>').join(''),
+  'Runas': '<circle cx="120" cy="120" r="86" stroke-width="3"/>' + Array.from({ length: 12 }, (_, i) => '<path transform="rotate(' + i * 30 + ' 120 120)" d="M120 14 V30' + (i % 3 === 0 ? ' M114 18 L126 26' : i % 3 === 1 ? ' M120 22 L128 16' : ' M114 26 L126 18') + '" stroke-width="5"/>').join(''),
+  'Cruz': '<path d="M120 8 V232 M8 120 H232" stroke-width="18"/>',
 };
 const svg = document.querySelector('[data-svg]');
 const giro = svg?.querySelector('[data-giro]');
@@ -270,7 +280,9 @@ function pintar(animar) {
   diseno.innerHTML = disenos[est.diseno];
   if (!animar) return;
   animate(giro, { rotate: [-8, 0], scale: [0.96, 1], duration: dur(520), ease: 'outQuart' });
-  const trazos = [...diseno.querySelectorAll('path')];
+  const trazos = [...diseno.querySelectorAll('path, circle')].filter((p) => p.getAttribute('stroke') !== 'none');
+  const llenos = [...diseno.querySelectorAll('path[stroke="none"]')];
+  if (llenos.length && !quieto) animate(llenos, { opacity: [0, 0.9], duration: 600, delay: (el, i) => i * 90, ease: 'outQuad' });
   trazos.forEach((p) => { const l = p.getTotalLength ? p.getTotalLength() : 0; if (!l || quieto) return; p.style.strokeDasharray = l; p.style.strokeDashoffset = l; });
   if (!quieto) animate(trazos, { strokeDashoffset: 0, duration: 900, ease: 'inOutQuad' });
 }
