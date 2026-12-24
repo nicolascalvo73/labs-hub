@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talabartería Ruiz · Materas, porta mates y carteras de cuero hechas a mano</title>
+<meta name="description" content="Talabartería Ruiz fabrica materas, porta mates, carteras y accesorios de cuero 100% artesanales: la Camionera, La Viajera, La Gauchita y el porta mate Palanca. Elegí, grabá tus iniciales y mandá el pedido. Envíos a todo el país.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3b2416">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%23b8692a%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%2224%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22none%22%20stroke%3D%22%23f7f1e6%22%20stroke-width%3D%221.4%22%20stroke-dasharray%3D%222.4%201.8%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2221%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%2Cserif%22%20font-weight%3D%22700%22%20font-size%3D%2214%22%20fill%3D%22%23f7f1e6%22%3ER%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rye&family=Libre+Franklin:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.talabarteria-ruiz {
+  --bg: #f3ead9; --fg: #3b2416; --muted: #6e5848; --surface: #fffaf1; --surface-2: #eadcc4;
+  --line: #e2d2b8; --line-strong: #c3a985; --accent: #3b2416; --accent-fg: #f7f1e6; --accent-text: #9a4f17;
+  --radius: 10px; --radius-op: 8px; --radius-btn: 8px; --font-display: 'Rye', Georgia, serif; --font-body: 'Libre Franklin', system-ui, sans-serif;
+  --font-card: 'Libre Franklin', system-ui, sans-serif; --card-weight: 700; --display-weight: 400; --arte-bg: #e7d6b9; --ok: #4f6b2f; --ok-fg: #fff;
+  --aviso-bg: #b8692a; --aviso-fg: #fff;
+}
+.rz-logo { font-family: 'Rye', serif; font-size: 1.15rem; letter-spacing: .01em; }
+.rz-logo span { color: #b8692a; }
+.rz-hero { padding-block: clamp(1.4rem, 5vw, 3rem); }
+.rz-hero__grid { display: grid; gap: 1.4rem; }
+@media (min-width: 56rem) { .rz-hero__grid { grid-template-columns: 1fr 1.1fr; align-items: center; gap: 2.6rem; } }
+.rz-hero__kicker { margin: 0 0 .5rem; font-weight: 700; color: var(--accent-text); text-transform: uppercase; letter-spacing: .08em; font-size: .85rem; }
+.rz-hero h1 { font-family: 'Rye', serif; font-weight: 400; font-size: clamp(2rem, 1.2rem + 3.4vw, 3.5rem); line-height: 1.08; margin: 0 0 1rem; max-width: 14ch; }
+.rz-hero__sub { margin: 0; max-width: 31rem; color: var(--muted); font-size: 1.05rem; }
+.rz-hero__fotos { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+.rz-hero__fotos img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 10px; border: 1px dashed #b8692a; padding: 4px; background: var(--surface); }
+.rz-hero__fotos img:nth-child(2) { margin-top: 2rem; }
+/* Elector */
+.rz-uso { background: #3b2416; color: #f7f1e6; padding-block: clamp(2.2rem, 6vw, 3.8rem); }
+.rz-uso h2 { font-family: 'Rye', serif; font-weight: 400; font-size: clamp(1.7rem, 1.1rem + 2.4vw, 2.6rem); margin: 0 0 .4rem; }
+.rz-uso > .wrap > p { margin: 0 0 1.3rem; color: #d9c7ae; max-width: 34rem; }
+.rz-usos { display: flex; gap: .5rem; overflow-x: auto; padding-bottom: .3rem; margin: 0 0 1.2rem; scrollbar-width: none; }
+.rz-usos button { flex: 0 0 auto; min-height: 44px; padding: 0 1rem; border-radius: 8px; border: 1px dashed #8a6a4f; background: transparent; color: #f7f1e6; font: 500 .98rem 'Libre Franklin', sans-serif; cursor: pointer; }
+.rz-usos button[aria-pressed="true"] { background: #b8692a; border-style: solid; border-color: #b8692a; }
+.rz-usos button:focus-visible { outline: 2px solid #f7f1e6; outline-offset: 2px; }
+.rz-elegida { display: grid; gap: 1.2rem; align-items: center; }
+@media (min-width: 52rem) { .rz-elegida { grid-template-columns: 1fr 1fr; gap: 2.4rem; } }
+.rz-elegida__foto { position: relative; margin: 0; border-radius: 10px; overflow: hidden; aspect-ratio: 5 / 4; background: #2a190f; }
+.rz-elegida__foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.rz-chapa { position: absolute; right: .8rem; bottom: .8rem; min-width: 4.4rem; padding: .45rem .7rem; border-radius: 6px; background: #c98a4b; color: #3b2416; font: 400 1.15rem 'Rye', serif; text-align: center; box-shadow: inset 0 0 0 2px rgba(59,36,22,.25), 0 6px 14px rgba(0,0,0,.3); border: 1px dashed rgba(59,36,22,.55); letter-spacing: .08em; }
+.rz-elegida h3 { font-family: 'Rye', serif; font-weight: 400; font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.1rem); margin: 0 0 .5rem; }
+.rz-elegida p { margin: 0 0 1rem; color: #d9c7ae; }
+.rz-ini { display: grid; gap: .3rem; margin: 0 0 1rem; max-width: 18rem; font-weight: 500; }
+.rz-ini input { min-height: 48px; padding: 0 .9rem; border-radius: 8px; border: 1px dashed #8a6a4f; background: #2f1d12; color: #f7f1e6; font: 500 16px 'Libre Franklin', sans-serif; text-transform: uppercase; letter-spacing: .1em; }
+.rz-ini input:focus-visible { outline: 2px solid #b8692a; outline-offset: 1px; }
+.rz-acc { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
+.rz-acc button { min-height: 48px; padding: 0 1.4rem; border-radius: 8px; border: 0; background: #b8692a; color: #fff; font: 700 1rem 'Libre Franklin', sans-serif; cursor: pointer; }
+.rz-acc span { color: #f1c48f; font-weight: 500; min-height: 1.4em; }
+.catalogo--matera .catalogo__head h2 { font-family: 'Rye', serif; font-weight: 400; font-size: clamp(1.7rem, 1.1rem + 2.4vw, 2.6rem); }
+.catalogo--matera .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--matera .prod { background: var(--surface); border: 1px dashed var(--line-strong); overflow: hidden; }
+.catalogo--matera .prod__arte { aspect-ratio: 4 / 5; }
+/* Costura */
+.rz-costura { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.rz-costura__grid { display: grid; gap: 1.2rem; }
+@media (min-width: 56rem) { .rz-costura__grid { grid-template-columns: 1fr 1.2fr; gap: 2.6rem; align-items: center; } }
+.rz-costura img { width: 100%; aspect-ratio: 4 / 5; max-height: 30rem; object-fit: cover; display: block; border-radius: 10px; }
+.rz-costura h2 { font-family: 'Rye', serif; font-weight: 400; font-size: clamp(1.6rem, 1.1rem + 2.2vw, 2.4rem); margin: 0 0 .6rem; }
+.rz-costura p { margin: 0 0 .7rem; color: var(--muted); max-width: 32rem; }
+
+</style>
+</head>
+<body class="talabarteria-ruiz sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Talabartería Ruiz. Fotos de sus posteos en Instagram. Colores, grabados y precios se confirman con la talabartería.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="rz-logo"><span>Talabartería</span> Ruiz</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="rz-hero">
+  <div class="wrap rz-hero__grid">
+    <div>
+      <p class="rz-hero__kicker" data-rise>Cuero 100% artesanal</p>
+      <h1 data-split>Para que tu mate vaya a todos lados</h1>
+      <p class="rz-hero__sub" data-rise>Materas, porta mates, termos forrados, carteras y accesorios de cuero, cosidos a mano. Envíos a todo el país.</p>
+    </div>
+    <div class="rz-hero__fotos" data-reveal>
+      <img src="./fotos/camionera.webp" alt="Matera Camionera de cuero suela con manija de madera">
+      <img src="./fotos/palanca.webp" alt="Varios porta mates Palanca de cuero suela sobre el pasto">
+    </div>
+  </div>
+</section>
+<section class="rz-uso" aria-labelledby="rz-uso-tit">
+  <div class="wrap">
+    <h2 id="rz-uso-tit" data-reveal>¿Para dónde va tu mate?</h2>
+    <p data-reveal>Elegí y te mostramos la pieza que conviene. Si querés, le grabamos tus iniciales.</p>
+    <div class="rz-usos" role="group" aria-label="Uso" data-usos>
+      <button type="button" aria-pressed="true" data-uso="camionera">En la ruta</button>
+      <button type="button" aria-pressed="false" data-uso="viajera">De viaje</button>
+      <button type="button" aria-pressed="false" data-uso="palanca">De paseo</button>
+      <button type="button" aria-pressed="false" data-uso="gauchita">En la cartera</button>
+      <button type="button" aria-pressed="false" data-uso="silletas">A la lancha</button>
+    </div>
+    <div class="rz-elegida">
+      <figure class="rz-elegida__foto">
+        <img src="./fotos/camionera.webp" alt="" data-u-img>
+        <span class="rz-chapa" data-chapa aria-hidden="true">RUIZ</span>
+      </figure>
+      <div aria-live="polite">
+        <h3 data-u-nom>Camionera</h3>
+        <p data-u-txt>Manija movible para ponerla debajo del torpedo sin perder lugar. Grande y espaciosa, la elegida por los camioneros.</p>
+        <label class="rz-ini">Iniciales para grabar<input type="text" maxlength="4" placeholder="Ej: FB" data-ini autocomplete="off"></label>
+        <div class="rz-acc"><button type="button" data-u-sumar>Sumar al pedido</button><span data-u-msg></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--matera catalogo--celu2" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Todo para que tu mate sea perfecto</h2><p class="catalogo__intro" data-reveal>Cuero suela, costura a la vista y la chapita de la casa. Si querés otro color o un grabado, contalo en la pieza o en la nota.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="rz-costura" aria-labelledby="rz-costura-tit">
+  <div class="wrap rz-costura__grid">
+    <img src="./fotos/costura.webp" alt="Detalle de una matera de cuero con costura cruzada, remaches y iniciales grabadas" loading="lazy" data-reveal>
+    <div>
+      <h2 id="rz-costura-tit" data-reveal>Costura a la vista</h2>
+      <p data-reveal>Cada pieza se corta y se cose a mano, con la costura cruzada y la chapita de Talabartería Ruiz. Las iniciales se graban en el cuero.</p>
+      <p data-reveal>También hacen carteras, agendas, portatarjetas y piezas a medida, como un porta silletas para la lancha.</p>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se pide</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la pieza</h3><p>Con el color y las iniciales si querés grabado.</p></li>
+      <li data-reveal><h3>Mandás el pedido</h3><p>Con tu localidad para el envío.</p></li>
+      <li data-reveal><h3>Te confirman por mensaje</h3><p>Precio, demora y forma de pago.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Talabartería Ruiz, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís las piezas, las sumás al pedido y lo mandás por mensaje. Te responden para confirmar precio, demora y forma de pago.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, envían a todo el país.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Pueden grabar iniciales?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Contá las iniciales en la pieza y te confirman si se pueden grabar en ese modelo.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen piezas a medida?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, como el porta silletas para lancha. Contá las medidas en la nota.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Talabartería Ruiz</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/ruiz.talabarteria/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@ruiz.talabarteria</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Talabartería Ruiz</strong> · Cuero 100% artesanal · Envíos a todo el país</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Regalos de cuero</p>
+    <h2 id="navidad-tit">Una matera con sus iniciales</h2>
+    <p class="navidad__texto" id="navidad-txt">Elegí el modelo, contá las iniciales y si es para regalar. Envíos a todo el país.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Elegir matera</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Talabartería Ruiz lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"talabarteria-ruiz","marca":"Talabartería Ruiz","textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":[]},"categorias":[{"id":"materas","nombre":"Materas y porta mates"},{"id":"carteras","nombre":"Carteras y accesorios"},{"id":"medida","nombre":"A medida"}],"productos":[{"id":"camionera","nombre":"Matera Camionera","cat":"materas","detalle":"Manija movible para ir debajo del torpedo. Grande y espaciosa.","personalizar":"Iniciales para grabar","arte":{"src":"camionera","pos":"50% 55%"}},{"id":"viajera","nombre":"La Viajera","cat":"materas","detalle":"Con bolsillo al frente.","opciones":{"Color":["Suela","Bordó"]},"personalizar":"Iniciales para grabar","arte":{"src":"viajera","pos":"50% 60%"}},{"id":"gauchita","nombre":"Cartera matera La Gauchita","cat":"materas","detalle":"Con manijas y correa larga, hebillas al frente.","personalizar":"Iniciales para grabar","arte":{"src":"gauchita","pos":"50% 55%"}},{"id":"palanca","nombre":"Porta mate Palanca","cat":"materas","detalle":"Para viajes, salidas y paseos.","personalizar":"Iniciales para grabar","arte":{"src":"palanca","pos":"50% 60%"}},{"id":"porta-mate","nombre":"Porta mate con mate","cat":"materas","detalle":"El porta mate con su mate y bombilla.","arte":{"src":"un-argentino","pos":"50% 60%"}},{"id":"mini","nombre":"Matera mini","cat":"materas","detalle":"Para el termo y el mate, con hebilla.","arte":{"src":"matera-mini","pos":"50% 70%"}},{"id":"termo","nombre":"Termo forrado en cuero","cat":"materas","detalle":"Con la chapita de la casa.","arte":{"src":"termos","pos":"40% 50%"}},{"id":"navidad","nombre":"Matera con moño navideño","cat":"materas","detalle":"Lista para regalar, en suela o negro.","opciones":{"Color":["Suela","Negro"]},"arte":{"src":"navidad","pos":"35% 55%"}},{"id":"agenda","nombre":"Agenda N8 con cierre","cat":"carteras","detalle":"Forrada en cuero con textura croco.","arte":{"src":"agenda","pos":"50% 45%"}},{"id":"cartera","nombre":"Cartera textura croco","cat":"carteras","detalle":"Con cierre y manijas de cuero.","arte":{"src":"cartera-croco","pos":"50% 50%"}},{"id":"silletas","nombre":"Porta silletas para lancha","cat":"medida","detalle":"En cuero suela, para guardar y llevar las silletas ordenadas.","personalizar":"¿Medidas o detalles?","arte":{"src":"portasilletas","pos":"30% 55%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('talabarteria-ruiz');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const USOS = {
+  camionera: ['Camionera', 'Manija movible para ponerla debajo del torpedo sin perder lugar. Grande y espaciosa, la elegida por los camioneros.', 'camionera'],
+  viajera: ['La Viajera', 'La que nos acompaña en todos los viajes. Con bolsillo al frente, en suela o bordó.', 'viajera'],
+  palanca: ['Porta mate Palanca', 'Para tus viajes, salidas y paseos. Llevás el mate a todos lados con estilo y comodidad.', 'palanca'],
+  gauchita: ['La Gauchita', 'Cartera matera con manijas, correa larga y hebillas al frente.', 'gauchita'],
+  silletas: ['Porta silletas', 'Una pieza a medida en cuero suela para guardar y llevar las silletas de la lancha.', 'portasilletas'],
+};
+const botones = [...document.querySelectorAll('[data-uso]')];
+const img = document.querySelector('[data-u-img]');
+const nom = document.querySelector('[data-u-nom]');
+const txt = document.querySelector('[data-u-txt]');
+const ini = document.querySelector('[data-ini]');
+const chapa = document.querySelector('[data-chapa]');
+const msg = document.querySelector('[data-u-msg]');
+let uso = 'camionera';
+botones.forEach((b) => b.addEventListener('click', () => {
+  if (b.dataset.uso === uso) return;
+  uso = b.dataset.uso;
+  botones.forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+  const [n, t, f] = USOS[uso];
+  msg.textContent = '';
+  animate(img, { opacity: [1, 0], duration: dur(160), onComplete: () => {
+    img.src = './fotos/' + f + '.webp';
+    nom.textContent = n; txt.textContent = t;
+    animate(img, { opacity: [0, 1], scale: [1.03, 1], duration: dur(480), ease: 'outQuart' });
+  } });
+}));
+ini.addEventListener('input', () => {
+  ini.value = ini.value.toUpperCase().replace(/[^A-ZÑ.&]/g, '');
+  chapa.textContent = ini.value || 'RUIZ';
+  animate(chapa, { scale: [1.12, 1], duration: dur(320), ease: 'outQuart' });
+});
+document.querySelector('[data-u-sumar]')?.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="' + uso + '"]');
+  if (!card) return;
+  const pers = card.querySelector('[data-pers]');
+  if (pers && ini.value) {
+    pers.value = (uso === 'silletas' ? 'Iniciales ' : '') + ini.value;
+    pers.dispatchEvent(new Event('input', { bubbles: true }));
+  }
+  card.querySelector('[data-sumar]')?.click();
+  msg.textContent = ini.value ? 'Sumada, con ' + ini.value + ' grabado.' : 'Sumada a tu pedido.';
+  animate(chapa, { y: [0, -8, 0], duration: dur(480), ease: 'outQuart' });
+});
+['viajera', 'palanca', 'gauchita', 'portasilletas'].forEach((f) => { const p = document.createElement('img'); p.src = './fotos/' + f + '.webp'; });
+</script>
+</body>
+</html>
