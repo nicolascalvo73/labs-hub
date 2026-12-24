@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hebras Enamora · Carteras, bolsos y materas de cuerda de yute y algodón, hechos a mano en San Juan</title>
+<meta name="description" content="Hebras Enamora es Pili, que teje en San Juan carteras redondas, medialunas, bolsos y materas con cuerda de yute y algodón. Elegí la forma y el color, sumalo al pedido y mandalo por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2c2620">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%23c9a57a%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%232c2620%22%20stroke-width%3D%221.6%22%20stroke-dasharray%3D%223%202%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%225.5%22%20fill%3D%22none%22%20stroke%3D%22%232c2620%22%20stroke-width%3D%221.6%22%20stroke-dasharray%3D%223%202%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%221.8%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Work+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.hebras-enamora {
+  --bg: #f4efe6; --fg: #2c2620; --muted: #6f655a; --surface: #fffcf6; --surface-2: #ebe1d2;
+  --line: #e2d7c6; --line-strong: #c6b49c; --accent: #2c2620; --accent-fg: #fff; --accent-text: #8c4a2e;
+  --radius: 22px; --radius-op: 999px; --radius-btn: 999px; --font-display: 'Fraunces', Georgia, serif; --font-body: 'Work Sans', system-ui, sans-serif;
+  --font-card: 'Work Sans', system-ui, sans-serif; --card-weight: 600; --display-weight: 400; --arte-bg: #e8dccb; --ok: #7d8a6d; --ok-fg: #fff;
+  --aviso-bg: #a65a3a; --aviso-fg: #fff;
+}
+.hb-logo { font-family: 'Fraunces', serif; font-size: 1.2rem; font-weight: 600; }
+.hb-logo span { font-weight: 400; font-style: italic; color: #8c4a2e; }
+.hb-hero { padding-block: clamp(1.4rem, 5vw, 3rem); }
+.hb-hero__grid { display: grid; gap: 1.4rem; }
+@media (min-width: 56rem) { .hb-hero__grid { grid-template-columns: 1fr 1fr; align-items: center; gap: 2.8rem; } }
+.hb-hero__hola { margin: 0 0 .5rem; color: #8c4a2e; font-weight: 500; }
+.hb-hero h1 { font-family: 'Fraunces', serif; font-weight: 400; font-size: clamp(2.1rem, 1.2rem + 3.8vw, 3.9rem); line-height: 1.02; margin: 0 0 1rem; max-width: 13ch; }
+.hb-hero h1 em { font-style: italic; color: #8c4a2e; }
+.hb-hero__sub { margin: 0; max-width: 31rem; color: var(--muted); font-size: 1.05rem; }
+.hb-hero__foto { position: relative; }
+.hb-hero__foto img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 50%; }
+.hb-hilo { position: absolute; inset: -4%; width: 108%; height: 108%; pointer-events: none; }
+.hb-hilo circle { transform-box: fill-box; transform-origin: 50% 50%; fill: none; stroke: #c9a57a; stroke-width: 1.4; stroke-dasharray: 6 5; }
+/* Forma y color */
+.hb-elige { background: var(--surface); padding-block: clamp(2.2rem, 6vw, 3.8rem); border-block: 1px solid var(--line); }
+.hb-elige h2 { font-family: 'Fraunces', serif; font-weight: 400; font-size: clamp(1.8rem, 1.1rem + 2.6vw, 2.8rem); margin: 0 0 .4rem; }
+.hb-elige > .wrap > p { margin: 0 0 1.3rem; color: var(--muted); max-width: 34rem; }
+.hb-elige__grid { display: grid; gap: 1.4rem; }
+@media (min-width: 52rem) { .hb-elige__grid { grid-template-columns: 1.1fr 1fr; gap: 2.6rem; align-items: center; } }
+.hb-elige__foto { margin: 0; border-radius: 22px; overflow: hidden; aspect-ratio: 1; background: #e8dccb; }
+.hb-elige__foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hb-formas { display: flex; gap: .5rem; margin: 0 0 1.2rem; flex-wrap: wrap; }
+.hb-formas button { min-height: 44px; padding: 0 1.1rem; border-radius: 999px; border: 1px solid var(--line-strong); background: transparent; color: var(--fg); font: 500 .98rem 'Work Sans', sans-serif; cursor: pointer; }
+.hb-formas button[aria-pressed="true"] { background: #2c2620; color: #fff; border-color: #2c2620; }
+.hb-colores { display: flex; flex-wrap: wrap; gap: .7rem; margin: 0 0 1rem; }
+.hb-color { width: 48px; height: 48px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 1px var(--line-strong); cursor: pointer; padding: 0; }
+.hb-color[aria-pressed="true"] { box-shadow: 0 0 0 2px #2c2620; }
+.hb-formas button:focus-visible, .hb-color:focus-visible { outline: 2px solid #8c4a2e; outline-offset: 3px; }
+.hb-elige__nom { font-family: 'Fraunces', serif; font-size: 1.5rem; margin: 0 0 .3rem; }
+.hb-elige__det { margin: 0 0 1.1rem; color: var(--muted); }
+.hb-acc { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
+.hb-acc button { min-height: 48px; padding: 0 1.4rem; border-radius: 999px; border: 0; background: #a65a3a; color: #fff; font: 600 1rem 'Work Sans', sans-serif; cursor: pointer; }
+.hb-acc span { color: #8c4a2e; font-weight: 500; min-height: 1.4em; }
+.catalogo--hebras .catalogo__head h2 { font-family: 'Fraunces', serif; font-weight: 400; font-size: clamp(1.8rem, 1.2rem + 2.5vw, 2.8rem); }
+.catalogo--hebras .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--hebras .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--hebras .prod__arte { aspect-ratio: 1; }
+/* Tienda */
+.hb-tienda { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.hb-tienda__grid { display: grid; gap: 1.2rem; }
+@media (min-width: 56rem) { .hb-tienda__grid { grid-template-columns: 1.2fr 1fr; gap: 2.6rem; align-items: center; } }
+.hb-tienda img { width: 100%; aspect-ratio: 4 / 5; max-height: 30rem; object-fit: cover; display: block; border-radius: 22px; }
+.hb-tienda h2 { font-family: 'Fraunces', serif; font-weight: 400; font-size: clamp(1.7rem, 1.1rem + 2.4vw, 2.6rem); margin: 0 0 .6rem; }
+.hb-tienda p { margin: 0 0 .7rem; color: var(--muted); max-width: 32rem; }
+
+</style>
+</head>
+<body class="hebras-enamora sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Hebras Enamora. Fotos de sus posteos en Instagram. Colores disponibles y precios se confirman con Pili.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="hb-logo">Hebras <span>Enamora</span></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="hb-hero">
+  <div class="wrap hb-hero__grid">
+    <div>
+      <p class="hb-hero__hola" data-rise>Hola, soy Pili, de San Juan</p>
+      <h1 data-split>Carteras tejidas con cuerda de yute y algodón</h1>
+      <p class="hb-hero__sub" data-rise>Redondas, medialunas, bolsos y materas, hechos a mano. Cada pieza es única y viene con su bolsa de lienzo.</p>
+    </div>
+    <div class="hb-hero__foto" data-reveal>
+      <img src="./fotos/redonda-gris.webp" alt="Cartera redonda tejida en cuerda blanca y verde con cierre de botón de madera">
+      <svg class="hb-hilo" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" data-hilo/></svg>
+    </div>
+  </div>
+</section>
+<section class="hb-elige" aria-labelledby="hb-elige-tit">
+  <div class="wrap">
+    <h2 id="hb-elige-tit" data-reveal>Elegí forma y color</h2>
+    <p data-reveal>Estas son combinaciones que Pili ya tejió. Si querés otra, contala en la nota.</p>
+    <div class="hb-elige__grid">
+      <figure class="hb-elige__foto"><img src="./fotos/redonda-azul.webp" alt="" data-e-img></figure>
+      <div>
+        <div class="hb-formas" role="group" aria-label="Forma" data-formas>
+          <button type="button" aria-pressed="true" data-forma="redonda">Redonda</button>
+          <button type="button" aria-pressed="false" data-forma="medialuna">Medialuna</button>
+          <button type="button" aria-pressed="false" data-forma="bolso">Bolso</button>
+        </div>
+        <div class="hb-colores" role="group" aria-label="Color" data-colores></div>
+        <div aria-live="polite">
+          <p class="hb-elige__nom" data-e-nom></p>
+          <p class="hb-elige__det" data-e-det></p>
+        </div>
+        <div class="hb-acc"><button type="button" data-e-sumar>Sumar al pedido</button><span data-e-msg></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--hebras catalogo--celu2" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Tejidas una por una</h2><p class="catalogo__intro" data-reveal>Cada pieza es única. Todas las carteras vienen con su bolsa de lienzo y son aptas para lavar.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="hb-tienda" aria-labelledby="hb-tienda-tit">
+  <div class="wrap hb-tienda__grid">
+    <div>
+      <h2 id="hb-tienda-tit" data-reveal>También en la tiendita</h2>
+      <p data-reveal>Las carteras de Hebras están en La Tiendita del Chalet Cantoni, un espacio de diseñadores y artesanos de San Juan, y en las ferias de la provincia.</p>
+      <p data-reveal>Bolsos, carteras, bandoleras y materas: si buscás un color que no ves, escribile a Pili.</p>
+    </div>
+    <img src="./fotos/estante.webp" alt="Estante con bolsos y carteras tejidas en verde, marrón, azul y crudo, con sus etiquetas" loading="lazy" data-reveal>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se pide</h2>
+    <ol>
+      <li data-reveal><h3>Elegís forma y color</h3><p>O la cartera que te gustó del catálogo.</p></li>
+      <li data-reveal><h3>Mandás el pedido por WhatsApp</h3><p>Con tu localidad para el envío.</p></li>
+      <li data-reveal><h3>Pili te confirma</h3><p>Colores disponibles, precio y forma de pago.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Hebras Enamora, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís los productos en el catálogo, los sumás a tu pedido y lo mandás por WhatsApp. Pili te responde por ahí para confirmar stock, precio y forma de pago.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿De qué están hechas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>De cuerda de yute y algodón, tejidas a mano en San Juan.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Se pueden lavar?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí. Todas las carteras vienen con su bolsa de lienzo y son aptas para lavar.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde las puedo ver?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En La Tiendita del Chalet Cantoni y en las ferias de San Juan.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>El envío y su costo se confirman por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Hebras Enamora</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/hebrasenamora/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@hebrasenamora</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5492646615968" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">264 661-5968</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Hebras Enamora</strong> · Hecho a mano con cuerda de yute y algodón · San Juan</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Regalá artesanía</p>
+    <h2 id="navidad-tit">Una cartera tejida a mano</h2>
+    <p class="navidad__texto" id="navidad-txt">Cada una es única y viene con su bolsa de lienzo. Contá en el pedido si es para regalar.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Elegir cartera</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Hebras Enamora lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"hebras-enamora","marca":"Hebras Enamora","textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":["San Juan"]},"categorias":[{"id":"redondas","nombre":"Redondas"},{"id":"medialunas","nombre":"Medialunas"},{"id":"bolsos","nombre":"Bolsos y materas"}],"productos":[{"id":"redonda","nombre":"Cartera redonda","cat":"redondas","detalle":"Con cierre de botón de madera y correa de cuerda.","personalizar":"¿Qué color?","arte":{"src":"redonda-azul","pos":"50% 50%"}},{"id":"redonda-gris","nombre":"Redonda con fuelle","cat":"redondas","detalle":"Cuerda blanca y verde, con cierre de cordón.","arte":{"src":"redonda-gris","pos":"50% 55%"}},{"id":"redonda-negra","nombre":"Redonda negra con guarda","cat":"redondas","detalle":"Negra con guarda de yute.","arte":{"src":"redonda-negra","pos":"50% 65%"}},{"id":"redonda-espiga","nombre":"Redonda espiga","cat":"redondas","detalle":"Tejido espiga en negro y crudo.","arte":{"src":"redonda-espiga","pos":"55% 60%"}},{"id":"medialuna","nombre":"Cartera medialuna","cat":"medialunas","detalle":"Con botón de madera y correa larga.","personalizar":"¿Qué color?","arte":{"src":"medialuna-espiga","pos":"35% 70%"}},{"id":"camelia","nombre":"Cartera Camelia","cat":"medialunas","detalle":"Rayas negras y yute, con dos botones de madera.","arte":{"src":"camelia","pos":"40% 60%"}},{"id":"caramelo","nombre":"Medialuna caramelo","cat":"medialunas","detalle":"Arcos en caramelo y crudo.","arte":{"src":"medialuna-caramelo","pos":"55% 55%"}},{"id":"bolso","nombre":"Bolso playero","cat":"bolsos","detalle":"Amplio, con manijas de cuerda y botón de madera.","personalizar":"¿Qué color?","arte":{"src":"bolso-gris","pos":"50% 60%"}},{"id":"bolso-arena","nombre":"Bolso arena","cat":"bolsos","detalle":"En tono arena, con manijas de cuerda.","arte":{"src":"bolso-arena","pos":"55% 50%"}},{"id":"matera","nombre":"Matera tejida","cat":"bolsos","detalle":"De cuerda de yute y algodón, para llevar el termo y el mate.","arte":{"src":"matera","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('hebras-enamora');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const FORMAS = {
+  redonda: { prod: 'redonda', det: 'Cartera redonda con botón de madera y correa de cuerda.', colores: [
+    ['Azul', '#1f2f6b', 'redonda-azul'], ['Negra', '#1d1b19', 'redonda-negra'], ['Espiga', '#6b6257', 'redonda-espiga'], ['Verde y blanca', '#8aa092', 'redonda-gris'], ['Chocolate', '#5a4031', 'redonda-choco'] ] },
+  medialuna: { prod: 'medialuna', det: 'Medialuna con botón de madera y correa larga.', colores: [
+    ['Espiga natural', '#c7ab84', 'medialuna-espiga'], ['Negra y yute', '#2a2622', 'camelia'], ['Caramelo', '#b97a4c', 'medialuna-caramelo'] ] },
+  bolso: { prod: 'bolso', det: 'Bolso playero, amplio, con manijas de cuerda.', colores: [
+    ['Gris y rosa', '#8b8f8a', 'bolso-gris'], ['Arena', '#d8c08f', 'bolso-arena'] ] },
+};
+const cont = document.querySelector('[data-colores]');
+const img = document.querySelector('[data-e-img]');
+const nom = document.querySelector('[data-e-nom]');
+const det = document.querySelector('[data-e-det]');
+const msg = document.querySelector('[data-e-msg]');
+let forma = 'redonda', color = 0;
+function foto(f) {
+  animate(img, { opacity: [1, 0], duration: dur(150), onComplete: () => { img.src = './fotos/' + f + '.webp'; animate(img, { opacity: [0, 1], scale: [1.03, 1], duration: dur(460), ease: 'outQuart' }); } });
+}
+function pintar(cambiaFoto) {
+  const F = FORMAS[forma]; const c = F.colores[color];
+  nom.textContent = (forma === 'redonda' ? 'Redonda' : forma === 'medialuna' ? 'Medialuna' : 'Bolso') + ' ' + c[0].toLowerCase();
+  det.textContent = F.det;
+  if (cambiaFoto) foto(c[2]);
+}
+function colores() {
+  cont.innerHTML = '';
+  FORMAS[forma].colores.forEach((c, i) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'hb-color'; b.style.background = c[1];
+    b.setAttribute('aria-label', c[0]); b.setAttribute('aria-pressed', i === color ? 'true' : 'false');
+    b.addEventListener('click', () => { color = i; cont.querySelectorAll('button').forEach((x, j) => x.setAttribute('aria-pressed', j === i ? 'true' : 'false')); animate(b, { scale: [0.85, 1], duration: dur(320), ease: 'outQuart' }); pintar(true); msg.textContent = ''; });
+    cont.appendChild(b);
+  });
+  animate(cont.children, { scale: [0.6, 1], opacity: [0, 1], duration: dur(380), delay: stagger(50), ease: 'outQuart' });
+}
+document.querySelectorAll('[data-forma]').forEach((b) => b.addEventListener('click', () => {
+  if (b.dataset.forma === forma) return;
+  forma = b.dataset.forma; color = 0;
+  document.querySelectorAll('[data-forma]').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+  colores(); pintar(true); msg.textContent = '';
+}));
+document.querySelector('[data-e-sumar]')?.addEventListener('click', () => {
+  const F = FORMAS[forma];
+  const card = document.querySelector('.catalogo .prod[data-id="' + F.prod + '"]');
+  const pers = card?.querySelector('[data-pers]');
+  if (!card) return;
+  if (pers) { pers.value = F.colores[color][0]; pers.dispatchEvent(new Event('input', { bubbles: true })); }
+  card.querySelector('[data-sumar]')?.click();
+  msg.textContent = 'Sumada a tu pedido.';
+});
+colores(); pintar(false);
+const hilo = document.querySelector('[data-hilo]');
+if (hilo && !quieto) animate(hilo, { rotate: [0, 360], duration: 60000, loop: true, ease: 'linear' });
+FORMAS.redonda.colores.concat(FORMAS.medialuna.colores, FORMAS.bolso.colores).forEach((c) => { const p = document.createElement('img'); p.src = './fotos/' + c[2] + '.webp'; });
+</script>
+</body>
+</html>
