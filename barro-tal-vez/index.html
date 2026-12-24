@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barro Tal Vez · Cerámica de inspiración precolombina, hecha a mano en Catamarca</title>
+<meta name="description" content="Barro Tal Vez hace en Catamarca cerámica de inspiración precolombina con arcillas locales cocidas a leña: Seres de Greda, Ritos de Otoño y Antiguos Convites. También dan talleres, un ciclo virtual y un retiro cerámico. Elegí y mandá tu consulta por mensaje.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2a1f19">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%23b5532f%22%2F%3E%3Cpath%20d%3D%22M10%209h12l-2%205c2%202%202.5%205%201%208-1.2%202.3-3.2%203-5%203s-3.8-.7-5-3c-1.5-3-1-6%201-8z%22%20fill%3D%22%23efe5d6%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.barro-tal-vez {
+  --bg: #efe5d6; --fg: #2a1f19; --muted: #6d5f52; --surface: #f8f2e8; --surface-2: #e6d8c4;
+  --line: #dccbb3; --line-strong: #b9a184; --accent: #b5532f; --accent-fg: #fff; --accent-text: #9a4224;
+  --radius: 6px; --radius-op: 6px; --radius-btn: 6px; --font-display: 'Amatic SC', 'Arial Narrow', sans-serif; --font-body: 'Alegreya Sans', system-ui, sans-serif;
+  --font-card: 'Alegreya Sans', system-ui, sans-serif; --card-weight: 700; --display-weight: 700; --arte-bg: #e3d3bd; --ok: #5f6b45; --ok-fg: #fff;
+  --aviso-bg: #2a1f19; --aviso-fg: #efe5d6;
+}
+.bt-logo { font-family: 'Amatic SC', sans-serif; font-weight: 700; font-size: 1.7rem; letter-spacing: .02em; line-height: 1; }
+.bt-logo span { color: #b5532f; }
+.bt-hero { position: relative; padding-block: clamp(1.4rem, 5vw, 3rem); }
+.bt-hero__grid { display: grid; gap: 1.4rem; }
+@media (min-width: 56rem) { .bt-hero__grid { grid-template-columns: 1.05fr 1fr; align-items: end; gap: 2.4rem; } }
+.bt-hero__kicker { margin: 0 0 .4rem; font-weight: 500; color: var(--accent-text); letter-spacing: .04em; }
+.bt-hero h1 { font-family: 'Amatic SC', sans-serif; font-weight: 700; font-size: clamp(2.8rem, 1.6rem + 5.4vw, 5.6rem); line-height: .92; margin: 0 0 1rem; max-width: 13ch; }
+.bt-hero__sub { margin: 0 0 1.2rem; max-width: 32rem; color: var(--muted); font-size: 1.08rem; }
+.bt-premio { display: inline-flex; gap: .6rem; align-items: center; margin: 0; padding: .55rem .9rem; border: 1px solid var(--line-strong); border-radius: 6px; font-size: .95rem; background: var(--surface); }
+.bt-premio b { color: var(--accent-text); }
+.bt-hero__fotos { display: grid; grid-template-columns: 1.3fr 1fr; gap: .6rem; }
+.bt-hero__fotos img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 6px; }
+.bt-hero__fotos img:first-child { grid-row: span 2; aspect-ratio: 4 / 5; }
+.bt-hero__fotos img:not(:first-child) { aspect-ratio: 1; }
+/* Proceso */
+.bt-proc { background: #2a1f19; color: #efe5d6; padding-block: clamp(2.2rem, 6vw, 4rem); }
+.bt-proc h2 { font-family: 'Amatic SC', sans-serif; font-weight: 700; font-size: clamp(2.4rem, 1.4rem + 3.6vw, 3.8rem); line-height: 1; margin: 0 0 .4rem; }
+.bt-proc > .wrap > p { margin: 0 0 1.4rem; color: #cbbca9; max-width: 34rem; }
+.bt-proc__grid { display: grid; gap: 1.2rem; }
+@media (min-width: 56rem) { .bt-proc__grid { grid-template-columns: 1fr 1.1fr; gap: 2.4rem; align-items: center; } }
+.bt-pasos { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; counter-reset: paso; }
+.bt-paso { width: 100%; display: grid; grid-template-columns: 2.6rem 1fr; gap: .2rem .8rem; align-items: start; padding: .85rem 1rem; min-height: 48px; border: 1px solid #4a3d33; border-radius: 6px; background: transparent; color: #efe5d6; font: inherit; text-align: left; cursor: pointer; }
+.bt-paso__n { grid-row: span 2; font-family: 'Amatic SC', sans-serif; font-size: 2rem; line-height: 1; color: #a08c76; }
+.bt-paso__t { font-weight: 700; font-size: 1.05rem; }
+.bt-paso__d { color: #cbbca9; font-size: .95rem; display: none; }
+.bt-paso[aria-selected="true"] { border-color: #b5532f; background: #3a2a21; }
+.bt-paso[aria-selected="true"] .bt-paso__n { color: #e8875f; }
+.bt-paso[aria-selected="true"] .bt-paso__d { display: block; }
+.bt-paso:focus-visible { outline: 2px solid #e8875f; outline-offset: 3px; }
+.bt-proc__foto { position: relative; margin: 0; aspect-ratio: 4 / 5; max-height: 34rem; border-radius: 6px; overflow: hidden; background: #3a302a; }
+.bt-proc__foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.bt-proc__foto figcaption { position: absolute; left: .7rem; bottom: .7rem; padding: .3rem .6rem; border-radius: 4px; background: rgba(42,31,25,.82); color: #efe5d6; font-size: .88rem; }
+.catalogo--proceso .catalogo__head h2 { font-family: 'Amatic SC', sans-serif; font-weight: 700; font-size: clamp(2.4rem, 1.5rem + 3.4vw, 3.6rem); line-height: 1; }
+.catalogo--proceso .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--proceso .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--proceso .prod__arte { aspect-ratio: 4 / 5; }
+/* Retiro */
+.bt-retiro { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.bt-retiro__grid { display: grid; gap: 1.2rem; }
+@media (min-width: 56rem) { .bt-retiro__grid { grid-template-columns: 1fr 1.2fr; gap: 2.6rem; align-items: center; } }
+.bt-retiro img { width: 100%; aspect-ratio: 9 / 13; max-height: 30rem; object-fit: cover; object-position: 50% 40%; display: block; border-radius: 6px; }
+.bt-retiro h2 { font-family: 'Amatic SC', sans-serif; font-weight: 700; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.4rem); line-height: 1; margin: 0 0 .6rem; }
+.bt-retiro p { margin: 0 0 .7rem; color: var(--muted); max-width: 32rem; }
+.bt-fecha { display: flex; flex-wrap: wrap; gap: .5rem; margin: .4rem 0 1rem; padding: 0; list-style: none; }
+.bt-fecha li { padding: .4rem .7rem; border-radius: 6px; background: var(--surface-2); font-weight: 500; }
+
+</style>
+</head>
+<body class="barro-tal-vez sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Barro Tal Vez. Fotos de sus posteos en Instagram. Piezas disponibles, precios y cupos se confirman con Barro Tal Vez.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="bt-logo">Barro <span>Tal Vez</span></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu consulta <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="bt-hero">
+  <div class="wrap bt-hero__grid">
+    <div>
+      <p class="bt-hero__kicker" data-rise>Catamarca, noroeste argentino</p>
+      <h1 data-split>Cerámica de inspiración precolombina</h1>
+      <p class="bt-hero__sub" data-rise>Modelada a mano con arcillas que recolectamos en Catamarca y cocida a leña. Piezas, talleres y un retiro para hacer cerámica en el monte.</p>
+      <p class="bt-premio" data-rise><b>1er Premio</b> 27° Salón Nacional de Creatividad y Diseño Artesanal 2026</p>
+    </div>
+    <div class="bt-hero__fotos" data-reveal>
+      <img src="./fotos/convite1.webp" alt="Botellón de cerámica rojiza con una figura en el cuello y un tocado en forma de abanico">
+      <img src="./fotos/seres.webp" alt="Tres Seres de Greda negros, en blanco y negro">
+      <img src="./fotos/ritos.webp" alt="Estatuilla de la colección Ritos de Otoño con un cuenco y pastos del monte">
+    </div>
+  </div>
+</section>
+<section class="bt-proc" aria-labelledby="bt-proc-tit">
+  <div class="wrap">
+    <h2 id="bt-proc-tit" data-reveal>Del monte a la pieza</h2>
+    <p data-reveal>Así nace cada pieza de Barro Tal Vez. Tocá cada paso.</p>
+    <div class="bt-proc__grid">
+      <ol class="bt-pasos" role="tablist" aria-label="Pasos del proceso" data-pasos>
+        <li><button type="button" class="bt-paso" role="tab" aria-selected="true" data-foto="recoleccion" data-pie="Salida de reconocimiento de arcillas"><span class="bt-paso__n">1</span><span class="bt-paso__t">Recolectar la arcilla</span><span class="bt-paso__d">Salimos a reconocer y juntar arcillas de nuestra ciudad.</span></button></li>
+        <li><button type="button" class="bt-paso" role="tab" aria-selected="false" data-foto="arcillas" data-pie="Muestras de arcillas y pigmentos"><span class="bt-paso__n">2</span><span class="bt-paso__t">Probar pastas y colores</span><span class="bt-paso__d">Cada arcilla y cada pigmento se prueba antes de usarlo.</span></button></li>
+        <li><button type="button" class="bt-paso" role="tab" aria-selected="false" data-foto="modelado" data-pie="Técnica manual con arcilla local"><span class="bt-paso__n">3</span><span class="bt-paso__t">Modelar a mano</span><span class="bt-paso__d">Rollos, paleteado, apliques al pastillaje y bruñido.</span></button></li>
+        <li><button type="button" class="bt-paso" role="tab" aria-selected="false" data-foto="horno" data-pie="El horno de leña"><span class="bt-paso__n">4</span><span class="bt-paso__t">Quemar a leña</span><span class="bt-paso__d">Cocción a leña, y algunas piezas se ennegrecen en plena incandescencia.</span></button></li>
+      </ol>
+      <figure class="bt-proc__foto" data-reveal>
+        <img src="./fotos/recoleccion.webp" alt="" data-proc-img>
+        <figcaption data-proc-pie>Salida de reconocimiento de arcillas</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--proceso catalogo--celu2" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Piezas y talleres</h2><p class="catalogo__intro" data-reveal>Cada pieza es única: está modelada a mano con arcilla de Catamarca y cocida a leña. Contá en la consulta cuál te gustó.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="bt-retiro" aria-labelledby="bt-retiro-tit">
+  <div class="wrap bt-retiro__grid">
+    <img src="./fotos/horno.webp" alt="Horno de leña encendido al atardecer en el campo" loading="lazy" data-reveal>
+    <div>
+      <h2 id="bt-retiro-tit" data-reveal>Retiro cerámico en Pacún</h2>
+      <ul class="bt-fecha" data-reveal>
+        <li>11 al 14 de febrero de 2027</li>
+        <li>Pacún, Catamarca</li>
+        <li>Complejo Arakuku</li>
+      </ul>
+      <p data-reveal>Cuatro días al pie de las yungas catamarqueñas, haciendo cerámica precolombina y quemando a leña. Descanso, creación y desconexión.</p>
+      <p data-reveal>Los cupos son limitados. Sumalo a tu consulta y te cuentan cómo inscribirte.</p>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís piezas o talleres</h3><p>Sumalos a tu consulta con lo que quieras preguntar.</p></li>
+      <li data-reveal><h3>La mandás por mensaje</h3><p>Con tu nombre y desde dónde escribís.</p></li>
+      <li data-reveal><h3>Te responden desde el taller</h3><p>Disponibilidad, precio, cupos y forma de pago.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Barro Tal Vez, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago una consulta?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís la pieza o el taller, lo sumás a tu consulta y la mandás por mensaje. Te responden desde el taller.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Las piezas se repiten?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>No. Cada pieza está modelada a mano y cocida a leña, así que ninguna sale igual.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde son los talleres?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>El taller mensual es presencial en Catamarca. El retiro es del 11 al 14 de febrero de 2027 en Pacún, en el complejo Arakuku. El ciclo &quot;Cerámica y arqueología&quot; es virtual.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>El envío y su costo se confirman por mensaje.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Barro Tal Vez</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/barrotalvez.catamarca/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@barrotalvez.catamarca</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://www.instagram.com/colecciones.btv/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@colecciones.btv</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Barro Tal Vez</strong> · Cerámica de inspiración precolombina · Catamarca, noroeste argentino · 10 años</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Para regalar en las fiestas</p>
+    <h2 id="navidad-tit">Una pieza de barro que no se repite</h2>
+    <p class="navidad__texto" id="navidad-txt">Un Ser de Greda o una estatuilla de Ritos de Otoño. Contá en la consulta si es para regalar.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Ver piezas</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Barro Tal Vez lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"barro-tal-vez","marca":"Barro Tal Vez","textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":["Catamarca"]},"categorias":[{"id":"piezas","nombre":"Piezas"},{"id":"talleres","nombre":"Talleres y retiro"}],"productos":[{"id":"seres","nombre":"Seres de Greda","cat":"piezas","detalle":"Personajes inspirados en el estilo Candelaria. Arcillas locales, cocidos a leña y ennegrecidos.","personalizar":"¿Qué forma o atuendo te gustó?","arte":{"src":"seres","pos":"50% 60%"}},{"id":"ser-mini","nombre":"Ser de Greda miniatura","cat":"piezas","detalle":"El mismo Ser, en tamaño que entra en la mano.","arte":{"src":"mano","pos":"50% 50%"}},{"id":"vasija-greda","nombre":"Vasija Ser de Greda","cat":"piezas","detalle":"Con rostro modelado y collares en relieve.","arte":{"src":"vasija-bn","pos":"50% 40%"}},{"id":"ritos","nombre":"Ritos de Otoño","cat":"piezas","detalle":"Estatuillas coleccionables inspiradas en ofrendas precolombinas, con elementos del monte catamarqueño.","arte":{"src":"ritos","pos":"50% 40%"}},{"id":"ritos-caja","nombre":"Ritos de Otoño en caja","cat":"piezas","detalle":"La estatuilla presentada en su caja, con el texto de la colección.","arte":{"src":"ritos-cuadro","pos":"60% 45%"}},{"id":"convite","nombre":"Botellón Antiguos Convites","cat":"piezas","detalle":"Colección premiada en 2026. Rollos, paleteado, pastillaje, bruñido, cocción a 900° y decoración con reserva.","arte":{"src":"convite1","pos":"50% 45%"}},{"id":"convite-rojo","nombre":"Botellón Antiguos Convites, rojo","cat":"piezas","detalle":"Con figura en el cuello y decoración con reserva.","arte":{"src":"convite3","pos":"50% 45%"}},{"id":"encargo","nombre":"Piezas por encargo","cat":"piezas","detalle":"Para obras, espacios o proyectos, como las piezas que hicieron para una obra de teatro.","personalizar":"¿Para qué proyecto?","sinCantidad":true,"arte":{"src":"obra","pos":"50% 50%"}},{"id":"taller","nombre":"Taller Mensual de Cerámica Precolombina","cat":"talleres","detalle":"Presencial en Catamarca, con salidas a reconocer arcillas.","sinCantidad":true,"arte":{"src":"modelado","pos":"50% 50%"}},{"id":"retiro","nombre":"Retiro Cerámico en Pacún","cat":"talleres","detalle":"11 al 14 de febrero de 2027, en el complejo Arakuku. Cupos limitados.","opciones":{"Lugares":["1 persona","2 personas"]},"sinCantidad":true,"arte":{"src":"horno","pos":"50% 60%"}},{"id":"ciclo","nombre":"Ciclo Virtual \"Cerámica y arqueología\"","cat":"talleres","detalle":"Antiguas expresiones del Noroeste argentino. Se viene la 2da edición.","sinCantidad":true,"arte":{"src":"cuadernillos","pos":"50% 45%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('barro-tal-vez');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const pasos = [...document.querySelectorAll('.bt-paso')];
+const img = document.querySelector('[data-proc-img]');
+const pie = document.querySelector('[data-proc-pie]');
+function elegir(b) {
+  if (b.getAttribute('aria-selected') === 'true') return;
+  pasos.forEach((p) => p.setAttribute('aria-selected', p === b ? 'true' : 'false'));
+  const src = './fotos/' + b.dataset.foto + '.webp';
+  animate(img, { opacity: [1, 0], duration: dur(180), ease: 'outQuad', onComplete: () => {
+    img.src = src;
+    pie.textContent = b.dataset.pie;
+    animate(img, { opacity: [0, 1], scale: [1.04, 1], duration: dur(520), ease: 'outQuart' });
+  } });
+  const d = b.querySelector('.bt-paso__d');
+  if (d) animate(d, { opacity: [0, 1], y: [-4, 0], duration: dur(360), ease: 'outQuart' });
+}
+pasos.forEach((b, i) => {
+  b.addEventListener('click', () => elegir(b));
+  b.addEventListener('keydown', (e) => {
+    const k = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? -1 : 0;
+    if (!k) return;
+    e.preventDefault();
+    const n = pasos[(i + k + pasos.length) % pasos.length];
+    n.focus(); elegir(n);
+  });
+});
+['arcillas', 'modelado', 'horno'].forEach((f) => { const p = document.createElement('img'); p.src = './fotos/' + f + '.webp'; });
+if (!quieto) {
+  const lista = document.querySelector('[data-pasos]');
+  const io = new IntersectionObserver((es) => {
+    if (!es.some((x) => x.isIntersecting)) return;
+    io.unobserve(lista);
+    animate(pasos, { x: [-14, 0], opacity: [0, 1], duration: 560, delay: stagger(80), ease: 'outQuart' });
+  }, { threshold: 0.3 });
+  if (lista) io.observe(lista);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sabías que te quiero · Cerámica artesanal para regalar: mates, tazas, casitas luminarias y más</title>
+<meta name="description" content="Sabías que te quiero es la cerámica de Lau: mates, tazas, casitas y arbolitos luminarios, floreros y sets hechos a mano para regalar. Elegí la pieza, escribí la tarjetita y mandá el pedido por mensaje. Envíos a todo el país.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4a3530">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%23d98a94%22%2F%3E%3Cpath%20d%3D%22M16%2024s-7-4.3-7-9.2A3.8%203.8%200%200%201%2016%2012.6a3.8%203.8%200%200%201%207%202.2C23%2019.7%2016%2024%2016%2024z%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Nunito+Sans:wght@400;600;700&family=Dancing+Script:wght@600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.sabias-que-te-quiero {
+  --bg: #fbf6f2; --fg: #4a3530; --muted: #7a6661; --surface: #fff; --surface-2: #f6e4e1;
+  --line: #eedcd8; --line-strong: #d4b8b2; --accent: #4a3530; --accent-fg: #fff; --accent-text: #a6555f;
+  --radius: 18px; --radius-op: 999px; --radius-btn: 999px; --font-display: 'Playfair Display', Georgia, serif; --font-body: 'Nunito Sans', system-ui, sans-serif;
+  --font-card: 'Nunito Sans', system-ui, sans-serif; --card-weight: 700; --display-weight: 500; --arte-bg: #f6e4e1; --ok: #a6555f; --ok-fg: #fff;
+  --aviso-bg: #d98a94; --aviso-fg: #fff;
+}
+.sq-logo { font-family: 'Playfair Display', serif; font-weight: 500; font-size: 1.15rem; }
+.sq-logo em { font-family: 'Dancing Script', cursive; font-style: normal; font-size: 1.35em; color: #a6555f; }
+.sq-hero { padding-block: clamp(1.6rem, 5vw, 3.2rem); }
+.sq-hero__grid { display: grid; gap: 1.4rem; }
+@media (min-width: 56rem) { .sq-hero__grid { grid-template-columns: 1fr 1fr; align-items: center; gap: 2.8rem; } }
+.sq-hero__hola { margin: 0 0 .4rem; font-family: 'Dancing Script', cursive; font-size: 1.6rem; color: #a6555f; }
+.sq-hero h1 { font-family: 'Playfair Display', serif; font-weight: 500; font-size: clamp(2rem, 1.2rem + 3.6vw, 3.6rem); line-height: 1.05; margin: 0 0 1rem; max-width: 15ch; }
+.sq-hero__sub { margin: 0; max-width: 31rem; color: var(--muted); font-size: 1.05rem; }
+.sq-hero__foto { position: relative; }
+.sq-hero__foto img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 24px; }
+.sq-hero__etiq { position: absolute; right: -.4rem; bottom: 1.2rem; padding: .55rem .9rem .6rem; background: #fff; border-radius: 10px; box-shadow: 0 8px 24px rgba(74,53,48,.14); font-family: 'Dancing Script', cursive; font-size: 1.35rem; color: #a6555f; rotate: -3deg; }
+/* Tarjetita */
+.sq-tarj { background: #f6e4e1; padding-block: clamp(2.2rem, 6vw, 3.8rem); }
+.sq-tarj h2 { font-family: 'Playfair Display', serif; font-weight: 500; font-size: clamp(1.8rem, 1.1rem + 2.6vw, 2.8rem); margin: 0 0 .4rem; }
+.sq-tarj > .wrap > p { margin: 0 0 1.3rem; color: var(--muted); max-width: 34rem; }
+.sq-tarj__grid { display: grid; gap: 1.4rem; }
+@media (min-width: 56rem) { .sq-tarj__grid { grid-template-columns: 1.1fr 1fr; align-items: start; gap: 2.6rem; } }
+.sq-pzs { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; }
+.sq-pz { width: 100%; padding: .3rem; border-radius: 14px; border: 2px solid transparent; background: #fff; cursor: pointer; display: grid; gap: .3rem; font: 600 .8rem 'Nunito Sans', sans-serif; color: #4a3530; }
+.sq-pz img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 10px; display: block; }
+.sq-pz[aria-pressed="true"] { border-color: #a6555f; }
+.sq-pz:focus-visible { outline: 2px solid #a6555f; outline-offset: 2px; }
+.sq-campos { display: grid; gap: .7rem; }
+.sq-campos label { display: grid; gap: .3rem; font-weight: 600; font-size: .95rem; }
+.sq-campos input { min-height: 48px; padding: 0 .9rem; border-radius: 12px; border: 1px solid var(--line-strong); background: #fff; font: 400 16px 'Nunito Sans', sans-serif; color: #4a3530; }
+.sq-campos input:focus-visible { outline: 2px solid #a6555f; outline-offset: 1px; }
+.sq-card { position: relative; margin: 0 auto; width: min(100%, 22rem); aspect-ratio: 5 / 4; padding: 1.6rem 1.5rem 1.3rem; background: #fff; border-radius: 6px; box-shadow: 0 14px 34px rgba(74,53,48,.16); display: grid; align-content: space-between; rotate: -2deg; }
+.sq-card::before { content: ''; position: absolute; top: .8rem; left: 50%; width: .8rem; height: .8rem; margin-left: -.4rem; border-radius: 50%; background: #f6e4e1; box-shadow: inset 0 0 0 2px #e7c9c4; }
+.sq-card__para { margin: 0; font-size: .95rem; color: var(--muted); }
+.sq-card__frase { margin: .3rem 0; font-family: 'Dancing Script', cursive; font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2rem); line-height: 1.15; color: #a6555f; overflow-wrap: anywhere; }
+.sq-card__firma { margin: 0; font-size: .85rem; color: var(--muted); display: flex; justify-content: space-between; gap: .5rem; }
+.sq-acc { margin: 1.2rem 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: .8rem; }
+.sq-acc button { min-height: 48px; padding: 0 1.4rem; border-radius: 999px; border: 0; background: #4a3530; color: #fff; font: 700 1rem 'Nunito Sans', sans-serif; cursor: pointer; }
+.sq-acc p { margin: 0; color: #a6555f; font-weight: 600; min-height: 1.4em; }
+.catalogo--tarjeta .catalogo__head h2 { font-family: 'Playfair Display', serif; font-weight: 500; font-size: clamp(1.8rem, 1.2rem + 2.5vw, 2.8rem); }
+.catalogo--tarjeta .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--tarjeta .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--tarjeta .prod__arte { aspect-ratio: 4 / 5; }
+/* Taller */
+.sq-taller { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.sq-taller__grid { display: grid; gap: 1.2rem; }
+@media (min-width: 56rem) { .sq-taller__grid { grid-template-columns: 1fr 1.3fr; gap: 2.6rem; align-items: center; } }
+.sq-taller img { width: 100%; aspect-ratio: 3 / 4; max-height: 30rem; object-fit: cover; display: block; border-radius: 18px; }
+.sq-taller h2 { font-family: 'Playfair Display', serif; font-weight: 500; font-size: clamp(1.7rem, 1.1rem + 2.4vw, 2.6rem); margin: 0 0 .6rem; }
+.sq-taller p { margin: 0 0 .7rem; color: var(--muted); max-width: 32rem; }
+
+</style>
+</head>
+<body class="sabias-que-te-quiero sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Sabías que te quiero. Fotos de sus posteos en Instagram. Modelos, colores y precios se confirman con Lau.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="sq-logo">Sabías que <em>te quiero</em></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="sq-hero">
+  <div class="wrap sq-hero__grid">
+    <div>
+      <p class="sq-hero__hola" data-rise>Hola, soy Lau</p>
+      <h1 data-split>Pequeños detalles, grandes emociones</h1>
+      <p class="sq-hero__sub" data-rise>Cerámica artesanal para regalar y para decorar tu casa: mates, tazas, casitas luminarias, floreros y sets de cocina. Envíos a todo el país.</p>
+    </div>
+    <div class="sq-hero__foto" data-reveal>
+      <img src="./fotos/te-quiero.webp" alt="Mate de cerámica con la palabra Te Quiero y un corazón rosa, sobre su platito, junto a unas gerberas">
+      <span class="sq-hero__etiq" aria-hidden="true">regalos con sentido</span>
+    </div>
+  </div>
+</section>
+<section class="sq-tarj" aria-labelledby="sq-tarj-tit">
+  <div class="wrap">
+    <h2 id="sq-tarj-tit" data-reveal>Escribí la tarjetita</h2>
+    <p data-reveal>Elegí la pieza, poné para quién es y una frase corta. La tarjeta viaja con tu pedido.</p>
+    <div class="sq-tarj__grid">
+      <div>
+        <ul class="sq-pzs" data-pzs>
+          <li><button type="button" class="sq-pz" data-pz="mate-te-quiero" aria-pressed="true"><img src="./fotos/te-quiero.webp" alt="" loading="lazy">Mate</button></li>
+          <li><button type="button" class="sq-pz" data-pz="taza-corazon" aria-pressed="false"><img src="./fotos/corazon.webp" alt="" loading="lazy">Taza</button></li>
+          <li><button type="button" class="sq-pz" data-pz="casita" aria-pressed="false"><img src="./fotos/casita.webp" alt="" loading="lazy">Casita</button></li>
+          <li><button type="button" class="sq-pz" data-pz="florero" aria-pressed="false"><img src="./fotos/florero.webp" alt="" loading="lazy">Florero</button></li>
+        </ul>
+        <div class="sq-campos">
+          <label>Para<input type="text" maxlength="20" placeholder="Mamá, Juli, la abuela..." data-para autocomplete="off"></label>
+          <label>Tu frase<input type="text" maxlength="40" placeholder="Sabías que te quiero" data-frase autocomplete="off"></label>
+        </div>
+      </div>
+      <div>
+        <div class="sq-card" data-card aria-live="polite">
+          <p class="sq-card__para">Para <span data-c-para>vos</span></p>
+          <p class="sq-card__frase" data-c-frase>Sabías que te quiero</p>
+          <p class="sq-card__firma"><span data-c-pieza>Mate Te Quiero</span><span>hecho a mano</span></p>
+        </div>
+        <div class="sq-acc">
+          <button type="button" data-tarj-sumar>Sumar con tarjetita</button>
+          <p data-tarj-msg aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--tarjeta catalogo--celu2" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Piezas para regalar</h2><p class="catalogo__intro" data-reveal>Cada pieza la hace Lau a mano, así que no hay dos iguales. Si buscás otro color o una palabra, contalo en la nota.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="sq-taller" aria-labelledby="sq-taller-tit">
+  <div class="wrap sq-taller__grid">
+    <img src="./fotos/estante.webp" alt="Estantes con mates y tazas de cerámica y un gato negro sentado sobre la mesada" loading="lazy" data-reveal>
+    <div>
+      <h2 id="sq-taller-tit" data-reveal>Hecho en casa, pieza por pieza</h2>
+      <p data-reveal>Lau modela, pinta y hornea cada pieza. Hay mates, tazas y sets, macetas, sets de cocina con tartera y budinera, difusores, hornitos y souvenirs.</p>
+      <p data-reveal>También hace piezas personalizadas: contale la palabra o el nombre en la nota del pedido.</p>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se pide</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la pieza</h3><p>Y si querés, la tarjetita con tu frase.</p></li>
+      <li data-reveal><h3>Mandás el pedido por mensaje</h3><p>Con tu localidad para el envío.</p></li>
+      <li data-reveal><h3>Lau te confirma</h3><p>Modelos disponibles, precio y forma de pago.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Sabías que te quiero, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís las piezas, las sumás al pedido y lo mandás por mensaje. Lau te responde para confirmar modelos, precio y forma de pago.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, envía a todo el país.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Puedo personalizar una pieza?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, hace piezas personalizadas. Contá la palabra o el nombre en la nota.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Las casitas traen luz?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, las casitas luminarias incluyen lucecitas LED de regalo.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Sabías que te quiero</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/sabiasquetequiero/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@sabiasquetequiero</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Sabías que te quiero</strong> · Cerámica artesanal hecha por Lau · Envíos a todo el país</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Regalos con sentido</p>
+    <h2 id="navidad-tit">Casitas y arbolitos que se encienden</h2>
+    <p class="navidad__texto" id="navidad-txt">Con lucecitas LED de regalo. Sumá la tarjetita con tu frase y Lau la manda con el pedido.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Elegir regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Sabías que te quiero lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"sabias-que-te-quiero","marca":"Sabías que te quiero","textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":[]},"categorias":[{"id":"mates","nombre":"Mates y tazas"},{"id":"luz","nombre":"Casitas y luminarias"},{"id":"deco","nombre":"Deco y cocina"}],"productos":[{"id":"mate-te-quiero","nombre":"Mate Te Quiero","cat":"mates","detalle":"Con corazón en relieve y su platito. Se puede personalizar con otra palabra.","personalizar":"Tarjetita o palabra","arte":{"src":"te-quiero","pos":"30% 55%"}},{"id":"mate-flor","nombre":"Matecito con flor","cat":"mates","detalle":"Flores en relieve, en distintos colores.","personalizar":"¿Qué color de flor?","arte":{"src":"mates","pos":"50% 60%"}},{"id":"taza-corazon","nombre":"Taza con corazón","cat":"mates","detalle":"Esmalte moteado y corazón rosa. Combina con el plato corazón.","personalizar":"Tarjetita","arte":{"src":"corazon","pos":"30% 60%"}},{"id":"set-te","nombre":"Taza y tetera con flores","cat":"mates","detalle":"Para una pausa bonita.","arte":{"src":"pausa","pos":"50% 55%"}},{"id":"casita","nombre":"Casita luminaria","cat":"luz","detalle":"En tres tamaños. Incluye lucecitas LED de regalo.","opciones":{"Tamaño":["Chica","Mediana","Grande"]},"personalizar":"Tarjetita","arte":{"src":"casita","pos":"50% 50%"}},{"id":"arbolito","nombre":"Arbolito luminario","cat":"luz","detalle":"No hay dos iguales. Con estrellas caladas y su base.","arte":{"src":"arbolito","pos":"45% 50%"}},{"id":"navidad","nombre":"Combo navideño luminoso","cat":"luz","detalle":"Casitas y arbolitos para armar el rincón de las fiestas.","personalizar":"¿Qué piezas?","arte":{"src":"navidad","pos":"50% 50%"}},{"id":"florero","nombre":"Florero dona","cat":"deco","detalle":"Con textura en relieve, para flores secas o naturales.","personalizar":"Tarjetita","arte":{"src":"florero","pos":"50% 60%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('sabias-que-te-quiero');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const nombres = { 'mate-te-quiero': 'Mate Te Quiero', 'taza-corazon': 'Taza con corazón', casita: 'Casita luminaria', florero: 'Florero dona' };
+const pzs = [...document.querySelectorAll('[data-pz]')];
+const para = document.querySelector('[data-para]');
+const frase = document.querySelector('[data-frase]');
+const card = document.querySelector('[data-card]');
+const cPara = document.querySelector('[data-c-para]');
+const cFrase = document.querySelector('[data-c-frase]');
+const cPieza = document.querySelector('[data-c-pieza]');
+const msg = document.querySelector('[data-tarj-msg]');
+let pieza = 'mate-te-quiero';
+function pintar() {
+  cPara.textContent = para.value.trim() || 'vos';
+  cFrase.textContent = frase.value.trim() || 'Sabías que te quiero';
+  cPieza.textContent = nombres[pieza];
+}
+pzs.forEach((b) => b.addEventListener('click', () => {
+  pieza = b.dataset.pz;
+  pzs.forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+  pintar();
+  animate(card, { scale: [0.96, 1], duration: dur(460), ease: 'outQuart' });
+}));
+[para, frase].forEach((i) => i.addEventListener('input', () => { pintar(); msg.textContent = ''; }));
+document.querySelector('[data-tarj-sumar]')?.addEventListener('click', () => {
+  const prod = document.querySelector('.catalogo .prod[data-id="' + pieza + '"]');
+  const pers = prod?.querySelector('[data-pers]');
+  if (!prod) return;
+  if (pers) {
+    const p = para.value.trim();
+    const f = frase.value.trim() || 'Sabías que te quiero';
+    pers.value = ((p ? 'Para ' + p + ': ' : '') + f).slice(0, 40);
+    pers.dispatchEvent(new Event('input', { bubbles: true }));
+  }
+  prod.querySelector('[data-sumar]')?.click();
+  msg.textContent = 'Listo, va con tarjetita.';
+  animate(card, { y: [0, -10, 0], duration: dur(560), ease: 'outQuart' });
+});
+if (!quieto) {
+  const lista = document.querySelector('[data-pzs]');
+  const io = new IntersectionObserver((es) => {
+    if (!es.some((x) => x.isIntersecting)) return;
+    io.unobserve(lista);
+    animate(pzs, { y: [14, 0], opacity: [0, 1], duration: 520, delay: stagger(70), ease: 'outQuart' });
+    animate(card, { y: [18, 0], opacity: [0, 1], duration: 700, delay: 200, ease: 'outQuart' });
+  }, { threshold: 0.25 });
+  if (lista) io.observe(lista);
+}
+</script>
+</body>
+</html>
