@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AB Cerámica · Cerámica creativa pintada a mano: tazas, juegos de té y platos para regalar</title>
+<meta name="description" content="AB Cerámica es Andrea Bertran, que pinta a mano en Lanús tazas, chocolateros, juegos de té, platos y piezas navideñas. Elegí, poné tu frase en una taza y mandá el pedido por mensaje.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3a3433">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%238fb1c4%22%2F%3E%3Cpath%20d%3D%22M9%2011h12v8a5%205%200%200%201-5%205h-2a5%205%200%200%201-5-5z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M21%2013h1.5a2.5%202.5%200%200%201%200%205H21%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.6%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Mulish:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.ab-ceramica {
+  --bg: #f6f0e8; --fg: #3a3433; --muted: #6e6664; --surface: #fffdf9; --surface-2: #efe5d8;
+  --line: #e6dccf; --line-strong: #cdbfae; --accent: #3a3433; --accent-fg: #fff; --accent-text: #3f6d86;
+  --radius: 20px; --radius-op: 999px; --radius-btn: 999px; --font-display: 'Mulish', system-ui, sans-serif; --font-body: 'Mulish', system-ui, sans-serif;
+  --font-card: 'Mulish', system-ui, sans-serif; --card-weight: 800; --display-weight: 800; --arte-bg: #ece2d4; --ok: #3f6d86; --ok-fg: #fff;
+  --aviso-bg: #8fb1c4; --aviso-fg: #1e2c34;
+}
+.ab-logo { font-weight: 600; font-size: 1.1rem; }
+.ab-logo b { font-weight: 800; color: #fff; background: #8fb1c4; border-radius: 6px; padding: 0 .35rem; margin-right: .15rem; }
+.ab-hero { padding-block: clamp(1.4rem, 5vw, 3rem); }
+.ab-hero__grid { display: grid; gap: 1.4rem; }
+@media (min-width: 56rem) { .ab-hero__grid { grid-template-columns: 1fr 1.1fr; align-items: center; gap: 2.6rem; } }
+.ab-hero__hola { margin: 0 0 .4rem; font-family: 'Gloria Hallelujah', cursive; color: #3f6d86; font-size: 1.15rem; }
+.ab-hero h1 { font-weight: 800; font-size: clamp(2rem, 1.2rem + 3.4vw, 3.5rem); line-height: 1.04; margin: 0 0 1rem; max-width: 15ch; letter-spacing: -.01em; }
+.ab-hero__sub { margin: 0; max-width: 31rem; color: var(--muted); font-size: 1.05rem; }
+.ab-hero__fotos { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+.ab-hero__fotos img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 20px; }
+.ab-hero__fotos img:nth-child(2) { transform: translateY(1.4rem); }
+/* Frase */
+.ab-frase { background: #3a3433; color: #fff; padding-block: clamp(2.2rem, 6vw, 3.8rem); }
+.ab-frase h2 { font-weight: 800; font-size: clamp(1.8rem, 1.1rem + 2.6vw, 2.7rem); margin: 0 0 .4rem; }
+.ab-frase > .wrap > p { margin: 0 0 1.4rem; color: #d7d0cd; max-width: 34rem; }
+.ab-frase__grid { display: grid; gap: 1.6rem; align-items: center; }
+@media (min-width: 52rem) { .ab-frase__grid { grid-template-columns: 1fr 1fr; gap: 2.6rem; } }
+.ab-taza { position: relative; margin: 0 auto; width: min(78%, 17rem); aspect-ratio: 1 / 1.05; }
+.ab-taza__cuerpo { position: absolute; inset: 0 18% 0 0; background: #fbf7f1; border-radius: 10px 10px 40px 40px; box-shadow: inset -14px 0 0 rgba(0,0,0,.04); display: grid; place-items: center; padding: 1.2rem 1rem; overflow: hidden; }
+.ab-taza__cuerpo::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(58,52,51,.25) 1px, transparent 1.4px); background-size: 19px 23px; opacity: .5; }
+.ab-taza__asa { position: absolute; right: 0; top: 22%; width: 30%; height: 44%; border: 14px solid #fbf7f1; border-left: 0; border-radius: 0 50% 50% 0; }
+.ab-taza__txt { position: relative; margin: 0; font-family: 'Gloria Hallelujah', cursive; font-size: clamp(1rem, .8rem + 1vw, 1.3rem); line-height: 1.3; text-align: center; color: var(--tinta-taza, #a0563a); overflow-wrap: anywhere; text-transform: uppercase; }
+.ab-campo { display: grid; gap: .35rem; font-weight: 600; margin: 0 0 1rem; }
+.ab-campo input { min-height: 48px; padding: 0 .9rem; border-radius: 14px; border: 1px solid #5d5554; background: #2f2a29; color: #fff; font: 400 16px 'Mulish', sans-serif; }
+.ab-campo input:focus-visible { outline: 2px solid #8fb1c4; outline-offset: 1px; }
+.ab-tintas { display: flex; gap: .6rem; margin: 0 0 1.2rem; padding: 0; border: 0; }
+.ab-tintas legend { font-weight: 600; margin-bottom: .45rem; padding: 0; }
+.ab-tinta { width: 44px; height: 44px; border-radius: 50%; border: 3px solid #3a3433; box-shadow: 0 0 0 1px #6b6362; cursor: pointer; padding: 0; }
+.ab-tinta[aria-pressed="true"] { box-shadow: 0 0 0 2px #fff; }
+.ab-tinta:focus-visible { outline: 2px solid #8fb1c4; outline-offset: 3px; }
+.ab-ideas { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1.2rem; }
+.ab-ideas button { min-height: 40px; padding: 0 .8rem; border-radius: 999px; border: 1px dashed #6b6362; background: transparent; color: #e9e3e0; font: 400 .9rem 'Mulish', sans-serif; cursor: pointer; }
+.ab-acc { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
+.ab-acc button { min-height: 48px; padding: 0 1.4rem; border-radius: 999px; border: 0; background: #8fb1c4; color: #1e2c34; font: 800 1rem 'Mulish', sans-serif; cursor: pointer; }
+.ab-acc span { color: #cfe3ee; font-weight: 600; min-height: 1.4em; }
+.catalogo--frase .catalogo__head h2 { font-weight: 800; font-size: clamp(1.8rem, 1.2rem + 2.5vw, 2.7rem); }
+.catalogo--frase .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--frase .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--frase .prod__arte { aspect-ratio: 1; }
+/* Mesa */
+.ab-mesa { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.ab-mesa__grid { display: grid; gap: 1.2rem; }
+@media (min-width: 56rem) { .ab-mesa__grid { grid-template-columns: 1fr 1.2fr; gap: 2.6rem; align-items: center; } }
+.ab-mesa img { width: 100%; aspect-ratio: 1; max-height: 28rem; object-fit: cover; display: block; border-radius: 20px; }
+.ab-mesa h2 { font-weight: 800; font-size: clamp(1.6rem, 1.1rem + 2.2vw, 2.4rem); margin: 0 0 .6rem; }
+.ab-mesa p { margin: 0 0 .7rem; color: var(--muted); max-width: 32rem; }
+
+</style>
+</head>
+<body class="ab-ceramica sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para AB Cerámica. Fotos de sus posteos en Instagram. Modelos disponibles y precios se confirman con Andrea.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="ab-logo"><b>AB</b> Cerámica</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="ab-hero">
+  <div class="wrap ab-hero__grid">
+    <div>
+      <p class="ab-hero__hola" data-rise>Hecho con amor en Lanús</p>
+      <h1 data-split>Regalá algo hecho a mano</h1>
+      <p class="ab-hero__sub" data-rise>Tazas, chocolateros, juegos de té, platos para servir y piezas navideñas, pintados a mano por Andrea.</p>
+    </div>
+    <div class="ab-hero__fotos" data-reveal>
+      <img src="./fotos/taza-gato.webp" alt="Taza con cara de gato atigrado pintada a mano y orejitas en relieve">
+      <img src="./fotos/tetera.webp" alt="Juego de tetera y azucarera con hojas verdes sobre su bandeja">
+      <img src="./fotos/chocolatero.webp" alt="Chocolatero lila con flores y una mariposa en relieve">
+    </div>
+  </div>
+</section>
+<section class="ab-frase" aria-labelledby="ab-frase-tit">
+  <div class="wrap">
+    <h2 id="ab-frase-tit" data-reveal>Tu frase en una taza</h2>
+    <p data-reveal>Andrea pinta tazas con frases. Escribí la tuya, mirala en la taza y sumala al pedido.</p>
+    <div class="ab-frase__grid">
+      <div class="ab-taza" data-taza aria-hidden="true">
+        <div class="ab-taza__cuerpo"><p class="ab-taza__txt" data-t-txt>Ya que estamos, dejemos huellas bonitas</p></div>
+        <div class="ab-taza__asa"></div>
+      </div>
+      <div>
+        <label class="ab-campo">Tu frase<input type="text" maxlength="40" placeholder="Ya que estamos, dejemos huellas bonitas" data-t-in autocomplete="off"></label>
+        <div class="ab-ideas" data-ideas>
+          <button type="button">Matecito con chisme</button>
+          <button type="button">Esta taza tiene dueño</button>
+          <button type="button">Sé la energía que querés atraer</button>
+        </div>
+        <fieldset class="ab-tintas">
+          <legend>Color de la letra</legend>
+          <button type="button" class="ab-tinta" style="background:#a0563a" aria-label="Terracota" aria-pressed="true" data-tinta="#a0563a"></button>
+          <button type="button" class="ab-tinta" style="background:#3f6d86" aria-label="Azul" aria-pressed="false" data-tinta="#3f6d86"></button>
+          <button type="button" class="ab-tinta" style="background:#3a3433" aria-label="Negro" aria-pressed="false" data-tinta="#3a3433"></button>
+          <button type="button" class="ab-tinta" style="background:#c0636c" aria-label="Rosa" aria-pressed="false" data-tinta="#c0636c"></button>
+        </fieldset>
+        <div class="ab-acc"><button type="button" data-t-sumar>Sumar la taza</button><span data-t-msg aria-live="polite"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--frase catalogo--celu2" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Pintado a mano</h2><p class="catalogo__intro" data-reveal>Cada pieza la decora Andrea a mano, con diferentes modelos y colores. Consultá en la nota por el que te gustó.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="ab-mesa" aria-labelledby="ab-mesa-tit">
+  <div class="wrap ab-mesa__grid">
+    <img src="./fotos/navidad.webp" alt="Plato con pan dulce y dos platitos estrella con garrapiñada, decorados a mano" loading="lazy" data-reveal>
+    <div>
+      <h2 id="ab-mesa-tit" data-reveal>Para la mesa de las fiestas</h2>
+      <p data-reveal>Platitos estrella y bowls para la garrapiñada, los confites y los frutos secos, cuenquitos y platos navideños. Hay piezas disponibles para entrega.</p>
+      <p data-reveal>También hace platos para budín y pionono, aptos frío y calor.</p>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se pide</h2>
+    <ol>
+      <li data-reveal><h3>Elegís las piezas</h3><p>Y si querés, la frase para tu taza.</p></li>
+      <li data-reveal><h3>Mandás el pedido por mensaje</h3><p>Con tu localidad o si lo retirás en Lanús.</p></li>
+      <li data-reveal><h3>Andrea te confirma</h3><p>Modelos disponibles, precio y forma de pago.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a AB Cerámica, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís las piezas, las sumás al pedido y lo mandás por mensaje. Andrea te responde para confirmar modelos, precio y forma de pago.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Pinta tazas con frases?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí. Escribí la frase en la taza o en la nota y te confirma cómo queda.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hay piezas para entrega inmediata?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, algunas piezas navideñas y de mesa están disponibles para entrega. Consultá por la que te gustó.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>El envío y su costo se confirman por mensaje. También se puede retirar en Lanús.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a AB Cerámica</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/abceramica_artesanal/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@abceramica_artesanal</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>AB Cerámica</strong> · Cerámica creativa hecha a mano · Lanús, Buenos Aires</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Regalá algo hecho a mano</p>
+    <h2 id="navidad-tit">Una taza con la frase que quieras</h2>
+    <p class="navidad__texto" id="navidad-txt">Escribila arriba y mirá cómo queda. Contá en el pedido si es para regalar.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar mi taza</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y AB Cerámica lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"ab-ceramica","marca":"AB Cerámica","textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":["Lanús"]},"categorias":[{"id":"tazas","nombre":"Tazas"},{"id":"mesa","nombre":"Para la mesa"},{"id":"fiestas","nombre":"Fiestas"}],"productos":[{"id":"taza-frase","nombre":"Taza con tu frase","cat":"tazas","detalle":"Pintada a mano con la frase que elijas.","personalizar":"Tu frase","arte":{"src":"taza-frase","pos":"50% 45%"}},{"id":"taza-gato","nombre":"Taza gato atigrado","cat":"tazas","detalle":"Con orejitas en relieve, pintada a mano.","arte":{"src":"taza-gato","pos":"50% 40%"}},{"id":"tazas-michis","nombre":"Tazas de michis","cat":"tazas","detalle":"Diferentes diseños de gatos, decorados a mano.","personalizar":"¿Qué diseño?","arte":{"src":"tazas-gatos","pos":"50% 45%"}},{"id":"taza-corazon","nombre":"Combo taza + platito","cat":"tazas","detalle":"Con flores y platito corazón.","arte":{"src":"taza-corazon","pos":"50% 55%"}},{"id":"chocolatero","nombre":"Chocolatero","cat":"tazas","detalle":"Para el submarino o el chocolate caliente. Diferentes modelos.","arte":{"src":"chocolatero","pos":"50% 55%"}},{"id":"tetera","nombre":"Juego de tetera + azucarera + plato","cat":"mesa","detalle":"Para decorar tu mesa de manera artesanal.","arte":{"src":"tetera","pos":"50% 55%"}},{"id":"azucarera","nombre":"Azucarera y lechera con bandeja","cat":"mesa","detalle":"Con flores lilas y mariposa.","arte":{"src":"azucarera","pos":"50% 40%"}},{"id":"posa","nombre":"Posa cucharas","cat":"mesa","detalle":"Para la cocina, pintado a mano.","arte":{"src":"posa-cucharas","pos":"50% 50%"}},{"id":"florero","nombre":"Florero","cat":"mesa","detalle":"Úsalo como quieras.","arte":{"src":"florero","pos":"50% 50%"}},{"id":"estrellas","nombre":"Platitos estrella","cat":"fiestas","detalle":"Para la garrapiñada, los confites y los frutos secos.","arte":{"src":"navidad","pos":"50% 75%"}},{"id":"plato-media","nombre":"Plato navideño","cat":"fiestas","detalle":"Con la media y la estrella pintadas a mano.","arte":{"src":"plato-media","pos":"50% 55%"}},{"id":"plato-gato","nombre":"Plato gato con gorro","cat":"fiestas","detalle":"Para la mesa de Navidad.","arte":{"src":"plato-gato","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('ab-ceramica');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const DEF = 'Ya que estamos, dejemos huellas bonitas';
+const inp = document.querySelector('[data-t-in]');
+const txt = document.querySelector('[data-t-txt]');
+const taza = document.querySelector('[data-taza]');
+const msg = document.querySelector('[data-t-msg]');
+const tintas = [...document.querySelectorAll('[data-tinta]')];
+let tinta = 'Terracota';
+const pintar = () => { txt.textContent = inp.value.trim() || DEF; msg.textContent = ''; };
+inp.addEventListener('input', pintar);
+document.querySelectorAll('[data-ideas] button').forEach((b) => b.addEventListener('click', () => {
+  inp.value = b.textContent; pintar();
+  animate(txt, { opacity: [0, 1], y: [6, 0], duration: dur(380), ease: 'outQuart' });
+}));
+tintas.forEach((b) => b.addEventListener('click', () => {
+  tintas.forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+  taza.style.setProperty('--tinta-taza', b.dataset.tinta);
+  tinta = b.getAttribute('aria-label');
+  animate(taza, { rotate: [-3, 0], duration: dur(420), ease: 'outQuart' });
+}));
+document.querySelector('[data-t-sumar]')?.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="taza-frase"]');
+  const pers = card?.querySelector('[data-pers]');
+  if (!card || !pers) return;
+  const f = inp.value.trim() || DEF;
+  pers.value = (f + ' (' + tinta.toLowerCase() + ')').slice(0, 40);
+  pers.dispatchEvent(new Event('input', { bubbles: true }));
+  card.querySelector('[data-sumar]')?.click();
+  msg.textContent = 'Listo, tu taza está en el pedido.';
+  animate(taza, { y: [0, -10, 0], duration: dur(520), ease: 'outQuart' });
+});
+if (!quieto) {
+  const io = new IntersectionObserver((es) => {
+    if (!es.some((x) => x.isIntersecting)) return;
+    io.unobserve(taza);
+    animate(taza, { scale: [0.92, 1], opacity: [0, 1], duration: 700, ease: 'outQuart' });
+    animate(document.querySelectorAll('[data-ideas] button'), { y: [10, 0], opacity: [0, 1], duration: 480, delay: stagger(60, { start: 200 }), ease: 'outQuart' });
+  }, { threshold: 0.3 });
+  io.observe(taza);
+}
+</script>
+</body>
+</html>
