@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Josefina Basso · Calzado hecho a mano y talleres en Anguil, La Pampa</title>
+<meta name="description" content="Josefina Basso hace calzado artesanal en Anguil, La Pampa: pares únicos de zapatillas pintadas y bordadas, sandalias, borcegos, zapatos de baile a pedido y talleres para hacer tus propias sandalias.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1d1b1a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%231d1b1a%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2223%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%2Cserif%22%20font-weight%3D%22700%22%20font-size%3D%2220%22%20fill%3D%22%23c8542b%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Caveat:wght@600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.josefina-basso {
+  --bg: #f7f1e6; --fg: #1d1b1a; --muted: #6a625a; --surface: #fffdf8; --surface-2: #e9dcc4;
+  --line: #e3d7c3; --line-strong: #b9a88c; --accent: #1d1b1a; --accent-fg: #fff; --accent-text: #a63f1b;
+  --radius: 10px; --radius-op: 6px; --radius-btn: 8px; --font-display: 'Bricolage Grotesque', system-ui, sans-serif; --font-body: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-card: 'Bricolage Grotesque', system-ui, sans-serif; --card-weight: 800; --display-weight: 800; --arte-bg: #eadfcd; --ok: #2f6b52; --ok-fg: #fff;
+  --aviso-bg: #c8542b; --aviso-fg: #fff;
+}
+.jb-logo { display: inline-flex; flex-direction: column; line-height: 1; }
+.jb-logo__n { font-weight: 800; font-size: 1.15rem; letter-spacing: -.02em; }
+.jb-logo__s { font-family: 'Caveat', cursive; font-size: 1.05rem; color: #a63f1b; }
+.jb-hero { padding-block: clamp(1.6rem, 5vw, 3.4rem) clamp(1.4rem, 4vw, 2.6rem); overflow: hidden; }
+.jb-hero__grid { display: grid; gap: 1.4rem; }
+@media (min-width: 56rem) { .jb-hero__grid { grid-template-columns: 1.05fr 1fr; align-items: center; gap: 2.4rem; } }
+.jb-hero__firma { margin: 0 0 .4rem; font-family: 'Caveat', cursive; font-size: 1.6rem; color: #a63f1b; transform: rotate(-2deg); display: inline-block; }
+.jb-hero h1 { font-weight: 800; font-size: clamp(2.1rem, 1.2rem + 4vw, 4rem); line-height: .98; letter-spacing: -.03em; margin: 0 0 1rem; max-width: 14ch; }
+.jb-hero__sub { margin: 0; max-width: 31rem; color: var(--muted); font-size: 1.05rem; }
+.jb-hero__fotos { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: .5rem; }
+.jb-hero__fotos img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block; border-radius: 10px; }
+.jb-hero__fotos img:nth-child(2) { transform: translateY(1.2rem); }
+/* Talle */
+.jb-talle { background: #1d1b1a; color: #fff; padding-block: clamp(2.2rem, 6vw, 3.6rem); }
+.jb-talle h2 { font-weight: 800; font-size: clamp(1.8rem, 1.1rem + 2.6vw, 2.8rem); letter-spacing: -.02em; margin: 0 0 .4rem; }
+.jb-talle > .wrap > p { margin: 0 0 1.3rem; color: #d8cfc4; max-width: 34rem; }
+.jb-numeros { list-style: none; margin: 0; padding: 0 0 .3rem; display: flex; gap: .45rem; overflow-x: auto; scrollbar-width: none; }
+.jb-numeros::-webkit-scrollbar { display: none; }
+.jb-num { flex: none; width: 3.2rem; height: 3.6rem; border: 1.5px solid #5a544f; border-radius: 10px 10px 18px 18px; background: transparent; color: #fff; font: 800 1.15rem 'Bricolage Grotesque', sans-serif; cursor: pointer; position: relative; }
+.jb-num small { position: absolute; top: .25rem; right: .35rem; width: .45rem; height: .45rem; border-radius: 50%; background: #c8542b; }
+.jb-num[aria-pressed="true"] { background: #c8542b; border-color: #c8542b; }
+.jb-num[aria-pressed="true"] small { background: #fff; }
+.jb-num:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.jb-leyenda { margin: .7rem 0 0; font-size: .85rem; color: #b5aca2; display: flex; align-items: center; gap: .4rem; }
+.jb-leyenda i { width: .45rem; height: .45rem; border-radius: 50%; background: #c8542b; display: inline-block; }
+.jb-resultado { margin: 1rem 0 0; min-height: 1.5em; font-family: 'Caveat', cursive; font-size: 1.5rem; color: #f2c9b5; }
+.catalogo--talle .prod { transition: opacity .3s ease-out, filter .3s ease-out; }
+.catalogo--talle .prod.es-otro { opacity: .38; filter: grayscale(.7); }
+.catalogo--talle .prod.es-tuyo { outline: 3px solid #c8542b; outline-offset: -3px; }
+.catalogo--talle .catalogo__head h2 { font-weight: 800; letter-spacing: -.02em; font-size: clamp(1.8rem, 1.2rem + 2.5vw, 2.8rem); }
+.catalogo--talle .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--talle .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--talle .prod__arte { aspect-ratio: 4 / 5; }
+/* Taller */
+.jb-taller { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.jb-taller__grid { display: grid; gap: 1.2rem; }
+@media (min-width: 56rem) { .jb-taller__grid { grid-template-columns: 1fr 1.3fr; gap: 2.6rem; align-items: center; } }
+.jb-taller__fotos { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.jb-taller__fotos img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 10px; }
+.jb-taller h2 { font-weight: 800; font-size: clamp(1.7rem, 1.1rem + 2.4vw, 2.6rem); letter-spacing: -.02em; margin: 0 0 .6rem; }
+.jb-taller p { margin: 0 0 .7rem; color: var(--muted); max-width: 32rem; }
+.jb-taller__lugares { display: flex; flex-wrap: wrap; gap: .4rem; margin: .8rem 0 0; padding: 0; list-style: none; }
+.jb-taller__lugares li { background: var(--surface-2); border-radius: 999px; padding: .35rem .8rem; font-size: .9rem; font-weight: 500; }
+
+</style>
+</head>
+<body class="josefina-basso sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Josefina Basso. Fotos y precios de sus posteos en Instagram. Los pares únicos se confirman con Josefina antes de pagar.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="jb-logo"><span class="jb-logo__n">Josefina Basso</span><span class="jb-logo__s">calzado artesanal</span></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu consulta <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="jb-hero">
+  <div class="wrap jb-hero__grid">
+    <div>
+      <p class="jb-hero__firma" data-rise>Hecho por mí</p>
+      <h1 data-split>Calzado cortado y cosido a mano en Anguil</h1>
+      <p class="jb-hero__sub" data-rise>Zapatillas pintadas y bordadas que salen de a un par, sandalias, borcegos y zapatos de baile a pedido. Y talleres para que hagas los tuyos.</p>
+    </div>
+    <div class="jb-hero__fotos" data-reveal>
+      <img src="./fotos/zapa5.webp" alt="Zapatilla de lona con dibujos negros bordados y letras, de costado">
+      <img src="./fotos/sandalia-verde.webp" alt="Sandalias de cuero verde sobre una mesa de madera, con hebillas sueltas alrededor">
+      <img src="./fotos/zapa3.webp" alt="Zapatilla negra con cierre y un dibujo bordado en hilos violeta y amarillo">
+    </div>
+  </div>
+</section>
+<section class="jb-talle" aria-labelledby="jb-talle-tit">
+  <div class="wrap">
+    <h2 id="jb-talle-tit" data-reveal>¿Qué talle calzás?</h2>
+    <p data-reveal>Tocá tu número. Quedan a la vista los pares únicos que te entran, y en lo que se hace a medida queda anotado.</p>
+    <ul class="jb-numeros" data-numeros data-reveal>
+      <li><button type="button" class="jb-num" data-num="35" aria-pressed="false">35</button></li><li><button type="button" class="jb-num" data-num="36" aria-pressed="false">36</button></li><li><button type="button" class="jb-num" data-num="37" aria-pressed="false">37</button></li><li><button type="button" class="jb-num" data-num="38" aria-pressed="false">38</button></li><li><button type="button" class="jb-num" data-num="39" aria-pressed="false">39<small aria-hidden="true"></small></button></li><li><button type="button" class="jb-num" data-num="40" aria-pressed="false">40</button></li><li><button type="button" class="jb-num" data-num="41" aria-pressed="false">41</button></li><li><button type="button" class="jb-num" data-num="42" aria-pressed="false">42<small aria-hidden="true"></small></button></li><li><button type="button" class="jb-num" data-num="43" aria-pressed="false">43<small aria-hidden="true"></small></button></li><li><button type="button" class="jb-num" data-num="44" aria-pressed="false">44<small aria-hidden="true"></small></button></li><li><button type="button" class="jb-num" data-num="45" aria-pressed="false">45</button></li>
+    </ul>
+    <p class="jb-leyenda"><i aria-hidden="true"></i>Hay un par único en ese talle</p>
+    <p class="jb-resultado" data-resultado aria-live="polite"></p>
+  </div>
+</section>
+<section class="catalogo catalogo--talle catalogo--celu2" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Pares, pedidos y talleres</h2><p class="catalogo__intro" data-reveal>Los pares únicos tienen un solo talle. Lo demás se hace a medida o se aprende a hacer en sus talleres.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="jb-taller" aria-labelledby="jb-taller-tit">
+  <div class="wrap jb-taller__grid">
+    <div class="jb-taller__fotos" data-reveal>
+      <img src="./fotos/costura.webp" alt="Manos guiando el cuero en una máquina de coser de zapatería" loading="lazy">
+      <img src="./fotos/zapas-taller.webp" alt="Zapatillas de colores en armado sobre una mesa celeste del taller" loading="lazy">
+    </div>
+    <div>
+      <h2 id="jb-taller-tit" data-reveal>Talleres para hacer tus propias sandalias</h2>
+      <p data-reveal>En el taller de sandalias en un día elegís materiales y colores, no hace falta experiencia y te llevás el par ese mismo día. Los materiales están incluidos y los cupos son reducidos.</p>
+      <p data-reveal>Los lunes hay taller de zapatos en Anguil, y durante el año también dicta talleres de borcegos y de zapatillas.</p>
+      <ul class="jb-taller__lugares" data-reveal><li>Anguil</li><li>Victorica</li><li>Santa Rosa, en Casa Roseta</li></ul>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís tu talle</h3><p>Y el par, el pedido o el taller que te guste.</p></li>
+      <li data-reveal><h3>Mandás la consulta</h3><p>Por mensaje, con tu localidad.</p></li>
+      <li data-reveal><h3>Josefina te responde</h3><p>Disponibilidad, envío y forma de pago.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Josefina Basso, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago una consulta?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís el par, el pedido o el taller, lo sumás a tu consulta y la mandás por mensaje. Josefina te responde por ahí.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Los pares únicos se repiten?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>No. Cada par de zapatillas pintadas o bordadas sale una sola vez, en el talle que dice.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde son los talleres?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Anguil, en Victorica y en Santa Rosa, en Casa Roseta. Los lunes hay taller de zapatos en Anguil.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hace falta experiencia para el taller de sandalias?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>No. Los materiales están incluidos y te llevás el par ese mismo día.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>El envío y su costo se confirman por mensaje.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Josefina Basso</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/bassozapatos/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@bassozapatos</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Josefina Basso</strong> · Diseño y confección de calzado artesanal · Anguil, La Pampa · Talleres en Anguil, Victorica y Santa Rosa</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Para regalar</p>
+    <h2 id="navidad-tit">Un día de taller para hacer sus sandalias</h2>
+    <p class="navidad__texto" id="navidad-txt">El voucher sirve para un día de taller de sandalias. Lugar, fecha y horario se arreglan con Josefina.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Josefina lo ve en el mensaje.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"josefina-basso","marca":"Josefina Basso","textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":["Anguil, La Pampa"]},"categorias":[{"id":"unicos","nombre":"Pares únicos"},{"id":"pedido","nombre":"A pedido"},{"id":"talleres","nombre":"Talleres"}],"productos":[{"id":"zapa-44","nombre":"Zapatillas pintadas a mano","cat":"unicos","detalle":"Talle 44 · $180.000. Cuero, lona, detalles en cerámica y suela cosida.","sinCantidad":true,"arte":{"src":"zapa1","pos":"50% 50%"}},{"id":"zapa-39","nombre":"Zapatillas con elástico","cat":"unicos","detalle":"Talle 39 · $180.000. Pintura y bordado, suela cosida a mano.","sinCantidad":true,"arte":{"src":"zapa2","pos":"50% 50%"}},{"id":"zapa-43","nombre":"Zapatillas con cierre","cat":"unicos","detalle":"Talle 43 · $220.000. Dibujos bordados sobre cuero y lona.","sinCantidad":true,"arte":{"src":"zapa3","pos":"50% 50%"}},{"id":"zapa-42","nombre":"Zapatillas con dos cierres","cat":"unicos","detalle":"Talle 42 · $220.000. Con un collage hecho en cuero.","sinCantidad":true,"arte":{"src":"zapa4","pos":"50% 50%"}},{"id":"zapa-39b","nombre":"Zapatillas bordadas con letras","cat":"unicos","detalle":"Talle 39 · $180.000. Lona con dibujos y letras bordadas.","sinCantidad":true,"arte":{"src":"zapa5","pos":"50% 50%"}},{"id":"sandalias","nombre":"Sandalias de cuero","cat":"pedido","detalle":"Con hebillas y base alta. En verde, rojo, crudo y más.","opciones":{"Color":["Verde","Rojo","Crudo","Otro"]},"personalizar":"¿Tu talle?","arte":{"src":"sandalias-colores","pos":"50% 45%"}},{"id":"borcegos","nombre":"Borcegos","cat":"pedido","detalle":"De cuero, combinando colores y cordones.","personalizar":"¿Tu talle?","arte":{"src":"borcegos","pos":"35% 60%"}},{"id":"baile","nombre":"Zapatos de baile","cat":"pedido","detalle":"Hechos a pedido, con taco y tira.","personalizar":"¿Tu talle?","arte":{"src":"baile","pos":"50% 45%"}},{"id":"taller-sandalias","nombre":"Taller de sandalias en un día","cat":"talleres","detalle":"Hacés tu par y te lo llevás ese día. Materiales incluidos.","opciones":{"Lugar":["Anguil","Victorica","Santa Rosa (Casa Roseta)"]},"personalizar":"¿Tu talle?","arte":{"src":"sandalia-vibora","pos":"50% 70%"}},{"id":"voucher","nombre":"Voucher de regalo para el taller","cat":"talleres","detalle":"Un día de taller de sandalias. Lugar, fecha y horario a convenir.","personalizar":"¿Para quién es?","arte":{"src":"sandalia-verde2","pos":"50% 50%"}},{"id":"taller-lunes","nombre":"Taller de zapatos de los lunes","cat":"talleres","detalle":"Todos los lunes en Anguil.","sinCantidad":true,"arte":{"src":"cordones","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('josefina-basso');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const unicos = { 'zapa-44': 44, 'zapa-39': 39, 'zapa-43': 43, 'zapa-42': 42, 'zapa-39b': 39 };
+const nums = [...document.querySelectorAll('[data-num]')];
+const res = document.querySelector('[data-resultado]');
+let actual = '';
+function marcar(n) {
+  const cards = [...document.querySelectorAll('.catalogo .prod[data-id]')];
+  const tuyos = [];
+  cards.forEach((c) => {
+    c.classList.remove('es-otro', 'es-tuyo');
+    const t = unicos[c.dataset.id];
+    if (!n || !t) return;
+    if (t === n) { c.classList.add('es-tuyo'); tuyos.push(c); } else c.classList.add('es-otro');
+  });
+  document.querySelectorAll('.catalogo .prod[data-id] [data-pers]').forEach((i) => {
+    const lbl = i.closest('label')?.textContent || '';
+    if (!/talle/i.test(lbl)) return;
+    if (i.value && i.value !== actual) return;
+    i.value = n ? String(n) : '';
+    i.dispatchEvent(new Event('input', { bubbles: true }));
+  });
+  actual = n ? String(n) : '';
+  if (res) res.textContent = !n ? '' : tuyos.length ? (tuyos.length === 1 ? 'Hay un par único en tu talle.' : 'Hay ' + tuyos.length + ' pares únicos en tu talle.') : 'No hay pares únicos en ' + n + ', pero todo lo demás se hace a tu medida.';
+  if (tuyos.length) animate(tuyos, { scale: [0.96, 1], duration: dur(500), delay: stagger(80), ease: 'outQuart' });
+}
+nums.forEach((b) => b.addEventListener('click', () => {
+  const ya = b.getAttribute('aria-pressed') === 'true';
+  nums.forEach((x) => x.setAttribute('aria-pressed', 'false'));
+  if (ya) return marcar(0);
+  b.setAttribute('aria-pressed', 'true');
+  animate(b, { y: [0, -5, 0], duration: dur(420), ease: 'outQuad' });
+  marcar(Number(b.dataset.num));
+}));
+if (!quieto) {
+  const lista = document.querySelector('[data-numeros]');
+  const io = new IntersectionObserver((es) => {
+    if (!es.some((e) => e.isIntersecting)) return;
+    io.unobserve(lista);
+    animate(nums, { y: [14, 0], opacity: [0, 1], duration: 520, delay: stagger(40), ease: 'outQuart' });
+  }, { threshold: 0.3 });
+  if (lista) io.observe(lista);
+}
+</script>
+</body>
+</html>
