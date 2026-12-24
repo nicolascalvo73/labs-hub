@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Posta Criolla · Aperos para caballos criollos, mates y pilchas, hechos a mano en Arroyo Seco</title>
+<meta name="description" content="Posta Criolla fabrica en su taller de Arroyo Seco riendas, cabezadas, bozales y pretales en suela, cuero crudo y búfalo, con detalles en alpaca. También mates, materas, pañuelos y sombreros. Armá tu juego y mandá el pedido. Envíos a todo el país.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3a2a1e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%232f5d3a%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%228.5%22%20fill%3D%22none%22%20stroke%3D%22%23efe6d6%22%20stroke-width%3D%222.4%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%223%22%20fill%3D%22%23b9bec3%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;700&family=Karla:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.posta-criolla {
+  --bg: #efe6d6; --fg: #3a2a1e; --muted: #6c5a49; --surface: #faf5ec; --surface-2: #e5d8c2;
+  --line: #ddcdb4; --line-strong: #bca689; --accent: #2f5d3a; --accent-fg: #fff; --accent-text: #2a5434;
+  --radius: 4px; --radius-op: 4px; --radius-btn: 4px; --font-display: 'Zilla Slab', Georgia, serif; --font-body: 'Karla', system-ui, sans-serif;
+  --font-card: 'Karla', system-ui, sans-serif; --card-weight: 700; --display-weight: 700; --arte-bg: #e2d4bd; --ok: #2f5d3a; --ok-fg: #fff;
+  --aviso-bg: #2f5d3a; --aviso-fg: #fff;
+}
+.pc-logo { font-family: 'Zilla Slab', serif; font-weight: 500; font-size: 1.25rem; text-transform: uppercase; letter-spacing: .08em; }
+.pc-logo b { font-weight: 700; color: #2f5d3a; }
+.pc-hero { padding-block: clamp(1.4rem, 5vw, 3rem); }
+.pc-hero__grid { display: grid; gap: 1.4rem; }
+@media (min-width: 56rem) { .pc-hero__grid { grid-template-columns: 1fr 1.15fr; align-items: center; gap: 2.6rem; } }
+.pc-hero__kicker { margin: 0 0 .5rem; font-weight: 700; color: var(--accent-text); letter-spacing: .1em; text-transform: uppercase; font-size: .82rem; }
+.pc-hero h1 { font-family: 'Zilla Slab', serif; font-weight: 700; font-size: clamp(2.1rem, 1.2rem + 3.8vw, 3.9rem); line-height: 1.02; margin: 0 0 1rem; max-width: 14ch; }
+.pc-hero__sub { margin: 0 0 1rem; max-width: 31rem; color: var(--muted); font-size: 1.05rem; }
+.pc-hero__datos { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; font-size: .92rem; }
+.pc-hero__datos li { padding: .35rem .65rem; border: 1px solid var(--line-strong); border-radius: 4px; }
+.pc-hero__fotos { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+.pc-hero__fotos img { width: 100%; aspect-ratio: 9 / 16; max-height: 34rem; object-fit: cover; display: block; border-radius: 4px; }
+/* Juego */
+.pc-juego { background: #3a2a1e; color: #efe6d6; padding-block: clamp(2.2rem, 6vw, 3.8rem); }
+.pc-juego h2 { font-family: 'Zilla Slab', serif; font-weight: 700; font-size: clamp(1.8rem, 1.1rem + 2.6vw, 2.8rem); margin: 0 0 .4rem; }
+.pc-juego > .wrap > p { margin: 0 0 1.3rem; color: #d4c4ad; max-width: 34rem; }
+.pc-juego__grid { display: grid; gap: 1.4rem; }
+@media (min-width: 56rem) { .pc-juego__grid { grid-template-columns: .9fr 1.1fr; gap: 2.6rem; align-items: start; } }
+.pc-juego__foto { margin: 0; position: relative; }
+.pc-juego__foto img { width: 100%; aspect-ratio: 4 / 5; max-height: 32rem; object-fit: cover; display: block; border-radius: 4px; }
+.pc-cuenta { position: absolute; left: .7rem; top: .7rem; padding: .35rem .65rem; border-radius: 4px; background: rgba(58,42,30,.88); font: 700 1rem 'Zilla Slab', serif; }
+.pc-grupo { margin: 0 0 1rem; padding: 0; border: 0; }
+.pc-grupo legend { margin: 0 0 .5rem; padding: 0; font-weight: 700; color: #e9dcc6; }
+.pc-chips { display: flex; flex-wrap: wrap; gap: .45rem; }
+.pc-chips button { min-height: 44px; padding: 0 .95rem; border-radius: 4px; border: 1px solid #6a5643; background: transparent; color: #efe6d6; font: 500 .98rem 'Karla', sans-serif; cursor: pointer; }
+.pc-chips button[aria-pressed="true"] { background: #efe6d6; color: #3a2a1e; border-color: #efe6d6; }
+.pc-chips button:focus-visible { outline: 2px solid #b9bec3; outline-offset: 2px; }
+.pc-res { margin: 1.1rem 0 0; display: grid; gap: .8rem; }
+.pc-res p { margin: 0; padding: .8rem 1rem; border-left: 3px solid #b9bec3; background: #46352a; color: #f1e7d6; min-height: 3.2em; }
+.pc-res button { justify-self: start; min-height: 48px; padding: 0 1.4rem; border-radius: 4px; border: 0; background: #2f5d3a; color: #fff; font: 700 1rem 'Karla', sans-serif; cursor: pointer; }
+.pc-res button[disabled] { opacity: .45; cursor: default; }
+.catalogo--juego .catalogo__head h2 { font-family: 'Zilla Slab', serif; font-weight: 700; font-size: clamp(1.8rem, 1.2rem + 2.5vw, 2.8rem); }
+.catalogo--juego .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--juego .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--juego .prod__arte { aspect-ratio: 4 / 5; }
+/* Local */
+.pc-local { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.pc-local__grid { display: grid; gap: 1.2rem; }
+@media (min-width: 56rem) { .pc-local__grid { grid-template-columns: 1.2fr 1fr; gap: 2.6rem; align-items: center; } }
+.pc-local img { width: 100%; aspect-ratio: 4 / 5; max-height: 30rem; object-fit: cover; display: block; border-radius: 4px; }
+.pc-local h2 { font-family: 'Zilla Slab', serif; font-weight: 700; font-size: clamp(1.7rem, 1.1rem + 2.4vw, 2.6rem); margin: 0 0 .6rem; }
+.pc-local p { margin: 0 0 .7rem; color: var(--muted); max-width: 32rem; }
+
+</style>
+</head>
+<body class="posta-criolla sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Posta Criolla. Fotos de sus posteos en Instagram. Medidas, cueros, precios y demoras se confirman con Posta Criolla.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="pc-logo">Posta <b>Criolla</b></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="pc-hero">
+  <div class="wrap pc-hero__grid">
+    <div>
+      <p class="pc-hero__kicker" data-rise>Arroyo Seco, Santa Fe</p>
+      <h1 data-split>Pilchas y aperos para caballos criollos</h1>
+      <p class="pc-hero__sub" data-rise>Riendas, cabezadas, bozales y pretales hechos a mano en nuestro taller, en suela, cuero crudo y búfalo. También mates, materas, pañuelos y sombreros.</p>
+      <ul class="pc-hero__datos" data-rise>
+        <li>Somos fabricantes</li>
+        <li>Envíos a todo el país</li>
+        <li>Juegos por encargo</li>
+      </ul>
+    </div>
+    <div class="pc-hero__fotos" data-reveal>
+      <img src="./fotos/juego-5.webp" alt="Cabeza de caballo de exhibición con un juego de cabezada, riendas y pretal de cuero crudo y alpaca">
+      <img src="./fotos/caballo-negro.webp" alt="Cabeza de caballo negra con un juego de cuero negro y botones de alpaca, sobre sombreros de paja">
+    </div>
+  </div>
+</section>
+<section class="pc-juego" aria-labelledby="pc-juego-tit">
+  <div class="wrap">
+    <h2 id="pc-juego-tit" data-reveal>Armá tu juego</h2>
+    <p data-reveal>Elegí las piezas, el cuero y el detalle. Lo hacemos en el taller con medidas criolleras.</p>
+    <div class="pc-juego__grid">
+      <figure class="pc-juego__foto" data-reveal>
+        <img src="./fotos/cabezada.webp" alt="Cabezada de cuero con virolas y rosetas de alpaca colgada en la pared del local" loading="lazy">
+        <span class="pc-cuenta" data-cuenta aria-live="polite">3 de 5 piezas</span>
+      </figure>
+      <div>
+        <fieldset class="pc-grupo">
+          <legend>Piezas</legend>
+          <div class="pc-chips" data-grupo="piezas" data-multi>
+            <button type="button" aria-pressed="true" data-v="Riendas">Riendas</button>
+            <button type="button" aria-pressed="true" data-v="Cabezada">Cabezada</button>
+            <button type="button" aria-pressed="true" data-v="Bozal">Bozal</button>
+            <button type="button" aria-pressed="false" data-v="Cabestro">Cabestro</button>
+            <button type="button" aria-pressed="false" data-v="Pretal">Pretal</button>
+          </div>
+        </fieldset>
+        <fieldset class="pc-grupo">
+          <legend>Cuero</legend>
+          <div class="pc-chips" data-grupo="cuero">
+            <button type="button" aria-pressed="true" data-v="cuero crudo">Cuero crudo</button>
+            <button type="button" aria-pressed="false" data-v="suela">Suela</button>
+            <button type="button" aria-pressed="false" data-v="búfalo">Búfalo</button>
+          </div>
+        </fieldset>
+        <fieldset class="pc-grupo">
+          <legend>Detalle</legend>
+          <div class="pc-chips" data-grupo="detalle">
+            <button type="button" aria-pressed="true" data-v="alpaca">Alpaca</button>
+            <button type="button" aria-pressed="false" data-v="botones pampas">Botones pampas</button>
+            <button type="button" aria-pressed="false" data-v="retorcido">Retorcido</button>
+          </div>
+        </fieldset>
+        <div class="pc-res">
+          <p data-res aria-live="polite"></p>
+          <button type="button" data-juego-sumar>Sumar el juego</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--juego catalogo--celu2" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Del taller al local</h2><p class="catalogo__intro" data-reveal>Somos fabricantes. Lo que ves está hecho en nuestro taller, y por encargo hacemos juegos a medida.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="pc-local" aria-labelledby="pc-local-tit">
+  <div class="wrap pc-local__grid">
+    <div>
+      <h2 id="pc-local-tit" data-reveal>Todo en un mismo lugar</h2>
+      <p data-reveal>En el local de Mitre 163, en Arroyo Seco, está la talabartería, las materas, los mates y las prendas para el campo y la ciudad.</p>
+      <p data-reveal>Abrimos de lunes a sábado de 17 a 20 h. Si estás lejos, te lo enviamos.</p>
+    </div>
+    <img src="./fotos/pared.webp" alt="Pared del local con cabezadas y riendas de cuero colgadas en percheros de madera" loading="lazy" data-reveal>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se pide</h2>
+    <ol>
+      <li data-reveal><h3>Armás el juego o elegís piezas</h3><p>Con el cuero y el detalle que quieras.</p></li>
+      <li data-reveal><h3>Mandás el pedido</h3><p>Con tu localidad para el envío, o lo pasás a buscar.</p></li>
+      <li data-reveal><h3>Te confirmamos</h3><p>Medidas, precio, demora y forma de pago.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Posta Criolla, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís las piezas o armás el juego, lo sumás al pedido y lo mandás por mensaje. Te confirman medidas, precio, demora y forma de pago.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, envían a todo el país, y también a Brasil, Uruguay e Italia.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Tienen local?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, en Mitre 163, Arroyo Seco. Abre de lunes a sábado de 17 a 20 h.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen juegos por encargo?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí. Son fabricantes: contá las piezas, el cuero y el detalle que querés en la nota.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Los medios de pago se acuerdan por WhatsApp cuando te confirman el pedido.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Posta Criolla</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/posta.criolla/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@posta.criolla</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Posta Criolla</strong> · Mitre 163, Arroyo Seco, Santa Fe · Lunes a sábado de 17 a 20 h · Envíos a todo el país</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Para el que monta</p>
+    <h2 id="navidad-tit">Un juego hecho en el taller</h2>
+    <p class="navidad__texto" id="navidad-txt">Riendas, cabezada o el juego completo. Contá si es para regalar y lo preparamos.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar juego</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Posta Criolla lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"posta-criolla","marca":"Posta Criolla","textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":["Mitre 163, Arroyo Seco"]},"categorias":[{"id":"aperos","nombre":"Talabartería"},{"id":"mate","nombre":"Mate"},{"id":"pilchas","nombre":"Pilchas"}],"productos":[{"id":"juego","nombre":"Juego a elección","cat":"aperos","detalle":"Las piezas que armaste arriba, hechas en el taller.","personalizar":"¿Qué piezas, cuero y detalle?","sinCantidad":true,"arte":{"src":"juego-5","pos":"50% 40%"}},{"id":"juego-5","nombre":"Juego de 5 piezas en alpaca","cat":"aperos","detalle":"Riendas, cabezada, bozal, cabestro y pretal, a mano en alpaca y cuero crudo.","arte":{"src":"juego-5","pos":"50% 50%"}},{"id":"bufalo","nombre":"Riendas y cabezada de búfalo","cat":"aperos","detalle":"Cuero de búfalo con botones pampas. Fuerte y hecho para durar años.","arte":{"src":"bufalo","pos":"50% 45%"}},{"id":"bozal","nombre":"Bozal de presentación","cat":"aperos","detalle":"En cuero crudo con virolas.","arte":{"src":"bozal-presentacion","pos":"50% 50%"}},{"id":"bozales","nombre":"Bozal con virolas cuadradas","cat":"aperos","detalle":"Línea criolla en cuero crudo.","arte":{"src":"bozales","pos":"50% 50%"}},{"id":"retorcido","nombre":"Riendas, cabezada y bozal retorcido","cat":"aperos","detalle":"En cuero crudo.","arte":{"src":"retorcido","pos":"50% 55%"}},{"id":"cabezada","nombre":"Cabezada con alpaca","cat":"aperos","detalle":"Riendas, cabezadas y pretales con medidas criolleras y detalles en alpaca.","arte":{"src":"cabezada","pos":"50% 40%"}},{"id":"equipo-mate","nombre":"Mates y matera","cat":"mate","detalle":"Matera, termo, yerbera y mate. Bombillas con terminaciones especiales.","arte":{"src":"equipo-mate","pos":"45% 55%"}},{"id":"guampa","nombre":"Mates en canasta de cuero","cat":"mate","detalle":"Los nuevos criollos, con guarda de alpaca.","arte":{"src":"mates-guampa","pos":"45% 60%"}},{"id":"matera","nombre":"Matera de cuero","cat":"mate","detalle":"Con su lugar para el termo y el mate.","arte":{"src":"matera","pos":"40% 55%"}},{"id":"panuelo","nombre":"Pañuelo","cat":"pilchas","detalle":"Con estampas criollas, para el cuello.","arte":{"src":"panuelo","pos":"50% 50%"}},{"id":"sombrero","nombre":"Sombrero","cat":"pilchas","detalle":"De ala ancha, en tonos tierra.","arte":{"src":"sombreros","pos":"50% 30%"}},{"id":"lana","nombre":"Saco de lana pura","cat":"pilchas","detalle":"Tejido con trenzas y botones.","opciones":{"Talle":["S","M","L","XL","XXL"]},"arte":{"src":"lana","pos":"62% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('posta-criolla');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const res = document.querySelector('[data-res]');
+const cuenta = document.querySelector('[data-cuenta]');
+const sumar = document.querySelector('[data-juego-sumar]');
+const grupo = (g) => [...document.querySelectorAll('[data-grupo="' + g + '"] button')];
+const elegidos = (g) => grupo(g).filter((b) => b.getAttribute('aria-pressed') === 'true').map((b) => b.dataset.v);
+function pintar() {
+  const p = elegidos('piezas');
+  const c = elegidos('cuero')[0];
+  const d = elegidos('detalle')[0];
+  cuenta.textContent = p.length + ' de 5 piezas';
+  res.textContent = p.length ? p.join(', ') + ' en ' + c + ', con ' + d + '.' : 'Elegí al menos una pieza.';
+  sumar.disabled = !p.length;
+}
+document.querySelectorAll('[data-grupo]').forEach((g) => {
+  const multi = g.hasAttribute('data-multi');
+  g.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
+    if (multi) b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+    else g.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+    animate(b, { scale: [0.94, 1], duration: dur(320), ease: 'outQuart' });
+    animate(cuenta, { y: [-4, 0], opacity: [0.4, 1], duration: dur(320), ease: 'outQuart' });
+    pintar();
+  }));
+});
+sumar.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="juego"]');
+  const pers = card?.querySelector('[data-pers]');
+  if (!card || !pers) return;
+  const p = elegidos('piezas');
+  const abrev = p.length === 5 ? 'Juego completo' : p.join('+');
+  pers.value = (abrev + ', ' + elegidos('cuero')[0] + ', ' + elegidos('detalle')[0]).slice(0, 40);
+  pers.dispatchEvent(new Event('input', { bubbles: true }));
+  card.querySelector('[data-sumar]')?.click();
+  res.textContent = 'Listo, el juego está en tu pedido.';
+});
+pintar();
+if (!quieto) {
+  const chips = [...document.querySelectorAll('.pc-chips button')];
+  const io = new IntersectionObserver((es) => {
+    if (!es.some((x) => x.isIntersecting)) return;
+    io.unobserve(es[0].target);
+    animate(chips, { y: [10, 0], opacity: [0, 1], duration: 480, delay: stagger(35), ease: 'outQuart' });
+  }, { threshold: 0.2 });
+  const g = document.querySelector('.pc-juego');
+  if (g) io.observe(g);
+}
+</script>
+</body>
+</html>
