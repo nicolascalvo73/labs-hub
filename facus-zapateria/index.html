@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facus Zapatería · Botas y zapatillas de cuero vacuno para moteros, fabricadas en San Francisco, Córdoba</title>
+<meta name="description" content="Facus Zapatería fabrica en San Francisco, Córdoba, botas touring, doble propósito y zapatillas urbanas de cuero vacuno para moteros. Elegí modelo y talle y mandá el pedido por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#141517">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%23141517%22%2F%3E%3Cpath%20d%3D%22M7%2010h9M7%2015h7%22%20stroke%3D%22%232fb3e6%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M19%209h7l-2%205h-4l-1.4%209h-4z%22%20fill%3D%22%23f1f1ee%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:ital,wght@0,600;1,800&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.facus-zapateria {
+  --bg: #141517; --fg: #f1f1ee; --muted: #a9aaa6; --surface: #1f2124; --surface-2: #2a2c30;
+  --line: #303236; --line-strong: #4a4d52; --accent: #2fb3e6; --accent-fg: #071a22; --accent-text: #2fb3e6;
+  --radius: 4px; --radius-op: 3px; --radius-btn: 3px; --font-display: 'Saira Condensed', 'Arial Narrow', sans-serif; --font-body: 'Barlow', system-ui, sans-serif;
+  --font-card: 'Saira Condensed', sans-serif; --card-weight: 600; --display-weight: 800; --arte-bg: #26282b; --ok: #2fb3e6; --ok-fg: #071a22;
+  --aviso-bg: #e2262c; --aviso-fg: #fff;
+}
+.fz-logo { display: inline-flex; align-items: center; gap: .45rem; font: italic 800 1.5rem/1 'Saira Condensed', sans-serif; letter-spacing: .02em; }
+.fz-logo i { width: 18px; height: 14px; background: linear-gradient(#2fb3e6 0 30%, transparent 30% 40%, #2fb3e6 40% 70%, transparent 70% 80%, #2fb3e6 80%); transform: skewX(-14deg); }
+.fz-logo small { font: 500 .75rem 'Barlow', sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-style: normal; }
+.fz-hero { padding-block: clamp(1.4rem, 5vw, 3.2rem); position: relative; overflow: hidden; }
+.fz-hero__grid { display: grid; gap: 1.4rem; }
+@media (min-width: 56rem) { .fz-hero__grid { grid-template-columns: 1fr 1fr; align-items: center; gap: 3rem; } }
+.fz-hero__kick { margin: 0 0 .5rem; color: #2fb3e6; font: 600 .85rem 'Barlow', sans-serif; letter-spacing: .16em; text-transform: uppercase; }
+.fz-hero h1 { font: italic 800 clamp(2.6rem, 1.4rem + 5vw, 5rem)/.92 'Saira Condensed', sans-serif; text-transform: uppercase; margin: 0 0 1rem; max-width: 11ch; }
+.fz-hero h1 em { color: #e2262c; font-style: italic; }
+.fz-hero__sub { margin: 0 0 1.2rem; color: var(--muted); max-width: 30rem; font-size: 1.05rem; }
+.fz-datos { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.fz-datos li { padding: .45rem .75rem; background: var(--surface); border-left: 3px solid #2fb3e6; font-size: .92rem; }
+.fz-hero__foto { position: relative; }
+.fz-hero__foto img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 4px; }
+.fz-hero__foto::after { content: ''; position: absolute; left: -6%; right: -6%; bottom: -10px; height: 10px; background: repeating-linear-gradient(90deg, #f1f1ee 0 28px, transparent 28px 52px); opacity: .5; }
+/* Uso */
+.fz-uso { background: #0d0e10; padding-block: clamp(2.4rem, 6vw, 4rem); border-block: 1px solid var(--line); }
+.fz-uso h2 { font: italic 800 clamp(2rem, 1.2rem + 3vw, 3.2rem)/1 'Saira Condensed', sans-serif; text-transform: uppercase; margin: 0 0 .4rem; }
+.fz-uso > .wrap > p { margin: 0 0 1.2rem; color: var(--muted); max-width: 36rem; }
+.fz-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .4rem; margin: 0 0 1.2rem; }
+.fz-tabs button { min-height: 52px; padding: .4rem .5rem; border: 1px solid var(--line-strong); background: transparent; color: var(--fg); font: italic 800 1.05rem/1.05 'Saira Condensed', sans-serif; text-transform: uppercase; border-radius: 3px; cursor: pointer; }
+.fz-tabs button[aria-selected="true"] { background: #2fb3e6; color: #071a22; border-color: #2fb3e6; }
+.fz-tabs button:focus-visible, .fz-mods button:focus-visible, .fz-talles button:focus-visible { outline: 2px solid #e2262c; outline-offset: 3px; }
+.fz-uso__grid { display: grid; gap: 1.2rem; }
+@media (min-width: 54rem) { .fz-uso__grid { grid-template-columns: 1fr 1.1fr; gap: 2.6rem; align-items: start; } }
+.fz-uso__foto { margin: 0; border-radius: 4px; overflow: hidden; aspect-ratio: 4 / 5; background: var(--surface); position: relative; }
+.fz-uso__foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.fz-uso__foto figcaption { position: absolute; left: 0; bottom: 0; padding: .4rem .8rem; background: #e2262c; color: #fff; font: italic 800 1.1rem 'Saira Condensed', sans-serif; text-transform: uppercase; }
+.fz-mods { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1rem; }
+.fz-mods button { min-height: 44px; padding: 0 .9rem; border: 1px solid var(--line-strong); background: var(--surface); color: var(--fg); font: 600 .95rem 'Barlow', sans-serif; border-radius: 3px; cursor: pointer; }
+.fz-mods button[aria-pressed="true"] { border-color: #2fb3e6; box-shadow: inset 0 -3px 0 #2fb3e6; }
+.fz-uso__nom { font: italic 800 1.8rem/1 'Saira Condensed', sans-serif; text-transform: uppercase; margin: 0 0 .5rem; }
+.fz-trae { list-style: none; margin: 0 0 1.2rem; padding: 0; display: grid; gap: .35rem; }
+.fz-trae li { padding-left: 1.1rem; position: relative; color: #d6d6d2; }
+.fz-trae li::before { content: ''; position: absolute; left: 0; top: .55em; width: 8px; height: 3px; background: #2fb3e6; transform: skewX(-20deg); }
+.fz-talles__t { display: block; margin: 0 0 .5rem; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.fz-talles { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: .35rem; margin: 0 0 1.2rem; max-width: 30rem; }
+.fz-talles button { min-height: 46px; border: 1px solid var(--line-strong); background: transparent; color: var(--fg); font: 600 1.05rem 'Saira Condensed', sans-serif; border-radius: 3px; cursor: pointer; }
+.fz-talles button[aria-pressed="true"] { background: #f1f1ee; color: #141517; border-color: #f1f1ee; }
+.fz-acc { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
+.fz-acc button { min-height: 50px; padding: 0 1.4rem; border: 0; border-radius: 3px; background: #e2262c; color: #fff; font: italic 800 1.15rem 'Saira Condensed', sans-serif; text-transform: uppercase; cursor: pointer; }
+.fz-acc button:disabled { opacity: .45; cursor: not-allowed; }
+.fz-acc span { color: #2fb3e6; font-weight: 600; min-height: 1.4em; }
+.catalogo--ruta .catalogo__head h2 { font: italic 800 clamp(2rem, 1.2rem + 3vw, 3.1rem)/1 'Saira Condensed', sans-serif; text-transform: uppercase; }
+.catalogo--ruta .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--ruta .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--ruta .prod__arte { aspect-ratio: 4 / 5; }
+/* Fábrica */
+.fz-fab { padding-block: clamp(2.2rem, 5vw, 3.8rem); }
+.fz-fab__grid { display: grid; gap: 1rem; }
+@media (min-width: 48rem) { .fz-fab__grid { grid-template-columns: repeat(3, 1fr); } }
+.fz-fab h2 { font: italic 800 clamp(1.8rem, 1.1rem + 2.6vw, 2.8rem)/1 'Saira Condensed', sans-serif; text-transform: uppercase; margin: 0 0 1rem; }
+.fz-fab article { background: var(--surface); padding: 1.1rem 1.2rem; border-top: 3px solid #2fb3e6; border-radius: 3px; }
+.fz-fab h3 { font: italic 800 1.35rem 'Saira Condensed', sans-serif; text-transform: uppercase; margin: 0 0 .35rem; }
+.fz-fab p { margin: 0; color: var(--muted); }
+
+</style>
+</head>
+<body class="facus-zapateria sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Facus Zapatería. Fotos de sus posteos en Instagram. Precios, stock y combinaciones se confirman por WhatsApp.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="fz-logo"><i aria-hidden="true"></i>FACUS <small>zapatería</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Tu pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="fz-hero">
+  <div class="wrap fz-hero__grid">
+    <div>
+      <p class="fz-hero__kick" data-rise>Fábrica de San Francisco, Córdoba</p>
+      <h1 data-split>Calzado de cuero para <em>fanáticos</em> de la moto</h1>
+      <p class="fz-hero__sub" data-rise>Botas touring, doble propósito y zapatillas urbanas en cuero vacuno, con protecciones y suela pegada y cosida. Pedí tu combinación preferida.</p>
+      <ul class="fz-datos" data-rise><li>Talles 38 al 46</li><li>Envío gratis a todo el país</li><li>Precio de fábrica</li></ul>
+    </div>
+    <div class="fz-hero__foto" data-reveal>
+      <img src="./fotos/b011-malvinas.webp" alt="Bota touring Facus B011 en cuero suela y negro, con el mapa de Malvinas bordado">
+    </div>
+  </div>
+</section>
+<section class="fz-uso" aria-labelledby="fz-uso-tit">
+  <div class="wrap">
+    <h2 id="fz-uso-tit" data-reveal>¿Para qué la usás?</h2>
+    <p data-reveal>Elegí cómo andás, mirá los modelos que te sirven y lo que trae cada uno. Marcás tu talle y va al pedido.</p>
+    <div class="fz-tabs" role="tablist" aria-label="Uso" data-tabs>
+      <button type="button" role="tab" aria-selected="true" data-uso="ciudad">Ciudad</button>
+      <button type="button" role="tab" aria-selected="false" data-uso="ruta">Ruta</button>
+      <button type="button" role="tab" aria-selected="false" data-uso="doble">Doble propósito</button>
+    </div>
+    <div class="fz-uso__grid">
+      <figure class="fz-uso__foto"><img src="./fotos/b38-black.webp" alt="" data-u-img><figcaption data-u-cod></figcaption></figure>
+      <div>
+        <div class="fz-mods" role="group" aria-label="Modelo" data-mods></div>
+        <div aria-live="polite"><p class="fz-uso__nom" data-u-nom></p><ul class="fz-trae" data-u-trae></ul></div>
+        <span class="fz-talles__t" id="fz-t-talle">Tu talle</span>
+        <div class="fz-talles" role="group" aria-labelledby="fz-t-talle" data-talles></div>
+        <div class="fz-acc"><button type="button" data-u-sumar disabled>Sumar al pedido</button><span data-u-msg>Elegí tu talle.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--ruta catalogo--celu2" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Todos los modelos</h2><p class="catalogo__intro" data-reveal>Cuero vacuno, numeración del 38 al 46 y combinaciones a pedido. Precio directo de fábrica.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="fz-fab" aria-labelledby="fz-fab-tit">
+  <div class="wrap">
+    <h2 id="fz-fab-tit" data-reveal>Somos fabricantes</h2>
+    <div class="fz-fab__grid">
+      <article data-reveal><h3>Cuero vacuno premium</h3><p>Capelladas de cuero, doble cuero en puntera y talón, y plantillas de cuero con EVA antiséptica.</p></article>
+      <article data-reveal><h3>Tu combinación</h3><p>Cada modelo se puede pedir en otra combinación de colores. Contala en la nota del pedido.</p></article>
+      <article data-reveal><h3>A todo el país</h3><p>Envío gratis por Andreani y todos los medios de pago. Hay modelos lady y talles especiales.</p></article>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se pide</h2>
+    <ol>
+      <li data-reveal><h3>Elegís modelo y talle</h3><p>Si querés otra combinación de colores, contala en la nota.</p></li>
+      <li data-reveal><h3>Mandás el pedido por WhatsApp</h3><p>Te confirman precio, stock y forma de pago.</p></li>
+      <li data-reveal><h3>Te llega a tu casa</h3><p>Envío gratis a todo el país por Andreani.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Facus Zapatería, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo hago un pedido?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Elegís los productos en el catálogo, los sumás a tu pedido y lo mandás por WhatsApp. Facus te responde por ahí para confirmar stock, precio y forma de pago.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué talles hay?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Del 38 al 46. También hay modelos lady y talles especiales: consultalo por WhatsApp.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Se puede pedir otra combinación de colores?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí. Elegí el modelo y contá en la nota la combinación que querés.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, envío gratis a todo el país por Andreani.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo se paga?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Con todos los medios de pago. Se acuerda por WhatsApp cuando te confirman el pedido.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Facus Zapatería</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/facuszapateria/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@facuszapateria</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493564685446" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">3564 68-5446</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Facus Zapatería</strong> · Calzado de cuero para moteros · Fabricado en San Francisco, Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Regalá ruta</p>
+    <h2 id="navidad-tit">Botas para el motero de la familia</h2>
+    <p class="navidad__texto" id="navidad-txt">Elegí modelo y talle y contá en el pedido si es para regalar. El envío a todo el país es gratis.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Elegir modelo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Facus Zapatería lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"facus-zapateria","marca":"Facus Zapatería","textos":{"regalo":"Es para regalar"},"entrega":{"envio":true,"retiro":["Fábrica en San Francisco, Córdoba"]},"categorias":[{"id":"urbanas","nombre":"Urbanas"},{"id":"touring","nombre":"Touring y ruta"},{"id":"doble","nombre":"Doble propósito"}],"productos":[{"id":"b38-black","nombre":"B38 Gripper Black","cat":"urbanas","detalle":"Para la ciudad y la ruta. Suela FEBO pegada y cosida, resistente al agua.","personalizar":"¿Qué talle? (38 al 46)","arte":{"src":"b38-black","pos":"50% 45%"}},{"id":"b38-lady","nombre":"B38 Gripper Lady","cat":"urbanas","detalle":"Blanca, negra y fucsia, con suela FEBO.","personalizar":"¿Qué talle?","arte":{"src":"b38-lady","pos":"55% 55%"}},{"id":"b05-cafe","nombre":"B05/1 café","cat":"urbanas","detalle":"Cuero marrón con vivo naranja.","personalizar":"¿Qué talle? (38 al 46)","arte":{"src":"b05-cafe","pos":"50% 55%"}},{"id":"b06-valkiria","nombre":"B06 Valkiria","cat":"urbanas","detalle":"Negra con detalles fucsia y blancos.","personalizar":"¿Qué talle?","arte":{"src":"b06-valkiria","pos":"45% 55%"}},{"id":"b03-grip","nombre":"B03 Touring Grip","cat":"touring","detalle":"Pensada para viajar: forro con espuma y doble cuero en puntera y talón.","personalizar":"¿Qué talle? (38 al 46)","arte":{"src":"b03-grip","pos":"55% 50%"}},{"id":"b03-track","nombre":"B03 Touring Track","cat":"touring","detalle":"La B03 en arena y negro.","personalizar":"¿Qué talle? (38 al 46)","arte":{"src":"b03-track","pos":"45% 55%"}},{"id":"b03-suela","nombre":"B03 Touring suela","cat":"touring","detalle":"La B03 en cuero suela y negro.","personalizar":"¿Qué talle? (38 al 46)","arte":{"src":"b03-suela","pos":"55% 55%"}},{"id":"b011","nombre":"B011 Touring Malvinas","cat":"touring","detalle":"Homenaje Malvinas. Cuero de 2 mm, velcro importado y caucho en los tobillos.","personalizar":"¿Qué talle? (38 al 46)","arte":{"src":"b011-malvinas","pos":"55% 50%"}},{"id":"b05","nombre":"B05 Ruta","cat":"touring","detalle":"Hormas nacionales, lengua tipo fuelle y forro con espuma y pecarí.","personalizar":"¿Qué talle? (38 al 46)","arte":{"src":"b05-fluo","pos":"55% 60%"}},{"id":"b02-8","nombre":"B02/8","cat":"touring","detalle":"Gris y azul, para la ruta.","personalizar":"¿Qué talle? (38 al 46)","arte":{"src":"b02-gris","pos":"50% 55%"}},{"id":"b07-vector","nombre":"B07 Vector","cat":"doble","detalle":"Cuero de 2 mm, protecciones de caucho y protector para la palanca.","personalizar":"¿Qué talle? (38 al 46)","arte":{"src":"b07-vector","pos":"45% 55%"}},{"id":"b07-claw","nombre":"B07 Clawgrip","cat":"doble","detalle":"Doble propósito, negra con vivos rojos.","personalizar":"¿Qué talle? (38 al 46)","arte":{"src":"b07-clawgrip","pos":"60% 55%"}},{"id":"b38-hiper","nombre":"B38 Hiper Grip","cat":"doble","detalle":"Doble propósito, negra con vivos azules.","personalizar":"¿Qué talle? (38 al 46)","arte":{"src":"b38-hiper","pos":"50% 55%"}},{"id":"b02-dual","nombre":"B02/8 Dual Pro","cat":"doble","detalle":"Multipropósito, con el mapa de Malvinas bordado.","personalizar":"¿Qué talle? (38 al 46)","arte":{"src":"b02-malvinas","pos":"50% 45%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('facus-zapateria');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate, stagger } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const USOS = {
+  ciudad: [
+    ['b38-black', 'B38 Gripper Black', 'b38-black', ['Cuero vacuno premium', 'Refuerzos laterales en el tobillo', 'Protector para el pedal de cambios', 'Suela FEBO pegada y cosida', 'Banda réflex y resistente al agua']],
+    ['b38-lady', 'B38 Gripper Lady', 'b38-lady', ['La B38 en versión lady', 'Suela FEBO pegada y cosida', 'Plantilla de cuero con EVA antiséptica']],
+    ['b05-cafe', 'B05/1', 'b05-cafe', ['Cuero vacuno seleccionado', 'Protección de caucho en los tobillos', 'Lengua tipo fuelle contra el polvo y la humedad']],
+  ],
+  ruta: [
+    ['b03-grip', 'B03 Touring Grip', 'b03-grip', ['Pensada para viajar cómodo', 'Forro frontier con espuma', 'Doble cuero en puntera y talón, contrafuerte reforzado', 'Plantilla de cuero con EVA antiséptica']],
+    ['b011', 'B011 Touring Malvinas', 'b011-malvinas', ['Cuero vacuno premium de 2 mm', 'Velcro importado', 'Protección de caucho en los tobillos', 'Doble cuero en puntera y talón']],
+    ['b05', 'B05 Ruta', 'b05-fluo', ['Hormas nacionales', 'Protecciones internas termoconformadas', 'Forro frontier con espuma y pecarí']],
+  ],
+  doble: [
+    ['b07-vector', 'B07 Vector', 'b07-vector', ['Cuero vacuno premium de 2 mm', 'Protecciones laterales de caucho', 'Protector frontal para la palanca de cambios', 'Banda reflectiva para la noche']],
+    ['b07-claw', 'B07 Clawgrip', 'b07-clawgrip', ['Doble propósito', 'Máxima protección para tus viajes', 'Pedila en tu combinación preferida']],
+    ['b38-hiper', 'B38 Hiper Grip', 'b38-hiper', ['Doble propósito', 'Máxima protección para tus viajes']],
+  ],
+};
+const img = document.querySelector('[data-u-img]');
+const cod = document.querySelector('[data-u-cod]');
+const nom = document.querySelector('[data-u-nom]');
+const trae = document.querySelector('[data-u-trae]');
+const mods = document.querySelector('[data-mods]');
+const talles = document.querySelector('[data-talles]');
+const btn = document.querySelector('[data-u-sumar]');
+const msg = document.querySelector('[data-u-msg]');
+let uso = 'ciudad', mod = 0, talle = null;
+function foto(f) {
+  animate(img, { opacity: [1, 0], translateX: [0, -24], duration: dur(160), ease: 'inQuad', onComplete: () => { img.src = './fotos/' + f + '.webp'; animate(img, { opacity: [0, 1], translateX: [24, 0], duration: dur(420), ease: 'outQuart' }); } });
+}
+function pintar(cambia) {
+  const m = USOS[uso][mod];
+  cod.textContent = m[1].split(' ')[0];
+  nom.textContent = m[1];
+  trae.innerHTML = '';
+  m[3].forEach((t) => { const li = document.createElement('li'); li.textContent = t; trae.appendChild(li); });
+  animate(trae.children, { opacity: [0, 1], translateX: [-10, 0], duration: dur(360), delay: stagger(45), ease: 'outQuart' });
+  if (cambia) foto(m[2]);
+}
+function modelos() {
+  mods.innerHTML = '';
+  USOS[uso].forEach((m, i) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.textContent = m[1]; b.setAttribute('aria-pressed', i === mod ? 'true' : 'false');
+    b.addEventListener('click', () => { if (i === mod) return; mod = i; mods.querySelectorAll('button').forEach((x, j) => x.setAttribute('aria-pressed', j === i ? 'true' : 'false')); pintar(true); });
+    mods.appendChild(b);
+  });
+}
+document.querySelectorAll('[data-uso]').forEach((t) => t.addEventListener('click', () => {
+  if (t.dataset.uso === uso) return;
+  uso = t.dataset.uso; mod = 0;
+  document.querySelectorAll('[data-uso]').forEach((x) => x.setAttribute('aria-selected', x === t ? 'true' : 'false'));
+  modelos(); pintar(true);
+}));
+for (let n = 38; n <= 46; n++) {
+  const b = document.createElement('button');
+  b.type = 'button'; b.textContent = n; b.setAttribute('aria-pressed', 'false');
+  b.addEventListener('click', () => {
+    talle = n; btn.disabled = false; msg.textContent = '';
+    talles.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+    animate(b, { scale: [0.9, 1], duration: dur(240), ease: 'outQuart' });
+  });
+  talles.appendChild(b);
+}
+btn.addEventListener('click', () => {
+  if (!talle) return;
+  const m = USOS[uso][mod];
+  const card = document.querySelector('.catalogo .prod[data-id="' + m[0] + '"]');
+  if (!card) return;
+  const pers = card.querySelector('[data-pers]');
+  if (pers) { pers.value = 'Talle ' + talle; pers.dispatchEvent(new Event('input', { bubbles: true })); }
+  card.querySelector('[data-sumar]')?.click();
+  msg.textContent = m[1] + ', talle ' + talle + ', en tu pedido.';
+});
+modelos(); pintar(false);
+Object.values(USOS).flat().forEach((m) => { const p = document.createElement('img'); p.src = './fotos/' + m[2] + '.webp'; });
+</script>
+</body>
+</html>
