@@ -21,7 +21,9 @@
   --aviso-bg: #2f5e45; --aviso-fg: #fff;
 }
 .sp-logo { display: inline-flex; align-items: center; gap: .5rem; font-family: 'Young Serif', serif; font-size: 1.05rem; color: #2f5e45; }
-.sp-logo img { border-radius: 50%; }
+.sp-logo img { border-radius: 50%; flex: none; }
+.sp-logo > span { line-height: 1.1; }
+@media (max-width: 30rem) { .sp-logo { font-size: .9rem; } .sp-logo > span { max-width: 8.5rem; } }
 .sp-logo i { font-family: 'Kalam', cursive; font-style: normal; color: #9a5a1c; }
 .sp-hero { padding-block: clamp(1.4rem, 5vw, 3rem); }
 .sp-hero__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
