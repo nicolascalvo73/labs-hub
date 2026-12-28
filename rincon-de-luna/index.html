@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rincón de Luna · Cabañas para hasta 5 con pileta en Calamuchita</title>
+<meta name="description" content="Rincón de Luna: cabañas de dos dormitorios para hasta 5 personas, con pileta, asador individual y cochera, a 5 cuadras del centro y del río. Poné tus fechas y mandá la consulta.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1c2a4a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%231c2a4a%22%2F%3E%3Cpath%20d%3D%22M20%208a8%208%200%201%200%204%2014%209%209%200%200%201-4-14z%22%20fill%3D%22%23f2b632%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;1,500&family=Nunito+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.rincon-de-luna {
+  --bg: #f7f3ec; --fg: #1b2233; --muted: #5b6070; --surface: #fffdf9; --surface-2: #ece6db;
+  --line: #e3dccf; --line-strong: #c7bca8; --accent: #1c2a4a; --accent-fg: #fff; --accent-text: #1c2a4a;
+  --radius: 16px; --radius-op: 10px; --radius-btn: 999px; --font-display: 'Lora', Georgia, serif; --font-body: 'Nunito Sans', system-ui, sans-serif;
+  --font-card: 'Lora', Georgia, serif; --card-weight: 600; --display-weight: 600; --arte-bg: #e2e6ee; --ok: #2f7d55; --ok-fg: #fff;
+  --aviso-bg: #1c2a4a; --aviso-fg: #fff;
+}
+.rl-logo { display: inline-flex; align-items: center; gap: .45rem; font: 600 1.25rem 'Lora', serif; color: #1c2a4a; }
+.rl-logo svg { width: 22px; height: 22px; fill: #f2b632; }
+/* Hero */
+.rl-hero { background: #1c2a4a; color: #fff; padding-block: clamp(1.4rem, 5vw, 3rem); overflow: hidden; }
+.rl-hero__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .rl-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: center; gap: 3rem; } }
+.rl-hero__grid > * { min-width: 0; }
+.rl-hero__kick { margin: 0 0 .5rem; color: #f2b632; font-weight: 700; font-size: .85rem; letter-spacing: .16em; text-transform: uppercase; }
+.rl-hero h1 { font: 600 clamp(2.3rem, 1.3rem + 4.2vw, 4.4rem)/1.03 'Lora', serif; margin: 0 0 1rem; max-width: 13ch; }
+.rl-hero h1 em { font-style: italic; font-weight: 500; color: #f2b632; }
+.rl-hero__sub { margin: 0 0 1.2rem; max-width: 30rem; color: #cdd3e2; font-size: 1.05rem; }
+.rl-hero__datos { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0; padding: 0; list-style: none; }
+.rl-hero__datos li { padding: .4rem .8rem; border-radius: 999px; background: rgba(255,255,255,.1); font-size: .9rem; }
+.rl-hero__fotos { position: relative; margin: 0; }
+.rl-hero__fotos img { display: block; width: 100%; object-fit: cover; border-radius: 16px; }
+.rl-hero__fotos .a { aspect-ratio: 4 / 3; }
+.rl-hero__fotos .b { position: absolute; width: 42%; aspect-ratio: 1; right: -4%; bottom: -10%; border: 5px solid #1c2a4a; }
+@media (max-width: 55.99rem) { .rl-hero__fotos { margin-bottom: 2rem; } .rl-hero__fotos .b { right: 2%; } }
+/* Cuántos */
+.rl-cu { padding-block: clamp(2.6rem, 6vw, 4.2rem); }
+.rl-cu h2 { font: 600 clamp(1.9rem, 1.2rem + 2.6vw, 2.9rem)/1.05 'Lora', serif; margin: 0 0 .4rem; color: #1c2a4a; }
+.rl-cu > .wrap > p { margin: 0 0 1.4rem; color: var(--muted); max-width: 34rem; }
+.rl-cu__grid { display: grid; gap: 1.6rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .rl-cu__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.8rem; align-items: start; } }
+.rl-cu__grid > * { min-width: 0; }
+.rl-num { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .45rem; margin: 0 0 1rem; max-width: 26rem; }
+.rl-num button { min-height: 52px; border-radius: 12px; border: 1px solid var(--line-strong); background: var(--surface); font: 700 1.2rem 'Nunito Sans', sans-serif; color: #1b2233; cursor: pointer; }
+.rl-num button[aria-checked="true"] { background: #1c2a4a; color: #fff; border-color: #1c2a4a; }
+.rl-num button:focus-visible { outline: 2px solid #f2b632; outline-offset: 2px; }
+.rl-casa { position: relative; max-width: 26rem; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 1rem; }
+.rl-casa svg { width: 100%; height: auto; display: block; }
+.rl-casa .cama { fill: #e4e7ef; stroke: #9aa3b8; stroke-width: 1.5; }
+.rl-casa .pers { fill: #f2b632; opacity: .15; }
+.rl-casa__txt { margin: .7rem 0 0; font-weight: 600; color: #1c2a4a; }
+.rl-acc { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
+.rl-acc button { min-height: 48px; padding: 0 1.4rem; border-radius: 999px; border: 0; background: #b5553a; color: #fff; font: 700 1rem 'Nunito Sans', sans-serif; cursor: pointer; }
+.rl-acc span { color: #2f7d55; font-weight: 600; }
+.rl-tiene { margin: 0; padding: 0; list-style: none; display: grid; gap: .5rem; }
+.rl-tiene li { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: .7rem; align-items: center; padding: .7rem .8rem; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.rl-tiene svg { width: 26px; height: 26px; fill: none; stroke: #1c2a4a; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.rl-tiene b { display: block; font-weight: 700; }
+.rl-tiene small { color: var(--muted); font-size: .9rem; }
+/* Pileta */
+.rl-pil { background: #1c2a4a; color: #fff; padding-block: clamp(2.4rem, 6vw, 4rem); }
+.rl-pil h2 { font: 600 clamp(1.8rem, 1.2rem + 2.4vw, 2.7rem)/1.05 'Lora', serif; margin: 0 0 .4rem; }
+.rl-pil > .wrap > p { margin: 0 0 1.4rem; color: #cdd3e2; max-width: 34rem; }
+.rl-pil__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .rl-pil__grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 2.6rem; align-items: center; } }
+.rl-pil__grid > * { min-width: 0; }
+.rl-pil svg { width: 100%; height: auto; display: block; }
+.rl-pil figure { margin: 0; }
+.rl-pil img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 14px; }
+/* Galería */
+.rl-gal { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.rl-gal h2 { font: 600 clamp(1.7rem, 1.1rem + 2.2vw, 2.5rem)/1.05 'Lora', serif; margin: 0 0 1rem; color: #1c2a4a; }
+.rl-gal__grid { display: grid; gap: .6rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (min-width: 52rem) { .rl-gal__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.rl-gal__grid > * { min-width: 0; }
+.rl-gal figure { margin: 0; }
+.rl-gal img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 12px; }
+.rl-gal figcaption { margin: .35rem 0 0; font-size: .9rem; color: var(--muted); }
+.catalogo--cuantos .catalogo__head h2 { font: 600 clamp(1.8rem, 1.2rem + 2.4vw, 2.7rem)/1.05 'Lora', serif; color: #1c2a4a; }
+.catalogo--cuantos .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--cuantos .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--cuantos .prod__arte { aspect-ratio: 4 / 3; }
+
+</style>
+</head>
+<body class="rincon-de-luna sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Rincón de Luna. Fotos de su Instagram. Tarifas y disponibilidad se confirman por WhatsApp.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="rl-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3a9 9 0 1 0 6 15 10 10 0 0 1-6-15z"/></svg>Rincón de Luna</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="rl-hero">
+  <div class="wrap rl-hero__grid">
+    <div>
+      <p class="rl-hero__kick" data-rise>Calamuchita · Córdoba</p>
+      <h1 data-split>Tu <em>rincón</em> para descansar en las sierras</h1>
+      <p class="rl-hero__sub" data-rise>Cabañas cómodas y equipadas para hasta 5 personas, con pileta, asador propio y cochera, a 5 cuadras del centro y del río.</p>
+      <ul class="rl-hero__datos" data-rise><li>Hasta 5 personas</li><li>2 dormitorios</li><li>Pileta</li><li>Asador y cochera</li></ul>
+    </div>
+    <figure class="rl-hero__fotos" data-reveal>
+      <img class="a" src="./fotos/pileta.webp" alt="Pileta con hidromasaje frente a una cabaña con galería de madera">
+      <img class="b" src="./fotos/asador.webp" alt="Asador de ladrillo bajo una pérgola con guirnalda de luces">
+    </figure>
+  </div>
+</section>
+<section class="rl-cu" aria-labelledby="rl-cu-tit">
+  <div class="wrap">
+    <h2 id="rl-cu-tit" data-reveal>¿Cuántos vienen?</h2>
+    <p data-reveal>Cada cabaña tiene dos dormitorios y entran hasta 5. Elegí cuántos son y la sumamos a tu consulta.</p>
+    <div class="rl-cu__grid">
+      <div>
+        <div class="rl-num" role="radiogroup" aria-label="Cantidad de personas">
+          <button type="button" role="radio" aria-checked="false" data-n="1">1</button>
+          <button type="button" role="radio" aria-checked="true" data-n="2">2</button>
+          <button type="button" role="radio" aria-checked="false" data-n="3">3</button>
+          <button type="button" role="radio" aria-checked="false" data-n="4">4</button>
+          <button type="button" role="radio" aria-checked="false" data-n="5">5</button>
+        </div>
+        <div class="rl-casa">
+          <svg viewBox="0 0 300 170" aria-hidden="true">
+            <rect x="4" y="4" width="292" height="162" rx="8" fill="none" stroke="#9aa3b8" stroke-width="2"/>
+            <line x1="150" y1="4" x2="150" y2="96" stroke="#9aa3b8" stroke-width="2"/><line x1="4" y1="96" x2="296" y2="96" stroke="#9aa3b8" stroke-width="2"/>
+            <text x="14" y="22" font-size="11" fill="#5b6070" font-family="Nunito Sans, sans-serif">Dormitorio 1</text>
+            <text x="160" y="22" font-size="11" fill="#5b6070" font-family="Nunito Sans, sans-serif">Dormitorio 2</text>
+            <text x="14" y="114" font-size="11" fill="#5b6070" font-family="Nunito Sans, sans-serif">Cocina y comedor</text>
+            <rect class="cama" x="30" y="34" width="90" height="50" rx="6"/><rect class="cama" x="170" y="34" width="50" height="50" rx="6"/><rect class="cama" x="230" y="34" width="50" height="50" rx="6"/>
+            <circle class="pers" data-p="1" cx="60" cy="58" r="11"/><circle class="pers" data-p="2" cx="92" cy="58" r="11"/>
+            <circle class="pers" data-p="3" cx="195" cy="58" r="11"/><circle class="pers" data-p="4" cx="255" cy="58" r="11"/>
+            <rect x="200" y="122" width="76" height="30" rx="6" fill="#e4e7ef" stroke="#9aa3b8" stroke-width="1.5"/><circle class="pers" data-p="5" cx="238" cy="137" r="10"/>
+            <rect x="30" y="124" width="70" height="28" rx="4" fill="none" stroke="#9aa3b8" stroke-width="1.5"/>
+          </svg>
+          <p class="rl-casa__txt" data-cu-txt>2 personas: les sobra lugar.</p>
+          <p style="margin:.2rem 0 0;font-size:.85rem;color:var(--muted)">Plano ilustrativo; cómo se arman las camas te lo confirman ellos.</p>
+        </div>
+        <div class="rl-acc"><button type="button" data-cu-sumar>Consultar para 2</button><span data-cu-msg></span></div>
+      </div>
+      <ul class="rl-tiene" data-reveal>
+        <li><svg viewBox="0 0 24 24"><path d="M3 18V9l9-5 9 5v9M9 18v-5h6v5"/></svg><span><b>Dos dormitorios</b><small>Para hasta 5 personas.</small></span></li>
+        <li><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M5 10h14M8 6v2M8 13v3"/></svg><span><b>Cocina y comedor</b><small>Heladera con freezer, cocina con horno y microondas.</small></span></li>
+        <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span><b>Tele y wifi</b><small>LCD con DirecTV y wifi.</small></span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M4 15h16M6 15l2 6M18 15l-2 6M7 11c0-3 2-6 5-6s5 3 5 6"/></svg><span><b>Asador propio</b><small>Galería con asadores individuales.</small></span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M3 13l2-5h14l2 5v5H3zM7 18v2M17 18v2"/><circle cx="7.5" cy="14.5" r="1.2"/><circle cx="16.5" cy="14.5" r="1.2"/></svg><span><b>Cochera</b><small>Para dejar el auto adentro.</small></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="rl-pil" aria-labelledby="rl-pil-tit">
+  <div class="wrap">
+    <h2 id="rl-pil-tit" data-reveal>Una pileta de 9 metros</h2>
+    <p data-reveal>La pileta es compartida: 9 metros de largo, 3 de ancho y 1,20 de profundidad.</p>
+    <div class="rl-pil__grid">
+      <svg viewBox="0 0 400 190" role="img" aria-label="Dibujo de la pileta: 9 metros de largo, 3 de ancho y 1,20 de profundidad">
+        <rect x="20" y="40" width="360" height="120" rx="14" fill="#174a6e" stroke="#7fd0ee" stroke-width="3"/>
+        <rect x="26" y="46" width="348" height="108" rx="10" fill="#2aa6d6" data-agua style="transform-box: fill-box; transform-origin: left center"/>
+        <g stroke="#f2b632" stroke-width="2" fill="none"><path d="M20 22 H380 M20 16 v12 M380 16 v12"/><path d="M392 40 V160 M386 40 h12 M386 160 h12"/></g>
+        <text x="200" y="16" text-anchor="middle" font-size="14" fill="#fff" font-family="Nunito Sans, sans-serif" font-weight="700">9 m</text>
+        <text x="366" y="105" font-size="14" fill="#fff" font-family="Nunito Sans, sans-serif" font-weight="700" text-anchor="end">3 m</text>
+        <text x="200" y="182" text-anchor="middle" font-size="13" fill="#cdd3e2" font-family="Nunito Sans, sans-serif">1,20 m de profundidad</text>
+      </svg>
+      <figure data-reveal><img src="./fotos/pileta-deck.webp" alt="Pileta con reposeras blancas junto al deck de una cabaña" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--cuantos" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Tu consulta</h2><p class="catalogo__intro" data-reveal>Sumá la cabaña, poné las fechas y cuántos vienen. La consulta les llega armada por WhatsApp.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="rl-gal" aria-labelledby="rl-gal-tit">
+  <div class="wrap">
+    <h2 id="rl-gal-tit" data-reveal>Las cabañas</h2>
+    <div class="rl-gal__grid" data-reveal>
+      <figure><img src="./fotos/cabanas-sierra.webp" alt="Cabañas de ladrillo con techo verde y sombrillas, con las sierras atrás" loading="lazy"><figcaption>Al pie de las sierras</figcaption></figure>
+      <figure><img src="./fotos/cocina.webp" alt="Cocina comedor con heladera, microondas, cocina y un sillón cama" loading="lazy"><figcaption>Cocina y comedor</figcaption></figure>
+      <figure><img src="./fotos/jardin.webp" alt="Galería con mesa y sombrilla frente a un jardín con césped" loading="lazy"><figcaption>Galería y jardín</figcaption></figure>
+      <figure><img src="./fotos/galeria.webp" alt="Galería de madera junto a un cantero con flores y el camino al portón" loading="lazy"><figcaption>La entrada</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Ponés tus fechas</h3><p>Llegada, salida y cuántos son, hasta 5.</p></li>
+      <li data-reveal><h3>Mandás la consulta por WhatsApp</h3><p>Si es una escapada de regalo, marcalo.</p></li>
+      <li data-reveal><h3>Te responden ellos</h3><p>Con disponibilidad, tarifas y cómo se reserva.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Rincón de Luna, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde quedan?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Calamuchita, Córdoba, a 5 cuadras del centro y del río.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para cuántas personas es cada cabaña?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Para hasta 5 personas, con dos dormitorios.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué tiene cada cabaña?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Cocina y comedor con heladera con freezer, cocina con horno y microondas, LCD con DirecTV, wifi, asador individual en la galería y cochera.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cómo es la pileta?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Es compartida, de 9 metros de largo, 3 de ancho y 1,20 de profundidad.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Las tarifas te las pasan por WhatsApp al consultar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Rincón de Luna</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/rincondeluna_calamuchita/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@rincondeluna_calamuchita</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493546531355" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 3546 53-1355</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Rincón de Luna</strong> · A 5 cuadras del centro y del río · Calamuchita, Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Verano en Calamuchita</p>
+    <h2 id="navidad-tit">Unos días en las sierras para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te responden por WhatsApp con fechas y tarifas.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Rincón de Luna lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"rincon-de-luna","marca":"Rincón de Luna","mayorista":false,"reserva":{"maxPersonas":5},"textos":{"sumar":"Quiero esta","sumado":"Listo","titulo":"Tu consulta","vacio":"Sumá la cabaña y volvé acá a poner las fechas.","enviar":"Mandar consulta","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada a Rincón de Luna por WhatsApp. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"cabana","nombre":"Cabaña Rincón de Luna","cat":"Hasta 5 personas","detalle":"Dos dormitorios, cocina equipada, asador propio, cochera y pileta compartida.","sinCantidad":true,"arte":{"src":"cabana-ladrillo","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('rincon-de-luna');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const TX = ['1 persona: toda la cabaña para vos.', '2 personas: les sobra lugar.', '3 personas: uno en cada dormitorio y uno más.', '4 personas: los dos dormitorios llenos.', '5 personas: el máximo, entran todos.'];
+const bts = [...document.querySelectorAll('[data-n]')];
+const pers = [...document.querySelectorAll('.rl-casa .pers')];
+const txt = document.querySelector('[data-cu-txt]');
+const sumar = document.querySelector('[data-cu-sumar]');
+const msg = document.querySelector('[data-cu-msg]');
+let n = 2;
+function pintar(anim) {
+  pers.forEach((p) => {
+    const on = Number(p.dataset.p) <= n;
+    if (anim) animate(p, { opacity: on ? 1 : 0.15, scale: on ? [0.6, 1] : 1, duration: dur(380), ease: 'outQuart' });
+    else p.style.opacity = on ? '1' : '0.15';
+  });
+  txt.textContent = TX[n - 1];
+  sumar.textContent = 'Consultar para ' + n;
+}
+bts.forEach((b) => b.addEventListener('click', () => {
+  n = Number(b.dataset.n);
+  bts.forEach((x) => x.setAttribute('aria-checked', x === b ? 'true' : 'false'));
+  pintar(true);
+}));
+sumar.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="cabana"]');
+  const s = card?.querySelector('[data-sumar]'); if (s && s.textContent.trim() !== 'Listo') s.click();
+  setTimeout(() => { const f = document.querySelector('input[name="personas"]'); if (f) { f.value = String(n); f.dispatchEvent(new Event('input', { bubbles: true })); f.dispatchEvent(new Event('change', { bubbles: true })); } }, 50);
+  msg.textContent = 'Listo, poné tus fechas.';
+  document.getElementById('catalogo')?.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth' });
+});
+pintar(false);
+const agua = document.querySelector('[data-agua]');
+if (agua) {
+  if ('IntersectionObserver' in window && !quieto) {
+    agua.style.transform = 'scaleX(0)';
+    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { animate(agua, { scaleX: [0, 1], duration: 1400, ease: 'inOutSine' }); if (io.disconnect) io.disconnect(); } }, { threshold: 0.5 });
+    io.observe(agua.closest('svg'));
+  }
+}
+</script>
+</body>
+</html>

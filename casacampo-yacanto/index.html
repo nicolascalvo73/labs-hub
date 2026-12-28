@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CasaCampo Yacanto · Aparts con pileta y quincho en Villa Yacanto de Calamuchita</title>
+<meta name="description" content="CasaCampo: 4 aparts totalmente equipados con pileta al aire libre, quincho campestre y un parque con vista a las sierras en Villa Yacanto. Poné tus fechas y mandá la consulta.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#5f7f3e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%235f7f3e%22%2F%3E%3Cpath%20d%3D%22M16%204v20M11%2024h10M16%208l-5%203M16%208l5-3M16%208l4%204M16%208l-4-4%22%20stroke%3D%22%23f6f2e9%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=DM+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.casacampo-yacanto {
+  --bg: #f6f2e9; --fg: #26281f; --muted: #5d5f52; --surface: #fffdf7; --surface-2: #ebe6d8;
+  --line: #e2dccb; --line-strong: #c6bea6; --accent: #5f7f3e; --accent-fg: #fff; --accent-text: #4a6530;
+  --radius: 14px; --radius-op: 10px; --radius-btn: 999px; --font-display: 'Fraunces', Georgia, serif; --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-card: 'Fraunces', Georgia, serif; --card-weight: 600; --display-weight: 500; --arte-bg: #dfe3cf; --ok: #5f7f3e; --ok-fg: #fff;
+  --aviso-bg: #5f7f3e; --aviso-fg: #fff;
+}
+.cc-logo { font: 600 1.3rem 'Fraunces', serif; color: #26281f; display: inline-flex; align-items: baseline; gap: .4rem; }
+.cc-logo small { font: 500 .72rem 'DM Sans', sans-serif; letter-spacing: .16em; text-transform: uppercase; color: #a8452b; }
+/* Hero */
+.cc-hero { position: relative; color: #fff; }
+.cc-hero__foto { position: absolute; inset: 0; margin: 0; }
+.cc-hero__foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block; }
+.cc-hero__foto::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(20,22,14,.78), rgba(20,22,14,.15) 60%, rgba(20,22,14,0)); }
+.cc-hero__txt { position: relative; min-height: min(86vh, 660px); display: flex; flex-direction: column; justify-content: flex-end; padding-block: 2rem 2.4rem; }
+.cc-hero__kick { margin: 0 0 .5rem; font-weight: 600; font-size: .85rem; letter-spacing: .16em; text-transform: uppercase; color: #e8efd4; }
+.cc-hero h1 { font: 500 clamp(2.4rem, 1.3rem + 4.6vw, 4.8rem)/1 'Fraunces', serif; margin: 0 0 .9rem; max-width: 13ch; }
+.cc-hero__sub { margin: 0 0 1.2rem; max-width: 32rem; font-size: 1.05rem; color: #eceade; }
+.cc-chips { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0; padding: 0; list-style: none; }
+.cc-chips li { padding: .4rem .8rem; border-radius: 999px; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.35); font-size: .9rem; backdrop-filter: blur(4px); }
+/* Plano */
+.cc-plano { padding-block: clamp(2.4rem, 6vw, 4rem); }
+.cc-plano h2 { font: 500 clamp(1.9rem, 1.2rem + 2.6vw, 2.9rem)/1.05 'Fraunces', serif; margin: 0 0 .4rem; }
+.cc-plano > .wrap > p { margin: 0 0 1.4rem; color: var(--muted); max-width: 34rem; }
+.cc-plano__grid { display: grid; gap: 1.3rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .cc-plano__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.6rem; align-items: start; } }
+.cc-plano__grid > * { min-width: 0; }
+.cc-mapa { position: relative; border-radius: 16px; overflow: hidden; background: #dfe6c8; border: 1px solid var(--line); }
+.cc-mapa svg { display: block; width: 100%; height: auto; }
+.cc-pin { position: absolute; transform: translate(-50%, -50%); min-width: 44px; min-height: 44px; display: grid; place-items: center; border: 0; background: transparent; cursor: pointer; padding: 0; }
+.cc-pin span { width: 18px; height: 18px; border-radius: 50%; background: #a8452b; border: 3px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,.25); transition: transform .2s; }
+.cc-pin[aria-selected="true"] span { background: #26281f; transform: scale(1.35); }
+.cc-pin:focus-visible { outline: 2px solid #26281f; outline-offset: -4px; border-radius: 50%; }
+.cc-pin b { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); margin-top: -6px; font: 600 .72rem 'DM Sans', sans-serif; white-space: nowrap; color: #26281f; background: rgba(255,253,247,.9); padding: .1rem .35rem; border-radius: 4px; }
+.cc-lista { display: flex; flex-wrap: wrap; gap: .4rem; margin: .8rem 0 0; }
+.cc-lista button { min-height: 40px; padding: 0 .9rem; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--surface); font: 500 .92rem 'DM Sans', sans-serif; color: #26281f; cursor: pointer; }
+.cc-lista button[aria-pressed="true"] { background: #26281f; color: #fff; border-color: #26281f; }
+.cc-ficha__foto { margin: 0 0 1rem; border-radius: 14px; overflow: hidden; aspect-ratio: 4 / 3; background: var(--surface-2); }
+.cc-ficha__foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cc-ficha__tit { font: 500 clamp(1.5rem, 1.1rem + 1.4vw, 2.1rem)/1.1 'Fraunces', serif; margin: 0 0 .5rem; }
+.cc-ficha__txt { margin: 0 0 1.1rem; color: var(--muted); max-width: 32rem; }
+.cc-acc { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
+.cc-acc button { min-height: 48px; padding: 0 1.4rem; border-radius: 999px; border: 0; background: #5f7f3e; color: #fff; font: 600 1rem 'DM Sans', sans-serif; cursor: pointer; }
+.cc-acc span { color: #4a6530; font-weight: 500; }
+/* Catálogo */
+.catalogo--plano .catalogo__head h2 { font: 500 clamp(1.8rem, 1.2rem + 2.4vw, 2.7rem)/1.05 'Fraunces', serif; }
+.catalogo--plano .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--plano .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--plano .prod__arte { aspect-ratio: 4 / 3; }
+/* Momentos */
+.cc-mom { padding-block: clamp(2.2rem, 5vw, 3.6rem); background: #26281f; color: #f6f2e9; }
+.cc-mom h2 { font: 500 clamp(1.8rem, 1.2rem + 2.2vw, 2.6rem)/1.05 'Fraunces', serif; margin: 0 0 1rem; }
+.cc-mom__grid { display: grid; gap: .7rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (min-width: 52rem) { .cc-mom__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.cc-mom__grid > * { min-width: 0; }
+.cc-mom figure { margin: 0; }
+.cc-mom img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 12px; }
+.cc-mom figcaption { margin: .45rem 0 0; font-size: .92rem; color: #cfcfbf; }
+
+</style>
+</head>
+<body class="casacampo-yacanto sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para CasaCampo Yacanto. Fotos de su Instagram. Tarifas y disponibilidad se confirman por WhatsApp.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="cc-logo">CasaCampo <small>Yacanto</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="cc-hero">
+  <figure class="cc-hero__foto"><img src="./fotos/galeria-molino.webp" alt="Galería con sillón celeste, el molino, la pileta y el quincho en el parque de CasaCampo"></figure>
+  <div class="wrap cc-hero__txt">
+    <p class="cc-hero__kick" data-rise>Villa Yacanto de Calamuchita</p>
+    <h1 data-split>Unos días de campo en las sierras</h1>
+    <p class="cc-hero__sub" data-rise>Cuatro aparts totalmente equipados, pileta al aire libre, quincho campestre y un parque enorme con vista a las sierras.</p>
+    <ul class="cc-chips" data-rise><li>4 aparts</li><li>Pileta</li><li>Quincho</li><li>Cerca de senderos y ríos</li></ul>
+  </div>
+</section>
+<section class="cc-plano" aria-labelledby="cc-plano-tit">
+  <div class="wrap">
+    <h2 id="cc-plano-tit" data-reveal>Recorré el campo</h2>
+    <p data-reveal>Tocá un punto del plano y mirá cada lugar de CasaCampo.</p>
+    <div class="cc-plano__grid">
+      <div>
+        <div class="cc-mapa" data-reveal role="tablist" aria-label="Lugares del complejo">
+          <svg viewBox="0 0 400 300" aria-hidden="true">
+            <rect width="400" height="300" fill="#dfe6c8"/>
+            <path d="M0 60 Q80 30 160 52 T400 40 V0 H0z" fill="#b9c79e"/>
+            <path d="M0 48 Q90 18 170 40 T400 28" fill="none" stroke="#8fa173" stroke-width="2"/>
+            <circle cx="60" cy="230" r="26" fill="#a9bd84"/><circle cx="345" cy="245" r="30" fill="#a9bd84"/><circle cx="330" cy="95" r="18" fill="#a9bd84"/>
+            <path d="M40 150 C120 170 220 150 360 175" fill="none" stroke="#f0ead6" stroke-width="10" stroke-linecap="round"/>
+            <rect x="70" y="92" width="120" height="34" rx="4" fill="#c9c2b1" stroke="#8d8573" stroke-width="2"/>
+            <rect x="70" y="126" width="120" height="10" fill="#a26a45"/>
+            <rect x="180" y="78" width="18" height="48" fill="#b0a995" stroke="#8d8573" stroke-width="2"/>
+            <ellipse cx="160" cy="205" rx="40" ry="24" fill="#8cc4d8" stroke="#a8452b" stroke-width="4"/>
+            <polygon points="270,175 300,158 330,175 330,205 270,205" fill="#5b6470"/><rect x="276" y="185" width="48" height="20" fill="#c9c2b1"/>
+            <g stroke="#6b6b62" stroke-width="2" fill="none"><path d="M232 130 L240 70 L248 130 M234 115 H246 M236 100 H244"/><path d="M240 70 l-10 -6 M240 70 l10 -6 M240 70 l-8 8 M240 70 l8 8"/></g>
+            <path d="M330 120 c6-4 14-4 18 0 l2 8 h-3 l-1-5 h-14 l-1 5 h-3z" fill="#7d6d5c"/>
+          </svg>
+          <button type="button" class="cc-pin" role="tab" aria-selected="true" data-z="0" style="left:32%;top:36%"><span></span><b>Aparts</b></button>
+          <button type="button" class="cc-pin" role="tab" aria-selected="false" data-z="1" style="left:40%;top:68%"><span></span><b>Pileta</b></button>
+          <button type="button" class="cc-pin" role="tab" aria-selected="false" data-z="2" style="left:75%;top:62%"><span></span><b>Quincho</b></button>
+          <button type="button" class="cc-pin" role="tab" aria-selected="false" data-z="3" style="left:60%;top:30%"><span></span><b>Molino</b></button>
+          <button type="button" class="cc-pin" role="tab" aria-selected="false" data-z="4" style="left:86%;top:38%"><span></span><b>Campo</b></button>
+          <button type="button" class="cc-pin" role="tab" aria-selected="false" data-z="5" style="left:16%;top:62%"><span></span><b>Galerías</b></button>
+        </div>
+      </div>
+      <div aria-live="polite">
+        <figure class="cc-ficha__foto"><img src="./fotos/aparts.webp" alt="" data-z-img></figure>
+        <p class="cc-ficha__tit" data-z-tit></p>
+        <p class="cc-ficha__txt" data-z-txt></p>
+        <div class="cc-acc"><button type="button" data-z-sumar>Consultar fechas</button><span data-z-msg></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--plano" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Consultá tus fechas</h2><p class="catalogo__intro" data-reveal>Poné cuándo llegan y cuántos son. La consulta les llega armada por WhatsApp y te responden con disponibilidad y tarifas.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="cc-mom" aria-labelledby="cc-mom-tit">
+  <div class="wrap">
+    <h2 id="cc-mom-tit" data-reveal>A cualquier hora</h2>
+    <div class="cc-mom__grid" data-reveal>
+      <figure><img src="./fotos/atardecer.webp" alt="Atardecer sobre el campo desde una galería con sillones" loading="lazy"><figcaption>El atardecer desde la galería</figcaption></figure>
+      <figure><img src="./fotos/noche.webp" alt="Los aparts iluminados de noche, con la pileta adelante" loading="lazy"><figcaption>De noche, junto a la pileta</figcaption></figure>
+      <figure><img src="./fotos/parrilla.webp" alt="Parrilla de ladrillo con fuego encendido y empanadas sobre una tabla" loading="lazy"><figcaption>Fuego en el quincho</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Ponés tus fechas</h3><p>Llegada, salida y cuántos vienen.</p></li>
+      <li data-reveal><h3>Mandás la consulta por WhatsApp</h3><p>Si es una escapada de regalo, marcalo.</p></li>
+      <li data-reveal><h3>Te responden ellos</h3><p>Con disponibilidad, tarifas y cómo se reserva.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a CasaCampo Yacanto, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde queda?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Villa Yacanto de Calamuchita, Córdoba.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué tiene el complejo?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>4 aparts totalmente equipados, pileta al aire libre, quincho campestre y un amplio parque con vista a las sierras.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hay para hacer cerca?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Está cerca de senderos y ríos de las sierras.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para cuántas personas es cada apart?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>La capacidad te la confirman por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Las tarifas te las pasan por WhatsApp al consultar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a CasaCampo Yacanto</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/casacampo.yacanto/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@casacampo.yacanto</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493546454664" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 3546 45-4664</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>CasaCampo Yacanto</strong> · Villa Yacanto de Calamuchita · Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Verano en Yacanto</p>
+    <h2 id="navidad-tit">Unos días de campo para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te responden por WhatsApp con fechas y tarifas.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y CasaCampo lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"casacampo-yacanto","marca":"CasaCampo Yacanto","mayorista":false,"reserva":{"maxPersonas":8},"textos":{"sumar":"Quiero este","sumado":"Listo","titulo":"Tu consulta","vacio":"Sumá el apart y volvé acá a poner las fechas.","enviar":"Mandar consulta","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada a CasaCampo por WhatsApp. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"apart","nombre":"Apart en CasaCampo","cat":"Villa Yacanto","detalle":"Totalmente equipado, con pileta, quincho y parque compartidos.","sinCantidad":true,"arte":{"src":"living","pos":"50% 55%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('casacampo-yacanto');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const Z = [
+  ['Los aparts', 'Cuatro aparts totalmente equipados, de bloque y madera, con ventanales al parque.', 'aparts', 'Edificio de los aparts de bloque con ventanas de madera, frente al parque'],
+  ['La pileta', 'Pileta al aire libre en medio del parque, con el molino y el quincho al lado.', 'galeria-molino', 'Pileta redonda en el parque, junto al molino y el quincho'],
+  ['El quincho campestre', 'Para compartir asados y momentos con la familia o los amigos.', 'carreta', 'Quincho de techo octogonal con una carreta antigua adelante'],
+  ['El molino', 'El molino de viento marca el centro del campo, entre la pileta y el quincho.', 'noche', 'Los aparts iluminados de noche, con el molino a un costado'],
+  ['El campo', 'Amplios espacios verdes con vista a las sierras, y cerca de senderos y ríos.', 'burro', 'Un burro asomado sobre una piedra en el campo, con las sierras atrás'],
+  ['Las galerías', 'Galerías de madera con sillones para mirar el parque y las sierras.', 'deck', 'Galería de madera con sillón y mesa, mirando el parque y el quincho'],
+];
+const img = document.querySelector('[data-z-img]');
+const tit = document.querySelector('[data-z-tit]');
+const txt = document.querySelector('[data-z-txt]');
+const msg = document.querySelector('[data-z-msg]');
+const pins = [...document.querySelectorAll('[data-z]')];
+let act = 0;
+function pintar(i, anim) {
+  const d = Z[i];
+  tit.textContent = d[0]; txt.textContent = d[1];
+  if (anim) {
+    animate(img, { opacity: [1, 0], duration: dur(150), onComplete: () => { img.src = './fotos/' + d[2] + '.webp'; img.alt = d[3]; animate(img, { opacity: [0, 1], scale: [1.03, 1], duration: dur(480), ease: 'outQuart' }); } });
+    animate([tit, txt], { opacity: [0, 1], translateY: [8, 0], duration: dur(360), ease: 'outQuart' });
+    animate(pins[i].querySelector('span'), { scale: [0.7, 1.35], duration: dur(420), ease: 'outQuart' });
+  } else { img.alt = d[3]; }
+}
+pins.forEach((b) => b.addEventListener('click', () => {
+  const i = Number(b.dataset.z); if (i === act) return;
+  pins[act].querySelector('span').style.transform = '';
+  act = i;
+  pins.forEach((x) => x.setAttribute('aria-selected', x === b ? 'true' : 'false'));
+  pintar(i, true);
+}));
+document.querySelector('[data-z-sumar]')?.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="apart"]');
+  const s = card?.querySelector('[data-sumar]'); if (s && s.textContent.trim() !== 'Listo') s.click();
+  msg.textContent = 'Listo, poné tus fechas.';
+  document.getElementById('catalogo')?.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth' });
+});
+pintar(0, false);
+Z.forEach((d) => { const p = document.createElement('img'); p.src = './fotos/' + d[2] + '.webp'; });
+</script>
+</body>
+</html>
