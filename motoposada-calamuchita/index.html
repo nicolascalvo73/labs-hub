@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motoposada Calamuchita · Posada para moteros y ruteadas guiadas en Santa Rosa de Calamuchita</title>
+<meta name="description" content="Motoposada Calamuchita: habitación privada para parejas, habitación compartida y findes de ruteada guiada por el Valle de Calamuchita. Poné tus fechas y mandá la consulta.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1d1a17">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2215%22%20fill%3D%22%231d1a17%22%2F%3E%3Cpath%20d%3D%22M6%2021l6-8%204%205%203-3%207%206z%22%20fill%3D%22%23b9531f%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2217%22%20width%3D%228%22%20height%3D%226%22%20fill%3D%22%23f4ede1%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.motoposada-calamuchita {
+  --bg: #f4ede1; --fg: #1d1a17; --muted: #5f564c; --surface: #fffaf2; --surface-2: #e9dfcf;
+  --line: #e0d4c1; --line-strong: #c2ae91; --accent: #b9531f; --accent-fg: #fff; --accent-text: #b9531f;
+  --radius: 6px; --radius-op: 6px; --radius-btn: 6px; --font-display: 'Zilla Slab', Georgia, serif; --font-body: 'Work Sans', system-ui, sans-serif;
+  --font-card: 'Zilla Slab', Georgia, serif; --card-weight: 700; --display-weight: 700; --arte-bg: #d9cbb4; --ok: #2f4a3a; --ok-fg: #fff;
+  --aviso-bg: #b9531f; --aviso-fg: #fff;
+}
+.mc-logo { display: inline-flex; align-items: center; background: #1d1a17; border-radius: 6px; padding: 3px 6px; }
+.mc-logo img { display: block; height: 40px; width: auto; }
+/* Hero */
+.mc-hero { padding-block: clamp(1.2rem, 4vw, 2.8rem); }
+.mc-hero__foto { margin: 0 0 1.3rem; position: relative; }
+.mc-hero__foto img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 60%; display: block; border-radius: 6px; }
+@media (max-width: 40rem) { .mc-hero__foto img { aspect-ratio: 4 / 3; } }
+.mc-hero__grid { display: grid; gap: 1rem 2.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 52rem) { .mc-hero__grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: end; } }
+.mc-hero__grid > * { min-width: 0; }
+.mc-hero__kick { margin: 0 0 .4rem; color: #2f4a3a; font-weight: 600; font-size: .85rem; letter-spacing: .16em; text-transform: uppercase; }
+.mc-hero h1 { font: 700 clamp(2.3rem, 1.3rem + 4vw, 4.3rem)/1 'Zilla Slab', serif; margin: 0; color: #1d1a17; max-width: 14ch; }
+.mc-hero h1 span { color: #b9531f; }
+.mc-hero__sub { margin: 0 0 1rem; color: var(--muted); font-size: 1.05rem; }
+.mc-chips { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
+.mc-chips li { padding: .38rem .75rem; border: 1px solid var(--line-strong); border-radius: 999px; font-size: .9rem; background: var(--surface); }
+/* Ruteada */
+.mc-rut { background: #1d1a17; color: #f4ede1; padding-block: clamp(2.4rem, 6vw, 4.2rem); }
+.mc-rut h2 { font: 700 clamp(2rem, 1.2rem + 3vw, 3.1rem)/1.05 'Zilla Slab', serif; margin: 0 0 .5rem; }
+.mc-rut > .wrap > p { margin: 0 0 1.4rem; color: #cfc4b4; max-width: 36rem; }
+.mc-mixto { max-width: 34rem; margin: 0 0 1.8rem; }
+.mc-mixto__barra { display: flex; height: 18px; border-radius: 999px; overflow: hidden; }
+.mc-mixto__barra span { display: block; height: 100%; transform-origin: left center; }
+.mc-mixto__barra .a { background: #3b3f45; background-image: repeating-linear-gradient(90deg, transparent 0 14px, #f4ede1 14px 22px); background-size: 100% 2px; background-repeat: repeat-x; background-position: 0 50%; background-color: #3b3f45; }
+.mc-mixto__barra .t { background: #c89a62; }
+.mc-mixto__ley { display: flex; justify-content: space-between; margin-top: .45rem; font-size: .92rem; color: #d8cdbd; }
+.mc-mixto__ley b { color: #f4ede1; font: 700 1.05rem 'Zilla Slab', serif; }
+.mc-rut__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 54rem) { .mc-rut__grid { grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: 3rem; align-items: start; } }
+.mc-rut__grid > * { min-width: 0; }
+.mc-ruta { position: relative; padding-left: 58px; }
+.mc-ruta__linea { position: absolute; left: 20px; top: 8px; bottom: 8px; width: 16px; border-radius: 8px; background: #3b3f45; }
+.mc-ruta__linea::after { content: ''; position: absolute; left: 7px; top: 10px; bottom: 10px; width: 2px; background: repeating-linear-gradient(to bottom, #f4ede1 0 10px, transparent 10px 20px); }
+.mc-moto { position: absolute; left: 12px; top: 0; width: 32px; height: 32px; border-radius: 50%; background: #b9531f; display: grid; place-items: center; box-shadow: 0 0 0 4px #1d1a17; z-index: 1; }
+.mc-moto svg { width: 20px; height: 20px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.mc-paradas { list-style: none; margin: 0; padding: 0; display: grid; gap: .7rem; }
+.mc-paradas button { width: 100%; text-align: left; min-height: 64px; padding: .8rem 1rem; border: 1px solid #3a352f; border-radius: 6px; background: #26221e; color: #f4ede1; cursor: pointer; font: inherit; }
+.mc-paradas button b { display: block; font: 700 1.2rem 'Zilla Slab', serif; }
+.mc-paradas button small { color: #b9ad9c; font-size: .9rem; }
+.mc-paradas button[aria-selected="true"] { background: #f4ede1; color: #1d1a17; border-color: #f4ede1; }
+.mc-paradas button[aria-selected="true"] small { color: #b9531f; }
+.mc-paradas button:focus-visible { outline: 2px solid #c89a62; outline-offset: 2px; }
+.mc-rut__foto { margin: 0 0 1rem; border-radius: 6px; overflow: hidden; aspect-ratio: 16 / 10; background: #2c2824; }
+.mc-rut__foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mc-rut__tit { font: 700 clamp(1.5rem, 1.1rem + 1.4vw, 2.1rem)/1.1 'Zilla Slab', serif; margin: 0 0 .5rem; }
+.mc-rut__txt { margin: 0 0 1rem; color: #ddd2c2; }
+.mc-incluye { margin: 0 0 1.2rem; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; }
+.mc-incluye li { padding: .45rem .6rem; border-left: 3px solid #b9531f; background: #26221e; font-size: .92rem; }
+.mc-acc { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
+.mc-acc button { min-height: 48px; padding: 0 1.3rem; border: 0; border-radius: 6px; background: #b9531f; color: #fff; font: 600 1rem 'Work Sans', sans-serif; cursor: pointer; }
+.mc-acc span { color: #c89a62; }
+/* Catálogo */
+.catalogo--paradas .catalogo__head h2 { font: 700 clamp(1.9rem, 1.2rem + 2.4vw, 2.8rem)/1.05 'Zilla Slab', serif; }
+.catalogo--paradas .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 36rem; }
+.catalogo--paradas .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--paradas .prod__arte { aspect-ratio: 4 / 3; }
+/* La casa */
+.mc-casa { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.mc-casa h2 { font: 700 clamp(1.8rem, 1.2rem + 2.2vw, 2.6rem)/1.05 'Zilla Slab', serif; margin: 0 0 .4rem; }
+.mc-casa > .wrap > p { margin: 0 0 1.1rem; color: var(--muted); max-width: 36rem; }
+.mc-casa__grid { display: grid; gap: .6rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (min-width: 52rem) { .mc-casa__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } .mc-casa__grid .ancha { grid-column: span 2; } }
+.mc-casa__grid > * { min-width: 0; }
+.mc-casa figure { margin: 0; position: relative; }
+.mc-casa img { width: 100%; height: 100%; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 6px; }
+.mc-casa .ancha img { aspect-ratio: 2 / 1; }
+@media (max-width: 51.99rem) { .mc-casa .ancha { grid-column: 1 / -1; } }
+.mc-casa figcaption { position: absolute; left: .5rem; bottom: .5rem; background: rgba(29,26,23,.82); color: #f4ede1; font-size: .82rem; padding: .25rem .5rem; border-radius: 4px; }
+
+</style>
+</head>
+<body class="motoposada-calamuchita sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Motoposada Calamuchita. Fotos de su Instagram. Tarifas, fechas de ruteada y disponibilidad se confirman por WhatsApp.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="mc-logo"><img src="./fotos/marca.webp" alt="Motoposada Calamuchita" width="102" height="40"></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="mc-hero">
+  <div class="wrap">
+    <figure class="mc-hero__foto" data-reveal><img src="./fotos/grupo-posada.webp" alt="Grupo de moteros con casco y sus motos frente a la posada de ladrillo, con las sierras atrás"></figure>
+    <div class="mc-hero__grid">
+      <div>
+        <p class="mc-hero__kick" data-rise>Santa Rosa de Calamuchita</p>
+        <h1 data-split>Tu parada técnica en el <span>valle</span></h1>
+      </div>
+      <div>
+        <p class="mc-hero__sub" data-rise>Una posada de fanáticos de las motos, la buena mesa y la buena vida. Para quedarte unos días o sumarte a un finde de ruteada por Calamuchita.</p>
+        <ul class="mc-chips" data-rise><li>Habitación privada</li><li>Habitación compartida</li><li>Ruteadas guiadas</li><li>Hogar a leña</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="mc-rut" aria-labelledby="mc-rut-tit">
+  <div class="wrap">
+    <h2 id="mc-rut-tit" data-reveal>El finde de ruteada</h2>
+    <p data-reveal>Tres días a pura moto por el Valle de Calamuchita, con alojamiento y comidas en la posada. Tocá cada parada.</p>
+    <div class="mc-mixto" data-reveal>
+      <div class="mc-mixto__barra" aria-hidden="true"><span class="a" style="width:50%" data-barra></span><span class="t" style="width:50%" data-barra></span></div>
+      <div class="mc-mixto__ley"><span><b>50%</b> asfalto</span><span><b>135 km</b> de circuito</span><span><b>50%</b> tierra</span></div>
+    </div>
+    <div class="mc-rut__grid">
+      <div class="mc-ruta">
+        <div class="mc-ruta__linea" aria-hidden="true"></div>
+        <span class="mc-moto" aria-hidden="true" data-moto><svg viewBox="0 0 24 24"><circle cx="5.5" cy="16.5" r="3"/><circle cx="18.5" cy="16.5" r="3"/><path d="M5.5 16.5 9 10h5l4.5 6.5M9 10 7.5 7H5M14 10l1.5-3H18"/></svg></span>
+        <ul class="mc-paradas" role="tablist" aria-label="Días de la ruteada">
+          <li><button type="button" role="tab" aria-selected="true" data-p="0"><b>Viernes</b><small>Llegada libre y asado</small></button></li>
+          <li><button type="button" role="tab" aria-selected="false" data-p="1"><b>Sábado</b><small>135 km de ruta mixta</small></button></li>
+          <li><button type="button" role="tab" aria-selected="false" data-p="2"><b>Domingo</b><small>Desayuno y vuelta a casa</small></button></li>
+        </ul>
+      </div>
+      <div aria-live="polite">
+        <figure class="mc-rut__foto"><img src="./fotos/frente.webp" alt="" data-p-img></figure>
+        <p class="mc-rut__tit" data-p-tit></p>
+        <p class="mc-rut__txt" data-p-txt></p>
+        <ul class="mc-incluye"><li>2 noches en la posada</li><li>2 desayunos</li><li>2 cenas</li><li>Guiada por el circuito</li></ul>
+        <div class="mc-acc"><button type="button" data-p-sumar>Consultar la próxima ruteada</button><span data-p-msg></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--paradas" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Armá tu consulta</h2><p class="catalogo__intro" data-reveal>Elegí la habitación o el finde de ruteada, poné fechas y cuántos vienen. La consulta les llega armada por WhatsApp.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="mc-casa" aria-labelledby="mc-casa-tit">
+  <div class="wrap">
+    <h2 id="mc-casa-tit" data-reveal>La casa</h2>
+    <p data-reveal>Aire acondicionado, hogar a leña y calefactor, smart TV, PlayStation y parlante para recargar energías antes de volver a arrancar.</p>
+    <div class="mc-casa__grid" data-reveal>
+      <figure class="ancha"><img src="./fotos/terraza-sierras.webp" alt="Terraza de baldosas rojas con baranda de madera y las sierras al fondo" loading="lazy"><figcaption>La terraza</figcaption></figure>
+      <figure><img src="./fotos/living.webp" alt="Living con hogar a leña, un cuadro de una moto, televisor y parlantes" loading="lazy"><figcaption>Living con hogar</figcaption></figure>
+      <figure><img src="./fotos/comedor.webp" alt="Comedor con mesa redonda de madera junto a una ventana al parque" loading="lazy"><figcaption>Comedor</figcaption></figure>
+      <figure><img src="./fotos/cocina.webp" alt="Cocina con alacenas blancas, pava eléctrica, tostadora y microondas" loading="lazy"><figcaption>Cocina</figcaption></figure>
+      <figure><img src="./fotos/cuchetas.webp" alt="Cuchetas de madera con almohadas y sábanas grises" loading="lazy"><figcaption>Habitación compartida</figcaption></figure>
+      <figure><img src="./fotos/moto-blanca.webp" alt="Moto blanca estacionada en un camino de tierra con vista al valle" loading="lazy"><figcaption>Para salir a rodar</figcaption></figure>
+      <figure class="ancha"><img src="./fotos/privada.webp" alt="Habitación privada con ventanal de madera, cortina gris, espejo redondo y cómoda" loading="lazy"><figcaption>Habitación privada, ideal para parejas</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís qué querés</h3><p>Una habitación o un finde de ruteada.</p></li>
+      <li data-reveal><h3>Ponés fechas y cuántos son</h3><p>Si vienen en grupo, sumalos a todos.</p></li>
+      <li data-reveal><h3>Te responden por WhatsApp</h3><p>Con disponibilidad, tarifas y la próxima fecha de ruteada.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Motoposada Calamuchita, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde queda?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Santa Rosa de Calamuchita, Córdoba.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué habitaciones tienen?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Una habitación privada, ideal para parejas, y una habitación compartida con cuchetas.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué tiene la casa?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Aire acondicionado, hogar a leña y calefactor, smart TV, PlayStation, parlante, cocina, comedor y una terraza con vista a las sierras.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué incluye el finde de ruteada?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>2 noches en la posada, 2 desayunos, 2 cenas (el asado del viernes y la cena del sábado) y la guiada por un circuito de 135 km, mitad asfalto y mitad tierra.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuándo es la próxima ruteada?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Publican las fechas en su Instagram y te las confirman por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Las tarifas y el valor de la ruteada te los pasan por WhatsApp al consultar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Motoposada Calamuchita</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/motoposadacalamuchita/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@motoposadacalamuchita</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493546548686" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 3546 54-8686</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Motoposada Calamuchita</strong> · Santa Rosa de Calamuchita · Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Verano en Calamuchita</p>
+    <h2 id="navidad-tit">Un finde de ruteada para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te responden por WhatsApp con la próxima fecha y el valor.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Motoposada Calamuchita lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"motoposada-calamuchita","marca":"Motoposada Calamuchita","mayorista":false,"reserva":{"maxPersonas":12},"textos":{"sumar":"Quiero esta","sumado":"Listo","titulo":"Tu consulta","vacio":"Elegí una habitación o la ruteada y volvé acá a poner las fechas.","enviar":"Mandar consulta","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada a Motoposada Calamuchita por WhatsApp. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"ruteada","nombre":"Finde de ruteada","cat":"Viernes a domingo","detalle":"2 noches, 2 desayunos, 2 cenas y guiada por 135 km de ruta mixta.","sinCantidad":true,"arte":{"src":"puente-rio","pos":"50% 60%"}},{"id":"privada","nombre":"Habitación privada","cat":"Santa Rosa de Calamuchita","detalle":"Ideal para parejas.","sinCantidad":true,"arte":{"src":"privada","pos":"50% 50%"}},{"id":"compartida","nombre":"Habitación compartida","cat":"Santa Rosa de Calamuchita","detalle":"Con cuchetas, para venir con el grupo.","sinCantidad":true,"arte":{"src":"cuchetas","pos":"50% 60%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('motoposada-calamuchita');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const P = [
+  ['Viernes: llegás a tu ritmo', 'Sin horario fijo de bienvenida. A la noche, nos encontramos todos con un asado en la posada.', 'frente', 'Entrada de la posada de ladrillo con galería de troncos'],
+  ['Sábado: 135 km por el valle', 'Salimos a la mañana por ruta mixta, mitad asfalto y mitad tierra. Almuerzo en el camino y a la noche otra cena en la posada.', 'puente-rio', 'Motos estacionadas junto a un puente sobre el río entre las sierras'],
+  ['Domingo: mates y regreso', 'Desayuno, matecitos, despedida y vuelta tranquila a casa.', 'terraza', 'Terraza de la posada con vista a los árboles y las sierras'],
+];
+const img = document.querySelector('[data-p-img]');
+const tit = document.querySelector('[data-p-tit]');
+const txt = document.querySelector('[data-p-txt]');
+const moto = document.querySelector('[data-moto]');
+const msg = document.querySelector('[data-p-msg]');
+const bts = [...document.querySelectorAll('[data-p]')];
+let act = 0;
+function yDe(i) { const b = bts[i]; return b.offsetTop + b.offsetHeight / 2 - 16; }
+function pintar(i, anim) {
+  const d = P[i];
+  tit.textContent = d[0]; txt.textContent = d[1];
+  animate(moto, { translateY: yDe(i), duration: anim ? dur(650) : 0, ease: 'inOutQuad' });
+  if (anim) {
+    animate(img, { opacity: [1, 0], duration: dur(150), onComplete: () => { img.src = './fotos/' + d[2] + '.webp'; img.alt = d[3]; animate(img, { opacity: [0, 1], duration: dur(450), ease: 'outQuart' }); } });
+    animate([tit, txt], { opacity: [0, 1], translateY: [8, 0], duration: dur(380), ease: 'outQuart' });
+  } else { img.alt = d[3]; }
+}
+bts.forEach((b) => b.addEventListener('click', () => {
+  const i = Number(b.dataset.p); if (i === act) return; act = i;
+  bts.forEach((x) => x.setAttribute('aria-selected', x === b ? 'true' : 'false'));
+  pintar(i, true);
+}));
+document.querySelector('[data-p-sumar]')?.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="ruteada"]');
+  const s = card?.querySelector('[data-sumar]'); if (s && s.textContent.trim() !== 'Listo') s.click();
+  msg.textContent = 'Listo, poné cuántos vienen.';
+  document.getElementById('catalogo')?.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth' });
+});
+const barra = document.querySelectorAll('[data-barra]');
+if ('IntersectionObserver' in window && !quieto) {
+  barra.forEach((b) => { b.style.transform = 'scaleX(0)'; });
+  const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { animate(barra, { scaleX: [0, 1], duration: 800, delay: (el, k) => k * 300, ease: 'outQuart' }); if (io.disconnect) io.disconnect(); } }, { threshold: 0.6 });
+  io.observe(document.querySelector('.mc-mixto'));
+}
+pintar(0, false);
+window.addEventListener('resize', () => pintar(act, false));
+P.forEach((d) => { const p = document.createElement('img'); p.src = './fotos/' + d[2] + '.webp'; });
+</script>
+</body>
+</html>
