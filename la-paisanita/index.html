@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Paisanita · Casa serrana para 8 con pileta y parque cerca de Alta Gracia</title>
+<meta name="description" content="Refugio Serrano La Paisanita: casa para 8 personas a 5 km de Alta Gracia, con pileta, parque con sombra, estufa a leña y el río a 1.000 m. Ideal para trekking y mountain bike.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#7a3f1f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%23d9792b%22%2F%3E%3Cpath%20d%3D%22M8%2025V12h16v13M11%2012V8h3v4M18%2012V9h3v3%22%20fill%3D%22none%22%20stroke%3D%22%23fbf6ee%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Crect%20x%3D%2214%22%20y%3D%2217%22%20width%3D%224%22%20height%3D%228%22%20fill%3D%22%23fbf6ee%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.la-paisanita {
+  --bg: #fbf6ee; --fg: #241c16; --muted: #63574b; --surface: #fffdf8; --surface-2: #f2e7d6;
+  --line: #e6d8c2; --line-strong: #cdb895; --accent: #7a3f1f; --accent-fg: #fff; --accent-text: #7a3f1f;
+  --radius: 12px; --radius-op: 12px; --radius-btn: 10px; --font-display: 'Young Serif', Georgia, serif; --font-body: 'Figtree', system-ui, sans-serif;
+  --font-card: 'Young Serif', Georgia, serif; --card-weight: 400; --display-weight: 400; --arte-bg: #f2e7d6; --ok: #4c6a3a; --ok-fg: #fff;
+  --aviso-bg: #7a3f1f; --aviso-fg: #fbf6ee;
+}
+.lp-logo { display: inline-flex; flex-direction: column; line-height: 1; font: 400 1.35rem 'Young Serif', serif; color: #7a3f1f; }
+.lp-logo small { font: 600 .66rem 'Figtree', sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #d9792b; margin-bottom: .2rem; }
+/* Hero */
+.lp-hero { padding-block: clamp(1.2rem, 4vw, 2.8rem); }
+.lp-hero__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .lp-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 3rem; align-items: center; } }
+.lp-hero__grid > * { min-width: 0; }
+.lp-hero h1 { font: 400 clamp(2.4rem, 1.3rem + 4.4vw, 4.4rem)/1.02 'Young Serif', serif; margin: 0 0 1rem; color: #7a3f1f; }
+.lp-hero__sub { margin: 0 0 1.3rem; max-width: 31rem; color: var(--muted); font-size: 1.05rem; }
+.lp-dist { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; margin: 0; padding: 0; list-style: none; max-width: 30rem; }
+.lp-dist > * { min-width: 0; }
+.lp-dist li { background: #fffdf8; border: 1px solid var(--line); border-radius: 12px; padding: .7rem .6rem; font-size: .84rem; color: var(--muted); }
+.lp-dist b { display: block; font: 400 1.4rem 'Young Serif', serif; color: #241c16; }
+.lp-hero__foto { margin: 0; position: relative; }
+.lp-hero__foto img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; border-radius: 12px; }
+.lp-hero__foto figcaption { position: absolute; left: .8rem; bottom: .8rem; background: #fbf6ee; color: #7a3f1f; font-weight: 600; font-size: .85rem; padding: .35rem .7rem; border-radius: 999px; }
+@media (max-width: 55.99rem) { .lp-hero__foto { order: -1; } }
+/* Mochila */
+.lp-moch { background: #4c6a3a; color: #fbf6ee; padding-block: clamp(2.6rem, 6vw, 4.4rem); }
+.lp-moch h2 { font: 400 clamp(1.9rem, 1.2rem + 2.8vw, 3rem)/1.05 'Young Serif', serif; margin: 0 0 .5rem; }
+.lp-moch > .wrap > p { margin: 0 0 1.3rem; color: #dbe5d3; max-width: 34rem; }
+.lp-planes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin: 0 0 1.4rem; padding: 0; list-style: none; max-width: 40rem; }
+@media (min-width: 40rem) { .lp-planes { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.lp-planes > * { min-width: 0; }
+.lp-planes button { width: 100%; min-height: 64px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: .15rem; padding: .5rem .8rem; border-radius: 12px; border: 1px solid rgba(251,246,238,.35); background: transparent; color: #fbf6ee; font: 600 1rem 'Figtree', sans-serif; text-align: left; cursor: pointer; }
+.lp-planes button small { font-weight: 500; font-size: .78rem; color: #cfdcc6; }
+.lp-planes button[aria-pressed="true"] { background: #fbf6ee; color: #7a3f1f; border-color: #fbf6ee; }
+.lp-planes button[aria-pressed="true"] small { color: var(--muted); }
+.lp-planes button:focus-visible { outline: 2px solid #d9792b; outline-offset: 2px; }
+.lp-moch__grid { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 48rem) { .lp-moch__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.4rem; } }
+.lp-moch__grid > * { min-width: 0; }
+.lp-col { background: #fbf6ee; color: #241c16; border-radius: 12px; padding: 1.1rem 1.2rem 1.2rem; }
+.lp-col h3 { margin: 0 0 .6rem; font: 400 1.25rem 'Young Serif', serif; color: #7a3f1f; }
+.lp-col ul { margin: 0; padding: 0; list-style: none; }
+.lp-col li { display: flex; gap: .6rem; align-items: flex-start; padding: .45rem 0; border-top: 1px solid var(--line); }
+.lp-col li:first-child { border-top: 0; }
+.lp-col li::before { content: ''; flex: none; width: .55rem; height: .55rem; margin-top: .45rem; border-radius: 50%; background: #4c6a3a; }
+.lp-col--traer li::before { background: transparent; border: 2px solid #d9792b; }
+.lp-acc { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; margin-top: 1.3rem; }
+.lp-acc button { min-height: 48px; padding: 0 1.4rem; border-radius: 10px; border: 0; background: #d9792b; color: #fff; font: 700 1rem 'Figtree', sans-serif; cursor: pointer; }
+.lp-acc span { color: #f3e4cf; font-weight: 600; }
+/* La casa */
+.lp-casa { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.lp-casa h2 { font: 400 clamp(1.9rem, 1.2rem + 2.4vw, 2.8rem)/1.05 'Young Serif', serif; color: #7a3f1f; margin: 0 0 1rem; }
+.lp-casa__grid { display: grid; gap: .55rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (min-width: 52rem) { .lp-casa__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .lp-casa__grid .ancha { grid-column: span 2; } }
+.lp-casa__grid > * { min-width: 0; }
+.lp-casa__grid .ancha { grid-column: span 2; }
+.lp-casa figure { margin: 0; }
+.lp-casa img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 12px; }
+.lp-casa .ancha img { aspect-ratio: 16 / 9; }
+.lp-casa figcaption { margin: .35rem 0 0; font-size: .86rem; color: var(--muted); }
+.catalogo--mochila .catalogo__head h2 { font: 400 clamp(1.9rem, 1.2rem + 2.4vw, 2.8rem)/1.05 'Young Serif', serif; color: #7a3f1f; }
+.catalogo--mochila .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--mochila .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--mochila .prod__arte { aspect-ratio: 4 / 3; }
+
+</style>
+</head>
+<body class="la-paisanita sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para La Paisanita. Fotos de su Instagram. Tarifas y disponibilidad se confirman por WhatsApp.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="lp-logo"><small>Refugio serrano</small>La Paisanita</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="lp-hero">
+  <div class="wrap lp-hero__grid">
+    <div>
+      <h1 data-split>Una casa en el monte para todo el grupo</h1>
+      <p class="lp-hero__sub" data-rise>Refugio serrano para hasta 8 personas, con parque con mucha sombra, pileta, estufa a leña y asador. Para salir a caminar, a pedalear o a no hacer nada.</p>
+      <ul class="lp-dist" data-rise><li><b>8</b>plazas</li><li><b>5 km</b>de Alta Gracia</li><li><b>1.000 m</b>al río</li></ul>
+    </div>
+    <figure class="lp-hero__foto" data-reveal><img src="./fotos/casa.webp" alt="Casa de dos plantas pintada de naranja, con terraza arriba, rodeada de árboles del monte"><figcaption>Se aceptan mascotas</figcaption></figure>
+  </div>
+</section>
+<section class="lp-moch" aria-labelledby="lp-moch-tit">
+  <div class="wrap">
+    <h2 id="lp-moch-tit" data-reveal>Armá la mochila</h2>
+    <p data-reveal>Elegí a qué vienen. Te mostramos qué ya los espera en la casa y qué conviene traer.</p>
+    <ul class="lp-planes" data-planes>
+      <li><button type="button" aria-pressed="true" data-plan="0">Trekking<small>Caminar las sierras</small></button></li>
+      <li><button type="button" aria-pressed="false" data-plan="1">Mountain bike<small>Salir a pedalear</small></button></li>
+      <li><button type="button" aria-pressed="false" data-plan="2">Descanso<small>Pileta y sombra</small></button></li>
+      <li><button type="button" aria-pressed="false" data-plan="3">Con el perro<small>Se aceptan mascotas</small></button></li>
+    </ul>
+    <div class="lp-moch__grid" aria-live="polite">
+      <div class="lp-col"><h3>Ya está en la casa</h3><ul data-hay></ul></div>
+      <div class="lp-col lp-col--traer"><h3>Traé vos</h3><ul data-traer></ul></div>
+    </div>
+    <div class="lp-acc"><button type="button" data-plan-sumar>Consultar con este plan</button><span data-plan-msg></span></div>
+  </div>
+</section>
+<section class="catalogo catalogo--mochila" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Tu consulta</h2><p class="catalogo__intro" data-reveal>Es una sola casa para hasta 8. Poné las fechas y cuántos son, y la consulta llega armada por WhatsApp.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="lp-casa" aria-labelledby="lp-casa-tit">
+  <div class="wrap">
+    <h2 id="lp-casa-tit" data-reveal>Adentro y en el parque</h2>
+    <div class="lp-casa__grid" data-reveal>
+      <figure class="ancha"><img src="./fotos/living.webp" alt="Living con estufa a leña, sillones y una escalera de madera que sube a un entrepiso" loading="lazy"><figcaption>Living con estufa a leña</figcaption></figure>
+      <figure><img src="./fotos/pileta.webp" alt="Pileta rectangular en el parque, rodeada de césped y árboles altos" loading="lazy"><figcaption>La pileta</figcaption></figure>
+      <figure><img src="./fotos/dormitorio.webp" alt="Dormitorio con cama de madera, cubrecama naranja y puerta ventana al parque" loading="lazy"><figcaption>Uno de los dormitorios</figcaption></figure>
+      <figure><img src="./fotos/parque.webp" alt="Sillas de colores y una mesa hecha con un carretel bajo los árboles del parque" loading="lazy"><figcaption>Sombra en el parque</figcaption></figure>
+      <figure class="ancha"><img src="./fotos/comedor.webp" alt="Cocina comedor con mesa larga para el grupo, heladera y mesada de material" loading="lazy"><figcaption>Cocina equipada y mesa para todos</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís el plan</h3><p>Trekking, bici, descanso o con el perro.</p></li>
+      <li data-reveal><h3>Ponés fechas y cuántos son</h3><p>Mínimo dos noches, hasta 8 personas.</p></li>
+      <li data-reveal><h3>Te responden por WhatsApp</h3><p>Con disponibilidad y tarifa.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a La Paisanita, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde queda?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>A 5 km de Alta Gracia, Córdoba, con el río a 1.000 metros.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para cuántos es?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Es una casa entera para hasta 8 personas.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hay estadía mínima?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, mínimo dos noches.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Puedo ir con mi perro?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, se aceptan mascotas.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué incluye?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Ropa blanca, cocina equipada, wifi, estufa a leña, termotanque, asador, pileta y un gran parque.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Te pasan la tarifa por WhatsApp según las fechas.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a La Paisanita</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/refugio_paisanita/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@refugio_paisanita</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493515467235" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 351 546-7235</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>La Paisanita</strong> · A 5 km de Alta Gracia · Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Verano en las sierras</p>
+    <h2 id="navidad-tit">Unos días en el monte para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te responden con fechas y tarifas.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y La Paisanita lo ve en el mensaje.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"la-paisanita","marca":"La Paisanita","mayorista":false,"reserva":{"maxPersonas":8},"textos":{"sumar":"Quiero la casa","sumado":"Listo","titulo":"Tu consulta","vacio":"Sumá la casa y volvé acá a poner las fechas.","enviar":"Mandar consulta","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada a La Paisanita por WhatsApp. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"casa","nombre":"Casa La Paisanita","cat":"Hasta 8 personas","detalle":"Casa entera con parque, pileta, estufa a leña y asador. Mínimo dos noches.","sinCantidad":true,"personalizar":"Plan del grupo","arte":{"src":"casa-monte","pos":"50% 55%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('la-paisanita');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const base = ['Ropa blanca incluida', 'Cocina equipada', 'Wifi'];
+const P = [
+  { n: 'Trekking', hay: ['Estufa a leña para la vuelta', 'Termotanque para la ducha caliente', 'Asador para la cena'], traer: ['Calzado de trekking', 'Agua y algo para el camino', 'Abrigo para la tarde'] },
+  { n: 'Mountain bike', hay: ['Gran parque para dejar las bicis', 'Termotanque para la ducha caliente', 'Asador para la cena'], traer: ['Bici y casco', 'Kit de reparación', 'Luz, por si vuelven tarde'] },
+  { n: 'Descanso', hay: ['Pileta en el parque', 'Mucha sombra bajo los árboles', 'El río a 1.000 metros'], traer: ['Malla y protector solar', 'Un libro', 'Mate'] },
+  { n: 'Con el perro', hay: ['Se aceptan mascotas', 'Gran parque para correr', 'El río a 1.000 metros'], traer: ['Su cama y sus platos', 'Correa para el camino al río', 'Su comida'] },
+];
+const hay = document.querySelector('[data-hay]');
+const traer = document.querySelector('[data-traer]');
+const msg = document.querySelector('[data-plan-msg]');
+const bts = [...document.querySelectorAll('[data-plan]')];
+let act = 0;
+function lista(ul, items) { ul.replaceChildren(...items.map((t) => { const li = document.createElement('li'); li.textContent = t; return li; })); }
+function pintar(i, anim) {
+  lista(hay, [...P[i].hay, ...base]); lista(traer, P[i].traer); msg.textContent = '';
+  bts.forEach((b, k) => b.setAttribute('aria-pressed', k === i ? 'true' : 'false'));
+  if (anim) animate([...hay.children, ...traer.children], { opacity: [0, 1], translateX: [-8, 0], duration: dur(360), delay: (el, k) => k * 40, ease: 'outQuart' });
+}
+bts.forEach((b) => b.addEventListener('click', () => { const i = Number(b.dataset.plan); if (i === act) return; act = i; pintar(i, true); }));
+document.querySelector('[data-plan-sumar]')?.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="casa"]');
+  const p = card?.querySelector('[data-pers]');
+  if (p) { p.value = P[act].n; p.dispatchEvent(new Event('input', { bubbles: true })); }
+  const s = card?.querySelector('[data-sumar]'); if (s && s.textContent.trim() !== 'Listo') s.click();
+  msg.textContent = 'Anotado: ' + P[act].n + '. Poné tus fechas.';
+  document.getElementById('catalogo')?.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth' });
+});
+pintar(0, false);
+</script>
+</body>
+</html>
