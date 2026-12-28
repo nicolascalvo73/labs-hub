@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moto Posada Yacanto · Hospedaje solo para motoviajeros en Villa Yacanto de Calamuchita</title>
+<meta name="description" content="Moto Posada Yacanto: habitaciones compartidas y matrimonial, cochera techada, desayuno y quincho con asador, a 3 cuadras de la plaza de Villa Yacanto. Poné tus fechas y mandá la consulta.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#16181c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%2316181c%22%2F%3E%3Cpath%20d%3D%22M5%2022l7-10%204%205%203-3%208%208z%22%20fill%3D%22%23f28c28%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%229%22%20r%3D%223%22%20fill%3D%22%23f2d23c%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.moto-posada-yacanto {
+  --bg: #f3efe8; --fg: #16181c; --muted: #5d5a55; --surface: #fff; --surface-2: #e7e1d6;
+  --line: #ddd5c8; --line-strong: #bdb19f; --accent: #f28c28; --accent-fg: #16181c; --accent-text: #b45d0e;
+  --radius: 10px; --radius-op: 8px; --radius-btn: 8px; --font-display: 'Barlow Condensed', 'Arial Narrow', sans-serif; --font-body: 'Barlow', system-ui, sans-serif;
+  --font-card: 'Barlow Condensed', 'Arial Narrow', sans-serif; --card-weight: 800; --display-weight: 800; --arte-bg: #2a2d33; --ok: #2f7d4a; --ok-fg: #fff;
+  --aviso-bg: #16181c; --aviso-fg: #f3efe8;
+}
+.mp-logo { display: inline-flex; align-items: center; gap: .55rem; font: 800 1.15rem/1 'Barlow Condensed', sans-serif; text-transform: uppercase; letter-spacing: .02em; color: #16181c; }
+.mp-logo img { width: 40px; height: 40px; border-radius: 50%; display: block; }
+.mp-logo b { color: #b45d0e; }
+/* Hero */
+.mp-hero { background: #16181c; color: #f3efe8; padding-block: clamp(1.4rem, 5vw, 3.2rem); overflow: hidden; }
+.mp-hero__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .mp-hero__grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center; gap: 3rem; } }
+.mp-hero__grid > * { min-width: 0; }
+.mp-hero__kick { margin: 0 0 .6rem; display: inline-flex; gap: .5rem; align-items: center; color: #f2d23c; font: 600 .95rem 'Barlow Condensed', sans-serif; letter-spacing: .16em; text-transform: uppercase; }
+.mp-hero__kick::before { content: ''; width: 26px; height: 3px; background: #f28c28; }
+.mp-hero h1 { font: 800 clamp(2.7rem, 1.4rem + 5.4vw, 5.4rem)/.92 'Barlow Condensed', sans-serif; text-transform: uppercase; margin: 0 0 1rem; max-width: 11ch; }
+.mp-hero h1 em { font-style: normal; color: #f28c28; }
+.mp-hero__sub { margin: 0 0 1.3rem; max-width: 31rem; color: #c9c4bb; font-size: 1.05rem; }
+.mp-hero__datos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin: 0; padding: 0; list-style: none; max-width: 30rem; }
+.mp-hero__datos li { border-left: 3px solid #f28c28; padding: .35rem .7rem; background: rgba(243,239,232,.06); font-size: .95rem; }
+.mp-hero__foto { margin: 0; position: relative; }
+.mp-hero__foto img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 45%; display: block; border-radius: 10px; }
+@media (max-width: 55.99rem) { .mp-hero__foto img { aspect-ratio: 4 / 3.4; } }
+.mp-hero__foto figcaption { position: absolute; left: .7rem; bottom: .7rem; background: #16181c; color: #f2d23c; font: 600 .82rem 'Barlow Condensed', sans-serif; letter-spacing: .12em; text-transform: uppercase; padding: .35rem .6rem; border-radius: 6px; }
+/* Tablero */
+.mp-tab { background: #0f1013; color: #f3efe8; padding-block: clamp(2.4rem, 6vw, 4.2rem); border-top: 4px solid #f28c28; }
+.mp-tab h2 { font: 800 clamp(2rem, 1.2rem + 3vw, 3.2rem)/1 'Barlow Condensed', sans-serif; text-transform: uppercase; margin: 0 0 .5rem; }
+.mp-tab > .wrap > p { margin: 0 0 1.4rem; color: #b9b3a9; max-width: 34rem; }
+.mp-testigos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; margin: 0 0 1.4rem; max-width: 40rem; }
+@media (min-width: 40rem) { .mp-testigos { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.mp-testigos button { display: grid; justify-items: center; gap: .4rem; padding: .7rem .3rem .6rem; min-height: 86px; border: 1px solid #2c2f35; border-radius: 12px; background: #17191d; color: #8f8a82; font: 600 .8rem/1.1 'Barlow Condensed', sans-serif; letter-spacing: .06em; text-transform: uppercase; cursor: pointer; }
+.mp-testigos svg { width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.mp-testigos .luz { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: #202227; transition: background .25s, box-shadow .25s, color .25s; }
+.mp-testigos button[aria-selected="true"] { color: #f3efe8; border-color: #3a3d44; }
+.mp-testigos button[aria-selected="true"] .luz { color: #16181c; box-shadow: 0 0 0 2px rgba(0,0,0,.3), 0 0 22px var(--glow); background: var(--glow); }
+.mp-testigos button:focus-visible { outline: 2px solid #f2d23c; outline-offset: 2px; }
+.mp-tab__grid { display: grid; gap: 1.2rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 54rem) { .mp-tab__grid { grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); gap: 2.6rem; align-items: center; } }
+.mp-tab__grid > * { min-width: 0; }
+.mp-tab__foto { margin: 0; border-radius: 12px; overflow: hidden; aspect-ratio: 4 / 5; background: #22252a; max-height: 70vh; }
+@media (max-width: 53.99rem) { .mp-tab__foto { aspect-ratio: 1; } }
+.mp-tab__foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mp-tab__et { margin: 0 0 .35rem; color: var(--glow, #f28c28); font: 600 .85rem 'Barlow Condensed', sans-serif; letter-spacing: .16em; text-transform: uppercase; }
+.mp-tab__tit { font: 800 clamp(1.8rem, 1.3rem + 1.8vw, 2.6rem)/1 'Barlow Condensed', sans-serif; text-transform: uppercase; margin: 0 0 .7rem; }
+.mp-tab__txt { margin: 0 0 1.3rem; color: #d6d0c6; max-width: 30rem; font-size: 1.03rem; }
+.mp-acc { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem; }
+.mp-acc button { min-height: 48px; padding: 0 1.4rem; border-radius: 8px; border: 0; background: #f28c28; color: #16181c; font: 800 1.05rem 'Barlow Condensed', sans-serif; letter-spacing: .06em; text-transform: uppercase; cursor: pointer; }
+.mp-acc button[hidden] { display: none; }
+.mp-acc span { color: #f2d23c; font-weight: 500; }
+/* Catálogo */
+.catalogo--tablero .catalogo__head h2 { font: 800 clamp(2rem, 1.3rem + 2.6vw, 3rem)/1 'Barlow Condensed', sans-serif; text-transform: uppercase; }
+.catalogo--tablero .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--tablero .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--tablero .prod__arte { aspect-ratio: 4 / 3; }
+/* Galería */
+.mp-gal { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.mp-gal h2 { font: 800 clamp(1.9rem, 1.2rem + 2.4vw, 2.7rem)/1 'Barlow Condensed', sans-serif; text-transform: uppercase; margin: 0 0 .4rem; }
+.mp-gal > .wrap > p { margin: 0 0 1.1rem; color: var(--muted); }
+.mp-gal__fila { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(62%, 1fr); gap: .7rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .6rem; }
+@media (min-width: 52rem) { .mp-gal__fila { grid-auto-columns: minmax(0, 1fr); overflow: visible; } }
+.mp-gal figure { margin: 0; scroll-snap-align: start; min-width: 0; }
+.mp-gal img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 10px; }
+.mp-gal figcaption { margin: .4rem 0 0; font-size: .92rem; color: var(--muted); }
+
+</style>
+</head>
+<body class="moto-posada-yacanto sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Moto Posada Yacanto. Fotos de su Instagram. Tarifas y disponibilidad se confirman por WhatsApp.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="mp-logo"><img src="./fotos/logo.png" alt="" width="40" height="40"><span>Moto Posada <b>Yacanto</b></span></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="mp-hero">
+  <div class="wrap mp-hero__grid">
+    <div>
+      <p class="mp-hero__kick" data-rise>Villa Yacanto · Valle de Calamuchita</p>
+      <h1 data-split>Tu parada en las <em>sierras</em></h1>
+      <p class="mp-hero__sub" data-rise>Un hospedaje solo para motoviajeros, a 3 cuadras de la plaza de Villa Yacanto. Venís a descansar y a rodar.</p>
+      <ul class="mp-hero__datos" data-rise>
+        <li>Solo motoviajeros</li><li>Cochera techada</li><li>Desayuno</li><li>Pet friendly</li>
+      </ul>
+    </div>
+    <figure class="mp-hero__foto" data-reveal><img src="./fotos/entrada.webp" alt="Entrada de la posada con su cartel, un surtidor rojo y una moto de hierro, con las sierras atrás"><figcaption>La entrada de la posada</figcaption></figure>
+  </div>
+</section>
+<section class="mp-tab" aria-labelledby="mp-tab-tit">
+  <div class="wrap">
+    <h2 id="mp-tab-tit" data-reveal>El tablero de la posada</h2>
+    <p data-reveal>Como los testigos de la moto: tocá uno y mirá qué te espera.</p>
+    <div class="mp-testigos" role="tablist" aria-label="Qué tiene la posada">
+      <button type="button" role="tab" aria-selected="true" data-t="0" style="--glow:#f28c28"><span class="luz"><svg viewBox="0 0 24 24"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6M3 18h18M3 14h18M7 10V7a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v3"/></svg></span>Matrimonial</button>
+      <button type="button" role="tab" aria-selected="false" data-t="1" style="--glow:#2f9fd8"><span class="luz"><svg viewBox="0 0 24 24"><path d="M5 3v18M19 3v18M5 9h14M5 16h14M8 9V7h6v2M8 16v-2h6v2"/></svg></span>Compartidas</button>
+      <button type="button" role="tab" aria-selected="false" data-t="2" style="--glow:#f2d23c"><span class="luz"><svg viewBox="0 0 24 24"><path d="M4 10h13v4a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 11h1.5a2.5 2.5 0 0 1 0 5H16M8 3v3M12 3v3"/></svg></span>Desayuno</button>
+      <button type="button" role="tab" aria-selected="false" data-t="3" style="--glow:#e2483a"><span class="luz"><svg viewBox="0 0 24 24"><circle cx="5.5" cy="16.5" r="3"/><circle cx="18.5" cy="16.5" r="3"/><path d="M5.5 16.5 9 10h5l4.5 6.5M9 10 7.5 7H5M14 10l1.5-3H18"/></svg></span>Tu moto</button>
+      <button type="button" role="tab" aria-selected="false" data-t="4" style="--glow:#53c27a"><span class="luz"><svg viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 0 1 15 0M8 12a4 4 0 0 1 8 0"/><circle cx="12" cy="13" r="1.3"/><path d="M12 15v5"/></svg></span>Wifi y calor</button>
+      <button type="button" role="tab" aria-selected="false" data-t="5" style="--glow:#c58bf0"><span class="luz"><svg viewBox="0 0 24 24"><circle cx="7" cy="9" r="1.8"/><circle cx="12" cy="6.5" r="1.8"/><circle cx="17" cy="9" r="1.8"/><path d="M8 17c0-3 2-5 4-5s4 2 4 5c0 1.5-1.5 2-4 2s-4-.5-4-2z"/></svg></span>Mascotas</button>
+    </div>
+    <div class="mp-tab__grid">
+      <figure class="mp-tab__foto"><img src="./fotos/matrimonial.webp" alt="" data-t-img></figure>
+      <div aria-live="polite">
+        <p class="mp-tab__et" data-t-et></p>
+        <p class="mp-tab__tit" data-t-tit></p>
+        <p class="mp-tab__txt" data-t-txt></p>
+        <div class="mp-acc"><button type="button" data-t-sumar>Consultar esta habitación</button><span data-t-msg></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--tablero" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Armá tu consulta</h2><p class="catalogo__intro" data-reveal>Elegí la habitación y poné tus fechas y cuántos vienen. La consulta les llega armada por WhatsApp.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="mp-gal" aria-labelledby="mp-gal-tit">
+  <div class="wrap">
+    <h2 id="mp-gal-tit" data-reveal>La posada por dentro y por fuera</h2>
+    <p data-reveal>Madera, vista a las sierras y detalles moteros.</p>
+    <div class="mp-gal__fila" data-reveal>
+      <figure><img src="./fotos/balcon.webp" alt="Balcón de madera a lo largo de las habitaciones, con árboles y cielo" loading="lazy"><figcaption>El balcón de las habitaciones</figcaption></figure>
+      <figure><img src="./fotos/bano.webp" alt="Baño revestido en madera con espejo y lavatorio" loading="lazy"><figcaption>Baño privado</figcaption></figure>
+      <figure><img src="./fotos/arbol-vista.webp" alt="Vista al valle desde la posada, entre un árbol y una rueda de carreta" loading="lazy"><figcaption>Vista al valle</figcaption></figure>
+      <figure><img src="./fotos/catrina.webp" alt="Catrina de cerámica en una baranda, con las sierras atrás" loading="lazy"><figcaption>Detalles de la casa</figcaption></figure>
+      <figure><img src="./fotos/gato.webp" alt="Gato atigrado tomando sol en el deck" loading="lazy"><figcaption>Uno de los anfitriones</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís dónde dormir</h3><p>Habitación compartida o matrimonial.</p></li>
+      <li data-reveal><h3>Ponés fechas y cuántos son</h3><p>Si vienen en grupo, sumalos a todos.</p></li>
+      <li data-reveal><h3>Te responden por WhatsApp</h3><p>Con disponibilidad y tarifas.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Moto Posada Yacanto, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Es solo para motoviajeros?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, es un hospedaje solo para motoviajeros.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde queda?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Villa Yacanto de Calamuchita, Córdoba, a 3 cuadras de la plaza.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué habitaciones tienen?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Habitaciones compartidas con baño privado y una habitación matrimonial.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué incluye?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Desayuno, cochera techada para la moto, wifi Starlink, calefacción y quincho equipado con asador.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Puedo ir con mi mascota?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, la posada es pet friendly.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Las tarifas te las pasan por WhatsApp al consultar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Moto Posada Yacanto</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/motoposada_yacanto/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@motoposada_yacanto</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493492315233" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 3492 31-5233</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Moto Posada Yacanto</strong> · A 3 cuadras de la plaza · Villa Yacanto de Calamuchita, Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Verano en Calamuchita</p>
+    <h2 id="navidad-tit">Unas noches en las sierras, con la moto</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te responden por WhatsApp con fechas y tarifas.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Moto Posada Yacanto lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"moto-posada-yacanto","marca":"Moto Posada Yacanto","mayorista":false,"reserva":{"maxPersonas":12},"textos":{"sumar":"Quiero esta","sumado":"Listo","titulo":"Tu consulta","vacio":"Elegí una habitación y volvé acá a poner las fechas.","enviar":"Mandar consulta","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada a Moto Posada Yacanto por WhatsApp. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"matrimonial","nombre":"Habitación matrimonial","cat":"Villa Yacanto","detalle":"Cama matrimonial y baño privado, toda en madera.","sinCantidad":true,"arte":{"src":"matrimonial","pos":"50% 55%"}},{"id":"compartida","nombre":"Habitación compartida","cat":"Villa Yacanto","detalle":"Cuchetas y baño privado, para venir con el grupo.","sinCantidad":true,"arte":{"src":"cuchetas","pos":"50% 55%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('moto-posada-yacanto');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const T = [
+  ['Habitación', 'Matrimonial', 'Cama matrimonial y baño privado, toda revestida en madera.', 'matrimonial', 'Habitación matrimonial de madera con cama y almohadones', 'matrimonial'],
+  ['Habitaciones', 'Compartidas', 'Cuchetas de madera y baño privado. Para venir con el grupo de la ruta.', 'cuchetas', 'Habitación compartida con cuchetas de madera', 'compartida'],
+  ['Para arrancar', 'Desayuno con vista', 'El desayuno para empezar el día, mirando el valle y las sierras.', 'galeria-vista', 'Vista al valle y a las sierras desde la posada'],
+  ['Tu moto', 'Cochera techada', 'Cochera techada y segura para la moto, y un taller amigo si algo falla en la ruta.', 'moto-hierro', 'Moto de hierro soldada en un poste de madera'],
+  ['Conectado', 'Wifi Starlink y calefacción', 'Wifi Starlink en toda la posada y calefacción para las noches frías de la sierra.', 'vista-sierras', 'Las sierras y el valle de Calamuchita desde la posada'],
+  ['Pet friendly', 'Vení con tu mascota', 'La posada es pet friendly, y los de la casa te reciben en el deck.', 'perro', 'Perro negro descansando en el deck de madera'],
+];
+const img = document.querySelector('[data-t-img]');
+const et = document.querySelector('[data-t-et]');
+const tit = document.querySelector('[data-t-tit]');
+const txt = document.querySelector('[data-t-txt]');
+const bt = document.querySelector('[data-t-sumar]');
+const msg = document.querySelector('[data-t-msg]');
+const grid = document.querySelector('.mp-tab__grid');
+let act = 0;
+function pintar(i, anim) {
+  const d = T[i];
+  const glow = document.querySelector('[data-t="' + i + '"]').style.getPropertyValue('--glow');
+  grid.style.setProperty('--glow', glow);
+  et.textContent = d[0]; tit.textContent = d[1]; txt.textContent = d[2];
+  bt.hidden = !d[5]; msg.textContent = '';
+  if (anim) {
+    animate(img, { opacity: [1, 0], duration: dur(150), onComplete: () => { img.src = './fotos/' + d[3] + '.webp'; img.alt = d[4]; animate(img, { opacity: [0, 1], scale: [1.03, 1], duration: dur(480), ease: 'outQuart' }); } });
+    animate([et, tit, txt], { opacity: [0, 1], translateX: [-10, 0], duration: dur(360), delay: (el, k) => k * 50, ease: 'outQuart' });
+    const luz = document.querySelector('[data-t="' + i + '"] .luz');
+    animate(luz, { scale: [0.86, 1], duration: dur(420), ease: 'outQuart' });
+  } else { img.alt = d[4]; }
+}
+document.querySelectorAll('[data-t]').forEach((b) => b.addEventListener('click', () => {
+  const i = Number(b.dataset.t); if (i === act) return; act = i;
+  document.querySelectorAll('[data-t]').forEach((x) => x.setAttribute('aria-selected', x === b ? 'true' : 'false'));
+  pintar(i, true);
+}));
+bt?.addEventListener('click', () => {
+  const id = T[act][5]; if (!id) return;
+  const card = document.querySelector('.catalogo .prod[data-id="' + id + '"]');
+  const s = card?.querySelector('[data-sumar]'); if (s && s.textContent.trim() !== 'Listo') s.click();
+  msg.textContent = 'Listo, poné tus fechas.';
+  document.getElementById('catalogo')?.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth' });
+});
+pintar(0, false);
+T.forEach((d) => { const p = document.createElement('img'); p.src = './fotos/' + d[3] + '.webp'; });
+</script>
+</body>
+</html>
