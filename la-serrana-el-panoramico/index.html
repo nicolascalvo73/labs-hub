@@ -22,7 +22,7 @@
 }
 .sp-logo { display: inline-flex; align-items: center; gap: .5rem; font-family: 'Young Serif', serif; font-size: 1.05rem; color: #2f5e45; }
 .sp-logo img { border-radius: 50%; flex: none; }
-.sp-logo > span { line-height: 1.1; }
+.sp-logo > span { line-height: 1.1; white-space: normal; }
 @media (max-width: 30rem) { .sp-logo { font-size: .9rem; } .sp-logo > span { max-width: 8.5rem; } }
 .sp-logo i { font-family: 'Kalam', cursive; font-style: normal; color: #9a5a1c; }
 .sp-hero { padding-block: clamp(1.4rem, 5vw, 3rem); }
@@ -94,7 +94,7 @@
     </div>
     <div class="sp-hero__fotos" data-reveal>
       <figure><img src="./fotos/serrana-casa.webp" alt="Casa blanca de La Serrana en un parque con un pino grande"><figcaption>La Serrana</figcaption></figure>
-      <figure><img src="./fotos/pan-vista.webp" alt="Vista a las sierras de Tanti desde El Panorámico"><figcaption>El Panorámico</figcaption></figure>
+      <figure><img src="./fotos/vista-sierras.webp" alt="Vista a las sierras de Tanti desde El Panorámico"><figcaption>El Panorámico</figcaption></figure>
     </div>
   </div>
 </section>
@@ -210,7 +210,7 @@
   </div>
 </dialog>
 
-<script type="application/json" id="catalogo-data">{"slug":"la-serrana-el-panoramico","marca":"La Serrana y El Panorámico","mayorista":false,"reserva":{"maxPersonas":6},"textos":{"sumar":"Quiero este","sumado":"Listo","titulo":"Tu consulta","vacio":"Elegí la casa o el departamento y volvé acá a poner las fechas.","enviar":"Mandar consulta","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada a La Serrana y El Panorámico por mensaje. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"serrana","nombre":"Casa La Serrana","cat":"Tanti","detalle":"Para 6 personas, con parque y árboles.","sinCantidad":true,"arte":{"src":"serrana-pino","pos":"50% 55%"}},{"id":"panoramico","nombre":"Departamento El Panorámico","cat":"Tanti","detalle":"Con vista a las sierras y asador. Pet friendly.","sinCantidad":true,"arte":{"src":"pan-vista","pos":"50% 60%"}}]}</script>
+<script type="application/json" id="catalogo-data">{"slug":"la-serrana-el-panoramico","marca":"La Serrana y El Panorámico","mayorista":false,"reserva":{"maxPersonas":6},"textos":{"sumar":"Quiero este","sumado":"Listo","titulo":"Tu consulta","vacio":"Elegí la casa o el departamento y volvé acá a poner las fechas.","enviar":"Mandar consulta","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada a La Serrana y El Panorámico por mensaje. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"serrana","nombre":"Casa La Serrana","cat":"Tanti","detalle":"Para 6 personas, con parque y árboles.","sinCantidad":true,"arte":{"src":"serrana-pino","pos":"50% 55%"}},{"id":"panoramico","nombre":"Departamento El Panorámico","cat":"Tanti","detalle":"Con vista a las sierras y asador. Pet friendly.","sinCantidad":true,"arte":{"src":"vista-sierras","pos":"50% 70%"}}]}</script>
 <script type="module">
 import { iniciar } from '/mondi-kit/catalogo.js';
 import { arte } from './arte.js';
@@ -226,7 +226,7 @@ const L = {
   serrana: { id: 'serrana', nom: 'La Serrana', tipo: 'Casa con parque', datos: ['Capacidad para 6 personas', 'Parque amplio con pinos y árboles', 'Escalera al jardín', 'Gorra personalizada de regalo al llegar'],
     fotos: [['serrana-casa', 'Casa blanca de La Serrana junto a un pino'], ['serrana-escalera', 'Escalera que sube a la casa'], ['serrana-parque', 'Parque con árboles y la sierra al fondo'], ['serrana-pino', 'Casa de La Serrana vista desde el parque']] },
   panoramico: { id: 'panoramico', nom: 'El Panorámico', tipo: 'Departamento con vista', datos: ['Vista a las sierras de Tanti', 'Asador con vista', 'Cocina con heladera y microondas', 'Pet friendly', 'Gorra personalizada de regalo al llegar'],
-    fotos: [['pan-vista', 'Vista a las sierras desde El Panorámico'], ['pan-living', 'Pasillo al living y la cocina, con escalera de hierro'], ['pan-entrada', 'Entrada con mesa auxiliar y repisas'], ['pan-cocina', 'Cocina con heladera y microondas'], ['vista-sierras', 'Las sierras y el pueblo desde la terraza']] },
+    fotos: [['vista-sierras', 'Vista a las sierras desde El Panorámico'], ['pan-living', 'Pasillo al living y la cocina, con escalera de hierro'], ['pan-entrada', 'Entrada con mesa auxiliar y repisas'], ['pan-cocina', 'Cocina con heladera y microondas'], ['pan-vista', 'Las sierras y el cielo de Tanti']] },
 };
 const tira = document.querySelector('[data-tira]');
 const nom = document.querySelector('[data-f-nom]');
