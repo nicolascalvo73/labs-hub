@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Edelmira · Cabaña para 2 con pileta privada a orillas del arroyo San Javier, Traslasierra</title>
+<meta name="description" content="La Edelmira es una cabaña para 2 en San Javier, Traslasierra, con pileta privada, parrillero propio y costa de arroyo. Poné tus fechas y mandá la consulta.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#8c3b2c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%238c3b2c%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2213%22%20r%3D%225%22%20fill%3D%22%23f2c27b%22%2F%3E%3Cpath%20d%3D%22M5%2024c4-3%207-3%2011%200s7%203%2011%200%22%20fill%3D%22none%22%20stroke%3D%22%232bb5c4%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.la-edelmira {
+  --bg: #f6efe6; --fg: #2a1d18; --muted: #6b5b52; --surface: #fffaf4; --surface-2: #efe3d6;
+  --line: #e6d8c8; --line-strong: #cdb39c; --accent: #8c3b2c; --accent-fg: #fff; --accent-text: #8c3b2c;
+  --radius: 18px; --radius-op: 12px; --radius-btn: 999px; --font-display: 'Gloock', Georgia, serif; --font-body: 'Instrument Sans', system-ui, sans-serif;
+  --font-card: 'Gloock', Georgia, serif; --card-weight: 400; --display-weight: 400; --arte-bg: #ead9c8; --ok: #2f5d3a; --ok-fg: #fff;
+  --aviso-bg: #8c3b2c; --aviso-fg: #fff;
+}
+.ed-logo { font-family: 'Gloock', serif; font-size: 1.3rem; color: #8c3b2c; display: inline-flex; align-items: baseline; gap: .45rem; }
+.ed-logo small { font-family: 'Instrument Sans', sans-serif; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: #2f5d3a; }
+.ed-hero { padding-block: clamp(1.4rem, 5vw, 3rem); }
+.ed-hero__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .ed-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: center; gap: 3rem; } }
+.ed-hero__grid > * { min-width: 0; }
+.ed-hero__kick { margin: 0 0 .5rem; color: #2f5d3a; font-weight: 600; font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; }
+.ed-hero h1 { font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(2.3rem, 1.3rem + 4.2vw, 4.4rem); line-height: 1.02; margin: 0 0 1rem; color: #8c3b2c; max-width: 12ch; }
+.ed-hero__sub { margin: 0 0 1.2rem; max-width: 30rem; color: var(--muted); font-size: 1.05rem; }
+.ed-chips { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0; padding: 0; list-style: none; }
+.ed-chips li { padding: .4rem .8rem; border-radius: 999px; background: var(--surface-2); font-size: .9rem; }
+.ed-hero__foto { margin: 0; position: relative; }
+.ed-hero__foto img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 200px 200px 18px 18px; }
+/* Un día */
+.ed-dia { background: #2a1d18; color: #f6efe6; padding-block: clamp(2.4rem, 6vw, 4rem); }
+.ed-dia h2 { font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(1.9rem, 1.1rem + 2.8vw, 3rem); margin: 0 0 .4rem; }
+.ed-dia > .wrap > p { margin: 0 0 1.2rem; color: #d9cbbf; max-width: 34rem; }
+.ed-cielo { position: relative; height: 90px; margin: 0 0 .4rem; }
+.ed-cielo svg { width: 100%; height: 100%; overflow: visible; display: block; }
+.ed-cielo path { fill: none; stroke: rgba(246,239,230,.3); stroke-width: 1.5; stroke-dasharray: 3 6; }
+.ed-sol { position: absolute; left: 0; top: 0; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; background: #f2c27b; box-shadow: 0 0 24px rgba(242,194,123,.6); }
+.ed-horas { display: grid; grid-template-columns: repeat(4, 1fr); gap: .35rem; margin: 0 0 1.2rem; }
+.ed-horas button { min-height: 46px; border: 1px solid rgba(246,239,230,.28); background: transparent; color: #f6efe6; border-radius: 999px; font: 600 .92rem 'Instrument Sans', sans-serif; cursor: pointer; }
+.ed-horas button[aria-selected="true"] { background: #f6efe6; color: #2a1d18; border-color: #f6efe6; }
+.ed-horas button:focus-visible { outline: 2px solid #f2c27b; outline-offset: 2px; }
+.ed-dia__grid { display: grid; gap: 1.2rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 54rem) { .ed-dia__grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 2.6rem; align-items: center; } }
+.ed-dia__grid > * { min-width: 0; }
+.ed-dia__foto { margin: 0; border-radius: 18px; overflow: hidden; aspect-ratio: 1; background: #3a2a23; }
+.ed-dia__foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ed-dia__hora { margin: 0 0 .3rem; color: #f2c27b; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; font-size: .8rem; }
+.ed-dia__tit { font-family: 'Gloock', serif; font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.2rem); line-height: 1.1; margin: 0 0 .6rem; }
+.ed-dia__txt { margin: 0 0 1.2rem; color: #e4d8cd; max-width: 30rem; }
+.ed-acc button { min-height: 48px; padding: 0 1.4rem; border-radius: 999px; border: 0; background: #c97b5a; color: #fff; font: 600 1rem 'Instrument Sans', sans-serif; cursor: pointer; }
+.ed-acc span { margin-left: .8rem; color: #f2c27b; font-weight: 500; }
+.catalogo--dia .catalogo__head h2 { font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(1.8rem, 1.2rem + 2.4vw, 2.7rem); color: #8c3b2c; }
+.catalogo--dia .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--dia .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--dia .prod__arte { aspect-ratio: 4 / 3; }
+/* Adentro */
+.ed-adentro { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.ed-adentro h2 { font-family: 'Gloock', serif; font-weight: 400; font-size: clamp(1.7rem, 1.1rem + 2.2vw, 2.5rem); color: #8c3b2c; margin: 0 0 1rem; }
+.ed-adentro__grid { display: grid; gap: .7rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (min-width: 52rem) { .ed-adentro__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.ed-adentro figure { margin: 0; }
+.ed-adentro img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 14px; }
+.ed-adentro figcaption { margin: .4rem 0 0; font-size: .9rem; color: var(--muted); }
+
+</style>
+</head>
+<body class="la-edelmira sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para La Edelmira. Fotos de su Instagram. Tarifas, cuotas y disponibilidad se confirman por mensaje.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="ed-logo">La Edelmira <small>San Javier</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="ed-hero">
+  <div class="wrap ed-hero__grid">
+    <div>
+      <p class="ed-hero__kick" data-rise>San Javier · Traslasierra</p>
+      <h1 data-split>Una cabaña para dos, a orillas del arroyo</h1>
+      <p class="ed-hero__sub" data-rise>Sin compartir espacios: pileta privada, parrillero propio y la costa del arroyo San Javier, camino al Champaquí y cerca de la plaza.</p>
+      <ul class="ed-chips" data-rise><li>Para 2 personas</li><li>Pileta privada</li><li>Parrillero propio</li><li>Costa de arroyo</li></ul>
+    </div>
+    <figure class="ed-hero__foto" data-reveal><img src="./fotos/galeria.webp" alt="Galería de la cabaña con monstera, vasijas de barro y paredes de adobe"></figure>
+  </div>
+</section>
+<section class="ed-dia" aria-labelledby="ed-dia-tit">
+  <div class="wrap">
+    <h2 id="ed-dia-tit" data-reveal>Un día en La Edelmira</h2>
+    <p data-reveal>Tocá una hora y mirá cómo se vive la cabaña.</p>
+    <div class="ed-cielo" aria-hidden="true">
+      <svg viewBox="0 0 400 90" preserveAspectRatio="none"><path d="M10 85 Q200 -40 390 85" data-arco/></svg>
+      <span class="ed-sol" data-sol></span>
+    </div>
+    <div class="ed-horas" role="tablist" aria-label="Momento del día">
+      <button type="button" role="tab" aria-selected="true" data-h="0">Mañana</button>
+      <button type="button" role="tab" aria-selected="false" data-h="1">Mediodía</button>
+      <button type="button" role="tab" aria-selected="false" data-h="2">Tarde</button>
+      <button type="button" role="tab" aria-selected="false" data-h="3">Noche</button>
+    </div>
+    <div class="ed-dia__grid">
+      <figure class="ed-dia__foto"><img src="./fotos/mesa-galeria.webp" alt="" data-d-img></figure>
+      <div aria-live="polite">
+        <p class="ed-dia__hora" data-d-hora></p>
+        <p class="ed-dia__tit" data-d-tit></p>
+        <p class="ed-dia__txt" data-d-txt></p>
+        <div class="ed-acc"><button type="button" data-d-sumar>Consultar fechas</button><span data-d-msg></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--dia" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Consultá tus fechas</h2><p class="catalogo__intro" data-reveal>Poné cuándo llegan. La consulta les llega armada y te responden con tarifas y disponibilidad.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="ed-adentro" aria-labelledby="ed-ad-tit">
+  <div class="wrap">
+    <h2 id="ed-ad-tit" data-reveal>Por dentro</h2>
+    <div class="ed-adentro__grid" data-reveal>
+      <figure><img src="./fotos/living.webp" alt="Living con sillón de mantas a rayas y ventanales de vidrios de colores" loading="lazy"><figcaption>Living con ventanales</figcaption></figure>
+      <figure><img src="./fotos/comedor.webp" alt="Comedor con mesa de madera, repisas y un mosaico en la pared" loading="lazy"><figcaption>Kitchenette equipada</figcaption></figure>
+      <figure><img src="./fotos/dormitorio.webp" alt="Dormitorio con cama, ventana de madera y un corazón colgado en la puerta" loading="lazy"><figcaption>Dormitorio con aire acondicionado</figcaption></figure>
+      <figure><img src="./fotos/pared-adobe.webp" alt="Pared de adobe con base de piedras del arroyo" loading="lazy"><figcaption>Adobe y piedra</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Ponés tus fechas</h3><p>Llegada y salida, para dos personas.</p></li>
+      <li data-reveal><h3>Mandás la consulta por mensaje</h3><p>Si es una escapada de regalo, marcalo.</p></li>
+      <li data-reveal><h3>Te responden ellos</h3><p>Con tarifas, cuotas y cómo se reserva.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a La Edelmira, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde queda?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En San Javier, Traslasierra, sobre el arroyo San Javier, camino al Champaquí y cerca de la plaza principal.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para cuántas personas es?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Es una cabaña exclusiva para 2 personas.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué tiene?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Pileta privada, parrillero propio, dormitorio con aire acondicionado, kitchenette equipada y estacionamiento techado.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Se puede pagar en cuotas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Para el verano 2027 ofrecen 3 pagos sin interés. Te lo confirman al consultar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Las tarifas te las pasan por mensaje al consultar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a La Edelmira</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/laedelmira.sanjavier/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@laedelmira.sanjavier</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>La Edelmira</strong> · A orillas del arroyo San Javier · Traslasierra, Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Verano en Traslasierra</p>
+    <h2 id="navidad-tit">Unos días para dos junto al arroyo</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te responden con fechas y tarifas.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y La Edelmira lo ve en el mensaje.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"la-edelmira","marca":"La Edelmira","mayorista":false,"reserva":{"maxPersonas":2},"textos":{"sumar":"Quiero esta","sumado":"Listo","titulo":"Tu consulta","vacio":"Sumá la cabaña y volvé acá a poner las fechas.","enviar":"Mandar consulta","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada a La Edelmira por mensaje. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"cabana","nombre":"Cabaña La Edelmira","cat":"San Javier","detalle":"Para 2 personas, con pileta privada, parrillero propio y estacionamiento techado.","sinCantidad":true,"arte":{"src":"pileta","pos":"50% 60%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('la-edelmira');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const D = [
+  ['Mañana', 'Desayuno en la galería', 'Entre la monstera y las vasijas de barro, sin mirar la hora.', 'mesa-galeria', 'Mesa celeste en la galería, junto a una monstera'],
+  ['Mediodía', 'La pileta es solo para ustedes', 'Una pileta privada, rodeada de monte, sin compartir espacios.', 'pileta', 'Pileta privada con reposeras naranjas'],
+  ['Tarde', 'Bajar al arroyo', 'La cabaña está sobre la costa del arroyo San Javier.', 'arroyo', 'Arroyo San Javier entre piedras y árboles'],
+  ['Noche', 'Parrillero propio', 'Para cerrar el día con un asado a orillas del monte.', 'galeria', 'Galería de la cabaña con faroles y plantas'],
+];
+const img = document.querySelector('[data-d-img]');
+const hora = document.querySelector('[data-d-hora]');
+const tit = document.querySelector('[data-d-tit]');
+const txt = document.querySelector('[data-d-txt]');
+const sol = document.querySelector('[data-sol]');
+const cielo = document.querySelector('.ed-cielo');
+const msg = document.querySelector('[data-d-msg]');
+const POS = [[0.08, 0.8], [0.5, 0.05], [0.82, 0.45], [0.97, 0.98]];
+let act = 0;
+function moverSol(i, anim) {
+  const w = cielo.clientWidth, h = cielo.clientHeight;
+  const [x, y] = POS[i];
+  const props = { translateX: x * w, translateY: y * h, opacity: i === 3 ? 0.35 : 1, duration: anim ? dur(700) : 0, ease: 'inOutSine' };
+  animate(sol, props);
+}
+function pintar(i, anim) {
+  const d = D[i];
+  hora.textContent = d[0]; tit.textContent = d[1]; txt.textContent = d[2];
+  if (anim) {
+    animate(img, { opacity: [1, 0], duration: dur(160), onComplete: () => { img.src = './fotos/' + d[3] + '.webp'; img.alt = d[4]; animate(img, { opacity: [0, 1], scale: [1.04, 1], duration: dur(520), ease: 'outQuart' }); } });
+    animate([tit, txt], { opacity: [0, 1], translateY: [8, 0], duration: dur(380), ease: 'outQuart' });
+  } else { img.alt = d[4]; }
+  moverSol(i, anim);
+}
+document.querySelectorAll('[data-h]').forEach((b) => b.addEventListener('click', () => {
+  const i = Number(b.dataset.h); if (i === act) return; act = i;
+  document.querySelectorAll('[data-h]').forEach((x) => x.setAttribute('aria-selected', x === b ? 'true' : 'false'));
+  pintar(i, true);
+}));
+document.querySelector('[data-d-sumar]')?.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="cabana"]');
+  const bt = card?.querySelector('[data-sumar]'); if (bt && bt.textContent.trim() !== 'Listo') bt.click();
+  msg.textContent = 'Listo, poné tus fechas.';
+  document.getElementById('catalogo')?.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth' });
+});
+pintar(0, false);
+window.addEventListener('resize', () => moverSol(act, false));
+D.forEach((d) => { const p = document.createElement('img'); p.src = './fotos/' + d[3] + '.webp'; });
+</script>
+</body>
+</html>
