@@ -230,11 +230,12 @@ const txt = document.querySelector('[data-d-txt]');
 const sol = document.querySelector('[data-sol]');
 const cielo = document.querySelector('.ed-cielo');
 const msg = document.querySelector('[data-d-msg]');
-const POS = [[0.08, 0.8], [0.5, 0.05], [0.82, 0.45], [0.97, 0.98]];
+const TS = [0.12, 0.5, 0.8, 0.97];
+const arco = (t) => [((1 - t) ** 2 * 10 + 2 * t * (1 - t) * 200 + t * t * 390) / 400, ((1 - t) ** 2 * 85 + 2 * t * (1 - t) * -40 + t * t * 85) / 90];
 let act = 0;
 function moverSol(i, anim) {
   const w = cielo.clientWidth, h = cielo.clientHeight;
-  const [x, y] = POS[i];
+  const [x, y] = arco(TS[i]);
   const props = { translateX: x * w, translateY: y * h, opacity: i === 3 ? 0.35 : 1, duration: anim ? dur(700) : 0, ease: 'inOutSine' };
   animate(sol, props);
 }
