@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quebrada del Viento · Cabañas con pileta y desayuno en Los Hornillos, Traslasierra</title>
+<meta name="description" content="Quebrada del Viento: cabañas tipo loft y de dos dormitorios para hasta 5 personas en Los Hornillos, con desayuno, pileta grande y cochera. Elegí tu cabaña y mandá la consulta.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#26294a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%2326294a%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2216%22%20r%3D%225%22%20fill%3D%22none%22%20stroke%3D%22%23efe6d6%22%20stroke-width%3D%222.4%22%2F%3E%3Cpath%20d%3D%22M17%2016h10M23%2016v4M26%2016v3%22%20stroke%3D%22%23efe6d6%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=DM+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.quebrada-del-viento {
+  --bg: #f8f3ea; --fg: #222019; --muted: #5e584c; --surface: #fffdf8; --surface-2: #efe6d6;
+  --line: #e3d8c4; --line-strong: #c9b998; --accent: #26294a; --accent-fg: #fff; --accent-text: #26294a;
+  --radius: 10px; --radius-op: 10px; --radius-btn: 999px; --font-display: 'Bricolage Grotesque', system-ui, sans-serif; --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-card: 'Bricolage Grotesque', system-ui, sans-serif; --card-weight: 700; --display-weight: 700; --arte-bg: #efe6d6; --ok: #4f6b3a; --ok-fg: #fff;
+  --aviso-bg: #26294a; --aviso-fg: #efe6d6;
+}
+.qv-logo { display: inline-flex; flex-direction: column; line-height: 1; font: 700 1.15rem 'Bricolage Grotesque', sans-serif; color: #26294a; letter-spacing: -.01em; }
+.qv-logo small { font: 600 1rem 'Caveat', cursive; color: #b4532f; letter-spacing: 0; margin-bottom: .05rem; }
+.qv-mano { font-family: 'Caveat', cursive; font-weight: 600; color: #b4532f; }
+/* Hero */
+.qv-hero { padding-block: clamp(1.2rem, 4vw, 2.8rem); }
+.qv-hero__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .qv-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: center; } }
+.qv-hero__grid > * { min-width: 0; }
+.qv-hero__kick { margin: 0 0 .3rem; font-size: 1.6rem; }
+.qv-hero h1 { font: 700 clamp(2.4rem, 1.3rem + 4.4vw, 4.6rem)/.98 'Bricolage Grotesque', sans-serif; letter-spacing: -.025em; margin: 0 0 1rem; color: #26294a; }
+.qv-hero__sub { margin: 0 0 1.3rem; max-width: 30rem; color: var(--muted); font-size: 1.05rem; }
+.qv-hero__inc { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0; padding: 0; list-style: none; }
+.qv-hero__inc li { padding: .4rem .8rem; border-radius: 999px; background: #efe6d6; border: 1px solid var(--line-strong); font-size: .88rem; }
+.qv-hero__fotos { position: relative; margin: 0; padding: 0 0 1.6rem 1.2rem; }
+.qv-hero__fotos img { display: block; width: 100%; object-fit: cover; border-radius: 4px; background: #fff; border: 8px solid #fff; box-shadow: 0 10px 24px rgba(38,41,74,.16); }
+.qv-hero__fotos .a { aspect-ratio: 5 / 4; transform: rotate(-1.5deg); }
+.qv-hero__fotos .b { position: absolute; width: 46%; right: -.4rem; bottom: 0; aspect-ratio: 1; transform: rotate(3deg); }
+.qv-hero__fotos .cinta { position: absolute; top: -.6rem; left: 42%; width: 5.5rem; height: 1.4rem; background: rgba(201,185,152,.75); transform: rotate(-4deg); }
+@media (max-width: 55.99rem) { .qv-hero__fotos { order: -1; } }
+/* Llavero */
+.qv-llav { background: #26294a; color: #efe6d6; padding-block: clamp(2.6rem, 6vw, 4.4rem); }
+.qv-llav h2 { font: 700 clamp(1.9rem, 1.2rem + 2.8vw, 3rem)/1 'Bricolage Grotesque', sans-serif; letter-spacing: -.02em; margin: 0 0 .5rem; }
+.qv-llav > .wrap > p { margin: 0 0 1.4rem; color: #c9c7da; max-width: 34rem; }
+.qv-llav__grid { display: grid; gap: 1.6rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .qv-llav__grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 3rem; align-items: start; } }
+.qv-llav__grid > * { min-width: 0; }
+.qv-tablero { background: #6b4a30; background-image: repeating-linear-gradient(90deg, rgba(0,0,0,.08) 0 2px, transparent 2px 46px); border-radius: 8px; padding: 1rem .6rem 1.2rem; box-shadow: inset 0 0 0 3px #57391f; }
+.qv-ganchos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .4rem .2rem; margin: 0; padding: 0; list-style: none; }
+.qv-ganchos > * { min-width: 0; }
+.qv-llave { width: 100%; min-height: 128px; display: flex; flex-direction: column; align-items: center; gap: 0; padding: 0; border: 0; background: transparent; cursor: pointer; color: #efe6d6; font: inherit; }
+.qv-llave .gancho { width: 10px; height: 10px; border-radius: 50%; background: #c9b998; box-shadow: 0 2px 0 #3d2814; }
+.qv-llave svg { width: 40px; height: 92px; display: block; transform-origin: 50% 4px; }
+.qv-llave .tag { fill: #efe6d6; }
+.qv-llave[data-t="dorm"] .tag { fill: #e2b49a; }
+.qv-llave .num { font: 700 11px 'DM Sans', sans-serif; fill: #222019; }
+.qv-llave .metal { fill: none; stroke: #d9d4c4; stroke-width: 3; }
+.qv-llave[aria-pressed="true"] .tag { fill: #fff; }
+.qv-llave[aria-pressed="true"] .metal { stroke: #f2c94c; }
+.qv-llave:focus-visible { outline: 2px solid #f2c94c; outline-offset: 2px; border-radius: 6px; }
+.qv-tablero__ley { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: .8rem .4rem 0; font-size: .85rem; color: #ead9c3; }
+.qv-tablero__ley i { display: inline-block; width: .8rem; height: .8rem; border-radius: 2px; margin-right: .35rem; vertical-align: -.1rem; background: #efe6d6; }
+.qv-tablero__ley i.d { background: #e2b49a; }
+.qv-ficha { background: #f8f3ea; color: #222019; border-radius: 10px; padding: 1.3rem 1.3rem 1.4rem; }
+.qv-ficha__num { margin: 0; font-size: 1.5rem; }
+.qv-ficha h3 { margin: .1rem 0 .5rem; font: 700 1.6rem/1.1 'Bricolage Grotesque', sans-serif; color: #26294a; }
+.qv-ficha p { margin: 0 0 .9rem; color: var(--muted); }
+.qv-ficha dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .35rem .9rem; margin: 0 0 1.1rem; font-size: .95rem; }
+.qv-ficha dt { color: var(--muted); }
+.qv-ficha dd { margin: 0; font-weight: 600; }
+.qv-ficha button { min-height: 48px; padding: 0 1.4rem; border-radius: 999px; border: 0; background: #b4532f; color: #fff; font: 600 1rem 'DM Sans', sans-serif; cursor: pointer; }
+.qv-ficha__msg { display: block; margin-top: .6rem; color: #4f6b3a; font-weight: 600; min-height: 1.4em; }
+/* Incluido */
+.qv-inc { padding-block: clamp(2.4rem, 5vw, 3.8rem); }
+.qv-inc__grid { display: grid; gap: 1.6rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .qv-inc__grid { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 3rem; align-items: center; } }
+.qv-inc__grid > * { min-width: 0; }
+.qv-inc h2 { font: 700 clamp(1.9rem, 1.2rem + 2.6vw, 2.8rem)/1 'Bricolage Grotesque', sans-serif; letter-spacing: -.02em; color: #26294a; margin: 0 0 1rem; }
+.qv-lista { margin: 0; padding: 0; list-style: none; border-top: 1px dashed var(--line-strong); }
+.qv-lista li { display: grid; grid-template-columns: 1.6rem minmax(0, 1fr); gap: .5rem; align-items: center; padding: .62rem 0; border-bottom: 1px dashed var(--line-strong); }
+.qv-lista svg { width: 1.3rem; height: 1.3rem; }
+.qv-lista path { fill: none; stroke: #4f6b3a; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 24; stroke-dashoffset: 24; }
+.qv-lista.visto path { stroke-dashoffset: 0; transition: stroke-dashoffset .5s ease var(--d, 0s); }
+.qv-inc__fotos { display: grid; gap: .5rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.qv-inc__fotos > * { min-width: 0; }
+.qv-inc__fotos figure { margin: 0; }
+.qv-inc__fotos img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 6px; }
+.qv-inc__fotos .ancha { grid-column: span 2; }
+.qv-inc__fotos .ancha img { aspect-ratio: 16 / 9; }
+.qv-inc__fotos figcaption { margin: .3rem 0 0; font-size: .86rem; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .qv-lista path { stroke-dashoffset: 0; } }
+.catalogo--llavero .catalogo__head h2 { font: 700 clamp(1.9rem, 1.2rem + 2.4vw, 2.8rem)/1 'Bricolage Grotesque', sans-serif; color: #26294a; }
+.catalogo--llavero .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--llavero .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--llavero .prod__arte { aspect-ratio: 4 / 3; }
+
+</style>
+</head>
+<body class="quebrada-del-viento sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Quebrada del Viento. Fotos de su Instagram. Tarifas y disponibilidad se confirman por mensaje.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="qv-logo"><small>Cabañas</small>Quebrada del Viento</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="qv-hero">
+  <div class="wrap qv-hero__grid">
+    <div>
+      <p class="qv-hero__kick qv-mano" data-rise>Los Hornillos, Traslasierra</p>
+      <h1 data-split>Cabañas al pie de las sierras, con desayuno y pileta</h1>
+      <p class="qv-hero__sub" data-rise>Ocho cabañas para hasta 5 personas, con parque, pileta grande y la sierra de fondo. Tus perros también vienen.</p>
+      <ul class="qv-hero__inc" data-rise><li>Desayuno incluido</li><li>Pileta con solárium</li><li>Cochera techada</li><li>Pet friendly</li></ul>
+    </div>
+    <div class="qv-hero__fotos" data-reveal>
+      <span class="cinta" aria-hidden="true"></span>
+      <img class="a" src="./fotos/pileta.webp" alt="Pileta grande con borde de ladrillo, dos reposeras de madera y las sierras atrás">
+      <img class="b" src="./fotos/ventana.webp" alt="Cabaña de ladrillo con un cartel de madera que dice La Ventana, a contraluz" loading="lazy">
+    </div>
+  </div>
+</section>
+<section class="qv-llav" aria-labelledby="qv-llav-tit">
+  <div class="wrap">
+    <h2 id="qv-llav-tit" data-reveal>El tablero de llaves</h2>
+    <p data-reveal>Hay dos tipos de cabaña. Tocá una llave para ver cómo es y anotala en tu consulta.</p>
+    <div class="qv-llav__grid">
+      <div class="qv-tablero" data-reveal>
+        <ul class="qv-ganchos" data-llaves></ul>
+        <p class="qv-tablero__ley"><span><i></i>Loft (6)</span><span><i class="d"></i>Dos dormitorios (2)</span></p>
+      </div>
+      <div class="qv-ficha" aria-live="polite">
+        <p class="qv-ficha__num qv-mano" data-f-num></p>
+        <h3 data-f-tit></h3>
+        <p data-f-txt></p>
+        <dl><dt>Capacidad</dt><dd data-f-cap></dd><dt>Ambientes</dt><dd data-f-amb></dd></dl>
+        <button type="button" data-f-sumar>Consultar por este tipo</button>
+        <span class="qv-ficha__msg" data-f-msg></span>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--llavero" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Tu consulta</h2><p class="catalogo__intro" data-reveal>Poné las fechas y cuántos vienen. La consulta les llega armada por mensaje, con el tipo de cabaña que elegiste.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="qv-inc" aria-labelledby="qv-inc-tit">
+  <div class="wrap qv-inc__grid">
+    <div>
+      <h2 id="qv-inc-tit" data-reveal>Lo que ya viene con la cabaña</h2>
+      <ul class="qv-lista" data-lista>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5 11-11"/></svg>Desayuno</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5 11-11"/></svg>Ropa de cama y toallas</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5 11-11"/></svg>Wifi y TV</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5 11-11"/></svg>Pileta grande con solárium y piletas chicas</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5 11-11"/></svg>Parque con juegos para chicos</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5 11-11"/></svg>Asador propio en cada cabaña</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5 11-11"/></svg>Cochera techada junto a la cabaña</li>
+      </ul>
+    </div>
+    <div class="qv-inc__fotos" data-reveal>
+      <figure class="ancha"><img src="./fotos/sierra.webp" alt="Monte verde con el cordón de las sierras atrás, bajo un cielo con nubes" loading="lazy"><figcaption>La sierra, desde el complejo</figcaption></figure>
+      <figure><img src="./fotos/jardin.webp" alt="Parque con césped, una palmera chica, árboles y las sierras al fondo" loading="lazy"><figcaption>El parque</figcaption></figure>
+      <figure><img src="./fotos/parque.webp" alt="Césped recién cortado con árboles y una pérgola, y las sierras atrás" loading="lazy"><figcaption>Verde para los chicos y los perros</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la llave</h3><p>Loft o dos dormitorios, según cuántos son.</p></li>
+      <li data-reveal><h3>Ponés fechas y personas</h3><p>Hasta 5 por cabaña.</p></li>
+      <li data-reveal><h3>Te responden por mensaje</h3><p>Con disponibilidad y tarifa.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Quebrada del Viento, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde queda?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Los Hornillos, Traslasierra, Córdoba, al pie de las sierras.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para cuántas personas son las cabañas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Las tipo loft son para 2 a 4 personas y las de dos dormitorios para 3 a 5.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Incluye desayuno?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, el desayuno está incluido, igual que la ropa de cama, wifi y TV.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Puedo ir con mi perro?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, aceptan perros.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>La tarifa depende de la cabaña y de cuántos son. Te la pasan por mensaje al consultar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Quebrada del Viento</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/quebradadelviento/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@quebradadelviento</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Quebrada del Viento</strong> · Los Hornillos · Traslasierra, Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Verano en Traslasierra</p>
+    <h2 id="navidad-tit">Unos días en las sierras para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te responden con fechas y tarifas.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Quebrada del Viento lo ve en el mensaje.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"quebrada-del-viento","marca":"Quebrada del Viento","mayorista":false,"reserva":{"maxPersonas":5},"textos":{"sumar":"Quiero esta","sumado":"Listo","titulo":"Tu consulta","vacio":"Elegí una llave y volvé acá a poner las fechas.","enviar":"Mandar consulta","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada a Quebrada del Viento por mensaje. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"cabana","nombre":"Cabaña en Quebrada del Viento","cat":"Hasta 5 personas","detalle":"Desayuno, pileta, asador propio y cochera techada.","sinCantidad":true,"personalizar":"Tipo de cabaña","arte":{"src":"pileta","pos":"50% 60%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('quebrada-del-viento');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const T = {
+  loft: { tit: 'Cabaña tipo loft', txt: 'Un solo ambiente, sin habitaciones separadas del todo. Para parejas o familias chicas.', cap: '2 a 4 personas', amb: 'Un ambiente', nombre: 'Loft' },
+  dorm: { tit: 'Cabaña de dos dormitorios', txt: 'Dos habitaciones separadas. Las dos cabañas de este tipo están una al lado de la otra.', cap: '3 a 5 personas', amb: 'Dos dormitorios', nombre: 'Dos dormitorios' },
+};
+const tipos = ['loft', 'loft', 'loft', 'loft', 'loft', 'loft', 'dorm', 'dorm'];
+const ul = document.querySelector('[data-llaves]');
+const f = { num: document.querySelector('[data-f-num]'), tit: document.querySelector('[data-f-tit]'), txt: document.querySelector('[data-f-txt]'), cap: document.querySelector('[data-f-cap]'), amb: document.querySelector('[data-f-amb]'), msg: document.querySelector('[data-f-msg]') };
+tipos.forEach((t, i) => {
+  const li = document.createElement('li');
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'qv-llave'; b.dataset.t = t; b.dataset.i = String(i);
+  b.setAttribute('aria-pressed', 'false');
+  b.setAttribute('aria-label', 'Llave ' + (i + 1) + ': ' + T[t].tit);
+  b.innerHTML = '<span class="gancho"></span><svg viewBox="0 0 40 92" aria-hidden="true"><path class="metal" d="M20 4v10"/><circle class="metal" cx="20" cy="20" r="6"/><path class="metal" d="M20 26v18M20 34h5M20 40h4"/><rect class="tag" x="6" y="48" width="28" height="40" rx="5"/><circle cx="20" cy="55" r="2.4" fill="#6b4a30"/><text class="num" x="20" y="76" text-anchor="middle">' + (i + 1) + '</text></svg>';
+  li.append(b); ul.append(li);
+});
+const llaves = [...ul.querySelectorAll('.qv-llave')];
+let act = 0;
+function pintar(i, anim) {
+  const t = T[tipos[i]];
+  llaves.forEach((x, k) => x.setAttribute('aria-pressed', k === i ? 'true' : 'false'));
+  f.num.textContent = 'Llave ' + (i + 1);
+  f.tit.textContent = t.tit; f.txt.textContent = t.txt; f.cap.textContent = t.cap; f.amb.textContent = t.amb; f.msg.textContent = '';
+  if (anim) {
+    animate(llaves[i].querySelector('svg'), { rotate: [-9, 0], duration: dur(700), ease: 'outQuart' });
+    animate([f.tit, f.txt], { opacity: [0, 1], translateY: [8, 0], duration: dur(380), delay: (el, k) => k * 60, ease: 'outQuart' });
+  }
+}
+llaves.forEach((b) => b.addEventListener('click', () => { const i = Number(b.dataset.i); if (i === act) return; act = i; pintar(i, true); }));
+document.querySelector('[data-f-sumar]')?.addEventListener('click', () => {
+  const t = T[tipos[act]];
+  const card = document.querySelector('.catalogo .prod[data-id="cabana"]');
+  const p = card?.querySelector('[data-pers]');
+  if (p) { p.value = t.nombre; p.dispatchEvent(new Event('input', { bubbles: true })); }
+  const s = card?.querySelector('[data-sumar]'); if (s && s.textContent.trim() !== 'Listo') s.click();
+  f.msg.textContent = 'Anotada: ' + t.nombre + '. Poné tus fechas.';
+  document.getElementById('catalogo')?.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth' });
+});
+pintar(0, false);
+const lista = document.querySelector('[data-lista]');
+if (lista) {
+  [...lista.querySelectorAll('path')].forEach((p, k) => p.style.setProperty('--d', (k * 0.08) + 's'));
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { lista.classList.add('visto'); if (io.disconnect) io.disconnect(); } }, { threshold: 0.3 });
+    io.observe(lista);
+  } else lista.classList.add('visto');
+}
+</script>
+</body>
+</html>
