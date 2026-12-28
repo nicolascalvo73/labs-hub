@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cabañas Sierra Maestra · Cabañas para 5 con pileta y asador propio en Bialet Massé</title>
+<meta name="description" content="Cabañas Sierra Maestra: cabañas de dos dormitorios para hasta 5 personas, con asador y galería propios, pileta y juegos para chicos, en Bialet Massé. Poné tus fechas y mandá la consulta.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2f5d4b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%232f5d4b%22%2F%3E%3Cpath%20d%3D%22M6%2016a10%2010%200%200%201%2020%200z%22%20fill%3D%22%23f2c230%22%2F%3E%3Cpath%20d%3D%22M6%2016a10%2010%200%200%201%2010-10v10z%22%20fill%3D%22%23e2483a%22%2F%3E%3Cpath%20d%3D%22M16%206a10%2010%200%200%201%2010%2010H16z%22%20fill%3D%22%232b8fd1%22%2F%3E%3Cpath%20d%3D%22M16%2016v9%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.sierra-maestra {
+  --bg: #f5f1e7; --fg: #1f2a26; --muted: #59625c; --surface: #fffdf8; --surface-2: #e9e3d4;
+  --line: #e0d9c8; --line-strong: #c3b9a2; --accent: #2f5d4b; --accent-fg: #fff; --accent-text: #2f5d4b;
+  --radius: 14px; --radius-op: 10px; --radius-btn: 999px; --font-display: 'Young Serif', Georgia, serif; --font-body: 'Figtree', system-ui, sans-serif;
+  --font-card: 'Young Serif', Georgia, serif; --card-weight: 400; --display-weight: 400; --arte-bg: #dfe6dc; --ok: #2f5d4b; --ok-fg: #fff;
+  --aviso-bg: #2f5d4b; --aviso-fg: #fff;
+}
+.sm-logo { display: inline-flex; flex-direction: column; line-height: 1; font: 400 1.25rem 'Young Serif', serif; color: #2f5d4b; }
+.sm-logo small { font: 700 .62rem 'Figtree', sans-serif; letter-spacing: .2em; text-transform: uppercase; color: #1f2a26; margin-bottom: .2rem; }
+.sm-banderines { display: flex; gap: 0; height: 14px; overflow: hidden; }
+.sm-banderines i { flex: 1; clip-path: polygon(0 0, 100% 0, 50% 100%); }
+/* Hero */
+.sm-hero { padding-block: clamp(1.2rem, 4vw, 2.8rem); }
+.sm-hero__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .sm-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: center; } }
+.sm-hero__grid > * { min-width: 0; }
+.sm-hero__kick { margin: 0 0 .5rem; color: #2f5d4b; font-weight: 700; font-size: .85rem; letter-spacing: .16em; text-transform: uppercase; }
+.sm-hero h1 { font: 400 clamp(2.3rem, 1.3rem + 4.2vw, 4.3rem)/1.04 'Young Serif', serif; margin: 0 0 1rem; max-width: 13ch; }
+.sm-hero__sub { margin: 0 0 1.2rem; max-width: 31rem; color: var(--muted); font-size: 1.05rem; }
+.sm-datos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin: 0; padding: 0; list-style: none; max-width: 30rem; }
+.sm-datos li { padding: .55rem .75rem; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; font-size: .95rem; }
+.sm-datos li::before { content: ''; display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: .5rem; background: var(--c); }
+.sm-hero__fotos { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: .6rem; margin: 0; }
+.sm-hero__fotos img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 14px; }
+.sm-hero__fotos .a { aspect-ratio: 3 / 4; grid-row: span 2; }
+.sm-hero__fotos .b, .sm-hero__fotos .c { aspect-ratio: 1; }
+/* Estadía */
+.sm-est { background: #2f5d4b; color: #fff; padding-block: clamp(2.4rem, 6vw, 4rem); }
+.sm-est h2 { font: 400 clamp(1.9rem, 1.2rem + 2.6vw, 2.9rem)/1.05 'Young Serif', serif; margin: 0 0 .4rem; }
+.sm-est > .wrap > p { margin: 0 0 1.4rem; color: #d6e4dc; max-width: 34rem; }
+.sm-est__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .sm-est__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.6rem; align-items: start; } }
+.sm-est__grid > * { min-width: 0; }
+.sm-cont { display: flex; align-items: center; gap: 1rem; margin: 0 0 .6rem; }
+.sm-cont button { width: 52px; height: 52px; border-radius: 50%; border: 2px solid rgba(255,255,255,.5); background: transparent; color: #fff; font: 700 1.5rem 'Figtree', sans-serif; cursor: pointer; }
+.sm-cont button:disabled { opacity: .35; cursor: default; }
+.sm-cont button:focus-visible { outline: 2px solid #f2c230; outline-offset: 2px; }
+.sm-cont output { min-width: 4.5ch; font: 400 3.4rem/1 'Young Serif', serif; text-align: center; }
+.sm-cont span { font-size: 1.05rem; color: #d6e4dc; }
+.sm-barra { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; margin: 0 0 1.1rem; max-width: 26rem; }
+.sm-barra i { height: 10px; border-radius: 3px; background: rgba(255,255,255,.18); }
+.sm-barra i.on { background: var(--c); }
+.sm-canasta { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: .8rem; align-items: center; padding: .9rem 1rem; border-radius: 14px; border: 1px dashed rgba(255,255,255,.45); color: #d6e4dc; max-width: 30rem; }
+.sm-canasta svg { width: 40px; height: 40px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.sm-canasta.on { background: #fff; color: #1f2a26; border-style: solid; border-color: #fff; }
+.sm-canasta.on svg { stroke: #e2483a; }
+.sm-canasta b { display: block; font-weight: 700; }
+.sm-des { display: flex; align-items: center; gap: .8rem; margin: 1.1rem 0 0; cursor: pointer; font-size: 1rem; }
+.sm-des input { width: 26px; height: 26px; accent-color: #f2c230; }
+.sm-acc { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; margin-top: 1.2rem; }
+.sm-acc button { min-height: 48px; padding: 0 1.4rem; border-radius: 999px; border: 0; background: #f2c230; color: #1f2a26; font: 700 1rem 'Figtree', sans-serif; cursor: pointer; }
+.sm-acc span { color: #f2c230; }
+.sm-est figure { margin: 0; }
+.sm-est figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 14px; }
+.sm-est figcaption { margin: .5rem 0 0; color: #d6e4dc; font-size: .92rem; }
+/* Paseos */
+.sm-pas { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.sm-pas h2 { font: 400 clamp(1.8rem, 1.2rem + 2.2vw, 2.6rem)/1.05 'Young Serif', serif; margin: 0 0 .4rem; color: #2f5d4b; }
+.sm-pas > .wrap > p { margin: 0 0 1.1rem; color: var(--muted); max-width: 34rem; }
+.sm-pas ol { list-style: none; margin: 0 0 1.6rem; padding: 0; display: grid; gap: .5rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 46rem) { .sm-pas ol { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.sm-pas li { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: .7rem; align-items: center; padding: .7rem .9rem; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.sm-pas li span { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--c); color: #fff; font-weight: 700; }
+.sm-gal { display: grid; gap: .6rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (min-width: 52rem) { .sm-gal { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.sm-gal > * { min-width: 0; }
+.sm-gal figure { margin: 0; }
+.sm-gal img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 12px; }
+.sm-gal figcaption { margin: .35rem 0 0; font-size: .9rem; color: var(--muted); }
+.catalogo--noches .catalogo__head h2 { font: 400 clamp(1.8rem, 1.2rem + 2.4vw, 2.7rem)/1.05 'Young Serif', serif; color: #2f5d4b; }
+.catalogo--noches .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--noches .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--noches .prod__arte { aspect-ratio: 4 / 3; }
+
+</style>
+</head>
+<body class="sierra-maestra sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Cabañas Sierra Maestra. Fotos de su Instagram. Tarifas, desayuno y disponibilidad se confirman por WhatsApp.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="sm-logo"><small>Cabañas</small>Sierra Maestra</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<div class="sm-banderines" aria-hidden="true"><i style="background:#e2483a"></i><i style="background:#f2c230"></i><i style="background:#2b8fd1"></i><i style="background:#2f5d4b"></i><i style="background:#7b4fb8"></i><i style="background:#e2483a"></i><i style="background:#f2c230"></i><i style="background:#2b8fd1"></i><i style="background:#2f5d4b"></i><i style="background:#7b4fb8"></i><i style="background:#e2483a"></i><i style="background:#f2c230"></i></div>
+<section class="sm-hero">
+  <div class="wrap sm-hero__grid">
+    <div>
+      <p class="sm-hero__kick" data-rise>Bialet Massé · Valle de Punilla</p>
+      <h1 data-split>Un chapuzón con las sierras de fondo</h1>
+      <p class="sm-hero__sub" data-rise>Cabañas para hasta 5 personas, con asador y galería propios, pileta compartida y un parque con juegos para chicos, a 10 cuadras del centro.</p>
+      <ul class="sm-datos" data-rise>
+        <li style="--c:#e2483a">Hasta 5 personas</li><li style="--c:#f2c230">Asador propio</li>
+        <li style="--c:#2b8fd1">Pileta compartida</li><li style="--c:#7b4fb8">Juegos para chicos</li>
+      </ul>
+    </div>
+    <figure class="sm-hero__fotos" data-reveal>
+      <img class="a" src="./fotos/pileta.webp" alt="Pileta con reposeras y baranda de madera, con las sierras atrás">
+      <img class="b" src="./fotos/sombrillas.webp" alt="Galería con paraguas de colores colgados y un fogón de piedras adelante">
+      <img class="c" src="./fotos/fuego.webp" alt="Leña encendida en el asador">
+    </figure>
+  </div>
+</section>
+<section class="sm-est" aria-labelledby="sm-est-tit">
+  <div class="wrap">
+    <h2 id="sm-est-tit" data-reveal>Armá tu estadía</h2>
+    <p data-reveal>Contá las noches. Si te quedás 4 o más, te reciben con una canasta de bienvenida.</p>
+    <div class="sm-est__grid">
+      <div>
+        <div class="sm-cont">
+          <button type="button" data-menos aria-label="Una noche menos">−</button>
+          <output data-noches aria-live="polite">2</output>
+          <button type="button" data-mas aria-label="Una noche más">+</button>
+          <span data-noches-txt>noches</span>
+        </div>
+        <div class="sm-barra" aria-hidden="true"><i style="--c:#e2483a"></i><i style="--c:#f2c230"></i><i style="--c:#2b8fd1"></i><i style="--c:#8fd3a8"></i><i style="--c:#7b4fb8"></i><i style="--c:#e2483a"></i><i style="--c:#f2c230"></i></div>
+        <div class="sm-canasta" data-canasta>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 20h32l-4 20H12z"/><path d="M16 20c0-6 3.5-10 8-10s8 4 8 10"/><path d="M14 28h20M15 34h18"/></svg>
+          <span><b data-canasta-tit>Canasta de bienvenida</b><span data-canasta-txt>Sumá 2 noches más y te espera una canasta de bienvenida.</span></span>
+        </div>
+        <label class="sm-des"><input type="checkbox" data-desayuno> Quiero sumar el desayuno (se paga aparte, por persona)</label>
+        <div class="sm-acc"><button type="button" data-est-sumar>Consultar estas noches</button><span data-est-msg></span></div>
+      </div>
+      <figure data-reveal><img src="./fotos/pileta-sierras.webp" alt="Pileta cercada con galería, hamacas y las sierras atrás al atardecer" loading="lazy"><figcaption>La pileta y los juegos, con las Sierras Chicas atrás</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--noches" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Tu consulta</h2><p class="catalogo__intro" data-reveal>Poné las fechas y cuántos vienen. La consulta le llega armada a Yami por WhatsApp y te responde con tarifas y disponibilidad.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="sm-pas" aria-labelledby="sm-pas-tit">
+  <div class="wrap">
+    <h2 id="sm-pas-tit" data-reveal>Desde Bialet Massé</h2>
+    <p data-reveal>Lo que podés conocer saliendo de la cabaña.</p>
+    <ol data-reveal>
+      <li><span style="--c:#2b8fd1">1</span>El río Cosquín</li>
+      <li><span style="--c:#e2483a">2</span>Las Barrancas Bermejas</li>
+      <li><span style="--c:#2f5d4b">3</span>El sendero Buena Vista</li>
+      <li><span style="--c:#7b4fb8">4</span>El Horno Histórico</li>
+      <li><span style="--c:#f2c230;color:#1f2a26">5</span>Cosquín o Villa Carlos Paz por la Ruta 38</li>
+    </ol>
+    <div class="sm-gal" data-reveal>
+      <figure><img src="./fotos/fogon.webp" alt="Fogón de piedras en el parque, con la pileta y las sierras atrás" loading="lazy"><figcaption>El fogón del parque</figcaption></figure>
+      <figure><img src="./fotos/deck.webp" alt="Sillones blancos bajo una pérgola junto a la pileta, con guirnaldas de luces" loading="lazy"><figcaption>Junto a la pileta</figcaption></figure>
+      <figure><img src="./fotos/camino.webp" alt="Camino de lajas entre paraguas de colores y árboles" loading="lazy"><figcaption>El camino a las cabañas</figcaption></figure>
+      <figure><img src="./fotos/pileta-galeria.webp" alt="Pileta vista desde una galería con cortinas, con el cerro atrás" loading="lazy"><figcaption>Vista desde la galería</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Ponés tus fechas</h3><p>Llegada, salida y cuántos son, hasta 5.</p></li>
+      <li data-reveal><h3>Avisás si querés desayuno</h3><p>Se suma aparte, por persona.</p></li>
+      <li data-reveal><h3>Te responde Yami por WhatsApp</h3><p>Con tarifas y disponibilidad.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Cabañas Sierra Maestra, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde quedan?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En San Clemente 500, Bialet Massé, Córdoba, a 10 cuadras del centro.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué tiene cada cabaña?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Dos dormitorios para hasta 5 personas, cocina-comedor, wifi, TV por cable, asador y galería propios y cochera con media sombra.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué hay en el complejo?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Pileta compartida y un parque con juegos para chicos.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Incluye desayuno?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>El desayuno es opcional y se suma aparte, por persona.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hay algo por quedarse más días?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Si te quedás 4 noches o más, te reciben con una canasta de bienvenida.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Las tarifas te las pasa Yami por WhatsApp al consultar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Cabañas Sierra Maestra</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/cabanassierramaestra/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@cabanassierramaestra</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493516752822" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 351 675-2822</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Cabañas Sierra Maestra</strong> · San Clemente 500 · Bialet Massé, Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Verano en Punilla</p>
+    <h2 id="navidad-tit">Unos días en las sierras para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te responden por WhatsApp con fechas y tarifas.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Cabañas Sierra Maestra lo ve en el WhatsApp.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"sierra-maestra","marca":"Cabañas Sierra Maestra","mayorista":false,"reserva":{"maxPersonas":5},"textos":{"sumar":"Quiero esta","sumado":"Listo","titulo":"Tu consulta","vacio":"Sumá la cabaña y volvé acá a poner las fechas.","enviar":"Mandar consulta","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada a Cabañas Sierra Maestra por WhatsApp. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"cabana","nombre":"Cabaña Sierra Maestra","cat":"Hasta 5 personas","detalle":"Dos dormitorios, cocina-comedor, wifi, TV por cable, asador y galería propios, y cochera con media sombra.","sinCantidad":true,"personalizar":"Desayuno","arte":{"src":"sombrillas","pos":"50% 45%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('sierra-maestra');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const out = document.querySelector('[data-noches]');
+const txt = document.querySelector('[data-noches-txt]');
+const menos = document.querySelector('[data-menos]');
+const mas = document.querySelector('[data-mas]');
+const barras = [...document.querySelectorAll('.sm-barra i')];
+const can = document.querySelector('[data-canasta]');
+const canTxt = document.querySelector('[data-canasta-txt]');
+const des = document.querySelector('[data-desayuno]');
+const msg = document.querySelector('[data-est-msg]');
+let n = 2; let tenia = false;
+function pintar(anim) {
+  out.textContent = String(n);
+  txt.textContent = n === 1 ? 'noche' : 'noches';
+  menos.disabled = n <= 1; mas.disabled = n >= 14;
+  barras.forEach((b, i) => b.classList.toggle('on', i < Math.min(n, 7)));
+  const ok = n >= 4;
+  can.classList.toggle('on', ok);
+  canTxt.textContent = ok ? 'Con ' + n + ' noches te espera una canasta de bienvenida.' : 'Sumá ' + (4 - n) + (4 - n === 1 ? ' noche más' : ' noches más') + ' y te espera una canasta de bienvenida.';
+  if (anim) {
+    animate(out, { translateY: [6, 0], opacity: [0.4, 1], duration: dur(260), ease: 'outQuart' });
+    if (ok && !tenia) animate(can, { scale: [0.96, 1], duration: dur(420), ease: 'outQuart' });
+  }
+  tenia = ok;
+}
+menos.addEventListener('click', () => { if (n > 1) { n--; pintar(true); } });
+mas.addEventListener('click', () => { if (n < 14) { n++; pintar(true); } });
+document.querySelector('[data-est-sumar]')?.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="cabana"]');
+  const f = card?.querySelector('[data-pers]');
+  if (f) { f.value = (des.checked ? 'Sí, quiero sumar desayuno' : 'Sin desayuno') + ' · ' + n + (n === 1 ? ' noche' : ' noches'); f.dispatchEvent(new Event('input', { bubbles: true })); }
+  const s = card?.querySelector('[data-sumar]'); if (s && s.textContent.trim() !== 'Listo') s.click();
+  msg.textContent = 'Listo, poné tus fechas.';
+  document.getElementById('catalogo')?.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth' });
+});
+pintar(false);
+</script>
+</body>
+</html>

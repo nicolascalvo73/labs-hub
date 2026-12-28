@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ventus Villa Privada · Cabañas premium con viñedo y vista al Champaquí en Villa Yacanto</title>
+<meta name="description" content="Ventus Villa Privada: cabañas para 2 a 6 personas con vista al cerro Champaquí y viñedo propio, a 1,5 km de la plaza de Villa Yacanto. Elegí tu cabaña y mandá la consulta.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#5a1f2b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%235a1f2b%22%2F%3E%3Cpath%20d%3D%22M5%2023l7-9%204%205%203-3%208%207z%22%20fill%3D%22%23f4f0e8%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.ventus-villa-privada {
+  --bg: #f4f0e8; --fg: #1d1b1a; --muted: #5f5a54; --surface: #fffdf9; --surface-2: #e9e3d8;
+  --line: #e1d9cb; --line-strong: #c4b8a3; --accent: #5a1f2b; --accent-fg: #fff; --accent-text: #5a1f2b;
+  --radius: 4px; --radius-op: 4px; --radius-btn: 2px; --font-display: 'Cormorant Garamond', Georgia, serif; --font-body: 'Manrope', system-ui, sans-serif;
+  --font-card: 'Cormorant Garamond', Georgia, serif; --card-weight: 600; --display-weight: 500; --arte-bg: #ddd5c6; --ok: #5f7a45; --ok-fg: #fff;
+  --aviso-bg: #1d1b1a; --aviso-fg: #f4f0e8;
+}
+.vt-logo { display: inline-flex; flex-direction: column; align-items: center; line-height: 1; font: 600 1.45rem 'Cormorant Garamond', serif; letter-spacing: .32em; color: #1d1b1a; padding-left: .32em; }
+.vt-logo small { font: 500 .58rem 'Manrope', sans-serif; letter-spacing: .3em; text-transform: uppercase; color: #5a1f2b; margin-top: .2rem; }
+/* Hero */
+.vt-hero { padding-block: clamp(1.2rem, 4vw, 2.6rem); }
+.vt-hero__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .vt-hero__grid { grid-template-columns: minmax(0, .9fr) minmax(0, 1.2fr); gap: 3rem; align-items: end; } }
+.vt-hero__grid > * { min-width: 0; }
+.vt-hero__kick { margin: 0 0 .8rem; color: #5a1f2b; font-weight: 600; font-size: .78rem; letter-spacing: .24em; text-transform: uppercase; }
+.vt-hero h1 { font: 500 clamp(2.5rem, 1.4rem + 4.6vw, 5rem)/.98 'Cormorant Garamond', serif; margin: 0 0 1rem; }
+.vt-hero__sub { margin: 0 0 1.3rem; max-width: 30rem; color: var(--muted); font-size: 1.05rem; }
+.vt-hero__datos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); max-width: 30rem; }
+.vt-hero__datos li { padding: .7rem .4rem; text-align: center; font-size: .82rem; color: var(--muted); }
+.vt-hero__datos li + li { border-left: 1px solid var(--line-strong); }
+.vt-hero__datos b { display: block; font: 600 1.5rem 'Cormorant Garamond', serif; color: #1d1b1a; }
+.vt-hero__foto { margin: 0; position: relative; }
+.vt-hero__foto img { width: 100%; aspect-ratio: 16 / 11; object-fit: cover; display: block; border-radius: 4px; }
+@media (max-width: 55.99rem) { .vt-hero__foto { order: -1; } .vt-hero__foto img { aspect-ratio: 4 / 3; } }
+/* Cepas */
+.vt-cep { background: #5a1f2b; color: #f4f0e8; padding-block: clamp(2.6rem, 6vw, 4.4rem); }
+.vt-cep h2 { font: 500 clamp(2rem, 1.2rem + 3vw, 3.2rem)/1 'Cormorant Garamond', serif; margin: 0 0 .5rem; }
+.vt-cep > .wrap > p { margin: 0 0 1.6rem; color: #e3cfd2; max-width: 34rem; }
+.vt-nombres { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; margin: 0 0 1.4rem; padding: 0; list-style: none; }
+.vt-nombres button { min-height: 48px; padding: 0 .1rem; border: 0; background: transparent; color: rgba(244,240,232,.5); font: 500 clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem) 'Cormorant Garamond', serif; cursor: pointer; position: relative; }
+.vt-nombres button::after { content: ''; position: absolute; left: 0; right: 0; bottom: 4px; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform .35s ease; }
+.vt-nombres button[aria-selected="true"] { color: #f4f0e8; }
+.vt-nombres button[aria-selected="true"]::after { transform: scaleX(1); }
+.vt-nombres button:focus-visible { outline: 1px solid #f4f0e8; outline-offset: 4px; }
+.vt-cep__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .vt-cep__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: center; } }
+.vt-cep__grid > * { min-width: 0; }
+.vt-def { border-left: 2px solid rgba(244,240,232,.4); padding-left: 1.1rem; }
+.vt-def__pal { margin: 0; font: italic 500 1rem 'Cormorant Garamond', serif; color: #e3cfd2; letter-spacing: .06em; }
+.vt-def__txt { margin: .4rem 0 1.4rem; font: 500 clamp(1.4rem, 1.1rem + 1vw, 1.9rem)/1.25 'Cormorant Garamond', serif; }
+.vt-acc { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
+.vt-acc button { min-height: 48px; padding: 0 1.4rem; border-radius: 2px; border: 1px solid #f4f0e8; background: #f4f0e8; color: #5a1f2b; font: 600 .95rem 'Manrope', sans-serif; letter-spacing: .06em; cursor: pointer; }
+.vt-acc span { color: #f0dfe2; }
+.vt-cep figure { margin: 0; }
+.vt-cep figure img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 4px; }
+@media (max-width: 55.99rem) { .vt-cep figure img { aspect-ratio: 4 / 3; } }
+.vt-cep figcaption { margin: .5rem 0 0; color: #e3cfd2; font-size: .88rem; }
+/* Galería */
+.vt-gal { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.vt-gal h2 { font: 500 clamp(1.9rem, 1.2rem + 2.4vw, 2.8rem)/1 'Cormorant Garamond', serif; margin: 0 0 1rem; }
+.vt-gal__grid { display: grid; gap: .5rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (min-width: 52rem) { .vt-gal__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } .vt-gal__grid .alta { grid-row: span 2; } .vt-gal__grid .alta img { aspect-ratio: auto; height: 100%; } }
+.vt-gal__grid > * { min-width: 0; }
+.vt-gal figure { margin: 0; }
+.vt-gal img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 4px; }
+.vt-gal figcaption { margin: .35rem 0 0; font-size: .86rem; color: var(--muted); }
+.catalogo--cepas .catalogo__head h2 { font: 500 clamp(1.9rem, 1.2rem + 2.4vw, 2.8rem)/1 'Cormorant Garamond', serif; }
+.catalogo--cepas .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--cepas .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--cepas .prod__arte { aspect-ratio: 4 / 3; }
+
+</style>
+</head>
+<body class="ventus-villa-privada sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Ventus Villa Privada. Fotos de su Instagram. Tarifas y disponibilidad de cada cabaña se confirman por mensaje.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="vt-logo">VENTUS<small>Villa Privada</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="vt-hero">
+  <div class="wrap vt-hero__grid">
+    <div>
+      <p class="vt-hero__kick" data-rise>Villa Yacanto de Calamuchita</p>
+      <h1 data-split>Cabañas frente al Champaquí, entre viñas</h1>
+      <p class="vt-hero__sub" data-rise>Un complejo de cabañas premium con vista al cerro Champaquí y viñedo propio, a solo 1,5 km de la plaza del pueblo.</p>
+      <ul class="vt-hero__datos" data-rise><li><b>Viñedo</b>propio</li><li><b>2 a 6</b>personas</li><li><b>1,5 km</b>de la plaza</li></ul>
+    </div>
+    <figure class="vt-hero__foto" data-reveal><img src="./fotos/cabana-piedra.webp" alt="Cabaña de piedra y madera con galería, un árbol de otoño y las sierras atrás"></figure>
+  </div>
+</section>
+<section class="vt-cep" aria-labelledby="vt-cep-tit">
+  <div class="wrap">
+    <h2 id="vt-cep-tit" data-reveal>Cabañas con nombre propio</h2>
+    <p data-reveal>Cada cabaña de Ventus tiene su nombre. Elegí el que más te guste y lo anotamos en tu consulta.</p>
+    <ul class="vt-nombres" role="tablist" aria-label="Cabañas">
+      <li><button type="button" role="tab" aria-selected="true" data-c="0">Guarda</button></li>
+      <li><button type="button" role="tab" aria-selected="false" data-c="1">Envero</button></li>
+      <li><button type="button" role="tab" aria-selected="false" data-c="2">Origen</button></li>
+      <li><button type="button" role="tab" aria-selected="false" data-c="3">Calicanto</button></li>
+      <li><button type="button" role="tab" aria-selected="false" data-c="4">Ladera</button></li>
+    </ul>
+    <div class="vt-cep__grid">
+      <div class="vt-def" aria-live="polite">
+        <p class="vt-def__pal" data-c-pal></p>
+        <p class="vt-def__txt" data-c-txt></p>
+        <div class="vt-acc"><button type="button" data-c-sumar>Consultar por esta cabaña</button><span data-c-msg></span></div>
+      </div>
+      <figure data-reveal><img src="./fotos/vinedo.webp" alt="Hileras del viñedo con el cordón de las sierras nevado atrás" loading="lazy"><figcaption>El viñedo de Ventus, con las Sierras Grandes atrás</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--cepas" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Tu consulta</h2><p class="catalogo__intro" data-reveal>Poné las fechas, cuántos vienen y qué cabaña te gusta. La consulta les llega armada por mensaje.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="vt-gal" aria-labelledby="vt-gal-tit">
+  <div class="wrap">
+    <h2 id="vt-gal-tit" data-reveal>Adentro y afuera</h2>
+    <div class="vt-gal__grid" data-reveal>
+      <figure class="alta"><img src="./fotos/living.webp" alt="Living con sillón blanco, cocina equipada y ventanal al bosque, bajo techo de troncos" loading="lazy"><figcaption>Living y cocina</figcaption></figure>
+      <figure><img src="./fotos/hidromasaje.webp" alt="Hidromasaje de piedra en un deck con vista al valle y pinos" loading="lazy"><figcaption>Hidromasaje en el deck</figcaption></figure>
+      <figure><img src="./fotos/galeria.webp" alt="Galería techada con mesas de hierro y vista a las sierras" loading="lazy"><figcaption>La galería</figcaption></figure>
+      <figure><img src="./fotos/cama.webp" alt="Cama con cubrecama blanco junto a un ventanal que da al valle" loading="lazy"><figcaption>Despertar con vista</figcaption></figure>
+      <figure><img src="./fotos/reposeras.webp" alt="Reposeras grises sobre un solárium con baranda, mirando el valle" loading="lazy"><figcaption>El solárium</figcaption></figure>
+      <figure><img src="./fotos/pinos.webp" alt="Pinos sobre una ladera con el pueblo y las sierras de fondo" loading="lazy"><figcaption>Entre pinos</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la cabaña</h3><p>O dejá que te recomienden una.</p></li>
+      <li data-reveal><h3>Ponés fechas y cuántos son</h3><p>Las cabañas son para 2 a 6 personas.</p></li>
+      <li data-reveal><h3>Te responden por mensaje</h3><p>Con disponibilidad y tarifas.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Ventus Villa Privada, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde queda?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Villa Yacanto de Calamuchita, Córdoba, a 1,5 km de la plaza del pueblo, con vista al cerro Champaquí.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Para cuántas personas son las cabañas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Tienen cabañas para 2 a 6 personas.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué hay en el complejo?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Pileta, sala de juegos y un viñedo propio.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Puedo elegir la cabaña?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, anotala en la consulta y te confirman si está libre en tus fechas.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Las tarifas te las pasan por mensaje al consultar.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Ventus Villa Privada</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/ventusvillaprivada/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@ventusvillaprivada</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Ventus Villa Privada</strong> · A 1,5 km de la plaza · Villa Yacanto de Calamuchita, Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Verano en Yacanto</p>
+    <h2 id="navidad-tit">Unos días entre viñas para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te responden con fechas y tarifas.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y Ventus lo ve en el mensaje.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"ventus-villa-privada","marca":"Ventus Villa Privada","mayorista":false,"reserva":{"maxPersonas":6},"textos":{"sumar":"Quiero esta","sumado":"Listo","titulo":"Tu consulta","vacio":"Sumá una cabaña y volvé acá a poner las fechas.","enviar":"Mandar consulta","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada a Ventus por mensaje. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"cabana","nombre":"Cabaña en Ventus","cat":"2 a 6 personas","detalle":"Cabañas premium con vista al Champaquí, a 1,5 km de la plaza.","sinCantidad":true,"personalizar":"Cabaña que te gusta","arte":{"src":"cabana-vista","pos":"50% 55%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('ventus-villa-privada');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const N = [
+  ['Guarda', 'En el vino, la guarda es el tiempo que descansa antes de abrirse.'],
+  ['Envero', 'Es el momento del verano en que la uva cambia de color y empieza a madurar.'],
+  ['Origen', 'El lugar de donde viene cada vino, y de donde arranca cada viaje.'],
+  ['Calicanto', 'Así se llama el muro hecho de piedra y cal.'],
+  ['Ladera', 'La pendiente del cerro, donde crecen las viñas mirando al sol.'],
+];
+const pal = document.querySelector('[data-c-pal]');
+const txt = document.querySelector('[data-c-txt]');
+const msg = document.querySelector('[data-c-msg]');
+const bts = [...document.querySelectorAll('[data-c]')];
+let act = 0;
+function pintar(i, anim) {
+  pal.textContent = 'Cabaña ' + N[i][0];
+  txt.textContent = N[i][1];
+  msg.textContent = '';
+  if (anim) animate([pal, txt], { opacity: [0, 1], translateY: [10, 0], duration: dur(420), delay: (el, k) => k * 70, ease: 'outQuart' });
+}
+bts.forEach((b) => b.addEventListener('click', () => {
+  const i = Number(b.dataset.c); if (i === act) return; act = i;
+  bts.forEach((x) => x.setAttribute('aria-selected', x === b ? 'true' : 'false'));
+  pintar(i, true);
+}));
+document.querySelector('[data-c-sumar]')?.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="cabana"]');
+  const f = card?.querySelector('[data-pers]');
+  if (f) { f.value = N[act][0]; f.dispatchEvent(new Event('input', { bubbles: true })); }
+  const s = card?.querySelector('[data-sumar]'); if (s && s.textContent.trim() !== 'Listo') s.click();
+  msg.textContent = 'Anotada ' + N[act][0] + '. Poné tus fechas.';
+  document.getElementById('catalogo')?.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth' });
+});
+pintar(0, false);
+</script>
+</body>
+</html>
