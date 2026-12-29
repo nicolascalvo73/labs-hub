@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cabaña El Laucha · Cabaña de montaña, alquiler de motos y travesías off road en Villa Yacanto</title>
+<meta name="description" content="Cabaña El Laucha: cabaña de montaña en Villa Yacanto con alquiler de motos y travesías off road guiadas por las sierras. Armá tu salida y mandá la consulta por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1e2326">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%231e2326%22%2F%3E%3Cpath%20d%3D%22M4%2024l8-12%205%207%203-4%208%209z%22%20fill%3D%22%23d69a3c%22%2F%3E%3Ccircle%20cx%3D%2223%22%20cy%3D%229%22%20r%3D%222.5%22%20fill%3D%22%23ecebe6%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.cabana-el-laucha {
+  --bg: #ecebe6; --fg: #161616; --muted: #56544e; --surface: #fff; --surface-2: #dfddd5;
+  --line: #d5d2c8; --line-strong: #aaa596; --accent: #1e2326; --accent-fg: #fff; --accent-text: #8a4b23;
+  --radius: 6px; --radius-op: 6px; --radius-btn: 6px; --font-display: 'Archivo Black', Impact, sans-serif; --font-body: 'Archivo', system-ui, sans-serif;
+  --font-card: 'Archivo', system-ui, sans-serif; --card-weight: 700; --display-weight: 400; --arte-bg: #dfddd5; --ok: #3d6b35; --ok-fg: #fff;
+  --aviso-bg: #1e2326; --aviso-fg: #ecebe6;
+}
+.el-logo { display: inline-flex; flex-direction: column; line-height: .95; font: 400 1.35rem 'Archivo Black', sans-serif; text-transform: uppercase; color: #1e2326; }
+.el-logo small { font: 600 .64rem 'Archivo', sans-serif; letter-spacing: .16em; color: #8a4b23; margin-top: .25rem; }
+/* Hero */
+.el-hero { padding-block: clamp(1.2rem, 4vw, 2.8rem); }
+.el-hero__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .el-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: center; } }
+.el-hero__grid > * { min-width: 0; }
+.el-hero__kick { margin: 0 0 .8rem; font-weight: 700; font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; color: #8a4b23; }
+.el-hero h1 { font: 400 clamp(2.3rem, 1.2rem + 4.6vw, 4.6rem)/.95 'Archivo Black', sans-serif; text-transform: uppercase; margin: 0 0 1rem; letter-spacing: -.01em; }
+.el-hero__sub { margin: 0 0 1.3rem; max-width: 30rem; color: var(--muted); font-size: 1.05rem; }
+.el-hero__tres { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; border-top: 3px solid #1e2326; max-width: 30rem; }
+.el-hero__tres > * { min-width: 0; }
+.el-hero__tres li { padding: .7rem .5rem .2rem 0; font-size: .85rem; color: var(--muted); }
+.el-hero__tres b { display: block; font: 400 1rem 'Archivo Black', sans-serif; text-transform: uppercase; color: #1e2326; }
+.el-hero__fotos { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: .5rem; margin: 0; }
+.el-hero__fotos > * { min-width: 0; }
+.el-hero__fotos img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 6px; }
+.el-hero__fotos .a { aspect-ratio: 4 / 5; }
+@media (max-width: 55.99rem) { .el-hero__fotos { order: -1; } }
+/* Salida */
+.el-sal { background: #1e2326; color: #ecebe6; padding-block: clamp(2.6rem, 6vw, 4.4rem); }
+.el-sal h2 { font: 400 clamp(1.9rem, 1.1rem + 3vw, 3.2rem)/1 'Archivo Black', sans-serif; text-transform: uppercase; margin: 0 0 .5rem; }
+.el-sal > .wrap > p { margin: 0 0 1.6rem; color: #b9bcb8; max-width: 34rem; }
+.el-sal__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .el-sal__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: start; } }
+.el-sal__grid > * { min-width: 0; }
+.el-preg { margin: 0 0 1.2rem; padding: 0; border: 0; }
+.el-preg legend { margin: 0 0 .6rem; font-weight: 700; font-size: 1.05rem; }
+.el-preg__ops { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .5rem; }
+.el-preg__ops > * { min-width: 0; }
+.el-preg label { position: relative; display: flex; align-items: center; min-height: 56px; padding: .5rem .9rem; border: 2px solid #3d4448; border-radius: 6px; cursor: pointer; font-weight: 600; }
+.el-preg input { position: absolute; opacity: 0; pointer-events: none; }
+.el-preg label:has(input:checked) { border-color: #d69a3c; background: rgba(214,154,60,.14); }
+.el-preg label:has(input:focus-visible) { outline: 2px solid #d69a3c; outline-offset: 2px; }
+.el-plan { background: #ecebe6; color: #161616; border-radius: 6px; overflow: hidden; }
+.el-plan__img { aspect-ratio: 16 / 10; background: #dfddd5; }
+.el-plan__img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.el-plan__body { padding: 1rem 1.2rem 1.2rem; }
+.el-plan__tit { margin: 0 0 .7rem; font: 400 1.3rem/1.1 'Archivo Black', sans-serif; text-transform: uppercase; }
+.el-plan ol { margin: 0 0 1rem; padding: 0; list-style: none; counter-reset: p; }
+.el-plan li { counter-increment: p; display: grid; grid-template-columns: 2rem minmax(0, 1fr); align-items: start; gap: .5rem; padding: .45rem 0; border-top: 1px solid var(--line); }
+.el-plan li::before { content: counter(p); display: grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: #1e2326; color: #fff; font-weight: 700; font-size: .8rem; }
+.el-plan button { min-height: 48px; padding: 0 1.3rem; border: 0; border-radius: 6px; background: #d69a3c; color: #161616; font: 700 1rem 'Archivo', sans-serif; cursor: pointer; }
+.el-plan__msg { display: block; margin-top: .6rem; color: #3d6b35; font-weight: 600; min-height: 1.3em; }
+/* Galería */
+.el-gal { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.el-gal h2 { font: 400 clamp(1.8rem, 1.1rem + 2.4vw, 2.6rem)/1 'Archivo Black', sans-serif; text-transform: uppercase; margin: 0 0 1rem; }
+.el-gal__grid { display: grid; gap: .5rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (min-width: 52rem) { .el-gal__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.el-gal__grid > * { min-width: 0; }
+.el-gal figure { margin: 0; }
+.el-gal img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 6px; }
+.el-gal figcaption { margin: .35rem 0 0; font-size: .86rem; color: var(--muted); }
+.catalogo--salida .catalogo__head h2 { font: 400 clamp(1.8rem, 1.1rem + 2.4vw, 2.6rem)/1 'Archivo Black', sans-serif; text-transform: uppercase; }
+.catalogo--salida .catalogo__intro { margin: .5rem 0 0; color: var(--muted); max-width: 34rem; }
+.catalogo--salida .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+.catalogo--salida .prod__arte { aspect-ratio: 4 / 3; }
+
+</style>
+</head>
+<body class="cabana-el-laucha sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Cabaña El Laucha. Fotos de su Instagram. Fechas, motos y tarifas se confirman por WhatsApp.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="el-logo">El Laucha<small>Cabaña · mototurismo</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Consultar <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="el-hero">
+  <div class="wrap el-hero__grid">
+    <div>
+      <p class="el-hero__kick" data-rise>Villa Yacanto · Córdoba</p>
+      <h1 data-split>Dormís en la montaña, salís en moto</h1>
+      <p class="el-hero__sub" data-rise>Cabaña de montaña en Villa Yacanto, con alquiler de motos y travesías off road por las sierras. Si no tenés moto, te la alquilan y también te sumás.</p>
+      <ul class="el-hero__tres" data-rise><li><b>Cabaña</b>de montaña</li><li><b>Motos</b>en alquiler</li><li><b>Travesías</b>off road</li></ul>
+    </div>
+    <div class="el-hero__fotos" data-reveal>
+      <img class="a" src="./fotos/cabana.webp" alt="Cabaña de troncos con faroles, ventanales y una escalera de madera a la entrada">
+      <img src="./fotos/motos.webp" alt="Dos motos trail estacionadas en un mirador de las sierras, con una mochila al lado" loading="lazy">
+    </div>
+  </div>
+</section>
+<section class="el-sal" aria-labelledby="el-sal-tit">
+  <div class="wrap">
+    <h2 id="el-sal-tit" data-reveal>Armá tu salida</h2>
+    <p data-reveal>Dos preguntas y queda el plan. Lo anotamos en tu consulta.</p>
+    <div class="el-sal__grid">
+      <div>
+        <fieldset class="el-preg">
+          <legend>¿Venís con tu moto?</legend>
+          <div class="el-preg__ops">
+            <label><input type="radio" name="el-moto" value="si" checked>Sí, traigo la mía</label>
+            <label><input type="radio" name="el-moto" value="no">No, quiero alquilar</label>
+          </div>
+        </fieldset>
+        <fieldset class="el-preg">
+          <legend>¿Te sumás a una travesía off road?</legend>
+          <div class="el-preg__ops">
+            <label><input type="radio" name="el-trav" value="si" checked>Sí, con guía</label>
+            <label><input type="radio" name="el-trav" value="no">No, solo descansar</label>
+          </div>
+        </fieldset>
+      </div>
+      <div class="el-plan" aria-live="polite">
+        <div class="el-plan__img"><img data-plan-img src="./fotos/huella.webp" alt=""></div>
+        <div class="el-plan__body">
+          <p class="el-plan__tit" data-plan-tit></p>
+          <ol data-plan-pasos></ol>
+          <button type="button" data-plan-sumar>Consultar este plan</button>
+          <span class="el-plan__msg" data-plan-msg></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="catalogo catalogo--salida" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Tu consulta</h2><p class="catalogo__intro" data-reveal>Poné las fechas y cuántos son. La consulta llega por WhatsApp con el plan que armaste.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="el-gal" aria-labelledby="el-gal-tit">
+  <div class="wrap">
+    <h2 id="el-gal-tit" data-reveal>Yacanto, todo el año</h2>
+    <div class="el-gal__grid" data-reveal>
+      <figure><img src="./fotos/galeria.webp" alt="Cabaña de piedra y madera con galería techada y banco, bajo un cielo azul" loading="lazy"><figcaption>La galería</figcaption></figure>
+      <figure><img src="./fotos/nieve.webp" alt="Cabaña de piedra y madera con el pasto cubierto de nieve" loading="lazy"><figcaption>Cuando nieva</figcaption></figure>
+      <figure><img src="./fotos/puerta.webp" alt="Entrada de madera de la cabaña con un banco y nieve en el suelo" loading="lazy"><figcaption>Llegar y prender el fuego</figcaption></figure>
+      <figure><img src="./fotos/lavanda.webp" alt="Campo de lavanda en flor, con una casa al fondo" loading="lazy"><figcaption>Lavanda en Yacanto</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se consulta</h2>
+    <ol>
+      <li data-reveal><h3>Armás tu salida</h3><p>Solo cabaña, o con travesía y moto.</p></li>
+      <li data-reveal><h3>Ponés fechas y cuántos son</h3><p>En la consulta queda todo anotado.</p></li>
+      <li data-reveal><h3>Te responden por WhatsApp</h3><p>Con disponibilidad, motos y tarifa.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Cabaña El Laucha, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde queda?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Villa Yacanto de Calamuchita, Córdoba.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Tengo que tener moto?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>No. Si no tenés, te alquilan una y te sumás igual.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Las travesías son con guía?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, son salidas off road organizadas por ellos. Consultá las próximas fechas.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Puedo ir solo a la cabaña?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, la cabaña se alquila aunque no salgas en moto.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Te pasan la tarifa por WhatsApp según las fechas y el plan.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Cabaña El Laucha</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/cabanaellaucha_mototurismo/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@cabanaellaucha_mototurismo</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493535698911" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 3535 69-8911</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Cabaña El Laucha</strong> · Villa Yacanto de Calamuchita · Córdoba</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Verano en Yacanto</p>
+    <h2 id="navidad-tit">Una travesía en moto para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en la consulta y te responden con fechas y tarifas.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar consulta de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En la consulta queda marcado que es para regalar, y El Laucha lo ve en el mensaje.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"cabana-el-laucha","marca":"Cabaña El Laucha","mayorista":false,"reserva":{"maxPersonas":6},"textos":{"sumar":"Quiero esta","sumado":"Listo","titulo":"Tu consulta","vacio":"Armá tu salida y volvé acá a poner las fechas.","enviar":"Mandar consulta","regalo":"Es una escapada para regalar","demo":"Demo de Mondi Studio: en la versión final la consulta le llega armada a El Laucha por WhatsApp. Sin pagos online ni comisiones."},"entrega":{"envio":false,"retiro":[]},"categorias":[],"productos":[{"id":"salida","nombre":"Estadía en Cabaña El Laucha","cat":"Cabaña de montaña","detalle":"Con travesía off road y moto de alquiler si querés.","sinCantidad":true,"personalizar":"Plan","arte":{"src":"cabana","pos":"50% 40%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('cabana-el-laucha');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const tit = document.querySelector('[data-plan-tit]');
+const ol = document.querySelector('[data-plan-pasos]');
+const img = document.querySelector('[data-plan-img]');
+const msg = document.querySelector('[data-plan-msg]');
+const val = (n) => document.querySelector('input[name="' + n + '"]:checked')?.value;
+let resumen = '';
+function armar(anim) {
+  const moto = val('el-moto') === 'si'; const trav = val('el-trav') === 'si';
+  const pasos = ['Llegás y dormís en la cabaña de montaña'];
+  if (!moto) pasos.push('Te alquilan una moto para la estadía');
+  if (trav) pasos.push('Salís de travesía off road con guía por las sierras');
+  else pasos.push(moto ? 'Paseás a tu ritmo por los caminos de Yacanto' : 'Paseás en moto a tu ritmo por los caminos de Yacanto');
+  if (!moto && !trav) pasos[pasos.length - 1] = 'Usás la moto para recorrer Yacanto a tu ritmo';
+  tit.textContent = trav ? 'Cabaña y travesía' + (moto ? '' : ' con moto alquilada') : 'Cabaña' + (moto ? ' y tu moto' : ' y moto alquilada');
+  resumen = tit.textContent;
+  ol.replaceChildren(...pasos.map((t) => { const li = document.createElement('li'); li.textContent = t; return li; }));
+  img.src = './fotos/' + (trav ? 'huella' : 'galeria') + '.webp';
+  img.alt = trav ? 'Huella de tierra entre pastizales y piedras, vista desde arriba, con motos avanzando' : 'Galería techada de la cabaña con un banco';
+  msg.textContent = '';
+  if (anim) animate([tit, ...ol.children], { opacity: [0, 1], translateY: [8, 0], duration: dur(360), delay: (el, k) => k * 60, ease: 'outQuart' });
+}
+document.querySelectorAll('.el-preg input').forEach((i) => i.addEventListener('change', () => armar(true)));
+document.querySelector('[data-plan-sumar]')?.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="salida"]');
+  const p = card?.querySelector('[data-pers]');
+  if (p) { p.value = resumen; p.dispatchEvent(new Event('input', { bubbles: true })); }
+  const s = card?.querySelector('[data-sumar]'); if (s && s.textContent.trim() !== 'Listo') s.click();
+  msg.textContent = 'Anotado. Poné tus fechas.';
+  document.getElementById('catalogo')?.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth' });
+});
+armar(false);
+</script>
+</body>
+</html>
