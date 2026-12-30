@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Singular · Cuadernos de papel reciclado con aroma, hechos en Oberá</title>
+<meta name="description" content="Singular: cuadernos de 120 hojas con tapas de papel reciclado, aserrín, corteza de eucalipto o yerba mate, y aroma a maracuyá, bergamota o eucalipto. Diseño sustentable de Oberá, Misiones.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#556b3a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%224%22%20fill%3D%22%23efe6d6%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%225%22%20width%3D%2217%22%20height%3D%2222%22%20rx%3D%221%22%20fill%3D%22%23d9ccb4%22%2F%3E%3Cpath%20d%3D%22M8%208h-2M8%2012h-2M8%2016h-2M8%2020h-2M8%2024h-2%22%20stroke%3D%22%232b2620%22%20stroke-width%3D%221.5%22%2F%3E%3Crect%20x%3D%2219%22%20y%3D%225%22%20width%3D%222%22%20height%3D%2222%22%20fill%3D%22%23faf6ee%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.singular-cuadernos { --bg: #efe6d6; --fg: #2b2620; --muted: #625a4f; --surface: #faf6ee; --surface-2: #e4d8c3; --line: #dcceb6; --line-strong: #bfae91;
+  --accent: #556b3a; --accent-fg: #fff; --accent-text: #556b3a; --radius: 3px; --radius-op: 3px; --radius-btn: 3px;
+  --font-display: 'DM Sans', system-ui, sans-serif; --font-body: 'DM Sans', system-ui, sans-serif; --font-card: 'DM Sans', system-ui, sans-serif;
+  --card-weight: 700; --display-weight: 700; --arte-bg: #e4d8c3; --ok: #556b3a; --ok-fg: #fff; --aviso-bg: #2b2620; --aviso-fg: #efe6d6; }
+.sg-logo { display: inline-flex; flex-direction: column; line-height: 1; font: 700 1.1rem 'Space Mono', monospace; letter-spacing: .2em; color: #2b2620; }
+.sg-logo small { font: 400 .62rem 'Space Mono', monospace; letter-spacing: .06em; color: var(--muted); margin-top: .25rem; }
+.sg-mono { font-family: 'Space Mono', monospace; }
+.sg-hero { padding-block: clamp(1.2rem, 4vw, 2.8rem); }
+.sg-hero__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .sg-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: center; } }
+.sg-hero__grid > * { min-width: 0; }
+.sg-hero h1 { font: 700 clamp(2.3rem, 1.2rem + 4.4vw, 4.4rem)/1 'DM Sans', sans-serif; letter-spacing: -.03em; margin: 0 0 1rem; }
+.sg-hero h1 em { font-style: normal; background: #f2d24b; padding: 0 .15em; }
+.sg-hero p { margin: 0 0 1.2rem; max-width: 30rem; color: var(--muted); font-size: 1.05rem; }
+.sg-ficha { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; margin: 0; padding: 0; list-style: none; max-width: 28rem; }
+.sg-ficha > * { min-width: 0; }
+.sg-ficha li { padding: .6rem; border: 1px dashed var(--line-strong); font: 400 .78rem 'Space Mono', monospace; }
+.sg-ficha b { display: block; font: 700 1.2rem 'DM Sans', sans-serif; }
+.sg-hero__foto { margin: 0; }
+.sg-hero__foto img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 3px; }
+@media (max-width: 55.99rem) { .sg-hero__foto { order: -1; } .sg-hero__foto img { aspect-ratio: 4 / 3; } }
+.sg-arm { background: #faf6ee; border-block: 1px solid var(--line); padding-block: clamp(2.6rem, 6vw, 4.4rem); }
+.sg-arm h2 { font: 700 clamp(1.9rem, 1.2rem + 2.8vw, 3rem)/1 'DM Sans', sans-serif; letter-spacing: -.02em; margin: 0 0 1.4rem; }
+.sg-arm__grid { display: grid; gap: 1.6rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .sg-arm__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: start; } }
+.sg-arm__grid > * { min-width: 0; }
+.sg-paso { margin: 0 0 1.3rem; }
+.sg-paso h3 { margin: 0 0 .6rem; font: 700 .78rem 'Space Mono', monospace; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.sg-ops { display: grid; gap: .4rem; margin: 0; padding: 0; list-style: none; }
+.sg-ops button { width: 100%; min-height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0 1rem; border: 1px solid var(--line-strong); border-radius: 3px; background: var(--bg); color: var(--fg); font: 500 1rem 'DM Sans', sans-serif; text-align: left; cursor: pointer; }
+.sg-ops button small { font: 400 .78rem 'Space Mono', monospace; color: var(--muted); }
+.sg-ops button[aria-pressed="true"] { background: #2b2620; color: #efe6d6; border-color: #2b2620; }
+.sg-ops button[aria-pressed="true"] small { color: #c9bda8; }
+.sg-ops button:focus-visible { outline: 2px solid #556b3a; outline-offset: 2px; }
+.sg-prev { position: relative; }
+.sg-prev img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 3px; }
+.sg-etq { position: absolute; top: 1rem; left: 1rem; width: min(13rem, 52%); background: #f2d24b; color: #2b2620; padding: .8rem .9rem 1rem; transform-origin: 50% 0; box-shadow: 0 8px 18px rgba(0,0,0,.18); }
+.sg-etq::before { content: ''; position: absolute; top: .45rem; left: 50%; width: 9px; height: 9px; margin-left: -4.5px; border-radius: 50%; background: #faf6ee; }
+.sg-etq b { display: block; margin: .6rem 0 .3rem; font: 700 .9rem 'Space Mono', monospace; letter-spacing: .2em; text-align: center; }
+.sg-etq span { display: block; font: 400 .72rem/1.35 'Space Mono', monospace; text-align: center; }
+.sg-etq strong { display: block; margin-top: .45rem; font: 700 .78rem 'Space Mono', monospace; letter-spacing: .14em; text-transform: uppercase; text-align: center; }
+.sg-acc { margin-top: 1rem; }
+.sg-acc button { min-height: 48px; padding: 0 1.3rem; border: 0; border-radius: 3px; background: #556b3a; color: #fff; font: 700 1rem 'DM Sans', sans-serif; cursor: pointer; }
+.sg-acc span { display: block; margin-top: .5rem; color: #556b3a; font-weight: 700; min-height: 1.3em; }
+.sg-gal { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.sg-gal h2 { font: 700 clamp(1.8rem, 1.1rem + 2.4vw, 2.6rem)/1 'DM Sans', sans-serif; letter-spacing: -.02em; margin: 0 0 1rem; }
+.sg-gal__grid { display: grid; gap: .5rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (min-width: 52rem) { .sg-gal__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.sg-gal__grid > * { min-width: 0; }
+.sg-gal img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 3px; }
+.catalogo--armado .catalogo__head h2 { font: 700 clamp(1.8rem, 1.1rem + 2.4vw, 2.6rem)/1 'DM Sans', sans-serif; letter-spacing: -.02em; }
+.catalogo--armado .catalogo__intro { margin: .5rem 0 0; color: var(--muted); }
+.catalogo--armado .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+
+</style>
+</head>
+<body class="singular-cuadernos sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Singular. Fotos de su Instagram. Precios y disponibilidad se confirman por mensaje.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="sg-logo">SINGULAR<small>cuadernos sustentables</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Mi pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="sg-hero"><div class="wrap sg-hero__grid">
+  <div>
+    <h1 data-split>Cuadernos que <em>huelen</em> a monte</h1>
+    <p data-rise>Tapas hechas con fotocopias recicladas y aserrín, corteza de eucalipto o yerba mate, con hojas estampadas por su sombra. Cada uno con su aroma.</p>
+    <ul class="sg-ficha" data-rise><li><b>120</b>hojas lisas</li><li><b>3</b>tapas</li><li><b>3</b>aromas</li></ul>
+  </div>
+  <figure class="sg-hero__foto" data-reveal><img src="./fotos/mesa.webp" alt="Cuaderno de tapa de papel reciclado con corteza de eucalipto sobre una mesa de madera, junto a una planta y una vela"></figure>
+</div></section>
+<section class="sg-arm" aria-labelledby="sg-arm-tit"><div class="wrap">
+  <h2 id="sg-arm-tit" data-reveal>Armá tu cuaderno</h2>
+  <div class="sg-arm__grid">
+    <div>
+      <div class="sg-paso"><h3>1. La tapa</h3><ul class="sg-ops" data-g="tapa">
+        <li><button type="button" aria-pressed="true" data-v="Fotocopias recicladas y aserrín" data-f="hojas">Reciclada con aserrín<small>con hojas</small></button></li>
+        <li><button type="button" aria-pressed="false" data-v="Corteza de eucalipto" data-f="eucalipto-mesa">Corteza de eucalipto<small>vetas oscuras</small></button></li>
+        <li><button type="button" aria-pressed="false" data-v="Yerba mate" data-f="teclado">Yerba mate<small>con su verde</small></button></li>
+      </ul></div>
+      <div class="sg-paso"><h3>2. El aroma</h3><ul class="sg-ops" data-g="aroma">
+        <li><button type="button" aria-pressed="true" data-v="Maracuyá">Maracuyá</button></li>
+        <li><button type="button" aria-pressed="false" data-v="Bergamota">Bergamota</button></li>
+        <li><button type="button" aria-pressed="false" data-v="Madera de eucalipto">Madera de eucalipto</button></li>
+      </ul></div>
+    </div>
+    <div>
+      <div class="sg-prev" aria-live="polite">
+        <img data-p-img src="./fotos/hojas.webp" alt="">
+        <div class="sg-etq" data-etq><b>SINGULAR</b><span data-e-tapa></span><strong data-e-aroma></strong></div>
+      </div>
+      <div class="sg-acc"><button type="button" data-a-sumar>Sumar este cuaderno</button><span data-a-msg></span></div>
+    </div>
+  </div>
+</div></section>
+<section class="catalogo catalogo--armado" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Tu pedido</h2><p class="catalogo__intro" data-reveal>Sumá cuadernos, libretas o agendas. El pedido les llega por mensaje.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="sg-gal" aria-labelledby="sg-gal-tit"><div class="wrap">
+  <h2 id="sg-gal-tit" data-reveal>Para escribir, dibujar o anotar</h2>
+  <div class="sg-gal__grid" data-reveal>
+    <img src="./fotos/bergamota.webp" alt="Cuaderno con hojas estampadas y su etiqueta amarilla de aroma bergamota" loading="lazy">
+    <img src="./fotos/rosa.webp" alt="Cuaderno de tapa rosa con anillado negro y elástico" loading="lazy">
+    <img src="./fotos/cafe.webp" alt="Libreta de hojas lisas junto a una taza de café y una vela" loading="lazy">
+    <img src="./fotos/hojitas.webp" alt="Cuaderno con pequeñas hojas estampadas sobre una mesa, junto a un lápiz" loading="lazy">
+  </div>
+</div></section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se pide</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la tapa</h3><p>Reciclada, eucalipto o yerba mate.</p></li>
+      <li data-reveal><h3>Elegís el aroma</h3><p>Maracuyá, bergamota o eucalipto.</p></li>
+      <li data-reveal><h3>Coordinan la entrega</h3><p>En Oberá o por envío.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Singular, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde están?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Oberá, Misiones.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuántas hojas tienen?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>120 hojas lisas.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿De qué son las tapas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>De fotocopias recicladas con aserrín, corteza de eucalipto o yerba mate.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué aromas hay?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Maracuyá, bergamota y madera de eucalipto.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Te pasan el precio por mensaje.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Singular</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/singular_cuadernos/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@singular_cuadernos</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Singular</strong> · Diseño sustentable · Oberá · Misiones</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Para regalar</p>
+    <h2 id="navidad-tit">Un cuaderno con aroma para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en el pedido y te ayudan a elegir.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Singular lo ve en el mensaje.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"singular-cuadernos","marca":"Singular","mayorista":false,"textos":{"regalo":"Es para regalar","enviar":"Mandar consulta","demo":"Demo de Mondi Studio: en la versión final el pedido le llega armado a Singular por mensaje. Sin pagos online ni comisiones."},"entrega":{"envio":true,"retiro":["Oberá, Misiones"]},"categorias":[{"id":"cuadernos","nombre":"Cuadernos"},{"id":"otros","nombre":"Libretas y agendas"}],"productos":[{"id":"armado","nombre":"Tu cuaderno armado","cat":"cuadernos","detalle":"La tapa y el aroma que elegiste arriba. 120 hojas lisas.","personalizar":"Tapa y aroma","arte":{"src":"hojas","pos":"50% 50%"}},{"id":"eucalipto","nombre":"Cuaderno corteza de eucalipto","cat":"cuadernos","detalle":"120 hojas lisas, anillado y elástico.","opciones":{"Aroma":["Maracuyá","Bergamota","Madera de eucalipto"]},"arte":{"src":"eucalipto","pos":"50% 50%"}},{"id":"rosa","nombre":"Cuaderno de color","cat":"cuadernos","detalle":"Tapa de papel reciclado teñido.","personalizar":"¿Qué color?","arte":{"src":"rosa","pos":"50% 50%"}},{"id":"libreta","nombre":"Libreta","cat":"otros","detalle":"Más chica, para llevar encima.","arte":{"src":"cafe","pos":"30% 70%"}},{"id":"agenda","nombre":"Agenda","cat":"otros","detalle":"Con tapa de papel reciclado.","sinCantidad":true,"personalizar":"¿Qué año y tapa?","arte":{"src":"hojitas","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('singular-cuadernos');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const sel = { tapa: 'Fotocopias recicladas y aserrín', aroma: 'Maracuyá' };
+const img = document.querySelector('[data-p-img]'); const etq = document.querySelector('[data-etq]'); const t = document.querySelector('[data-e-tapa]'); const a = document.querySelector('[data-e-aroma]'); const msg = document.querySelector('[data-a-msg]');
+function pintar(anim) { t.textContent = 'Cuaderno de ' + sel.tapa.toLowerCase() + ', 120 hojas lisas'; a.textContent = sel.aroma; msg.textContent = ''; if (anim) animate(etq, { rotate: [-6, 0], duration: dur(600), ease: 'outQuart' }); }
+document.querySelectorAll('[data-g]').forEach((g) => g.addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return; sel[g.dataset.g] = b.dataset.v;
+  g.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+  if (b.dataset.f) { img.src = './fotos/' + b.dataset.f + '.webp'; img.alt = b.dataset.v; animate(img, { opacity: [0, 1], duration: dur(400), ease: 'outQuad' }); }
+  pintar(true);
+}));
+document.querySelector('[data-a-sumar]')?.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="armado"]'); const p = card?.querySelector('[data-pers]');
+  if (p) { p.value = 'Tapa: ' + sel.tapa + '. Aroma: ' + sel.aroma; p.dispatchEvent(new Event('input', { bubbles: true })); }
+  card?.querySelector('[data-sumar]')?.click(); msg.textContent = 'Sumado al pedido.';
+});
+pintar(false);
+</script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hornos y Pinceles · Colgantes de vidrio fundido hechos a mano en Posadas</title>
+<meta name="description" content="Hornos y Pinceles: colgantes, collares, porta lentes y bandejas de vitrofusión, piezas de autor de Ileana en Posadas, Misiones. Elegí el dije y el cordón, y la consulta le llega por mensaje.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2f5fb0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%23f3efe8%22%2F%3E%3Cpath%20d%3D%22M9%204l7%2012%207-12%22%20stroke%3D%22%237d3b26%22%20stroke-width%3D%221.6%22%20fill%3D%22none%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2221%22%20r%3D%227%22%20fill%3D%22%232f5fb0%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2221%22%20r%3D%222.4%22%20fill%3D%22%23f3efe8%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.hornos-y-pinceles { --bg: #f3efe8; --fg: #1f1c1a; --muted: #625c55; --surface: #fffdf9; --surface-2: #e9e2d6; --line: #e0d8ca; --line-strong: #c3b8a5;
+  --accent: #1f1c1a; --accent-fg: #fff; --accent-text: #2f5fb0; --radius: 2px; --radius-op: 2px; --radius-btn: 2px;
+  --font-display: 'Cormorant Garamond', Georgia, serif; --font-body: 'Jost', system-ui, sans-serif; --font-card: 'Cormorant Garamond', Georgia, serif;
+  --card-weight: 600; --display-weight: 500; --arte-bg: #ece6dc; --ok: #4d7a52; --ok-fg: #fff; --aviso-bg: #1f1c1a; --aviso-fg: #f3efe8; }
+.hp-logo { font: 500 1.5rem 'Cormorant Garamond', serif; letter-spacing: .01em; color: #1f1c1a; }
+.hp-logo i { color: #c9852a; }
+.hp-hero { padding-block: clamp(1.2rem, 4vw, 2.8rem); }
+.hp-hero__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .hp-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: center; } }
+.hp-hero__grid > * { min-width: 0; }
+.hp-hero h1 { font: 500 clamp(2.6rem, 1.4rem + 5vw, 5.2rem)/.95 'Cormorant Garamond', serif; margin: 0 0 1rem; }
+.hp-hero h1 em { color: #2f5fb0; }
+.hp-hero p { margin: 0 0 1.2rem; max-width: 30rem; color: var(--muted); font-size: 1.05rem; }
+.hp-hero__foto { margin: 0; }
+.hp-hero__foto img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
+@media (max-width: 55.99rem) { .hp-hero__foto { order: -1; } .hp-hero__foto img { aspect-ratio: 4 / 3; } }
+.hp-arm { background: #fff; border-block: 1px solid var(--line); padding-block: clamp(2.6rem, 6vw, 4.4rem); }
+.hp-arm h2 { font: 500 clamp(2rem, 1.2rem + 3vw, 3.2rem)/1 'Cormorant Garamond', serif; margin: 0 0 .5rem; }
+.hp-arm > .wrap > p { margin: 0 0 1.4rem; color: var(--muted); max-width: 34rem; }
+.hp-arm__grid { display: grid; gap: 1.6rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .hp-arm__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: center; } }
+.hp-arm__grid > * { min-width: 0; }
+.hp-vista { position: relative; aspect-ratio: 1; background: radial-gradient(circle at 50% 40%, #fff, #ece6dc); display: grid; place-items: center; overflow: hidden; }
+.hp-vista svg { position: absolute; top: 0; left: 50%; width: 60%; height: 52%; transform: translateX(-50%); }
+.hp-vista svg path { fill: none; stroke-width: 5; stroke-linecap: round; }
+.hp-vista img { position: relative; width: 46%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; margin-top: 30%; box-shadow: 0 14px 30px rgba(0,0,0,.18); }
+.hp-paso h3 { margin: 0 0 .6rem; font: 500 .8rem 'Jost', sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+.hp-dijes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; margin: 0 0 1.4rem; padding: 0; list-style: none; }
+.hp-dijes > * { min-width: 0; }
+.hp-dijes button { width: 100%; aspect-ratio: 1; padding: 0; border: 2px solid transparent; border-radius: 50%; overflow: hidden; background: none; cursor: pointer; }
+.hp-dijes button img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hp-dijes button[aria-pressed="true"] { border-color: #1f1c1a; }
+.hp-cord { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1.4rem; }
+.hp-cord button { min-height: 44px; padding: 0 .9rem 0 .5rem; display: inline-flex; align-items: center; gap: .5rem; border: 1px solid var(--line-strong); border-radius: 2px; background: var(--bg); color: var(--fg); font: 500 .92rem 'Jost', sans-serif; cursor: pointer; }
+.hp-cord button i { width: 22px; height: 6px; border-radius: 3px; }
+.hp-cord button[aria-pressed="true"] { border-color: #1f1c1a; box-shadow: inset 0 0 0 1px #1f1c1a; }
+.hp-dijes button:focus-visible, .hp-cord button:focus-visible { outline: 2px solid #2f5fb0; outline-offset: 2px; }
+.hp-res { margin: 0 0 .9rem; font: 600 1.35rem/1.2 'Cormorant Garamond', serif; }
+.hp-acc button { min-height: 48px; padding: 0 1.3rem; border: 0; border-radius: 2px; background: #1f1c1a; color: #fff; font: 500 1rem 'Jost', sans-serif; cursor: pointer; }
+.hp-msg { display: block; margin-top: .5rem; color: #4d7a52; font-weight: 500; min-height: 1.3em; }
+.hp-gal { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.hp-gal h2 { font: 500 clamp(1.9rem, 1.2rem + 2.4vw, 2.8rem)/1 'Cormorant Garamond', serif; margin: 0 0 1rem; }
+.hp-gal__grid { display: grid; gap: .5rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.hp-gal__grid > * { min-width: 0; }
+.hp-gal img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
+.catalogo--cordon .catalogo__head h2 { font: 500 clamp(1.9rem, 1.2rem + 2.4vw, 2.8rem)/1 'Cormorant Garamond', serif; }
+.catalogo--cordon .catalogo__intro { margin: .5rem 0 0; color: var(--muted); }
+.catalogo--cordon .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+
+</style>
+</head>
+<body class="hornos-y-pinceles sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Hornos y Pinceles. Fotos de su Instagram. Cada pieza es única: disponibilidad y precio se confirman por mensaje.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="hp-logo">Hornos <i>&amp;</i> Pinceles</span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Mi pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="hp-hero"><div class="wrap hp-hero__grid">
+  <div>
+    <h1 data-split>Vidrio que pasa por el <em>horno</em> y sale joya</h1>
+    <p data-rise>Ileana funde vidrio de colores y lo convierte en colgantes, collares, porta lentes y bandejas. Cada pieza sale distinta del horno.</p>
+  </div>
+  <figure class="hp-hero__foto" data-reveal><img src="./fotos/azul.webp" alt="Colgante redondo de vidrio fundido en azul, blanco y verde, con cordón de cuero"></figure>
+</div></section>
+<section class="hp-arm" aria-labelledby="hp-arm-tit"><div class="wrap">
+  <h2 id="hp-arm-tit" data-reveal>Elegí tu dije y tu cordón</h2>
+  <p data-reveal>Probá combinaciones. La que más te guste la anotamos en tu pedido.</p>
+  <div class="hp-arm__grid">
+    <div class="hp-vista" aria-hidden="true">
+      <svg viewBox="0 0 120 100" preserveAspectRatio="none"><path data-cordon d="M10 0 C 30 60, 50 96, 60 98 C 70 96, 90 60, 110 0" stroke="#7d3b26"/></svg>
+      <img data-dije-img src="./fotos/azul.webp" alt="">
+    </div>
+    <div>
+      <div class="hp-paso"><h3>1. El dije</h3><ul class="hp-dijes" data-dijes>
+        <li><button type="button" aria-pressed="true" data-v="Dije azul y verde" data-f="azul" aria-label="Dije azul y verde"><img src="./fotos/azul.webp" alt=""></button></li>
+        <li><button type="button" aria-pressed="false" data-v="Dije celeste" data-f="celeste" aria-label="Dije celeste"><img src="./fotos/celeste.webp" alt="" loading="lazy"></button></li>
+        <li><button type="button" aria-pressed="false" data-v="Dije ocre" data-f="ocre" aria-label="Dije ocre"><img src="./fotos/ocre.webp" alt="" loading="lazy"></button></li>
+        <li><button type="button" aria-pressed="false" data-v="Dije cobre" data-f="marron" aria-label="Dije cobre"><img src="./fotos/marron.webp" alt="" loading="lazy"></button></li>
+      </ul></div>
+      <div class="hp-paso"><h3>2. El cordón</h3><div class="hp-cord" data-cords>
+        <button type="button" aria-pressed="true" data-v="cuero marrón" data-c="#7d3b26"><i style="background:#7d3b26"></i>Cuero marrón</button>
+        <button type="button" aria-pressed="false" data-v="crudo" data-c="#d8ccb4"><i style="background:#d8ccb4"></i>Crudo</button>
+        <button type="button" aria-pressed="false" data-v="azul" data-c="#2c3f7a"><i style="background:#2c3f7a"></i>Azul</button>
+        <button type="button" aria-pressed="false" data-v="negro" data-c="#1f1c1a"><i style="background:#1f1c1a"></i>Negro</button>
+      </div></div>
+      <p class="hp-res" data-res aria-live="polite"></p>
+      <div class="hp-acc"><button type="button" data-arm-sumar>Pedir esta combinación</button><span class="hp-msg" data-arm-msg></span></div>
+    </div>
+  </div>
+</div></section>
+<section class="catalogo catalogo--cordon" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Tu pedido</h2><p class="catalogo__intro" data-reveal>Sumá piezas y contá qué te gustó. Ileana te confirma si está disponible o si te la hace parecida.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="hp-gal" aria-labelledby="hp-gal-tit"><div class="wrap">
+  <h2 id="hp-gal-tit" data-reveal>Recién salidos del horno</h2>
+  <div class="hp-gal__grid" data-reveal>
+    <img src="./fotos/cuatro.webp" alt="Cuatro discos de vidrio fundido con agujero en el centro, en naranja, azul y bordó" loading="lazy">
+    <img src="./fotos/lunares.webp" alt="Tres aros de vidrio fundido con lunares de colores sobre cemento" loading="lazy">
+  </div>
+</div></section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se pide</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la pieza</h3><p>Colgante, collar, porta lentes o bandeja.</p></li>
+      <li data-reveal><h3>Elegís el cordón</h3><p>Del color que más te guste.</p></li>
+      <li data-reveal><h3>Te responde Ileana</h3><p>Con disponibilidad y precio.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Hornos y Pinceles, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Qué es la vitrofusión?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Vidrio de colores que se funde en un horno y se convierte en una pieza nueva.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde está?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Posadas, Misiones.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Las piezas son únicas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, cada una sale distinta del horno. Si la que te gusta no está, Ileana te hace una parecida.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Te pasa disponibilidad y precio por mensaje.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Hornos y Pinceles</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/hornosypinceles/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@hornosypinceles</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Hornos y Pinceles</strong> · Vitrofusión de autor · Posadas · Misiones</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Para regalar</p>
+    <h2 id="navidad-tit">Un colgante único para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en el pedido y te ayudan a elegir.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Ileana lo ve en el mensaje.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"hornos-y-pinceles","marca":"Hornos y Pinceles","mayorista":false,"textos":{"regalo":"Es para regalar","enviar":"Mandar consulta","demo":"Demo de Mondi Studio: en la versión final el pedido le llega armado a Hornos y Pinceles por mensaje. Sin pagos online ni comisiones."},"entrega":{"envio":true,"retiro":["Posadas, Misiones"]},"categorias":[{"id":"colgantes","nombre":"Colgantes"},{"id":"collares","nombre":"Collares"},{"id":"casa","nombre":"Para la casa"}],"productos":[{"id":"combinacion","nombre":"Colgante a tu gusto","cat":"colgantes","detalle":"El dije y el cordón que elegiste arriba.","personalizar":"Dije y cordón","arte":{"src":"azul","pos":"50% 60%"}},{"id":"colgante-ocre","nombre":"Colgante ocre","cat":"colgantes","detalle":"Vidrio amarillo con manchas oscuras.","arte":{"src":"ocre","pos":"50% 60%"}},{"id":"colgante-celeste","nombre":"Colgante celeste","cat":"colgantes","detalle":"Aro de vidrio con cordón azul.","arte":{"src":"celeste","pos":"50% 60%"}},{"id":"choker","nombre":"Collar de tres aros","cat":"collares","detalle":"Tres piezas de vidrio en tonos tierra.","arte":{"src":"tres","pos":"50% 60%"}},{"id":"porta-lentes","nombre":"Porta lentes","cat":"collares","detalle":"Para tener los anteojos siempre a mano.","personalizar":"¿Qué colores?","arte":{"src":"lunares","pos":"50% 50%"}},{"id":"bandeja","nombre":"Bandeja o plato","cat":"casa","detalle":"De vidrio fundido, a pedido.","sinCantidad":true,"personalizar":"¿Qué medida y colores?","arte":{"src":"cuatro","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('hornos-y-pinceles');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const sel = { dije: 'Dije azul y verde', cordon: 'cuero marrón' };
+const img = document.querySelector('[data-dije-img]'); const cord = document.querySelector('[data-cordon]'); const res = document.querySelector('[data-res]'); const msg = document.querySelector('[data-arm-msg]');
+function pintar() { res.textContent = sel.dije + ' con cordón ' + sel.cordon; msg.textContent = ''; }
+function marcar(cont, b) { cont.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false')); }
+document.querySelector('[data-dijes]')?.addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return; sel.dije = b.dataset.v; marcar(e.currentTarget, b);
+  img.src = './fotos/' + b.dataset.f + '.webp'; animate(img, { rotate: [-8, 0], opacity: [0, 1], duration: dur(520), ease: 'outQuart' }); pintar();
+});
+document.querySelector('[data-cords]')?.addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return; sel.cordon = b.dataset.v; marcar(e.currentTarget, b);
+  cord.setAttribute('stroke', b.dataset.c);
+  if (cord.getTotalLength && !quieto) { const L = cord.getTotalLength(); cord.style.strokeDasharray = L; animate(cord, { strokeDashoffset: [L, 0], duration: 700, ease: 'inOutQuad' }); }
+  pintar();
+});
+document.querySelector('[data-arm-sumar]')?.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="combinacion"]'); const p = card?.querySelector('[data-pers]');
+  if (p) { p.value = res.textContent; p.dispatchEvent(new Event('input', { bubbles: true })); }
+  card?.querySelector('[data-sumar]')?.click(); msg.textContent = 'Sumado al pedido.';
+});
+pintar();
+</script>
+</body>
+</html>

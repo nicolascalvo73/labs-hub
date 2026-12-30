@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAPO · Jabones artesanales de Misiones, para tu casa o tu alojamiento</title>
+<meta name="description" content="RAPO Eco Tienda: jabones artesanales con plantas de Misiones, porta jabón a crochet, jaboneras y boxes de regalo. También amenities para hoteles y cabañas. Pedido por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2f4a2a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%232f4a2a%22%2F%3E%3Cpath%20d%3D%22M16%2025V12M16%2016c-4-1-6-4-6-7%204%200%206%203%206%207zm0%203c4-1%206-4%206-7-4%200-6%203-6%207z%22%20fill%3D%22%23f4efe2%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&family=Outfit:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.rapo-ecotienda { --bg: #f4efe2; --fg: #1d231a; --muted: #5d6152; --surface: #fffcf4; --surface-2: #e8e2cf; --line: #ddd5bf; --line-strong: #b9b096;
+  --accent: #2f4a2a; --accent-fg: #fff; --accent-text: #2f4a2a; --radius: 22px; --radius-op: 22px; --radius-btn: 999px;
+  --font-display: 'Fraunces', Georgia, serif; --font-body: 'Outfit', system-ui, sans-serif; --font-card: 'Fraunces', Georgia, serif;
+  --card-weight: 500; --display-weight: 500; --arte-bg: #e8e2cf; --ok: #7a9a4a; --ok-fg: #fff; --aviso-bg: #2f4a2a; --aviso-fg: #f4efe2; }
+.rp-logo { display: inline-flex; align-items: baseline; gap: .4rem; font: 500 1.7rem 'Fraunces', serif; color: #2f4a2a; }
+.rp-logo small { font: 500 .7rem 'Outfit', sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #a7683c; }
+.rp-hero { padding-block: clamp(1.2rem, 4vw, 2.8rem); }
+.rp-hero__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .rp-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: center; } }
+.rp-hero__grid > * { min-width: 0; }
+.rp-hero h1 { font: 500 clamp(2.4rem, 1.3rem + 4.4vw, 4.6rem)/1 'Fraunces', serif; margin: 0 0 1rem; color: #2f4a2a; letter-spacing: -.015em; }
+.rp-hero h1 em { font-weight: 400; color: #a7683c; }
+.rp-hero p { margin: 0 0 1.2rem; max-width: 30rem; color: var(--muted); font-size: 1.06rem; }
+.rp-hero__foto { margin: 0; }
+.rp-hero__foto img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 50% 50% 22px 22px; }
+@media (max-width: 55.99rem) { .rp-hero__foto { order: -1; } .rp-hero__foto img { aspect-ratio: 4 / 3; border-radius: 22px; } }
+.rp-sen { background: #2f4a2a; color: #f4efe2; padding-block: clamp(2.6rem, 6vw, 4.4rem); }
+.rp-sen h2 { font: 500 clamp(1.9rem, 1.2rem + 2.8vw, 3rem)/1.05 'Fraunces', serif; margin: 0 0 1.2rem; }
+.rp-tog { display: inline-grid; grid-template-columns: 1fr 1fr; padding: 4px; border-radius: 999px; background: rgba(244,239,226,.12); margin: 0 0 1.6rem; position: relative; }
+.rp-tog button { position: relative; z-index: 1; min-height: 46px; padding: 0 1.2rem; border: 0; background: transparent; color: #f4efe2; font: 600 .98rem 'Outfit', sans-serif; cursor: pointer; border-radius: 999px; }
+.rp-tog button[aria-selected="true"] { color: #2f4a2a; }
+.rp-tog i { position: absolute; top: 4px; bottom: 4px; left: 4px; width: calc(50% - 4px); border-radius: 999px; background: #f4efe2; }
+.rp-tog button:focus-visible { outline: 2px solid #f4efe2; outline-offset: 2px; }
+.rp-pan { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); align-items: center; }
+@media (min-width: 52rem) { .rp-pan { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; } }
+.rp-pan > * { min-width: 0; }
+.rp-pan h3 { margin: 0 0 .5rem; font: 500 clamp(1.4rem, 1.1rem + 1.2vw, 2rem)/1.1 'Fraunces', serif; }
+.rp-pan p { margin: 0 0 1rem; color: #d8dfcc; }
+.rp-pan ul { margin: 0 0 1.2rem; padding: 0; list-style: none; }
+.rp-pan li { padding: .5rem 0; border-top: 1px solid rgba(244,239,226,.2); }
+.rp-pan img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 22px; }
+.rp-pan button { min-height: 48px; padding: 0 1.3rem; border: 0; border-radius: 999px; background: #f4efe2; color: #2f4a2a; font: 600 1rem 'Outfit', sans-serif; cursor: pointer; }
+.rp-pan__msg { display: block; margin-top: .5rem; color: #cfe0a8; font-weight: 600; min-height: 1.3em; }
+.rp-gal { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.rp-gal h2 { font: 500 clamp(1.8rem, 1.1rem + 2.4vw, 2.6rem)/1 'Fraunces', serif; color: #2f4a2a; margin: 0 0 1rem; }
+.rp-gal__grid { display: grid; gap: .5rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (min-width: 52rem) { .rp-gal__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.rp-gal__grid > * { min-width: 0; }
+.rp-gal img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 22px; }
+.catalogo--senda .catalogo__head h2 { font: 500 clamp(1.8rem, 1.1rem + 2.4vw, 2.6rem)/1 'Fraunces', serif; color: #2f4a2a; }
+.catalogo--senda .catalogo__intro { margin: .5rem 0 0; color: var(--muted); }
+.catalogo--senda .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+
+</style>
+</head>
+<body class="rapo-ecotienda sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para RAPO. Fotos de su Instagram. Precios y cantidades se confirman por WhatsApp.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="rp-logo">rapo<small>eco tienda</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Mi pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="rp-hero"><div class="wrap rp-hero__grid">
+  <div>
+    <h1 data-split>Jabones con <em>plantas</em> de nuestra tierra</h1>
+    <p data-rise>Jabones artesanales con avena, manzanilla, lino, tea tree y romero, envoltorios a crochet y jaboneras de cerámica. Hecho en Misiones, a mano.</p>
+  </div>
+  <figure class="rp-hero__foto" data-reveal><img src="./fotos/jabones.webp" alt="Cuatro jabones artesanales redondos sobre una bolsita de tela con el logo de rapo, en el monte"></figure>
+</div></section>
+<section class="rp-sen" aria-labelledby="rp-sen-tit"><div class="wrap">
+  <h2 id="rp-sen-tit" data-reveal>¿Para vos o para tu alojamiento?</h2>
+  <div class="rp-tog" role="tablist" aria-label="Para quién"><i data-tog-i aria-hidden="true"></i>
+    <button type="button" role="tab" aria-selected="true" data-p="0">Para tu casa</button>
+    <button type="button" role="tab" aria-selected="false" data-p="1">Para tu hospedaje</button>
+  </div>
+  <div class="rp-pan" aria-live="polite">
+    <div><h3 data-p-tit></h3><p data-p-txt></p><ul data-p-lista></ul><button type="button" data-p-sumar></button><span class="rp-pan__msg" data-p-msg></span></div>
+    <img data-p-img src="./fotos/dos-en-uno.webp" alt="">
+  </div>
+</div></section>
+<section class="catalogo catalogo--senda" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Tu pedido</h2><p class="catalogo__intro" data-reveal>Sumá lo que quieras. Si es para tu alojamiento, contá cuántas unidades necesitás.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="rp-gal" aria-labelledby="rp-gal-tit"><div class="wrap">
+  <h2 id="rp-gal-tit" data-reveal>Desde el monte</h2>
+  <div class="rp-gal__grid" data-reveal>
+    <img src="./fotos/jaboneras.webp" alt="Dos jaboneras de cerámica blanca con una hoja verde impresa" loading="lazy">
+    <img src="./fotos/crochet.webp" alt="Mano mostrando un jabón dentro de un porta jabón tejido a crochet" loading="lazy">
+    <img src="./fotos/cosecha.webp" alt="Manos cosechando flores blancas en una canasta entre tréboles" loading="lazy">
+    <img src="./fotos/tintura.webp" alt="Frasco de tintura madre de menta de rapo sobre un tronco" loading="lazy">
+  </div>
+</div></section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se pide</h2>
+    <ol>
+      <li data-reveal><h3>Elegís</h3><p>Jabones, jaboneras, tinturas o un box.</p></li>
+      <li data-reveal><h3>Mandás el pedido</h3><p>Llega armado por WhatsApp.</p></li>
+      <li data-reveal><h3>Coordinan la entrega</h3><p>Y si es para tu hospedaje, las cantidades.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a RAPO, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿De dónde son?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>De Misiones, Argentina.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Con qué están hechos los jabones?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Con plantas como avena, manzanilla, lino, tea tree y romero.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen amenities para alojamientos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, tienen una línea para hoteles, cabañas y espacios turísticos.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Te pasan precios y cantidades por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a RAPO</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/rapo.ecotienda/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@rapo.ecotienda</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/543794237560" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 379 423-7560</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>RAPO</strong> · Hecho en Misiones · Argentina</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Para regalar</p>
+    <h2 id="navidad-tit">Un box de jabones para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en el pedido y te ayudan a elegir.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y RAPO lo ve en el mensaje.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"rapo-ecotienda","marca":"RAPO","mayorista":false,"textos":{"regalo":"Es para regalar","enviar":"Mandar pedido por WhatsApp","demo":"Demo de Mondi Studio: en la versión final el pedido le llega armado al WhatsApp de RAPO. Sin pagos online ni comisiones."},"entrega":{"envio":true,"retiro":[]},"categorias":[{"id":"casa","nombre":"Para tu casa"},{"id":"hospedaje","nombre":"Para hospedajes"}],"productos":[{"id":"dos-en-uno","nombre":"Jabón 2 en 1","cat":"casa","detalle":"Con porta jabón a crochet que exfolia.","opciones":{"Planta":["Avena","Manzanilla","Lino","Tea tree"]},"arte":{"src":"dos-en-uno","pos":"50% 50%"}},{"id":"romero","nombre":"Jabón de romero","cat":"casa","detalle":"Artesanal, con romero.","arte":{"src":"jabones","pos":"50% 60%"}},{"id":"jabonera","nombre":"Jabonera de cerámica","cat":"casa","detalle":"Con una hoja impresa en el centro.","arte":{"src":"jaboneras","pos":"50% 50%"}},{"id":"tintura","nombre":"Tintura madre de menta","cat":"casa","detalle":"En frasco gotero.","arte":{"src":"tintura","pos":"50% 50%"}},{"id":"box","nombre":"Box RAPO","cat":"casa","detalle":"Toallita con tintes botánicos, jabón y más, para regalar.","personalizar":"¿Para quién es?","arte":{"src":"bolsa","pos":"50% 50%"}},{"id":"amenities","nombre":"Amenities para tu hospedaje","cat":"hospedaje","detalle":"Jabones y detalles para hoteles, cabañas y alojamientos.","sinCantidad":true,"personalizar":"¿Qué hospedaje y cuántas unidades?","arte":{"src":"monte","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('rapo-ecotienda');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const P = [
+  { t: 'Un ritual simple para todos los días', x: 'Jabones hechos a mano con plantas medicinales, para la ducha o la cara.', l: ['Jabón 2 en 1 con porta jabón a crochet', 'Jabón de romero', 'Jabonera de cerámica', 'Box de regalo'], b: 'Ver los jabones', f: 'dos-en-uno', id: null },
+  { t: 'Detalles que se recuerdan', x: 'Para hoteles, cabañas y espacios turísticos que quieren recibir con algo hecho en la tierra.', l: ['Jabones artesanales para cada habitación', 'Envoltorios reutilizables', 'Cantidades según tu hospedaje'], b: 'Consultar para mi hospedaje', f: 'monte', id: 'amenities' },
+];
+const tit = document.querySelector('[data-p-tit]'); const txt = document.querySelector('[data-p-txt]'); const ul = document.querySelector('[data-p-lista]'); const img = document.querySelector('[data-p-img]');
+const btn = document.querySelector('[data-p-sumar]'); const msg = document.querySelector('[data-p-msg]'); const ind = document.querySelector('[data-tog-i]');
+const bts = [...document.querySelectorAll('[data-p]')]; let act = 0;
+function pintar(i, anim) {
+  const p = P[i]; tit.textContent = p.t; txt.textContent = p.x; btn.textContent = p.b; msg.textContent = '';
+  ul.replaceChildren(...p.l.map((t) => { const li = document.createElement('li'); li.textContent = t; return li; }));
+  img.src = './fotos/' + p.f + '.webp'; img.alt = p.t;
+  bts.forEach((b, k) => b.setAttribute('aria-selected', k === i ? 'true' : 'false'));
+  if (anim) { animate(ind, { translateX: i ? '100%' : '0%', duration: dur(360), ease: 'outQuart' }); animate([tit, txt, ...ul.children], { opacity: [0, 1], translateY: [8, 0], duration: dur(360), delay: (el, k) => k * 40, ease: 'outQuart' }); }
+}
+bts.forEach((b) => b.addEventListener('click', () => { const i = Number(b.dataset.p); if (i === act) return; act = i; pintar(i, true); }));
+btn.addEventListener('click', () => {
+  if (P[act].id) { const card = document.querySelector('.catalogo .prod[data-id="' + P[act].id + '"]'); const s = card?.querySelector('[data-sumar]'); if (s && s.textContent.trim() !== 'Listo') s.click(); msg.textContent = 'Anotado. Contá tu hospedaje en el pedido.'; }
+  document.getElementById('catalogo')?.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth' });
+});
+pintar(0, false);
+</script>
+</body>
+</html>

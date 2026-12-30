@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yanart · Velas de soja aromatizadas y souvenirs en Apóstoles, Misiones</title>
+<meta name="description" content="Yanart: velas de cera de soja aromatizadas y de colores, sets con flores secas y souvenirs para tu evento, hechas por Yani en Apóstoles. Pedido por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#6d3b4f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%236d3b4f%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%2215%22%20width%3D%2212%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%23f1e4cf%22%2F%3E%3Cpath%20d%3D%22M16%206c3%204%202%207%200%208-2-1-3-4%200-8z%22%20fill%3D%22%23e9b8b5%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Mulish:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.yanart { --bg: #fbf6f1; --fg: #2a2024; --muted: #6b5d61; --surface: #fff; --surface-2: #f1e4cf; --line: #eadcd3; --line-strong: #d2bdb2;
+  --accent: #6d3b4f; --accent-fg: #fff; --accent-text: #6d3b4f; --radius: 28px; --radius-op: 28px; --radius-btn: 999px;
+  --font-display: 'Italiana', Georgia, serif; --font-body: 'Mulish', system-ui, sans-serif; --font-card: 'Mulish', system-ui, sans-serif;
+  --card-weight: 700; --display-weight: 400; --arte-bg: #f1e4cf; --ok: #5d8a6c; --ok-fg: #fff; --aviso-bg: #6d3b4f; --aviso-fg: #fbf6f1; }
+.ya-logo { display: inline-flex; flex-direction: column; line-height: .9; font: 400 1.9rem 'Italiana', serif; color: #6d3b4f; }
+.ya-logo small { font: 600 .62rem 'Mulish', sans-serif; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin-top: .25rem; }
+.ya-hero { padding-block: clamp(1.2rem, 4vw, 2.8rem); text-align: center; }
+.ya-hero h1 { font: 400 clamp(2.6rem, 1.4rem + 5vw, 5.2rem)/1 'Italiana', serif; margin: 0 auto 1rem; max-width: 14ch; color: #6d3b4f; }
+.ya-hero p { margin: 0 auto 1.6rem; max-width: 32rem; color: var(--muted); font-size: 1.06rem; }
+.ya-hero__fila { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; max-width: 52rem; margin: 0 auto; }
+.ya-hero__fila > * { min-width: 0; }
+.ya-hero__fila img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 999px 999px 28px 28px; }
+.ya-hero__fila img:nth-child(2) { transform: translateY(-1rem); }
+.ya-oca { background: #f1e4cf; padding-block: clamp(2.6rem, 6vw, 4.4rem); }
+.ya-oca h2 { font: 400 clamp(2rem, 1.2rem + 3vw, 3.2rem)/1 'Italiana', serif; margin: 0 0 1.2rem; color: #6d3b4f; text-align: center; }
+.ya-ops { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin: 0 auto 1.6rem; padding: 0; list-style: none; max-width: 44rem; }
+@media (min-width: 40rem) { .ya-ops { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.ya-ops > * { min-width: 0; }
+.ya-ops button { width: 100%; min-height: 56px; border-radius: 999px; border: 1px solid var(--line-strong); background: #fff; color: var(--fg); font: 700 .95rem 'Mulish', sans-serif; cursor: pointer; }
+.ya-ops button[aria-pressed="true"] { background: #6d3b4f; color: #fff; border-color: #6d3b4f; }
+.ya-ops button:focus-visible { outline: 2px solid #6d3b4f; outline-offset: 2px; }
+.ya-card { display: grid; gap: 1.2rem; grid-template-columns: minmax(0, 1fr); background: #fff; border-radius: 28px; padding: 1rem; max-width: 52rem; margin: 0 auto; }
+@media (min-width: 48rem) { .ya-card { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; padding: 1.2rem; gap: 2rem; } }
+.ya-card > * { min-width: 0; }
+.ya-card img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 22px; }
+.ya-card h3 { margin: 0 0 .4rem; font: 400 clamp(1.6rem, 1.2rem + 1.4vw, 2.2rem)/1.05 'Italiana', serif; color: #6d3b4f; }
+.ya-card p { margin: 0 0 1rem; color: var(--muted); }
+.ya-cont { display: none; align-items: center; gap: .6rem; margin: 0 0 1rem; }
+.ya-cont.on { display: flex; }
+.ya-cont button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line-strong); background: var(--bg); font: 700 1.2rem 'Mulish', sans-serif; cursor: pointer; }
+.ya-cont output { min-width: 3ch; text-align: center; font: 700 1.3rem 'Mulish', sans-serif; }
+.ya-card__acc button { min-height: 48px; padding: 0 1.3rem; border: 0; border-radius: 999px; background: #6d3b4f; color: #fff; font: 700 1rem 'Mulish', sans-serif; cursor: pointer; }
+.ya-card__msg { display: block; margin-top: .5rem; color: #5d8a6c; font-weight: 700; min-height: 1.3em; }
+.ya-gal { padding-block: clamp(2.2rem, 5vw, 3.6rem); }
+.ya-gal h2 { font: 400 clamp(1.9rem, 1.2rem + 2.4vw, 2.8rem)/1 'Italiana', serif; color: #6d3b4f; margin: 0 0 1rem; }
+.ya-gal__grid { display: grid; gap: .5rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (min-width: 52rem) { .ya-gal__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.ya-gal__grid > * { min-width: 0; }
+.ya-gal img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 22px; }
+.catalogo--ocasion .catalogo__head h2 { font: 400 clamp(1.9rem, 1.2rem + 2.4vw, 2.8rem)/1 'Italiana', serif; color: #6d3b4f; }
+.catalogo--ocasion .catalogo__intro { margin: .5rem 0 0; color: var(--muted); }
+.catalogo--ocasion .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+
+</style>
+</head>
+<body class="yanart sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Yanart. Fotos de su Instagram. Aromas, precios y tiempos se confirman por WhatsApp.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="ya-logo">yanart<small>velas de soja</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Mi pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="ya-hero"><div class="wrap">
+  <h1 data-split>Velas de soja que se regalan solas</h1>
+  <p data-rise>Velas de cera de soja aromatizadas y de colores, en cuencos, frascos y sets con flores secas. Las hace Yani, una por una, en Apóstoles.</p>
+  <div class="ya-hero__fila" data-reveal>
+    <img src="./fotos/madera.webp" alt="Velas de soja en cuencos de madera con flores secas atadas">
+    <img src="./fotos/set-rosa.webp" alt="Set rosa con vela en forma de flor, tapa y florero con flores secas" loading="lazy">
+    <img src="./fotos/frasco.webp" alt="Vela en cuenco de madera junto a un frasco con arpillera y flores secas" loading="lazy">
+  </div>
+</div></section>
+<section class="ya-oca" aria-labelledby="ya-oca-tit"><div class="wrap">
+  <h2 id="ya-oca-tit" data-reveal>¿Para qué ocasión?</h2>
+  <ul class="ya-ops" data-ops>
+    <li><button type="button" aria-pressed="true" data-o="0">Para regalar</button></li>
+    <li><button type="button" aria-pressed="false" data-o="1">Souvenirs</button></li>
+    <li><button type="button" aria-pressed="false" data-o="2">Navidad</button></li>
+    <li><button type="button" aria-pressed="false" data-o="3">Para tu casa</button></li>
+  </ul>
+  <div class="ya-card" aria-live="polite">
+    <img data-o-img src="./fotos/set-rosa.webp" alt="">
+    <div>
+      <h3 data-o-tit></h3><p data-o-txt></p>
+      <div class="ya-cont" data-cont><button type="button" data-menos aria-label="Menos">−</button><output data-n>20</output><span>unidades</span><button type="button" data-mas aria-label="Más">+</button></div>
+      <div class="ya-card__acc"><button type="button" data-o-sumar>Sumar al pedido</button><span class="ya-card__msg" data-o-msg></span></div>
+    </div>
+  </div>
+</div></section>
+<section class="catalogo catalogo--ocasion" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Tu pedido</h2><p class="catalogo__intro" data-reveal>Sumá velas, sets o souvenirs. El pedido le llega a Yani por WhatsApp.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+<section class="ya-gal" aria-labelledby="ya-gal-tit"><div class="wrap">
+  <h2 id="ya-gal-tit" data-reveal>Hechas a mano en Apóstoles</h2>
+  <div class="ya-gal__grid" data-reveal>
+    <img src="./fotos/lote.webp" alt="Muchas velas navideñas en cuencos de madera con estrellas y hojas de acebo" loading="lazy">
+    <img src="./fotos/cofre.webp" alt="Cofre rosa con tapa, lleno de corazones de jabón con brillo" loading="lazy">
+    <img src="./fotos/set-verde.webp" alt="Set verde con vela en forma de flor, florero con flores secas y bandeja" loading="lazy">
+    <img src="./fotos/navidad.webp" alt="Vela navideña en cuenco de madera con estrellas y acebo" loading="lazy">
+  </div>
+</div></section>
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se pide</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la ocasión</h3><p>Regalo, evento, Navidad o tu casa.</p></li>
+      <li data-reveal><h3>Contás aroma y colores</h3><p>O lo que tengas en mente.</p></li>
+      <li data-reveal><h3>Te responde Yani</h3><p>Con precio y tiempos. Envíos dentro de Misiones.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Yanart, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde están?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Apóstoles, Misiones.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, dentro de Misiones.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen souvenirs?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, para 15 años, cumpleaños y otros eventos. Contá cuántos necesitás.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿De qué son las velas?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>De cera de soja, aromatizadas y de colores.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Yani te pasa el precio por WhatsApp.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Yanart</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/yanart.apostoles/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@yanart.apostoles</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+      <li data-reveal><a href="https://wa.me/5493758489444" target="_blank" rel="noopener"><span class="redes__red">WhatsApp</span><span class="redes__handle">+54 9 3758 48-9444</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Yanart</strong> · Apóstoles · Misiones</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Para regalar</p>
+    <h2 id="navidad-tit">Una vela de soja para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en el pedido y te ayudan a elegir.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Yani lo ve en el mensaje.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"yanart","marca":"Yanart","mayorista":false,"textos":{"regalo":"Es para regalar","enviar":"Mandar pedido por WhatsApp","demo":"Demo de Mondi Studio: en la versión final el pedido le llega armado al WhatsApp de Yanart. Sin pagos online ni comisiones."},"entrega":{"envio":true,"retiro":["Apóstoles, Misiones"]},"categorias":[{"id":"velas","nombre":"Velas y sets"},{"id":"eventos","nombre":"Eventos"}],"productos":[{"id":"set","nombre":"Set vela y florero","cat":"velas","detalle":"Vela en forma de flor, florero con flores secas y bandeja.","opciones":{"Color":["Rosa","Verde","Blanco"]},"arte":{"src":"set-rosa","pos":"50% 50%"}},{"id":"cuenco","nombre":"Vela en cuenco de madera","cat":"velas","detalle":"Con flores secas atadas. Elegí el aroma.","personalizar":"¿Qué aroma?","arte":{"src":"madera","pos":"50% 50%"}},{"id":"navidad","nombre":"Vela navideña","cat":"velas","detalle":"En cuenco de madera con estrellas y acebo.","arte":{"src":"navidad","pos":"50% 50%"}},{"id":"cofre","nombre":"Cofre con jabones","cat":"velas","detalle":"Cofre con tapa y corazones de jabón de glicerina.","arte":{"src":"cofre","pos":"50% 50%"}},{"id":"souvenirs","nombre":"Souvenirs para tu evento","cat":"eventos","detalle":"Para 15 años, cumpleaños o casamientos, con nombre.","sinCantidad":true,"personalizar":"Evento y cantidad","arte":{"src":"lote","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('yanart');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const O = [
+  { t: 'Un set para regalar', x: 'Vela en forma de flor, florero con flores secas y bandeja, en el color que elijas.', f: 'set-rosa', id: 'set' },
+  { t: 'Souvenirs con nombre', x: 'Para 15 años, cumpleaños o casamientos. Decinos cuántos y Yani te pasa el presupuesto.', f: 'lote', id: 'souvenirs', cont: true },
+  { t: 'Velas de Navidad', x: 'En cuencos de madera con estrellas y acebo, para la mesa o para regalar.', f: 'navidad', id: 'navidad' },
+  { t: 'Para tu casa', x: 'Velas aromatizadas en cuencos de madera, con el aroma que más te guste.', f: 'madera', id: 'cuenco' },
+];
+const img = document.querySelector('[data-o-img]'); const tit = document.querySelector('[data-o-tit]'); const txt = document.querySelector('[data-o-txt]'); const msg = document.querySelector('[data-o-msg]');
+const cont = document.querySelector('[data-cont]'); const out = document.querySelector('[data-n]'); let n = 20;
+const bts = [...document.querySelectorAll('[data-o]')]; let act = 0;
+function pintar(i, anim) {
+  const o = O[i]; tit.textContent = o.t; txt.textContent = o.x; img.src = './fotos/' + o.f + '.webp'; img.alt = o.t; msg.textContent = '';
+  cont.classList.toggle('on', !!o.cont);
+  bts.forEach((b, k) => b.setAttribute('aria-pressed', k === i ? 'true' : 'false'));
+  if (anim) { animate(img, { opacity: [0, 1], scale: [.98, 1], duration: dur(420), ease: 'outQuart' }); animate([tit, txt], { opacity: [0, 1], translateY: [8, 0], duration: dur(360), delay: (el, k) => k * 60, ease: 'outQuart' }); }
+}
+bts.forEach((b) => b.addEventListener('click', () => { const i = Number(b.dataset.o); if (i === act) return; act = i; pintar(i, true); }));
+document.querySelector('[data-menos]')?.addEventListener('click', () => { n = Math.max(5, n - 5); out.textContent = n; });
+document.querySelector('[data-mas]')?.addEventListener('click', () => { n = Math.min(300, n + 5); out.textContent = n; });
+document.querySelector('[data-o-sumar]')?.addEventListener('click', () => {
+  const o = O[act]; const card = document.querySelector('.catalogo .prod[data-id="' + o.id + '"]');
+  if (o.cont) { const p = card?.querySelector('[data-pers]'); if (p) { p.value = n + ' souvenirs'; p.dispatchEvent(new Event('input', { bubbles: true })); } }
+  const s = card?.querySelector('[data-sumar]'); if (s && !(o.cont && s.textContent.trim() === 'Listo')) s.click();
+  msg.textContent = 'Sumado: ' + o.t.toLowerCase() + '.';
+});
+pintar(0, false);
+</script>
+</body>
+</html>

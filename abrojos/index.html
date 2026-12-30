@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abrojos · Tejidos a crochet y bordados hechos a mano en Apóstoles</title>
+<meta name="description" content="Abrojos: bolsos, platos de sitio, caminos de mesa, cuellos y bordados hechos a mano en Apóstoles, Misiones. Elegí la pieza y los colores, y el pedido llega por WhatsApp. Envíos a todo el país.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#c2343a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%2216%22%20fill%3D%22%23c2343a%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%228%22%20fill%3D%22none%22%20stroke%3D%22%23f7f0e6%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%223%202%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%223%22%20fill%3D%22%23f7f0e6%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Caveat+Brush&display=swap">
+<link rel="stylesheet" href="/mondi-kit/base.css">
+<style>
+.abrojos { --bg: #f7f0e6; --fg: #231d1a; --muted: #625750; --surface: #fffcf7; --surface-2: #efe4d4; --line: #e4d6c3; --line-strong: #c9b59b;
+  --accent: #c2343a; --accent-fg: #fff; --accent-text: #c2343a; --radius: 16px; --radius-op: 16px; --radius-btn: 999px;
+  --font-display: 'Rubik', system-ui, sans-serif; --font-body: 'Rubik', system-ui, sans-serif; --font-card: 'Rubik', system-ui, sans-serif;
+  --card-weight: 700; --display-weight: 700; --arte-bg: #efe4d4; --ok: #2f7d4f; --ok-fg: #fff; --aviso-bg: #231d1a; --aviso-fg: #f7f0e6; }
+.ab-logo { display: inline-flex; flex-direction: column; line-height: .9; font: 400 1.9rem 'Caveat Brush', cursive; color: #c2343a; }
+.ab-logo small { font: 500 .66rem 'Rubik', sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-top: .15rem; }
+.ab-mano { font-family: 'Caveat Brush', cursive; font-weight: 400; }
+.ab-hero { padding-block: clamp(1.2rem, 4vw, 2.8rem); }
+.ab-hero__grid { display: grid; gap: 1.4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56rem) { .ab-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 3rem; align-items: center; } }
+.ab-hero__grid > * { min-width: 0; }
+.ab-hero h1 { font: 700 clamp(2.3rem, 1.2rem + 4.6vw, 4.4rem)/1 'Rubik', sans-serif; letter-spacing: -.025em; margin: 0 0 1rem; }
+.ab-hero h1 .ab-mano { color: #c2343a; font-size: 1.15em; }
+.ab-hero p { margin: 0 0 1.2rem; max-width: 30rem; color: var(--muted); font-size: 1.05rem; }
+.ab-hilo { display: block; width: 100%; max-width: 22rem; height: 24px; }
+.ab-hilo path { fill: none; stroke: #c2343a; stroke-width: 3; stroke-linecap: round; }
+.ab-hero__mosaico { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+.ab-hero__mosaico > * { min-width: 0; }
+.ab-hero__mosaico img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 16px; }
+@media (max-width: 55.99rem) { .ab-hero__mosaico { order: -1; } }
+.ab-pun { background: #fff; border-block: 1px solid var(--line); padding-block: clamp(2.6rem, 6vw, 4.4rem); }
+.ab-pun h2 { font: 700 clamp(1.9rem, 1.1rem + 3vw, 3rem)/1 'Rubik', sans-serif; letter-spacing: -.02em; margin: 0 0 .5rem; }
+.ab-pun > .wrap > p { margin: 0 0 1.4rem; color: var(--muted); max-width: 34rem; }
+.ab-tec { display: flex; gap: .5rem; overflow-x: auto; margin: 0 0 1.4rem; padding: 0 0 .3rem; list-style: none; scrollbar-width: none; }
+.ab-tec button { min-height: 48px; padding: 0 1.1rem; border-radius: 999px; border: 2px solid var(--line-strong); background: var(--bg); color: var(--fg); font: 500 1rem 'Rubik', sans-serif; cursor: pointer; white-space: nowrap; }
+.ab-tec button[aria-selected="true"] { border-color: #c2343a; background: #c2343a; color: #fff; }
+.ab-tec button:focus-visible { outline: 2px solid #2d4a8a; outline-offset: 2px; }
+.ab-piezas { display: grid; gap: .6rem; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0 0 1.4rem; }
+@media (min-width: 48rem) { .ab-piezas { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.ab-piezas > * { min-width: 0; }
+.ab-piezas figure { margin: 0; }
+.ab-piezas img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 16px; }
+.ab-piezas figcaption { margin: .35rem 0 0; font-size: .9rem; font-weight: 500; }
+.ab-col h3 { margin: 0 0 .6rem; font: 500 1rem 'Rubik', sans-serif; }
+.ab-col__chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1rem; }
+.ab-col__chips button { width: 44px; height: 44px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 1px var(--line-strong); cursor: pointer; }
+.ab-col__chips button[aria-pressed="true"] { box-shadow: 0 0 0 3px #231d1a; }
+.ab-col__acc { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; }
+.ab-col__acc button { min-height: 48px; padding: 0 1.3rem; border: 0; border-radius: 999px; background: #231d1a; color: #fff; font: 700 1rem 'Rubik', sans-serif; cursor: pointer; }
+.ab-col__acc span { color: #2f7d4f; font-weight: 700; }
+.catalogo--puntadas .catalogo__head h2 { font: 700 clamp(1.8rem, 1.1rem + 2.4vw, 2.6rem)/1 'Rubik', sans-serif; letter-spacing: -.02em; }
+.catalogo--puntadas .catalogo__intro { margin: .5rem 0 0; color: var(--muted); }
+.catalogo--puntadas .prod { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+
+</style>
+</head>
+<body class="abrojos sin-tilt">
+<p class="aviso">Propuesta de <a href="https://www.mondistudio.com.ar/">Mondi Studio</a> para Abrojos. Fotos de su Instagram. Colores, precios y tiempos se confirman por WhatsApp.</p>
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="marca" href="#top"><span class="ab-logo">Abrojos<small>crochet y arte textil</small></span></a>
+    <button type="button" class="btn-pedido" data-open-cart>Mi pedido <span class="btn-pedido__n" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main id="top">
+<section class="ab-hero"><div class="wrap ab-hero__grid">
+  <div>
+    <h1 data-split>Tejido y bordado <span class="ab-mano">a mano</span>, puntada a puntada</h1>
+    <svg class="ab-hilo" viewBox="0 0 352 24" aria-hidden="true"><path data-hilo d="M2 12c20-14 30 14 50 0s30 14 50 0 30 14 50 0 30 14 50 0 30 14 50 0 30 14 50 0 30 14 50 0"/></svg>
+    <p data-rise>Bolsos, platos de sitio, caminos de mesa, cuellos y bordados, hechos a mano en Apóstoles con los colores que elijas.</p>
+  </div>
+  <div class="ab-hero__mosaico" data-reveal>
+    <img src="./fotos/flor.webp" alt="Camino de mesa tejido a crochet con forma de flor de Navidad roja y hojas verdes">
+    <img src="./fotos/bolso.webp" alt="Bolso azul tejido a crochet con diseño calado, con anteojos de sol" loading="lazy">
+    <img src="./fotos/corazon.webp" alt="Bastidor con un corazón bordado lleno de flores y pájaros" loading="lazy">
+    <img src="./fotos/plato.webp" alt="Plato de sitio rojo tejido a crochet con una taza de té" loading="lazy">
+  </div>
+</div></section>
+<section class="ab-pun" aria-labelledby="ab-pun-tit"><div class="wrap">
+  <h2 id="ab-pun-tit" data-reveal>Cada pieza, su puntada</h2>
+  <p data-reveal>Elegí qué querés ver. Después marcá un color y lo anotamos en tu pedido.</p>
+  <ul class="ab-tec" role="tablist" aria-label="Técnicas">
+    <li><button type="button" role="tab" aria-selected="true" data-t="0">Para la mesa</button></li>
+    <li><button type="button" role="tab" aria-selected="false" data-t="1">Bolsos</button></li>
+    <li><button type="button" role="tab" aria-selected="false" data-t="2">Cuellos</button></li>
+    <li><button type="button" role="tab" aria-selected="false" data-t="3">Bordados</button></li>
+  </ul>
+  <div class="ab-piezas" data-piezas aria-live="polite"></div>
+  <div class="ab-col">
+    <h3>¿En qué color?</h3>
+    <div class="ab-col__chips" data-colores>
+      <button type="button" aria-pressed="true" data-c="Rojo" style="background:#c2343a" aria-label="Rojo"></button>
+      <button type="button" aria-pressed="false" data-c="Verde" style="background:#2f7d4f" aria-label="Verde"></button>
+      <button type="button" aria-pressed="false" data-c="Azul" style="background:#2d4a8a" aria-label="Azul"></button>
+      <button type="button" aria-pressed="false" data-c="Mostaza" style="background:#d9a23a" aria-label="Mostaza"></button>
+      <button type="button" aria-pressed="false" data-c="Crudo" style="background:#efe6d4" aria-label="Crudo"></button>
+      <button type="button" aria-pressed="false" data-c="Rosa" style="background:#e9a7a1" aria-label="Rosa"></button>
+    </div>
+    <div class="ab-col__acc"><button type="button" data-c-sumar>Pedir en este color</button><span data-c-msg></span></div>
+  </div>
+</div></section>
+<section class="catalogo catalogo--puntadas" id="catalogo">
+  <div class="wrap">
+    <div class="catalogo__head">
+      <div class="catalogo__tit"><h2 data-reveal>Tu pedido</h2><p class="catalogo__intro" data-reveal>Sumá piezas y contá los colores. El pedido llega armado por WhatsApp.</p></div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="wrap">
+    <h2 data-reveal>Cómo se pide</h2>
+    <ol>
+      <li data-reveal><h3>Elegís la pieza</h3><p>Bolsos, mesa, cuellos o bordados.</p></li>
+      <li data-reveal><h3>Contás los colores</h3><p>Muchas piezas se tejen a pedido.</p></li>
+      <li data-reveal><h3>Te llega a casa</h3><p>Envíos a todo el país.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="faq" id="preguntas" aria-labelledby="faq-tit">
+  <div class="wrap faq__in">
+    <div class="faq__head">
+      <h2 id="faq-tit" data-reveal>Preguntas frecuentes</h2>
+      <p data-reveal>Lo que más le preguntan a Abrojos, respondido antes de que escribas.</p>
+    </div>
+    <div class="faq__lista">
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Dónde están?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>En Apóstoles, Misiones.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Hacen envíos?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, a todo el país.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Puedo elegir los colores?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Sí, muchas piezas se tejen a pedido en el color que elijas.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary><span class="faq__q">¿Cuánto sale?</span><i class="faq__signo" aria-hidden="true"></i></summary>
+        <div class="faq__resp"><p>Te pasan el precio según la pieza y los colores.</p><p class="faq__confirmar">Dato a confirmar con la marca</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="redes" id="redes" aria-labelledby="redes-tit">
+  <div class="wrap">
+    <h2 id="redes-tit" data-reveal>Dónde seguir a Abrojos</h2>
+    <ul class="redes__lista">
+      <li data-reveal><a href="https://www.instagram.com/abrojos.mbs/" target="_blank" rel="noopener"><span class="redes__red">Instagram</span><span class="redes__handle">@abrojos.mbs</span><span class="redes__flecha" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap pie__in">
+    <p><strong>Abrojos</strong> · Apóstoles · Misiones · Envíos a todo el país</p>
+    <p>Catálogo con pedido por WhatsApp. Diseño y desarrollo: <a href="https://www.mondistudio.com.ar/">Mondi Studio</a></p>
+  </div>
+</footer>
+<dialog class="navidad" id="navidad" aria-labelledby="navidad-tit" aria-describedby="navidad-txt">
+  <div class="navidad__caja">
+    <button type="button" class="navidad__x" data-nav-cerrar aria-label="Cerrar aviso">×</button>
+    
+    <p class="navidad__kicker">Para regalar</p>
+    <h2 id="navidad-tit">Algo tejido a mano para regalar</h2>
+    <p class="navidad__texto" id="navidad-txt">Si es para regalar, marcalo en el pedido y te ayudan a elegir.</p>
+    <div class="navidad__acciones">
+      <button type="button" class="navidad__cta" data-nav-regalo>Armar pedido de regalo</button>
+      <button type="button" class="navidad__no" data-nav-cerrar>Ahora no</button>
+    </div>
+    <p class="navidad__pie">En el pedido queda marcado que es para regalar, y Abrojos lo ve en el mensaje.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="catalogo-data">{"slug":"abrojos","marca":"Abrojos","mayorista":false,"textos":{"regalo":"Es para regalar","enviar":"Mandar pedido por WhatsApp","demo":"Demo de Mondi Studio: en la versión final el pedido le llega armado al WhatsApp de Abrojos. Sin pagos online ni comisiones."},"entrega":{"envio":true,"retiro":["Apóstoles, Misiones"]},"categorias":[{"id":"mesa","nombre":"Mesa"},{"id":"accesorios","nombre":"Accesorios"},{"id":"deco","nombre":"Deco"}],"productos":[{"id":"a-pedido","nombre":"Pieza a pedido","cat":"mesa","detalle":"La pieza y el color que elegiste arriba.","sinCantidad":true,"personalizar":"Pieza y color","arte":{"src":"flor","pos":"50% 50%"}},{"id":"plato","nombre":"Plato de sitio a crochet","cat":"mesa","detalle":"Redondo, con borde de ondas.","personalizar":"¿Qué color?","arte":{"src":"plato","pos":"50% 55%"}},{"id":"camino","nombre":"Camino de mesa flor","cat":"mesa","detalle":"Tejido íntegramente a crochet.","arte":{"src":"flor","pos":"50% 50%"}},{"id":"bolso","nombre":"Bolso de algodón calado","cat":"accesorios","detalle":"Liviano, para paseos y vacaciones.","personalizar":"¿Qué color?","arte":{"src":"bolso","pos":"50% 50%"}},{"id":"cuello","nombre":"Cuello tejido","cat":"accesorios","detalle":"Con puntos en relieve, abriga sin pesar.","arte":{"src":"cuello","pos":"50% 40%"}},{"id":"bordado","nombre":"Bordado en bastidor","cat":"deco","detalle":"Corazón con flores bordadas a mano.","arte":{"src":"corazon","pos":"50% 50%"}},{"id":"pinitos","nombre":"Pinitos navideños","cat":"deco","detalle":"Tejidos a crochet, en varias combinaciones.","arte":{"src":"pinitos","pos":"50% 50%"}}]}</script>
+<script type="module">
+import { iniciar } from '/mondi-kit/catalogo.js';
+import { arte } from './arte.js';
+iniciar({ arte });
+import { navidad } from '/mondi-kit/navidad.js';
+navidad('abrojos');
+import { faq } from '/mondi-kit/faq.js';
+faq();
+import { animate } from '/mondi-kit/anime.esm.min.js';
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dur = (ms) => (quieto ? 0 : ms);
+const T = [
+  ['Para la mesa', [['flor', 'Camino de mesa flor'], ['plato', 'Plato de sitio'], ['pinitos', 'Pinitos navideños']]],
+  ['Bolsos', [['bolso', 'Bolso de algodón calado']]],
+  ['Cuellos', [['cuello', 'Cuello con relieve'], ['cuello-rosa', 'Cuello coral']]],
+  ['Bordados', [['corazon', 'Corazón en bastidor'], ['cuadro', 'Cuadro con flor bordada']]],
+];
+const grid = document.querySelector('[data-piezas]'); const msg = document.querySelector('[data-c-msg]');
+const bts = [...document.querySelectorAll('[data-t]')]; let act = 0; let color = 'Rojo';
+function pintar(i, anim) {
+  grid.replaceChildren(...T[i][1].map(([f, n]) => { const fig = document.createElement('figure'); const im = document.createElement('img'); im.src = './fotos/' + f + '.webp'; im.alt = n; im.loading = 'lazy'; const c = document.createElement('figcaption'); c.textContent = n; fig.append(im, c); return fig; }));
+  bts.forEach((b, k) => b.setAttribute('aria-selected', k === i ? 'true' : 'false')); msg.textContent = '';
+  if (anim) animate([...grid.children], { opacity: [0, 1], translateY: [10, 0], duration: dur(380), delay: (el, k) => k * 60, ease: 'outQuart' });
+}
+bts.forEach((b) => b.addEventListener('click', () => { const i = Number(b.dataset.t); if (i === act) return; act = i; pintar(i, true); }));
+document.querySelector('[data-colores]')?.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; color = b.dataset.c; document.querySelectorAll('[data-colores] button').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false')); });
+const hilo = document.querySelector('[data-hilo]');
+if (hilo && hilo.getTotalLength && !quieto) { const L = hilo.getTotalLength(); hilo.style.strokeDasharray = L; animate(hilo, { strokeDashoffset: [L, 0], duration: 1400, ease: 'inOutQuad' }); }
+document.querySelector('[data-c-sumar]')?.addEventListener('click', () => {
+  const card = document.querySelector('.catalogo .prod[data-id="a-pedido"]'); const p = card?.querySelector('[data-pers]');
+  if (p) { p.value = T[act][0] + ', en ' + color.toLowerCase(); p.dispatchEvent(new Event('input', { bubbles: true })); }
+  const s = card?.querySelector('[data-sumar]'); if (s && s.textContent.trim() !== 'Listo') s.click();
+  msg.textContent = 'Anotado: ' + T[act][0].toLowerCase() + ' en ' + color.toLowerCase() + '.';
+});
+pintar(0, false);
+</script>
+</body>
+</html>
