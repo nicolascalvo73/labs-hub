@@ -25,7 +25,7 @@
 @media (min-width: 56rem) { .pr-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 3rem; align-items: center; } }
 .pr-hero__grid > * { min-width: 0; }
 .pr-hero h1 { font: 500 clamp(2.4rem, 1.3rem + 4.6vw, 4.6rem)/1.02 'Lora', serif; margin: 0 0 1rem; letter-spacing: -.01em; }
-.pr-hero h1 .pr-mano { display: block; color: #b5363a; font-size: .8em; }
+.pr-hero .pr-kicker { margin: 0 0 .3rem; color: #b5363a; font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem); line-height: 1; max-width: none; }
 .pr-hero p { margin: 0 0 1.2rem; max-width: 30rem; color: var(--muted); font-size: 1.06rem; }
 .pr-datos { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
 .pr-datos li { padding: .4rem .8rem; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); font-size: .9rem; }
@@ -83,7 +83,8 @@
 <main id="top">
 <section class="pr-hero"><div class="wrap pr-hero__grid">
   <div>
-    <h1 data-split><span class="pr-mano">Casita La Primorosa</span>Un refugio para dos en La Cumbre</h1>
+    <p class="pr-kicker pr-mano" data-rise>Casita La Primorosa</p>
+    <h1 data-split>Un refugio para dos en La Cumbre</h1>
     <p data-rise>Una casita de madera en medio del monte, con deck privado mirando el atardecer, pileta, fogón y la vajilla de cerámica hecha a mano por su dueña.</p>
     <ul class="pr-datos" data-rise><li>Para 1 o 2 personas</li><li>Aire frío y calor</li><li>Pileta y fogón</li><li>Lavarropas</li></ul>
   </div>
