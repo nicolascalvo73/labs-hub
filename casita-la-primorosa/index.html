@@ -214,7 +214,7 @@ const quiero = document.querySelector('[data-r-quiero]'); const plan = document.
 R.forEach(([n, , , c], i) => {
   const li = document.createElement('li'); const b = document.createElement('button'); b.type = 'button'; b.setAttribute('role', 'tab'); b.dataset.i = i;
   for (let k = 0; k < 6; k++) { const s = document.createElement('span'); s.className = 'c'; s.style.background = k % 2 ? c : '#8a6d4b'; s.style.opacity = k % 2 ? '1' : '.55'; b.append(s); }
-  const t = document.createElement('b'); t.textContent = n.replace(/^El |^La /, ''); b.append(t); li.append(b); ul.append(li);
+  const t = document.createElement('b'); t.textContent = ['cama', 'cocina', 'mesa', 'deck', 'pileta', 'fogón'][i]; b.append(t); li.append(b); ul.append(li);
 });
 const bts = [...ul.querySelectorAll('button')];
 function anotar() {
